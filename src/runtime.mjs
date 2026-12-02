@@ -24,6 +24,9 @@ export async function loadRuntime() {
   }
   if (typeof wisp.routeRequest !== 'function') throw new Error('Invalid Wisp server export');
   Object.assign(wisp.options, {
+    // Wisp connects to one resolved address, without Happy Eyeballs.
+    // Prefer IPv4 for dual-stack destinations on IPv4-oriented hosts such as Render.
+    dns_result_order: 'ipv4first',
     allow_private_ips: false,
     allow_loopback_ips: false,
     allow_direct_ip: false,
