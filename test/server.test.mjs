@@ -16,7 +16,14 @@ before(async () => {
   server.listen(0, '127.0.0.1'); await once(server, 'listening');
   base = `http://127.0.0.1:${server.address().port}`;
 });
-after(async () => { server.closeTunnels(); await new Promise(resolve => server.close(resolve)); });
+after(async () => {
+  server.closeTunnels();
+  // Test clients may keep connections alive for the production 120s timeout.
+  await new Promise(resolve => {
+    server.close(resolve);
+    server.closeAllConnections();
+  });
+});
 
 test('health and isolation headers', async () => {
   const res = await fetch(base + '/healthz');
