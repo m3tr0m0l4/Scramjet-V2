@@ -74,10 +74,12 @@ async function boot() {
   let launchError;
   try { destination = launchDestination(location.search); }
   catch (error) { launchError = error.message; }
-  const serviceworker = await activeWorker();
-  await loadScript('/scram/scramjet.js');
-  await loadScript('/controller/controller.api.js');
-  const { default: LibcurlClient } = await withTimeout(import('/libcurl/index.mjs'), 'Transport module did not load.');
+  // Download independent dependencies concurrently; core must execute before controller.
+  const [serviceworker, , { default: LibcurlClient }] = await Promise.all([
+    activeWorker(),
+    loadScript('/scram/scramjet.js').then(() => loadScript('/controller/controller.api.js')),
+    withTimeout(import('/libcurl/index.mjs'), 'Transport module did not load.'),
+  ]);
   const { Controller } = window.$scramjetController;
   const wisp = new URL('/wisp/', location.href);
   wisp.protocol = location.protocol === 'https:' ? 'wss:' : 'ws:';
