@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Scramjet V2</title>
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <header>
+    <a href="/" class="brand">Scramjet <span>2</span></a>
+    <form id="address-form" role="search">
+      <label for="address" class="visually-hidden">Website or search</label>
+      <input id="address" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Search DuckDuckGo or enter a URL" required>
+      <button id="go" type="submit" disabled>Go</button>
+    </form>
+    <a class="home" href="/">Reset</a>
+    <a href="https://github.com/m3tr0m0l4/Scramjet-V2" target="_blank" rel="noopener noreferrer">Source</a>
+  </header>
+  <p id="status" role="status" aria-live="polite">Starting proxy...</p>
+  <main id="content">
+    <section id="welcome">
+      <h1>Scramjet V2</h1>
+      <p>Enter a website or search above.</p>
+      <p class="muted">Powered by Mercury Workshop Scramjet 2.1.0. Site compatibility varies.</p>
+      <p><a href="/webgpu-test.html" target="_blank" rel="noopener">WebGPU diagnostic (direct browser baseline)</a></p>
+      <noscript>JavaScript is required for this proxy.</noscript>
+    </section>
+    <iframe id="proxy-frame" title="Proxied website" allow="fullscreen; autoplay; cross-origin-isolated" allowfullscreen hidden></iframe>
+  </main>
+</body>
+</html>
