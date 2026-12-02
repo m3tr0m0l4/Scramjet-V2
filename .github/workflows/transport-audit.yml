@@ -1,0 +1,88 @@
+name: Transport audit
+on:
+  push:
+    branches: [transport-audit]
+    paths: ['.github/workflows/transport-audit.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  audit:
+    if: github.ref == 'refs/heads/transport-audit'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci
+      - name: Record installed sources and independent connectivity checks
+        shell: bash
+        run: |
+          mkdir -p diagnostics
+          (
+            set +e
+            node --version
+            npm ls @mercuryworkshop/wisp-js @mercuryworkshop/libcurl-transport libcurl.js
+            echo '=== Direct runner HTTPS ==='
+            curl -4 -sS --max-time 15 -o /dev/null -w 'HTTP %{http_code}\n' https://example.com/
+            echo "exit=$?"
+            echo '=== Wisp handshake ==='
+            npm run test:wisp
+            echo "exit=$?"
+            echo '=== Wisp TLS ==='
+            npm run test:wisp-tls
+            echo "exit=$?"
+            echo '=== Installed Wisp source ==='
+            for file in src/server/net.mjs src/server/connection.mjs src/websocket.mjs src/server/filter.mjs; do
+              echo "--- $file ---"
+              cat "node_modules/@mercuryworkshop/wisp-js/$file"
+            done
+          ) > diagnostics/transport-audit.txt 2>&1
+          cat diagnostics/transport-audit.txt
+      - name: Record browser navigation in real Chromium
+        shell: bash
+        run: |
+          (
+            set +e
+            python -m pip install playwright
+            python -m playwright install --with-deps chromium
+            PORT=8080 npm start > /tmp/transport-server.log 2>&1 &
+            pid=$!
+            trap 'kill "$pid" 2>/dev/null || true' EXIT
+            for i in $(seq 1 20); do curl -fsS http://localhost:8080/healthz && break; sleep 1; done
+            python - <<'PY'
+          from playwright.sync_api import sync_playwright
+          from urllib.parse import quote
+          with sync_playwright() as p:
+              browser = p.chromium.launch()
+              for target in ('http://example.com/', 'https://example.com/'):
+                  page = browser.new_page()
+                  page.on('console', lambda m: print(m.type, m.text[:500], flush=True))
+                  page.on('pageerror', lambda e: print('PAGE ERROR', e, flush=True))
+                  page.on('requestfailed', lambda r: print('REQUEST FAILED', r.url, r.failure, flush=True))
+                  page.on('websocket', lambda w: print('WEBSOCKET', w.url, flush=True))
+                  print('TARGET', target, flush=True)
+                  try:
+                      page.goto('http://localhost:8080/?url=' + quote(target, safe=''), wait_until='domcontentloaded', timeout=30000)
+                      page.frame_locator('#proxy-frame').locator('body').get_by_text('Example Domain', exact=True).first.wait_for(timeout=30000)
+                      print('PASS', target, flush=True)
+                  except Exception as e:
+                      print('FAIL', str(e)[:1000], flush=True)
+                  page.close()
+              browser.close()
+          PY
+            cat /tmp/transport-server.log
+          ) > diagnostics/browser-audit.txt 2>&1
+          cat diagnostics/browser-audit.txt
+      - name: Commit diagnostic output on isolated branch
+        if: always()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add diagnostics/
+          if ! git diff --cached --quiet; then
+            git commit -m 'Record transport audit diagnostics'
+            git push origin HEAD:transport-audit
+          fi
