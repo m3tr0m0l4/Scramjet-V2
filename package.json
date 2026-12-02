@@ -11,7 +11,8 @@
     "build": "node scripts/check-runtime.mjs",
     "start": "node src/index.mjs",
     "test": "node --test test/*.test.mjs",
-    "check": "node --check src/index.mjs && node --check src/server.mjs && node --check src/runtime.mjs && node --check public/app.js && node --check public/navigation.js && node --check public/sw.js && node --check scripts/check-runtime.mjs && node --check public/webgpu-test.js && node --check public/webgpu-probe.js && node --check public/webgpu-worker.js"
+    "check": "node --check src/index.mjs && node --check src/server.mjs && node --check src/runtime.mjs && node --check public/app.js && node --check public/navigation.js && node --check public/sw.js && node --check scripts/check-runtime.mjs && node --check public/webgpu-test.js && node --check public/webgpu-probe.js && node --check public/webgpu-worker.js",
+    "test:wisp": "node scripts/check-wisp.mjs"
   },
   "dependencies": {
     "@mercuryworkshop/scramjet": "2.1.0",

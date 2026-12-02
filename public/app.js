@@ -59,7 +59,10 @@ iframe.addEventListener('load', () => {
   clearTimeout(navigationTimer);
   navigating = false;
   // An iframe load event is not proof the target application initialized successfully.
-  say('Page load event received.');
+  try {
+    if (!iframe.contentDocument) { say('Frame could not be read. Check the browser console and Wisp connection.', true); return; }
+  } catch { say('Frame could not be read. Check the browser console and Wisp connection.', true); return; }
+  say('Frame load finished. If the website is blank or displays an error, check the console.');
 });
 form.addEventListener('submit', event => {
   event.preventDefault();

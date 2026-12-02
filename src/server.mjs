@@ -1,5 +1,7 @@
 import { createServer } from 'node:http';
-import { readFile } from 'node:fs/promises';
+import { stat } from 'node:fs/promises';
+import { createReadStream } from 'node:fs';
+import { pipeline } from 'node:stream/promises';
 import { extname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -38,22 +40,32 @@ export function createApp({ assets, routeUpgrade, maxConnections = 100, publicOr
       if (pathname === '/wisp/') return respond(426, 'text/plain', 'WebSocket upgrade required');
       const file = shell.get(pathname) ?? assets.get(pathname);
       if (!file) return respond(404, 'text/plain; charset=utf-8', pathname.startsWith('/~/sj/') ? 'Proxy session unavailable. Reload the proxy home page and try again.' : 'Not found');
-      const body = await readFile(file);
+      const info = await stat(file);
       if (pathname === '/sw.js') res.setHeader('Service-Worker-Allowed', '/');
       res.writeHead(200, {
         'Content-Type': mime[extname(file)] ?? 'application/octet-stream',
-        'Content-Length': body.length,
+        'Content-Length': info.size,
         'Cache-Control': assets.has(pathname) && !pathname.endsWith('.sw.js') ? 'public, max-age=3600, must-revalidate' : 'no-cache',
       });
-      res.end(req.method === 'HEAD' ? undefined : body);
+      if (req.method === 'HEAD') res.end();
+      else await pipeline(createReadStream(file), res);
     } catch (error) {
-      console.error('HTTP request failed:', error.message);
+      if (error.code === 'ERR_STREAM_PREMATURE_CLOSE' || error.code === 'ECONNRESET') return;
+      console.error('HTTP request failed:', error);
       if (!res.headersSent) respond(500, 'text/plain', 'Server could not load the requested resource');
       else res.destroy();
     }
   });
+  // Render's upstream HTTP connection idle timeout can exceed Node's default 5s.
+  server.keepAliveTimeout = 120_000;
+  server.headersTimeout = 125_000;
   server.on('upgrade', (req, socket, head) => {
-    const reject = (status) => socket.end(`HTTP/1.1 ${status}\r\nConnection: close\r\nContent-Length: 0\r\n\r\n`);
+    const reject = (status) => {
+      console.warn(`[wisp] upgrade rejected: ${status}; active=${sockets.size}`);
+      socket.end(`HTTP/1.1 ${status}\r\nConnection: close\r\nContent-Length: 0\r\n\r\n`);
+    };
+    socket.on('error', error => console.warn('[wisp] socket error:', error.code ?? error.message));
+    const beforeUpgrade = socket.bytesWritten;
     try {
       if (new URL(req.url, 'http://localhost').pathname !== '/wisp/') return reject('404 Not Found');
       // Browser cross-origin abuse guard; not authentication. Set PUBLIC_ORIGIN on a public deployment.
@@ -62,10 +74,18 @@ export function createApp({ assets, routeUpgrade, maxConnections = 100, publicOr
       if (!['http:', 'https:'].includes(requestOrigin.protocol) || (origin ? requestOrigin.origin !== origin.origin : requestOrigin.host !== req.headers.host)) return reject('403 Forbidden');
       if (sockets.size >= maxConnections) return reject('503 Service Unavailable');
       sockets.add(socket);
-      socket.once('close', () => sockets.delete(socket));
+      console.info(`[wisp] upgrade dispatched; active=${sockets.size}; rssMiB=${Math.round(process.memoryUsage().rss / 1048576)}`);
+      socket.once('close', () => {
+        sockets.delete(socket);
+        console.info(`[wisp] socket closed; active=${sockets.size}`);
+      });
       req.url = '/wisp/';
       routeUpgrade(req, socket, head);
-    } catch { socket.destroy(); }
+    } catch (error) {
+      console.error('[wisp] upgrade failed:', error);
+      if (!socket.destroyed && socket.writable && socket.bytesWritten === beforeUpgrade) reject('500 Internal Server Error');
+      else socket.destroy();
+    }
   });
   server.on('clientError', (_error, socket) => socket.destroy());
   server.closeTunnels = () => { for (const socket of sockets) socket.destroy(); };

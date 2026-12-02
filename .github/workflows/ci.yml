@@ -21,6 +21,7 @@ jobs:
           path: package-lock.json
       - run: npm ci
       - run: npm run build
+      - run: npm run test:wisp
       - name: Start production server and verify health
         run: |
           npm start > server.log 2>&1 &
