@@ -4,8 +4,23 @@ import { createRequire } from 'node:module';
 import { dirname, resolve } from 'node:path';
 import { readFile, writeFile } from 'node:fs/promises';
 const require = createRequire(import.meta.url);
-const root = resolve(dirname(require.resolve('@mercuryworkshop/wisp-js/server')), '../..');
-const pkg = JSON.parse(await readFile(resolve(root, 'package.json'), 'utf8'));
+// Walk from the resolved entrypoint to the actual package root (exports layouts vary).
+let root = dirname(require.resolve('@mercuryworkshop/wisp-js/server'));
+let pkg;
+while (true) {
+  try {
+    const candidate = JSON.parse(await readFile(resolve(root, 'package.json'), 'utf8'));
+    if (candidate.name === '@mercuryworkshop/wisp-js') {
+      pkg = candidate;
+      break;
+    }
+  } catch (error) {
+    if (error.code !== 'ENOENT') throw error;
+  }
+  const parent = dirname(root);
+  if (parent === root) throw new Error('Could not locate installed Wisp package root');
+  root = parent;
+}
 if (pkg.name !== '@mercuryworkshop/wisp-js' || pkg.version !== '0.4.1') {
   throw new Error('Review Wisp compatibility patch for the installed version');
 }
