@@ -1,0 +1,10 @@
+// Test double: serve a deterministic response through the real browser SW lifecycle.
+self.addEventListener('install', () => self.skipWaiting());
+self.addEventListener('activate', event => event.waitUntil(self.clients.claim()));
+self.$scramjetController = {
+  shouldRoute(event) { return new URL(event.request.url).pathname.startsWith('/~/sj/test/'); },
+  route(event) {
+    const url = decodeURIComponent(new URL(event.request.url).pathname.slice('/~/sj/test/'.length));
+    return new Response(url, { headers: { 'Content-Type': 'text/plain', 'Cross-Origin-Embedder-Policy': 'require-corp' } });
+  }
+};

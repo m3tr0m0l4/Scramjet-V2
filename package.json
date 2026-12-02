@@ -1,0 +1,22 @@
+{
+  "name": "scramjet-v2-app",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "AGPL-3.0-only",
+  "engines": {
+    "node": ">=22 <23"
+  },
+  "scripts": {
+    "build": "node scripts/check-runtime.mjs",
+    "start": "node src/index.mjs",
+    "test": "node --test test/*.test.mjs",
+    "check": "node --check src/index.mjs && node --check src/server.mjs && node --check src/runtime.mjs && node --check public/app.js && node --check public/navigation.js && node --check public/sw.js && node --check scripts/check-runtime.mjs && node --check public/webgpu-test.js && node --check public/webgpu-probe.js && node --check public/webgpu-worker.js"
+  },
+  "dependencies": {
+    "@mercuryworkshop/scramjet": "2.1.0",
+    "@mercuryworkshop/scramjet-controller": "0.1.0",
+    "@mercuryworkshop/libcurl-transport": "2.0.6",
+    "@mercuryworkshop/wisp-js": "0.4.1"
+  }
+}
