@@ -1,0 +1,54 @@
+name: Browser performance comparison
+on:
+  push:
+    branches: [performance]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: candidate
+      - uses: actions/checkout@v4
+        with:
+          ref: 372e1497b9e78781e250d25230d3755f6ced0fd4
+          path: baseline
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: npm ci && npm run build
+        working-directory: baseline
+      - run: npm ci && npm run build && npm run test:wisp-tls
+        working-directory: candidate
+      - run: pip install -r candidate/requirements-browser.txt && python -m playwright install --with-deps chromium
+      - name: Compare actual proxy page loads
+        run: |
+          (cd baseline && exec env PORT=8081 node src/index.mjs) > baseline.log 2>&1 &
+          a=$!
+          (cd candidate && exec env PORT=8082 node src/index.mjs) > candidate.log 2>&1 &
+          b=$!
+          trap 'kill "$a" "$b" 2>/dev/null || true; cat baseline.log candidate.log' EXIT
+          for i in $(seq 1 20); do
+            if curl -fsS http://localhost:8081/healthz && curl -fsS http://localhost:8082/healthz; then break; fi
+            sleep 1
+          done
+          python candidate/scripts/benchmark-proxy.py http://localhost:8081 http://localhost:8082 --runs 5 --out performance.json
+          echo '### Local browser benchmark (median of five pairs)' >> "$GITHUB_STEP_SUMMARY"
+          echo '```json' >> "$GITHUB_STEP_SUMMARY"
+          cat performance.json >> "$GITHUB_STEP_SUMMARY"
+          echo '```' >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: browser-performance
+          path: |
+            performance.json
+            baseline.log
+            candidate.log

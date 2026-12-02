@@ -3,6 +3,10 @@ import assert from 'node:assert/strict';
 import { once } from 'node:events';
 import { createConnection } from 'node:net';
 import { fileURLToPath } from 'node:url';
+import { mkdtemp, writeFile, rm } from 'node:fs/promises';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { gzipSync, brotliCompressSync } from 'node:zlib';
 import { createApp, parsePort } from '../src/server.mjs';
 
 const upgrades = [];
@@ -84,5 +88,37 @@ test('WebGPU diagnostic files are served with isolation and correct MIME', async
     assert.equal(res.headers.get('cross-origin-embedder-policy'), 'require-corp');
     assert.match(res.headers.get('content-type'), file.endsWith('.html') ? /text\/html/ : /javascript/);
     assert.ok((await res.text()).length > 0);
+  }
+});
+
+test('precompressed runtime asset negotiates encoding, supports HEAD, and preserves exact content', async () => {
+  const folder = await mkdtemp(join(tmpdir(), 'scramjet-compressed-'));
+  const file = join(folder, 'runtime.js');
+  const body = 'const test = "runtime asset";\n'.repeat(1000);
+  let app;
+  try {
+    await writeFile(file, body);
+    await writeFile(file + '.br', brotliCompressSync(body));
+    await writeFile(file + '.gz', gzipSync(body));
+    app = createApp({assets: new Map([['/runtime.js', file]]), routeUpgrade() {}});
+    app.listen(0, '127.0.0.1'); await once(app, 'listening');
+    const url = 'http://127.0.0.1:' + app.address().port + '/runtime.js';
+    for (const [accept, expected] of [['br, gzip', 'br'], ['gzip, br;q=0', 'gzip'], ['br;q=0.1, gzip;q=1', 'gzip'], ['identity', null], ['*;q=0, identity;q=1', null]]) {
+      const res = await fetch(url, {headers: {'Accept-Encoding': accept}});
+      assert.equal(res.status, 200);
+      assert.equal(res.headers.get('content-encoding'), expected);
+      assert.match(res.headers.get('vary'), /Accept-Encoding/i);
+      assert.equal(res.headers.get('cross-origin-embedder-policy'), 'require-corp');
+      assert.equal(await res.text(), body);
+    }
+    const head = await fetch(url, {method: 'HEAD', headers: {'Accept-Encoding':'br'}});
+    assert.equal(head.headers.get('content-encoding'), 'br');
+    assert.equal(Number(head.headers.get('content-length')), brotliCompressSync(body).length);
+    assert.equal(await head.text(), '');
+    const unacceptable = await fetch(url, {headers: {'Accept-Encoding':'*;q=0'}});
+    assert.equal(unacceptable.status, 406);
+  } finally {
+    if (app) await new Promise(resolve => {app.close(resolve); app.closeAllConnections();});
+    await rm(folder, {recursive:true, force:true});
   }
 });

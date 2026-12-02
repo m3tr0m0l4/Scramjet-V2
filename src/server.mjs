@@ -12,6 +12,32 @@ const shell = new Map([
 ].map(([url, file]) => [url, fileURLToPath(new URL(`../public/${file}`, import.meta.url))]));
 const mime = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.mjs': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.wasm': 'application/wasm' };
 
+// Select only prebuilt representations; never spend CPU compressing live traffic.
+async function selectAsset(file, acceptEncoding = '') {
+  const preferences = new Map();
+  for (const entry of acceptEncoding.split(',')) {
+    const [name, ...params] = entry.trim().toLowerCase().split(';');
+    const quality = params.find(param => param.trim().startsWith('q='));
+    const q = quality ? Number(quality.trim().slice(2)) : 1;
+    if (name && Number.isFinite(q) && q >= 0 && q <= 1) preferences.set(name, q);
+  }
+  const candidates = ['br', 'gzip'].map(encoding => ({
+    encoding, q: preferences.get(encoding) ?? preferences.get('*') ?? 0
+  })).filter(item => item.q > 0).sort((a, b) => b.q - a.q);
+  const identity = preferences.get('identity') ?? (preferences.get('*') === 0 ? 0 : 1);
+  for (const {encoding, q} of candidates) {
+    if (preferences.has('identity') && identity > q) continue;
+    const compressed = file + (encoding === 'br' ? '.br' : '.gz');
+    const info = await stat(compressed).catch(error => {
+      if (error.code === 'ENOENT') return null;
+      throw error;
+    });
+    if (info?.isFile()) return {file: compressed, info, encoding};
+  }
+  if (identity === 0) return null;
+  return {file, info: await stat(file)};
+}
+
 export function parsePort(value = '8080') {
   if (!/^\d+$/.test(String(value)) || Number(value) > 65535 || Number(value) < 1) throw new Error('PORT must be an integer from 1 to 65535');
   return Number(value);
@@ -40,7 +66,12 @@ export function createApp({ assets, routeUpgrade, maxConnections = 100, publicOr
       if (pathname === '/wisp/') return respond(426, 'text/plain', 'WebSocket upgrade required');
       const file = shell.get(pathname) ?? assets.get(pathname);
       if (!file) return respond(404, 'text/plain; charset=utf-8', pathname.startsWith('/~/sj/') ? 'Proxy session unavailable. Reload the proxy home page and try again.' : 'Not found');
-      const info = await stat(file);
+      const runtimeAsset = assets.has(pathname);
+      if (runtimeAsset) res.setHeader('Vary', 'Accept-Encoding');
+      const selected = runtimeAsset ? await selectAsset(file, req.headers['accept-encoding']) : {file, info: await stat(file)};
+      if (!selected) return respond(406, 'text/plain', 'No acceptable content encoding');
+      const {info, encoding} = selected;
+      if (encoding) res.setHeader('Content-Encoding', encoding);
       if (pathname === '/sw.js') res.setHeader('Service-Worker-Allowed', '/');
       res.writeHead(200, {
         'Content-Type': mime[extname(file)] ?? 'application/octet-stream',
@@ -48,7 +79,7 @@ export function createApp({ assets, routeUpgrade, maxConnections = 100, publicOr
         'Cache-Control': assets.has(pathname) && !pathname.endsWith('.sw.js') ? 'public, max-age=3600, must-revalidate' : 'no-cache',
       });
       if (req.method === 'HEAD') res.end();
-      else await pipeline(createReadStream(file), res);
+      else await pipeline(createReadStream(selected.file), res);
     } catch (error) {
       if (error.code === 'ERR_STREAM_PREMATURE_CLOSE' || error.code === 'ECONNRESET') return;
       console.error('HTTP request failed:', error);

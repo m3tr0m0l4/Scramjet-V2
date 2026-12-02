@@ -106,3 +106,9 @@ python scripts/webgpu-smoke.py https://YOUR-PROXY https://YOUR-FIXTURE-HOST --he
 ```
 
 Set `CHROMIUM_PATH` to use your system Chromium. A direct failure indicates a browser, driver or fixture problem; a direct pass followed by a proxied failure indicates a proxy/transport compatibility regression to investigate. WebGPU may be unavailable on some devices; a successful software adapter test does not establish hardware acceleration. Check `chrome://gpu` on the client. The diagnostic does not weaken Wisp's private-IP restrictions.
+
+## Startup performance
+
+The build generates Brotli and gzip variants of the installed browser runtime. Only explicit runtime asset routes negotiate these representations; destination content and Wisp traffic are unchanged. The shell preloads core, controller, WASM and transport resources and initializes the worker and independent dependencies in parallel. `npm run build` is required to produce compressed variants; without it identity serving remains supported.
+
+Compare two running instances with `python scripts/benchmark-proxy.py http://localhost:8081 http://localhost:8082 --runs 5`. The benchmark measures time until the Go button is enabled, time until expected destination content is visible, and runtime resource transfer bytes in fresh and reused browser contexts. It is not a GPU or download-throughput benchmark; network and browser startup variability still apply.
