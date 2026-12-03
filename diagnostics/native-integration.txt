@@ -1,0 +1,5 @@
+PASS: native origin/path, static routes, isolation, Wisp greeting, IP/port/UDP rejection
+Wisp greeting received
+Verified destination TLS: TLSv1.3
+Wisp stream closed, reason 0x2
+PASS: HTTPS Example Domain via real Wisp tunnel

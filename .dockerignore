@@ -1,0 +1,6 @@
+.git
+node_modules
+native/target
+native-assets
+artifacts
+.venv

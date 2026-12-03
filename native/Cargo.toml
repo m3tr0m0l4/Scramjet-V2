@@ -1,0 +1,25 @@
+[package]
+name = "scramjet-native"
+version = "0.1.0"
+edition = "2021"
+license = "AGPL-3.0-only"
+publish = false
+
+[dependencies]
+anyhow = "1"
+base64 = "0.22"
+bytes = "1"
+http-body-util = "0.1"
+hyper = { version = "1", features = ["server", "http1"] }
+hyper-util = { version = "0.1", features = ["tokio"] }
+sha1 = "0.10"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "net", "io-util", "sync", "time", "signal", "fs"] }
+tokio-util = { version = "0.7", features = ["compat"] }
+tokio-websockets = { version = "=0.12.0", features = ["server", "sha1_smol"] }
+url = "2"
+# Pin the actual inspected upstream source; v6 is not assumed published on crates.io.
+wisp-mux = { git = "https://github.com/MercuryWorkshop/epoxy-tls", rev = "9cde724aea1a0f5e46b1c962b3d19ca1389af074", default-features = false, features = ["tokio-websockets"] }
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
