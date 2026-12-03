@@ -1,3 +1,4 @@
+PASS: exact-representation validators, conditional 304, compression and isolation
 PASS: native origin/path, static routes, isolation, Wisp greeting, IP/port/UDP rejection
 Wisp greeting received
 Verified destination TLS: TLSv1.3

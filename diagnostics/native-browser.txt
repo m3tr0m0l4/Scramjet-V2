@@ -1,24 +1,108 @@
-/home/runner/work/Scramjet-V2/Scramjet-V2/scripts/benchmark-proxy.py:46: SyntaxWarning: invalid escape sequence '\/'
-  .filter(e => /\/(scram|controller|libcurl)\//.test(new URL(e.name).pathname))
-Traceback (most recent call last):
-  File "/home/runner/work/Scramjet-V2/Scramjet-V2/scripts/benchmark-proxy.py", line 40, in <module>
-    expect(page.frame_locator('#proxy-frame').locator('body')).to_contain_text(args.expected, timeout=45000)
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/sync_api/_generated.py", line 19319, in to_contain_text
-    self._sync(
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/_sync_base.py", line 115, in _sync
-    return task.result()
-           ^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/_assertions.py", line 229, in to_contain_text
-    await self._expect_impl(
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/_assertions.py", line 85, in _expect_impl
-    raise AssertionError(
-AssertionError: Locator expected to contain text 'Example Domain'
-Actual value: This domain is for use in documentation examples without needing permission. This is not a service; avoid relying on it for testing and monitoring purposes.هذا النطاق مُخصص للاستخدام في أمثلة التوثيق دون الحاجة إلى إذن. هذه ليست خدمة، يُرجى تجنب الاعتماد عليها لأغراض الاختبار والمراقبة.该域名仅用于文档示例，无需获得许可。这并非一项服务，请勿将其用于测试和监控目的。L’usage de ce domaine est réservé à des exemples de documentation, sans autorisation préalable.  Il ne s’agit pas d’un service ; son utilisation à des fins de test ou de surveillance est à éviter.Данный домен предназначен для использования в примерах документации без необходимости получения предварительного разрешения. Это не сервис; не рекомендуется его использование для тестирования и мониторинга.Este dominio está destinado al uso en ejemplos de documentación sin necesidad de permiso. Esto no es un servicio; evitar utilizarlo para realizar pruebas o monitoreos.Learn more
- 
-Call log:
-  - Expect "to_contain_text" with timeout 45000ms
-  - waiting for locator("#proxy-frame").content_frame.locator("body")
-    46 × locator resolved to <body>…</body>
-       - unexpected value "This domain is for use in documentation examples without needing permission. This is not a service; avoid relying on it for testing and monitoring purposes.هذا النطاق مُخصص للاستخدام في أمثلة التوثيق دون الحاجة إلى إذن. هذه ليست خدمة، يُرجى تجنب الاعتماد عليها لأغراض الاختبار والمراقبة.该域名仅用于文档示例，无需获得许可。这并非一项服务，请勿将其用于测试和监控目的。L’usage de ce domaine est réservé à des exemples de documentation, sans autorisation préalable.  Il ne s’agit pas d’un service ; son utilisation à des fins de test ou de surveillance est à éviter.Данный домен предназначен для использования в примерах документации без необходимости получения предварительного разрешения. Это не сервис; не рекомендуется его использование для тестирования и мониторинга.Este dominio está destinado al uso en ejemplos de documentación sin necesidad de permiso. Esto no es un servicio; evitar utilizarlo para realizar pruebas o monitoreos.Learn more
-"
-
+{"variant": "baseline", "mode": "cold", "run": 1, "result": "PASS", "ready_ms": 271.2, "content_ms": 593.3, "runtime_transfer_bytes": 1084438, "wisp_socket_observed": true, "page_errors": []}
+{"variant": "baseline", "mode": "warm", "run": 1, "result": "PASS", "ready_ms": 258.6, "content_ms": 457.9, "runtime_transfer_bytes": 0, "wisp_socket_observed": true, "page_errors": []}
+{"variant": "candidate", "mode": "cold", "run": 1, "result": "PASS", "ready_ms": 270.3, "content_ms": 538.2, "runtime_transfer_bytes": 1084438, "wisp_socket_observed": true, "page_errors": []}
+{"variant": "candidate", "mode": "warm", "run": 1, "result": "PASS", "ready_ms": 247.4, "content_ms": 452.6, "runtime_transfer_bytes": 0, "wisp_socket_observed": true, "page_errors": []}
+{"variant": "candidate", "mode": "cold", "run": 2, "result": "PASS", "ready_ms": 179.1, "content_ms": 479.3, "runtime_transfer_bytes": 1084438, "wisp_socket_observed": true, "page_errors": []}
+{"variant": "candidate", "mode": "warm", "run": 2, "result": "PASS", "ready_ms": 171.2, "content_ms": 563.2, "runtime_transfer_bytes": 0, "wisp_socket_observed": true, "page_errors": []}
+{"variant": "baseline", "mode": "cold", "run": 2, "result": "PASS", "ready_ms": 147.2, "content_ms": 453.5, "runtime_transfer_bytes": 1084438, "wisp_socket_observed": true, "page_errors": []}
+{"variant": "baseline", "mode": "warm", "run": 2, "result": "PASS", "ready_ms": 150.8, "content_ms": 453.9, "runtime_transfer_bytes": 0, "wisp_socket_observed": true, "page_errors": []}
+{"variant": "baseline", "mode": "cold", "run": 3, "result": "PASS", "ready_ms": 294.7, "content_ms": 498.3, "runtime_transfer_bytes": 1084438, "wisp_socket_observed": true, "page_errors": []}
+{"variant": "baseline", "mode": "warm", "run": 3, "result": "PASS", "ready_ms": 149.7, "content_ms": 575.1, "runtime_transfer_bytes": 0, "wisp_socket_observed": true, "page_errors": []}
+{"variant": "candidate", "mode": "cold", "run": 3, "result": "PASS", "ready_ms": 265.8, "content_ms": 434.6, "runtime_transfer_bytes": 1084438, "wisp_socket_observed": true, "page_errors": []}
+{"variant": "candidate", "mode": "warm", "run": 3, "result": "PASS", "ready_ms": 224.4, "content_ms": 400.7, "runtime_transfer_bytes": 0, "wisp_socket_observed": true, "page_errors": []}
+{"variant": "candidate", "mode": "cold", "run": 4, "result": "PASS", "ready_ms": 232.1, "content_ms": 411.6, "runtime_transfer_bytes": 1084438, "wisp_socket_observed": true, "page_errors": []}
+{"variant": "candidate", "mode": "warm", "run": 4, "result": "PASS", "ready_ms": 223.8, "content_ms": 396.1, "runtime_transfer_bytes": 0, "wisp_socket_observed": true, "page_errors": []}
+{"variant": "baseline", "mode": "cold", "run": 4, "result": "PASS", "ready_ms": 244.7, "content_ms": 413.7, "runtime_transfer_bytes": 1084438, "wisp_socket_observed": true, "page_errors": []}
+{"variant": "baseline", "mode": "warm", "run": 4, "result": "PASS", "ready_ms": 131.6, "content_ms": 501.1, "runtime_transfer_bytes": 0, "wisp_socket_observed": true, "page_errors": []}
+{"variant": "baseline", "mode": "cold", "run": 5, "result": "PASS", "ready_ms": 233.3, "content_ms": 408.5, "runtime_transfer_bytes": 1084438, "wisp_socket_observed": true, "page_errors": []}
+{"variant": "baseline", "mode": "warm", "run": 5, "result": "PASS", "ready_ms": 254.3, "content_ms": 435.7, "runtime_transfer_bytes": 0, "wisp_socket_observed": true, "page_errors": []}
+{"variant": "candidate", "mode": "cold", "run": 5, "result": "PASS", "ready_ms": 222.6, "content_ms": 393.8, "runtime_transfer_bytes": 1084438, "wisp_socket_observed": true, "page_errors": []}
+{"variant": "candidate", "mode": "warm", "run": 5, "result": "PASS", "ready_ms": 129.8, "content_ms": 505.5, "runtime_transfer_bytes": 0, "wisp_socket_observed": true, "page_errors": []}
+{
+  "baseline": {
+    "cold": {
+      "attempted": 5,
+      "success": 5,
+      "ready_ms": 244.7,
+      "content_ms": 453.5,
+      "runtime_transfer_bytes": 1084438
+    },
+    "warm": {
+      "attempted": 5,
+      "success": 5,
+      "ready_ms": 150.8,
+      "content_ms": 457.9,
+      "runtime_transfer_bytes": 0
+    }
+  },
+  "candidate": {
+    "cold": {
+      "attempted": 5,
+      "success": 5,
+      "ready_ms": 232.1,
+      "content_ms": 434.6,
+      "runtime_transfer_bytes": 1084438
+    },
+    "warm": {
+      "attempted": 5,
+      "success": 5,
+      "ready_ms": 223.8,
+      "content_ms": 452.6,
+      "runtime_transfer_bytes": 0
+    }
+  }
+}
+{"variant": "baseline", "mode": "cold", "run": 1, "result": "PASS", "ready_ms": 283.1, "content_ms": 680.3, "runtime_transfer_bytes": 1084438, "wisp_socket_observed": true, "page_errors": []}
+{"variant": "baseline", "mode": "warm", "run": 1, "result": "PASS", "ready_ms": 128.4, "content_ms": 614.2, "runtime_transfer_bytes": 0, "wisp_socket_observed": true, "page_errors": []}
+{"variant": "candidate", "mode": "cold", "run": 1, "result": "PASS", "ready_ms": 255.4, "content_ms": 613.9, "runtime_transfer_bytes": 1084438, "wisp_socket_observed": true, "page_errors": []}
+{"variant": "candidate", "mode": "warm", "run": 1, "result": "PASS", "ready_ms": 249.3, "content_ms": 636.1, "runtime_transfer_bytes": 0, "wisp_socket_observed": true, "page_errors": []}
+{"variant": "candidate", "mode": "cold", "run": 2, "result": "PASS", "ready_ms": 248.2, "content_ms": 603.7, "runtime_transfer_bytes": 1084438, "wisp_socket_observed": true, "page_errors": []}
+{"variant": "candidate", "mode": "warm", "run": 2, "result": "PASS", "ready_ms": 127.6, "content_ms": 623.7, "runtime_transfer_bytes": 0, "wisp_socket_observed": true, "page_errors": []}
+{"variant": "baseline", "mode": "cold", "run": 2, "result": "PASS", "ready_ms": 285.9, "content_ms": 647.8, "runtime_transfer_bytes": 1084438, "wisp_socket_observed": true, "page_errors": []}
+{"variant": "baseline", "mode": "warm", "run": 2, "result": "PASS", "ready_ms": 125.2, "content_ms": 637.6, "runtime_transfer_bytes": 0, "wisp_socket_observed": true, "page_errors": []}
+{"variant": "baseline", "mode": "cold", "run": 3, "result": "PASS", "ready_ms": 254.6, "content_ms": 630.7, "runtime_transfer_bytes": 1084438, "wisp_socket_observed": true, "page_errors": []}
+{"variant": "baseline", "mode": "warm", "run": 3, "result": "PASS", "ready_ms": 242.9, "content_ms": 614.9, "runtime_transfer_bytes": 0, "wisp_socket_observed": true, "page_errors": []}
+{"variant": "candidate", "mode": "cold", "run": 3, "result": "PASS", "ready_ms": 241.5, "content_ms": 600.3, "runtime_transfer_bytes": 1084438, "wisp_socket_observed": true, "page_errors": []}
+{"variant": "candidate", "mode": "warm", "run": 3, "result": "PASS", "ready_ms": 240.1, "content_ms": 594.3, "runtime_transfer_bytes": 0, "wisp_socket_observed": true, "page_errors": []}
+{"variant": "candidate", "mode": "cold", "run": 4, "result": "PASS", "ready_ms": 249.9, "content_ms": 571.3, "runtime_transfer_bytes": 1084438, "wisp_socket_observed": true, "page_errors": []}
+{"variant": "candidate", "mode": "warm", "run": 4, "result": "PASS", "ready_ms": 239.9, "content_ms": 607.7, "runtime_transfer_bytes": 0, "wisp_socket_observed": true, "page_errors": []}
+{"variant": "baseline", "mode": "cold", "run": 4, "result": "PASS", "ready_ms": 241.2, "content_ms": 579.9, "runtime_transfer_bytes": 1084438, "wisp_socket_observed": true, "page_errors": []}
+{"variant": "baseline", "mode": "warm", "run": 4, "result": "PASS", "ready_ms": 246.5, "content_ms": 620.4, "runtime_transfer_bytes": 0, "wisp_socket_observed": true, "page_errors": []}
+{"variant": "baseline", "mode": "cold", "run": 5, "result": "PASS", "ready_ms": 251.5, "content_ms": 593.6, "runtime_transfer_bytes": 1084438, "wisp_socket_observed": true, "page_errors": []}
+{"variant": "baseline", "mode": "warm", "run": 5, "result": "PASS", "ready_ms": 242.6, "content_ms": 623.0, "runtime_transfer_bytes": 0, "wisp_socket_observed": true, "page_errors": []}
+{"variant": "candidate", "mode": "cold", "run": 5, "result": "PASS", "ready_ms": 286.8, "content_ms": 655.1, "runtime_transfer_bytes": 1084438, "wisp_socket_observed": true, "page_errors": []}
+{"variant": "candidate", "mode": "warm", "run": 5, "result": "PASS", "ready_ms": 248.9, "content_ms": 598.2, "runtime_transfer_bytes": 0, "wisp_socket_observed": true, "page_errors": []}
+{
+  "baseline": {
+    "cold": {
+      "attempted": 5,
+      "success": 5,
+      "ready_ms": 254.6,
+      "content_ms": 630.7,
+      "runtime_transfer_bytes": 1084438
+    },
+    "warm": {
+      "attempted": 5,
+      "success": 5,
+      "ready_ms": 242.6,
+      "content_ms": 620.4,
+      "runtime_transfer_bytes": 0
+    }
+  },
+  "candidate": {
+    "cold": {
+      "attempted": 5,
+      "success": 5,
+      "ready_ms": 249.9,
+      "content_ms": 603.7,
+      "runtime_transfer_bytes": 1084438
+    },
+    "warm": {
+      "attempted": 5,
+      "success": 5,
+      "ready_ms": 240.1,
+      "content_ms": 607.7,
+      "runtime_transfer_bytes": 0
+    }
+  }
+}

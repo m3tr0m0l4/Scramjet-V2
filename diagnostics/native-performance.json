@@ -1,0 +1,259 @@
+{
+  "target": "https://www.iana.org/domains/reserved",
+  "records": [
+    {
+      "variant": "baseline",
+      "mode": "cold",
+      "run": 1,
+      "result": "PASS",
+      "ready_ms": 271.2,
+      "content_ms": 593.3,
+      "runtime_transfer_bytes": 1084438,
+      "wisp_socket_observed": true,
+      "page_errors": []
+    },
+    {
+      "variant": "baseline",
+      "mode": "warm",
+      "run": 1,
+      "result": "PASS",
+      "ready_ms": 258.6,
+      "content_ms": 457.9,
+      "runtime_transfer_bytes": 0,
+      "wisp_socket_observed": true,
+      "page_errors": []
+    },
+    {
+      "variant": "candidate",
+      "mode": "cold",
+      "run": 1,
+      "result": "PASS",
+      "ready_ms": 270.3,
+      "content_ms": 538.2,
+      "runtime_transfer_bytes": 1084438,
+      "wisp_socket_observed": true,
+      "page_errors": []
+    },
+    {
+      "variant": "candidate",
+      "mode": "warm",
+      "run": 1,
+      "result": "PASS",
+      "ready_ms": 247.4,
+      "content_ms": 452.6,
+      "runtime_transfer_bytes": 0,
+      "wisp_socket_observed": true,
+      "page_errors": []
+    },
+    {
+      "variant": "candidate",
+      "mode": "cold",
+      "run": 2,
+      "result": "PASS",
+      "ready_ms": 179.1,
+      "content_ms": 479.3,
+      "runtime_transfer_bytes": 1084438,
+      "wisp_socket_observed": true,
+      "page_errors": []
+    },
+    {
+      "variant": "candidate",
+      "mode": "warm",
+      "run": 2,
+      "result": "PASS",
+      "ready_ms": 171.2,
+      "content_ms": 563.2,
+      "runtime_transfer_bytes": 0,
+      "wisp_socket_observed": true,
+      "page_errors": []
+    },
+    {
+      "variant": "baseline",
+      "mode": "cold",
+      "run": 2,
+      "result": "PASS",
+      "ready_ms": 147.2,
+      "content_ms": 453.5,
+      "runtime_transfer_bytes": 1084438,
+      "wisp_socket_observed": true,
+      "page_errors": []
+    },
+    {
+      "variant": "baseline",
+      "mode": "warm",
+      "run": 2,
+      "result": "PASS",
+      "ready_ms": 150.8,
+      "content_ms": 453.9,
+      "runtime_transfer_bytes": 0,
+      "wisp_socket_observed": true,
+      "page_errors": []
+    },
+    {
+      "variant": "baseline",
+      "mode": "cold",
+      "run": 3,
+      "result": "PASS",
+      "ready_ms": 294.7,
+      "content_ms": 498.3,
+      "runtime_transfer_bytes": 1084438,
+      "wisp_socket_observed": true,
+      "page_errors": []
+    },
+    {
+      "variant": "baseline",
+      "mode": "warm",
+      "run": 3,
+      "result": "PASS",
+      "ready_ms": 149.7,
+      "content_ms": 575.1,
+      "runtime_transfer_bytes": 0,
+      "wisp_socket_observed": true,
+      "page_errors": []
+    },
+    {
+      "variant": "candidate",
+      "mode": "cold",
+      "run": 3,
+      "result": "PASS",
+      "ready_ms": 265.8,
+      "content_ms": 434.6,
+      "runtime_transfer_bytes": 1084438,
+      "wisp_socket_observed": true,
+      "page_errors": []
+    },
+    {
+      "variant": "candidate",
+      "mode": "warm",
+      "run": 3,
+      "result": "PASS",
+      "ready_ms": 224.4,
+      "content_ms": 400.7,
+      "runtime_transfer_bytes": 0,
+      "wisp_socket_observed": true,
+      "page_errors": []
+    },
+    {
+      "variant": "candidate",
+      "mode": "cold",
+      "run": 4,
+      "result": "PASS",
+      "ready_ms": 232.1,
+      "content_ms": 411.6,
+      "runtime_transfer_bytes": 1084438,
+      "wisp_socket_observed": true,
+      "page_errors": []
+    },
+    {
+      "variant": "candidate",
+      "mode": "warm",
+      "run": 4,
+      "result": "PASS",
+      "ready_ms": 223.8,
+      "content_ms": 396.1,
+      "runtime_transfer_bytes": 0,
+      "wisp_socket_observed": true,
+      "page_errors": []
+    },
+    {
+      "variant": "baseline",
+      "mode": "cold",
+      "run": 4,
+      "result": "PASS",
+      "ready_ms": 244.7,
+      "content_ms": 413.7,
+      "runtime_transfer_bytes": 1084438,
+      "wisp_socket_observed": true,
+      "page_errors": []
+    },
+    {
+      "variant": "baseline",
+      "mode": "warm",
+      "run": 4,
+      "result": "PASS",
+      "ready_ms": 131.6,
+      "content_ms": 501.1,
+      "runtime_transfer_bytes": 0,
+      "wisp_socket_observed": true,
+      "page_errors": []
+    },
+    {
+      "variant": "baseline",
+      "mode": "cold",
+      "run": 5,
+      "result": "PASS",
+      "ready_ms": 233.3,
+      "content_ms": 408.5,
+      "runtime_transfer_bytes": 1084438,
+      "wisp_socket_observed": true,
+      "page_errors": []
+    },
+    {
+      "variant": "baseline",
+      "mode": "warm",
+      "run": 5,
+      "result": "PASS",
+      "ready_ms": 254.3,
+      "content_ms": 435.7,
+      "runtime_transfer_bytes": 0,
+      "wisp_socket_observed": true,
+      "page_errors": []
+    },
+    {
+      "variant": "candidate",
+      "mode": "cold",
+      "run": 5,
+      "result": "PASS",
+      "ready_ms": 222.6,
+      "content_ms": 393.8,
+      "runtime_transfer_bytes": 1084438,
+      "wisp_socket_observed": true,
+      "page_errors": []
+    },
+    {
+      "variant": "candidate",
+      "mode": "warm",
+      "run": 5,
+      "result": "PASS",
+      "ready_ms": 129.8,
+      "content_ms": 505.5,
+      "runtime_transfer_bytes": 0,
+      "wisp_socket_observed": true,
+      "page_errors": []
+    }
+  ],
+  "median": {
+    "baseline": {
+      "cold": {
+        "attempted": 5,
+        "success": 5,
+        "ready_ms": 244.7,
+        "content_ms": 453.5,
+        "runtime_transfer_bytes": 1084438
+      },
+      "warm": {
+        "attempted": 5,
+        "success": 5,
+        "ready_ms": 150.8,
+        "content_ms": 457.9,
+        "runtime_transfer_bytes": 0
+      }
+    },
+    "candidate": {
+      "cold": {
+        "attempted": 5,
+        "success": 5,
+        "ready_ms": 232.1,
+        "content_ms": 434.6,
+        "runtime_transfer_bytes": 1084438
+      },
+      "warm": {
+        "attempted": 5,
+        "success": 5,
+        "ready_ms": 223.8,
+        "content_ms": 452.6,
+        "runtime_transfer_bytes": 0
+      }
+    }
+  }
+}

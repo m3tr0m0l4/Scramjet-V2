@@ -1,7 +1,132 @@
 Scramjet 2.1.0 listening on 8081
-[wisp] upgrade dispatched; active=1; rssMiB=70
-[2026/12/03 - 00:18:32] info: new connection on /wisp/ from 127.0.0.1 (origin: http://localhost:8081)
-[2026/12/03 - 00:18:32] info: setting up new wisp v1 connection with id 89695214
-[2026/12/03 - 00:18:32] info: (89695214) opening new TCP stream to example.com:443
+[wisp] upgrade dispatched; active=1; rssMiB=76
+[2026/12/03 - 00:23:48] info: new connection on /wisp/ from 127.0.0.1 (origin: http://localhost:8081)
+[2026/12/03 - 00:23:48] info: setting up new wisp v1 connection with id 8aa5c412
+[2026/12/03 - 00:23:48] info: (8aa5c412) opening new TCP stream to www.iana.org:443
 [wisp] socket closed; active=0
-[2026/12/03 - 00:19:18] info: (89695214) wisp connection closed
+[2026/12/03 - 00:23:49] info: (8aa5c412) wisp connection closed
+[wisp] upgrade dispatched; active=1; rssMiB=81
+[2026/12/03 - 00:23:49] info: new connection on /wisp/ from 127.0.0.1 (origin: http://localhost:8081)
+[2026/12/03 - 00:23:49] info: setting up new wisp v1 connection with id afed1fad
+[2026/12/03 - 00:23:49] info: (afed1fad) opening new TCP stream to www.iana.org:443
+[wisp] socket closed; active=0
+[2026/12/03 - 00:23:49] info: (afed1fad) wisp connection closed
+[wisp] upgrade dispatched; active=1; rssMiB=81
+[2026/12/03 - 00:23:52] info: new connection on /wisp/ from 127.0.0.1 (origin: http://localhost:8081)
+[2026/12/03 - 00:23:52] info: setting up new wisp v1 connection with id 38cd464b
+[2026/12/03 - 00:23:52] info: (38cd464b) opening new TCP stream to www.iana.org:443
+[wisp] socket error: ECONNRESET
+[wisp] socket closed; active=0
+[2026/12/03 - 00:23:52] info: (38cd464b) wisp connection closed
+[wisp] upgrade dispatched; active=1; rssMiB=85
+[2026/12/03 - 00:23:52] info: new connection on /wisp/ from 127.0.0.1 (origin: http://localhost:8081)
+[2026/12/03 - 00:23:52] info: setting up new wisp v1 connection with id ac153169
+[2026/12/03 - 00:23:52] info: (ac153169) opening new TCP stream to www.iana.org:443
+[wisp] socket error: ECONNRESET
+[wisp] socket closed; active=0
+[2026/12/03 - 00:23:53] info: (ac153169) wisp connection closed
+[wisp] upgrade dispatched; active=1; rssMiB=89
+[2026/12/03 - 00:23:53] info: new connection on /wisp/ from 127.0.0.1 (origin: http://localhost:8081)
+[2026/12/03 - 00:23:53] info: setting up new wisp v1 connection with id c5e7469f
+[2026/12/03 - 00:23:53] info: (c5e7469f) opening new TCP stream to www.iana.org:443
+[wisp] socket error: ECONNRESET
+[wisp] socket closed; active=0
+[2026/12/03 - 00:23:53] info: (c5e7469f) wisp connection closed
+[wisp] upgrade dispatched; active=1; rssMiB=89
+[2026/12/03 - 00:23:53] info: new connection on /wisp/ from 127.0.0.1 (origin: http://localhost:8081)
+[2026/12/03 - 00:23:53] info: setting up new wisp v1 connection with id d0bbd43b
+[2026/12/03 - 00:23:53] info: (d0bbd43b) opening new TCP stream to www.iana.org:443
+[wisp] socket closed; active=0
+[2026/12/03 - 00:23:54] info: (d0bbd43b) wisp connection closed
+[wisp] upgrade dispatched; active=1; rssMiB=89
+[2026/12/03 - 00:23:56] info: new connection on /wisp/ from 127.0.0.1 (origin: http://localhost:8081)
+[2026/12/03 - 00:23:56] info: setting up new wisp v1 connection with id 6635ea63
+[2026/12/03 - 00:23:56] info: (6635ea63) opening new TCP stream to www.iana.org:443
+[wisp] socket error: ECONNRESET
+[wisp] socket closed; active=0
+[2026/12/03 - 00:23:56] info: (6635ea63) wisp connection closed
+[wisp] upgrade dispatched; active=1; rssMiB=89
+[2026/12/03 - 00:23:56] info: new connection on /wisp/ from 127.0.0.1 (origin: http://localhost:8081)
+[2026/12/03 - 00:23:56] info: setting up new wisp v1 connection with id f3d4e1f3
+[2026/12/03 - 00:23:56] info: (f3d4e1f3) opening new TCP stream to www.iana.org:443
+[wisp] socket closed; active=0
+[2026/12/03 - 00:23:57] info: (f3d4e1f3) wisp connection closed
+[wisp] upgrade dispatched; active=1; rssMiB=90
+[2026/12/03 - 00:23:57] info: new connection on /wisp/ from 127.0.0.1 (origin: http://localhost:8081)
+[2026/12/03 - 00:23:57] info: setting up new wisp v1 connection with id 047174b0
+[2026/12/03 - 00:23:57] info: (047174b0) opening new TCP stream to www.iana.org:443
+[wisp] socket error: ECONNRESET
+[wisp] socket closed; active=0
+[2026/12/03 - 00:23:57] info: (047174b0) wisp connection closed
+[wisp] upgrade dispatched; active=1; rssMiB=90
+[2026/12/03 - 00:23:57] info: new connection on /wisp/ from 127.0.0.1 (origin: http://localhost:8081)
+[2026/12/03 - 00:23:57] info: setting up new wisp v1 connection with id eb04b80c
+[2026/12/03 - 00:23:57] info: (eb04b80c) opening new TCP stream to www.iana.org:443
+[wisp] socket error: ECONNRESET
+[wisp] socket closed; active=0
+[2026/12/03 - 00:23:58] info: (eb04b80c) wisp connection closed
+[wisp] upgrade dispatched; active=1; rssMiB=90
+[2026/12/03 - 00:23:59] info: new connection on /wisp/ from 127.0.0.1 (origin: http://localhost:8081)
+[2026/12/03 - 00:23:59] info: setting up new wisp v1 connection with id 9cd2e44c
+[2026/12/03 - 00:23:59] info: (9cd2e44c) opening new TCP stream to www.wikipedia.org:443
+[wisp] socket closed; active=0
+[2026/12/03 - 00:24:00] info: (9cd2e44c) wisp connection closed
+[wisp] upgrade dispatched; active=1; rssMiB=90
+[2026/12/03 - 00:24:00] info: new connection on /wisp/ from 127.0.0.1 (origin: http://localhost:8081)
+[2026/12/03 - 00:24:00] info: setting up new wisp v1 connection with id 8ae2c06c
+[2026/12/03 - 00:24:00] info: (8ae2c06c) opening new TCP stream to www.wikipedia.org:443
+[wisp] socket closed; active=0
+[2026/12/03 - 00:24:00] info: (8ae2c06c) wisp connection closed
+[wisp] upgrade dispatched; active=1; rssMiB=90
+[2026/12/03 - 00:24:03] info: new connection on /wisp/ from 127.0.0.1 (origin: http://localhost:8081)
+[2026/12/03 - 00:24:03] info: setting up new wisp v1 connection with id 90023777
+[2026/12/03 - 00:24:03] info: (90023777) opening new TCP stream to www.wikipedia.org:443
+[2026/12/03 - 00:24:04] info: (90023777) opening new TCP stream to intake-analytics.wikimedia.org:443
+[2026/12/03 - 00:24:04] info: (90023777) opening new TCP stream to intake-analytics.wikimedia.org:443
+[wisp] socket closed; active=0
+[2026/12/03 - 00:24:04] info: (90023777) wisp connection closed
+[wisp] upgrade dispatched; active=1; rssMiB=90
+[2026/12/03 - 00:24:04] info: new connection on /wisp/ from 127.0.0.1 (origin: http://localhost:8081)
+[2026/12/03 - 00:24:04] info: setting up new wisp v1 connection with id 35f7a68b
+[2026/12/03 - 00:24:04] info: (35f7a68b) opening new TCP stream to www.wikipedia.org:443
+[2026/12/03 - 00:24:05] info: (35f7a68b) opening new TCP stream to intake-analytics.wikimedia.org:443
+[2026/12/03 - 00:24:05] info: (35f7a68b) opening new TCP stream to intake-analytics.wikimedia.org:443
+[wisp] socket closed; active=0
+[2026/12/03 - 00:24:05] info: (35f7a68b) wisp connection closed
+[wisp] upgrade dispatched; active=1; rssMiB=90
+[2026/12/03 - 00:24:05] info: new connection on /wisp/ from 127.0.0.1 (origin: http://localhost:8081)
+[2026/12/03 - 00:24:05] info: setting up new wisp v1 connection with id c6292af5
+[2026/12/03 - 00:24:05] info: (c6292af5) opening new TCP stream to www.wikipedia.org:443
+[wisp] socket closed; active=0
+[2026/12/03 - 00:24:05] info: (c6292af5) wisp connection closed
+[wisp] upgrade dispatched; active=1; rssMiB=90
+[2026/12/03 - 00:24:05] info: new connection on /wisp/ from 127.0.0.1 (origin: http://localhost:8081)
+[2026/12/03 - 00:24:05] info: setting up new wisp v1 connection with id 74366c8f
+[2026/12/03 - 00:24:05] info: (74366c8f) opening new TCP stream to www.wikipedia.org:443
+[wisp] socket error: ECONNRESET
+[wisp] socket closed; active=0
+[2026/12/03 - 00:24:06] info: (74366c8f) wisp connection closed
+[wisp] upgrade dispatched; active=1; rssMiB=83
+[2026/12/03 - 00:24:09] info: new connection on /wisp/ from 127.0.0.1 (origin: http://localhost:8081)
+[2026/12/03 - 00:24:09] info: setting up new wisp v1 connection with id 93308fe4
+[2026/12/03 - 00:24:09] info: (93308fe4) opening new TCP stream to www.wikipedia.org:443
+[wisp] socket closed; active=0
+[2026/12/03 - 00:24:09] info: (93308fe4) wisp connection closed
+[wisp] upgrade dispatched; active=1; rssMiB=84
+[2026/12/03 - 00:24:09] info: new connection on /wisp/ from 127.0.0.1 (origin: http://localhost:8081)
+[2026/12/03 - 00:24:09] info: setting up new wisp v1 connection with id 3e65f796
+[2026/12/03 - 00:24:09] info: (3e65f796) opening new TCP stream to www.wikipedia.org:443
+[wisp] socket closed; active=0
+[2026/12/03 - 00:24:10] info: (3e65f796) wisp connection closed
+[wisp] upgrade dispatched; active=1; rssMiB=85
+[2026/12/03 - 00:24:10] info: new connection on /wisp/ from 127.0.0.1 (origin: http://localhost:8081)
+[2026/12/03 - 00:24:10] info: setting up new wisp v1 connection with id 51c898f7
+[2026/12/03 - 00:24:10] info: (51c898f7) opening new TCP stream to www.wikipedia.org:443
+[wisp] socket closed; active=0
+[2026/12/03 - 00:24:10] info: (51c898f7) wisp connection closed
+[wisp] upgrade dispatched; active=1; rssMiB=84
+[2026/12/03 - 00:24:11] info: new connection on /wisp/ from 127.0.0.1 (origin: http://localhost:8081)
+[2026/12/03 - 00:24:11] info: setting up new wisp v1 connection with id 7db3fc47
+[2026/12/03 - 00:24:11] info: (7db3fc47) opening new TCP stream to www.wikipedia.org:443
+[wisp] socket closed; active=0
+[2026/12/03 - 00:24:11] info: (7db3fc47) wisp connection closed
