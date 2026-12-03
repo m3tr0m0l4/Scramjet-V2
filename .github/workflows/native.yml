@@ -2,7 +2,7 @@ name: Native Rust backend audit
 on:
   push:
     branches: [native-backend]
-    paths: ['native/**', 'scripts/stage-native-assets.mjs', 'scripts/check-native-security.mjs', '.github/workflows/native.yml', 'Dockerfile.native']
+    paths: ['native/**', 'scripts/stage-native-assets.mjs', 'scripts/check-native-security.mjs', 'scripts/benchmark-proxy.py', '.github/workflows/native.yml', 'Dockerfile.native']
   workflow_dispatch:
 permissions:
   contents: write
@@ -29,7 +29,7 @@ jobs:
           {
             rustc --version
             cargo --version
-            cargo test --manifest-path native/Cargo.toml
+            cargo test --locked --manifest-path native/Cargo.toml
             cargo build --release --locked --manifest-path native/Cargo.toml
             npm ci
             npm run build
@@ -65,7 +65,11 @@ jobs:
             sleep 1
           done
           set -o pipefail
-          python scripts/benchmark-proxy.py http://localhost:8081 http://localhost:8082 --runs 5 --out diagnostics/native-performance.json 2>&1 | tee diagnostics/native-browser.txt
+          rm -f diagnostics/native-performance.json diagnostics/native-performance-wikipedia.json
+          result=0
+          python scripts/benchmark-proxy.py http://localhost:8081 http://localhost:8082 --runs 5 --target https://www.iana.org/domains/reserved --expected 'IANA-managed Reserved Domains' --out diagnostics/native-performance.json 2>&1 | tee diagnostics/native-browser.txt || result=1
+          python scripts/benchmark-proxy.py http://localhost:8081 http://localhost:8082 --runs 5 --target https://www.wikipedia.org/ --expected 'Wikipedia' --out diagnostics/native-performance-wikipedia.json 2>&1 | tee -a diagnostics/native-browser.txt || result=1
+          exit "$result"
       - name: Save diagnostics and initial Cargo lock on isolated branch
         if: always()
         shell: bash
