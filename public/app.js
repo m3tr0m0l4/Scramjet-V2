@@ -8,7 +8,29 @@ const welcome = document.querySelector('#welcome');
 const iframe = document.querySelector('#proxy-frame');
 let frame;
 let navigationTimer;
-let navigating = false;
+let navigationStarted = null;
+let previousDocument = null;
+const loadTime = document.querySelector('#load-time');
+const themeToggle = document.querySelector('#themeToggle');
+
+function applyTheme(dark) {
+  document.body.classList.toggle('dark', dark);
+  themeToggle.checked = dark;
+  try { localStorage.setItem('d', dark ? '1' : '0'); } catch {}
+}
+try { applyTheme(localStorage.getItem('d') === '1'); } catch { applyTheme(false); }
+themeToggle.addEventListener('change', () => applyTheme(themeToggle.checked));
+
+function showTime(message, error = false) {
+  loadTime.textContent = message;
+  loadTime.dataset.error = String(error);
+}
+function failNavigation(message) {
+  clearTimeout(navigationTimer);
+  navigationStarted = null;
+  showTime('failed', true);
+  say(message, true);
+}
 
 function say(message, error = false) {
   status.textContent = message;
@@ -43,25 +65,55 @@ async function activeWorker() {
     }), 'Service worker did not take control. Reload this page.');
   } finally { if (onChange) sw.removeEventListener('controllerchange', onChange); }
 }
-function navigate(url) {
+function navigate(url, started = performance.now()) {
   if (!frame) throw new Error('Proxy is not ready. Reload the page.');
   clearTimeout(navigationTimer);
   address.value = url;
+  try { previousDocument = iframe.contentDocument; } catch { previousDocument = null; }
+  navigationStarted = started;
+  showTime('loading...');
   say('Opening website...');
-  frame.go(url);
+  try {
+    frame.go(url);
+  } catch (error) {
+    failNavigation(error.message);
+    return;
+  }
   welcome.hidden = true;
   iframe.hidden = false;
-  navigating = true;
-  navigationTimer = setTimeout(() => say('Still loading. The destination or tunnel may be unavailable; try again or reset.', true), 30000);
+  navigationTimer = setTimeout(() => {
+    showTime(Math.round(performance.now() - navigationStarted) + ' ms (still loading)', true);
+    say('Still loading. The destination or tunnel may be unavailable; try again or reset.', true);
+  }, 30000);
 }
 iframe.addEventListener('load', () => {
-  if (!navigating) return;
-  clearTimeout(navigationTimer);
-  navigating = false;
-  // An iframe load event is not proof the target application initialized successfully.
+  if (iframe.hidden) return;
+  let doc, timing, origin;
   try {
-    if (!iframe.contentDocument) { say('Frame could not be read. Check the browser console and Wisp connection.', true); return; }
-  } catch { say('Frame could not be read. Check the browser console and Wisp connection.', true); return; }
+    doc = iframe.contentDocument;
+    if (doc && (doc.URL === 'about:blank' || doc === previousDocument)) return;
+    if (!doc) { failNavigation('Frame could not be read. Check the browser console and Wisp connection.'); return; }
+    // Detect HTTP errors when Chromium exposes Navigation Timing responseStatus.
+    timing = iframe.contentWindow.performance.getEntriesByType('navigation')[0];
+    origin = iframe.contentWindow.performance.timeOrigin;
+  } catch {
+    failNavigation('Frame could not be read. Check the browser console and Wisp connection.');
+    return;
+  }
+  previousDocument = doc;
+  clearTimeout(navigationTimer);
+  const started = navigationStarted;
+  navigationStarted = null;
+  if (timing?.responseStatus >= 400 || doc.body?.textContent?.startsWith('Internal Service Worker Error:')) {
+    showTime('failed', true);
+    say('Website returned an error. Check the page or console.', true);
+    return;
+  }
+  // Use the parent clock for submitted URLs, and the frame clock for document
+  // navigations initiated by links inside the proxied page.
+  const elapsed = started !== null ? performance.now() - started :
+    (Number.isFinite(origin) ? performance.timeOrigin + performance.now() - origin : NaN);
+  showTime(Number.isFinite(elapsed) && elapsed >= 0 ? Math.round(elapsed) + ' ms' : 'unavailable');
   say('Frame load finished. If the website is blank or displays an error, check the console.');
 });
 form.addEventListener('submit', event => {
@@ -96,7 +148,7 @@ async function boot() {
   frame = controller.createFrame(iframe);
   go.disabled = false;
   if (launchError) say(launchError, true);
-  else if (destination) navigate(destination);
+  else if (destination) navigate(destination, 0);
   else say('Ready');
 }
-boot().catch(error => { console.error('Proxy initialization failed:', error); say(`Proxy initialization failed: ${error.message}`, true); });
+boot().catch(error => { console.error('Proxy initialization failed:', error); showTime('failed', true); say(`Proxy initialization failed: ${error.message}`, true); });
