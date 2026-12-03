@@ -89,7 +89,7 @@ python scripts/browser-smoke.py http://localhost:8080 --headed
 
 The first browser script uses explicitly labeled runtime doubles to verify the shell and real browser service worker lifecycle. The second runs against the actual proxy, captures console/request/WebSocket diagnostics and screenshots, and checks that HTML, DuckDuckGo, React and WASM Arcade do not become blank. It can also accept a separately hosted feature test page with `--fixture-url`. Results are local under `artifacts/`; inspect before sharing because proxied pages may expose sensitive content in their logs or screenshots. The runner intentionally marks WASM Arcade for human review rather than declaring success from nonblank HTML. See `TESTING.md` for the exact current verification status.
 
-License: AGPL-3.0-only for this integration. Upstream Scramjet and libcurl use AGPL; Wisp JS uses LGPL. Review source-distribution and notice obligations, including network use, before deployment. The Source link in the shell points to the intended repository. Ensure it actually serves the exact corresponding source, including applicable notices and build materials, before deployment.
+License: AGPL-3.0-only for this integration. Upstream Scramjet and libcurl use AGPL; Wisp JS uses LGPL. Review source-distribution and notice obligations, including network use, before deployment. The repository retains the license and corresponding source. Review how to provide the required source offer for network users before public deployment.
 
 ## WebGPU diagnostics
 

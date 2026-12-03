@@ -11,15 +11,6 @@ let navigationTimer;
 let navigationStarted = null;
 let previousDocument = null;
 const loadTime = document.querySelector('#load-time');
-const themeToggle = document.querySelector('#themeToggle');
-
-function applyTheme(dark) {
-  document.body.classList.toggle('dark', dark);
-  themeToggle.checked = dark;
-  try { localStorage.setItem('d', dark ? '1' : '0'); } catch {}
-}
-try { applyTheme(localStorage.getItem('d') === '1'); } catch { applyTheme(false); }
-themeToggle.addEventListener('change', () => applyTheme(themeToggle.checked));
 
 function showTime(message, error = false) {
   loadTime.textContent = message;

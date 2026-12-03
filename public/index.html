@@ -14,7 +14,6 @@
 <body>
   <header>
     <h1 class="brand">scramjet v2</h1>
-    <label class="theme"><input id="themeToggle" type="checkbox"> dark mode</label>
     <form id="address-form" role="search">
       <label for="address" class="visually-hidden">Website or search</label>
       <input id="address" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Search DuckDuckGo or enter a URL" required>
@@ -28,11 +27,8 @@
   </div>
   <main id="content">
     <section id="welcome">
-      <h2>proxy</h2>
-      <p>enter a website or search above.</p>
       <p class="muted">powered by Mercury Workshop Scramjet 2.1.0. site compatibility varies.</p>
       <p><a href="/webgpu-test.html" target="_blank" rel="noopener">WebGPU diagnostic</a> (direct browser baseline)</p>
-      <p class="muted">AGPL-3.0 — <a href="https://github.com/m3tr0m0l4/Scramjet-V2" target="_blank" rel="noopener noreferrer">corresponding source and license</a></p>
       <noscript>JavaScript is required for this proxy.</noscript>
     </section>
     <iframe id="proxy-frame" title="Proxied website" allow="fullscreen; autoplay; cross-origin-isolated" hidden></iframe>

@@ -13,22 +13,23 @@ body {
   --error: #b91c1c;
   --control: #ffffff;
 }
-body.dark {
+@media (prefers-color-scheme: dark) {
+  :root { color-scheme: dark; }
+  body {
   color-scheme: dark;
   background: #0b0f14;
   color: #e6edf3;
   --line: #2a3441;
   --accent: #8ab4ff;
   --error: #ff6b6b;
-  --control: #111823;
+    --control: #111823;
+  }
 }
 a { color: var(--accent); }
 h1 { margin: 0; }
 h2 { margin: 6px 0 4px; font-size: 24px; }
 p { margin: 0; }
 header { flex: 0 0 auto; }
-.theme { display: inline-flex; align-items: center; gap: 4px; margin: 4px 0; }
-.theme input { margin: 0; }
 form { display: flex; align-items: center; gap: 6px; margin: 4px 0 6px; }
 #address { flex: 1; min-width: 0; padding: 3px 6px; }
 input, button { background: var(--control); color: inherit; border: 1px solid var(--line); border-radius: 0; box-shadow: none; }
