@@ -1,0 +1,85 @@
+name: Native Rust backend audit
+on:
+  push:
+    branches: [native-backend]
+    paths: ['native/**', 'scripts/stage-native-assets.mjs', 'scripts/check-native-security.mjs', '.github/workflows/native.yml', 'Dockerfile.native']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  audit:
+    if: github.ref == 'refs/heads/native-backend'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    env:
+      CARGO_NET_GIT_FETCH_WITH_CLI: 'true'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Build and test Rust and browser assets
+        shell: bash
+        run: |
+          mkdir -p diagnostics
+          set -o pipefail
+          {
+            rustc --version
+            cargo --version
+            cargo test --manifest-path native/Cargo.toml
+            cargo build --release --locked --manifest-path native/Cargo.toml
+            npm ci
+            npm run build
+            node scripts/stage-native-assets.mjs
+          } 2>&1 | tee diagnostics/native-build.txt
+      - name: Native HTTP, WebSocket, security and TLS integration
+        shell: bash
+        run: |
+          set -o pipefail
+          PORT=8082 native/target/release/scramjet-native > diagnostics/native-server.log 2>&1 &
+          b=$!
+          trap 'kill "$b" 2>/dev/null || true; cat diagnostics/native-server.log' EXIT
+          for i in $(seq 1 30); do
+            if curl -fsS http://127.0.0.1:8082/healthz; then break; fi
+            sleep 1
+          done
+          {
+            node scripts/check-native-security.mjs http://127.0.0.1:8082
+            node scripts/check-wisp-tls.mjs http://127.0.0.1:8082
+          } 2>&1 | tee diagnostics/native-integration.txt
+      - name: Install browser
+        run: pip install -r requirements-browser.txt && python -m playwright install --with-deps chromium
+      - name: Compare actual browser navigation against Node
+        shell: bash
+        run: |
+          PORT=8081 node src/index.mjs > diagnostics/native-benchmark-node.log 2>&1 &
+          a=$!
+          PORT=8082 native/target/release/scramjet-native > diagnostics/native-benchmark-rust.log 2>&1 &
+          b=$!
+          trap 'kill "$a" "$b" 2>/dev/null || true; cat diagnostics/native-benchmark-node.log diagnostics/native-benchmark-rust.log' EXIT
+          for i in $(seq 1 30); do
+            if curl -fsS http://localhost:8081/healthz && curl -fsS http://localhost:8082/healthz; then break; fi
+            sleep 1
+          done
+          set -o pipefail
+          python scripts/benchmark-proxy.py http://localhost:8081 http://localhost:8082 --runs 5 --out diagnostics/native-performance.json 2>&1 | tee diagnostics/native-browser.txt
+      - name: Save diagnostics and initial Cargo lock on isolated branch
+        if: always()
+        shell: bash
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          if test -f native/Cargo.lock; then git add -f native/Cargo.lock; fi
+          if test -d diagnostics; then git add -f diagnostics/; fi
+          if ! git diff --cached --quiet; then
+            git commit -m 'Record native backend build and integration results'
+            git push origin HEAD:native-backend
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: native-audit
+          path: diagnostics/

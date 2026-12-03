@@ -137,12 +137,13 @@ async fn session(upgraded: hyper::upgrade::Upgraded, state: Arc<State>, _permit:
         .serve(TokioIo::new(upgraded));
     let (read,write) = TokioWebsocketsTransport(socket).split_fast();
     let (mux,actor) = ServerMux::new(read,write,32,None).await?.with_no_required_extensions();
-    tokio::pin!(actor);
+    // Run the multiplexer independently: stream.close() may await its actor.
+    let mut actor = tokio::spawn(actor);
     let mut tasks = JoinSet::new();
     let mut hosts: HashMap<String,Arc<Semaphore>> = HashMap::new();
     loop {
         tokio::select! {
-            result = &mut actor => { result?; break; }
+            result = &mut actor => { result??; break; }
             _ = tasks.join_next(), if !tasks.is_empty() => {}
             next = mux.wait_for_stream() => {
                 let Some((packet,stream)) = next else { break; };
@@ -167,6 +168,7 @@ async fn session(upgraded: hyper::upgrade::Upgraded, state: Arc<State>, _permit:
         }
     }
     tasks.abort_all();
+    actor.abort();
     Ok(())
 }
 async fn route(mut req: Request<Incoming>, state: Arc<State>) -> Resp {

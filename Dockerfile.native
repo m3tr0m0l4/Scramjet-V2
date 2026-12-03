@@ -7,7 +7,7 @@ RUN npm ci && npm run build && node scripts/stage-native-assets.mjs
 FROM rust:1-bookworm AS native-build
 WORKDIR /build
 COPY native/ ./native/
-RUN cargo build --release --manifest-path native/Cargo.toml
+RUN cargo build --release --locked --manifest-path native/Cargo.toml
 
 FROM debian:bookworm-slim
 RUN useradd --system --uid 10001 scramjet
