@@ -1,0 +1,261 @@
+{
+  "proxies": {
+    "v1": [
+      "https://scramjet-app-1dvz.onrender.com",
+      "#sj-frame"
+    ],
+    "v2": [
+      "https://scramjet-v2-a21w.onrender.com",
+      "#proxy-frame"
+    ]
+  },
+  "method": "Time from launch URL to visible destination text; cold/warm browser cache; warmed hosts.",
+  "summary": {
+    "wikipedia:cold": {
+      "v1": {
+        "success": 3,
+        "attempted": 3,
+        "median_ms": 1256.5
+      },
+      "v2": {
+        "success": 3,
+        "attempted": 3,
+        "median_ms": 1080.1
+      },
+      "v2_reduction_percent": 14.0
+    },
+    "wikipedia:warm": {
+      "v1": {
+        "success": 3,
+        "attempted": 3,
+        "median_ms": 984.5
+      },
+      "v2": {
+        "success": 3,
+        "attempted": 3,
+        "median_ms": 736.2
+      },
+      "v2_reduction_percent": 25.2
+    },
+    "iana:cold": {
+      "v1": {
+        "success": 3,
+        "attempted": 3,
+        "median_ms": 1115.0
+      },
+      "v2": {
+        "success": 3,
+        "attempted": 3,
+        "median_ms": 1113.2
+      },
+      "v2_reduction_percent": 0.2
+    },
+    "iana:warm": {
+      "v1": {
+        "success": 3,
+        "attempted": 3,
+        "median_ms": 928.7
+      },
+      "v2": {
+        "success": 3,
+        "attempted": 3,
+        "median_ms": 527.5
+      },
+      "v2_reduction_percent": 43.2
+    }
+  },
+  "records": [
+    {
+      "site": "wikipedia",
+      "run": 1,
+      "version": "v1",
+      "mode": "cold",
+      "result": "PASS",
+      "content_ms": 1267.3
+    },
+    {
+      "site": "wikipedia",
+      "run": 1,
+      "version": "v1",
+      "mode": "warm",
+      "result": "PASS",
+      "content_ms": 984.5
+    },
+    {
+      "site": "wikipedia",
+      "run": 1,
+      "version": "v2",
+      "mode": "cold",
+      "result": "PASS",
+      "content_ms": 853.2
+    },
+    {
+      "site": "wikipedia",
+      "run": 1,
+      "version": "v2",
+      "mode": "warm",
+      "result": "PASS",
+      "content_ms": 736.2
+    },
+    {
+      "site": "wikipedia",
+      "run": 2,
+      "version": "v2",
+      "mode": "cold",
+      "result": "PASS",
+      "content_ms": 1107.3
+    },
+    {
+      "site": "wikipedia",
+      "run": 2,
+      "version": "v2",
+      "mode": "warm",
+      "result": "PASS",
+      "content_ms": 736.5
+    },
+    {
+      "site": "wikipedia",
+      "run": 2,
+      "version": "v1",
+      "mode": "cold",
+      "result": "PASS",
+      "content_ms": 1256.5
+    },
+    {
+      "site": "wikipedia",
+      "run": 2,
+      "version": "v1",
+      "mode": "warm",
+      "result": "PASS",
+      "content_ms": 985.2
+    },
+    {
+      "site": "wikipedia",
+      "run": 3,
+      "version": "v1",
+      "mode": "cold",
+      "result": "PASS",
+      "content_ms": 1256.4
+    },
+    {
+      "site": "wikipedia",
+      "run": 3,
+      "version": "v1",
+      "mode": "warm",
+      "result": "PASS",
+      "content_ms": 951.1
+    },
+    {
+      "site": "wikipedia",
+      "run": 3,
+      "version": "v2",
+      "mode": "cold",
+      "result": "PASS",
+      "content_ms": 1080.1
+    },
+    {
+      "site": "wikipedia",
+      "run": 3,
+      "version": "v2",
+      "mode": "warm",
+      "result": "PASS",
+      "content_ms": 687.5
+    },
+    {
+      "site": "iana",
+      "run": 1,
+      "version": "v1",
+      "mode": "cold",
+      "result": "PASS",
+      "content_ms": 1065.5
+    },
+    {
+      "site": "iana",
+      "run": 1,
+      "version": "v1",
+      "mode": "warm",
+      "result": "PASS",
+      "content_ms": 958.6
+    },
+    {
+      "site": "iana",
+      "run": 1,
+      "version": "v2",
+      "mode": "cold",
+      "result": "PASS",
+      "content_ms": 1113.2
+    },
+    {
+      "site": "iana",
+      "run": 1,
+      "version": "v2",
+      "mode": "warm",
+      "result": "PASS",
+      "content_ms": 527.5
+    },
+    {
+      "site": "iana",
+      "run": 2,
+      "version": "v2",
+      "mode": "cold",
+      "result": "PASS",
+      "content_ms": 1135.4
+    },
+    {
+      "site": "iana",
+      "run": 2,
+      "version": "v2",
+      "mode": "warm",
+      "result": "PASS",
+      "content_ms": 489.4
+    },
+    {
+      "site": "iana",
+      "run": 2,
+      "version": "v1",
+      "mode": "cold",
+      "result": "PASS",
+      "content_ms": 1613.3
+    },
+    {
+      "site": "iana",
+      "run": 2,
+      "version": "v1",
+      "mode": "warm",
+      "result": "PASS",
+      "content_ms": 925.5
+    },
+    {
+      "site": "iana",
+      "run": 3,
+      "version": "v1",
+      "mode": "cold",
+      "result": "PASS",
+      "content_ms": 1115.0
+    },
+    {
+      "site": "iana",
+      "run": 3,
+      "version": "v1",
+      "mode": "warm",
+      "result": "PASS",
+      "content_ms": 928.7
+    },
+    {
+      "site": "iana",
+      "run": 3,
+      "version": "v2",
+      "mode": "cold",
+      "result": "PASS",
+      "content_ms": 1014.4
+    },
+    {
+      "site": "iana",
+      "run": 3,
+      "version": "v2",
+      "mode": "warm",
+      "result": "PASS",
+      "content_ms": 968.5
+    }
+  ]
+}
