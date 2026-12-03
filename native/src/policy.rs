@@ -1,7 +1,8 @@
 use std::net::{IpAddr, Ipv4Addr, Ipv6Addr, SocketAddr};
 use std::time::Duration;
 use tokio::net::{lookup_host, TcpStream};
-use tokio::time::timeout;
+use tokio::time::{sleep, timeout};
+use tokio::task::JoinSet;
 use wisp_mux::packet::{CloseReason, ConnectPacket, StreamType};
 
 // Restrict egress to public web destinations. Reject non-global, mapped, multicast,
@@ -56,11 +57,29 @@ pub async fn connect(host: &str, port: u16) -> Result<TcpStream, CloseReason> {
         if addrs.iter().any(|addr| !public_ip(addr.ip())) {
             return Err(CloseReason::ServerStreamBlockedAddress);
         }
-        addrs.sort_by_key(|addr| addr.is_ipv6());
-        addrs.dedup();
-        // Connect to the exact checked address; no second DNS resolution.
-        for addr in addrs.into_iter().take(4) {
-            if let Ok(Ok(socket)) = timeout(Duration::from_secs(3), TcpStream::connect(addr)).await {
+        // Race at most four already-validated addresses, staggering attempts
+        // by 250 ms and preferring IPv4. No repeated DNS lookup or unrestricted dial.
+        // Drop the JoinSet on success to cancel all other connection attempts.
+        let mut ipv4 = Vec::new();
+        let mut ipv6 = Vec::new();
+        for addr in addrs.drain(..) {
+            let group = if addr.is_ipv4() { &mut ipv4 } else { &mut ipv6 };
+            if !group.contains(&addr) { group.push(addr); }
+        }
+        let mut v4 = ipv4.into_iter();
+        let mut v6 = ipv6.into_iter();
+        let mut attempts = JoinSet::new();
+        for i in 0..4 {
+            let next = if i % 2 == 0 {v4.next().or_else(||v6.next())}
+                else {v6.next().or_else(||v4.next())};
+            let Some(addr) = next else {break;};
+            attempts.spawn(async move {
+                if i != 0 { sleep(Duration::from_millis(i * 250)).await; }
+                timeout(Duration::from_secs(3),TcpStream::connect(addr)).await
+            });
+        }
+        while let Some(result) = attempts.join_next().await {
+            if let Ok(Ok(Ok(socket))) = result {
                 let _ = socket.set_nodelay(true);
                 return Ok(socket);
             }

@@ -10,6 +10,27 @@ assert.equal((await health.json()).backend,'rust');
 const shell = await fetch(origin + '/?url=https%3A%2F%2Fexample.com');
 assert.equal(shell.headers.get('cross-origin-embedder-policy'),'require-corp');
 assert.match(await shell.text(), /proxy-frame/);
+const tag = shell.headers.get('etag');
+assert.ok(tag,'shell has a validator');
+const unchanged = await fetch(origin+'/',{headers:{'If-None-Match':'W/'+tag}});
+assert.equal(unchanged.status,304);
+assert.equal(unchanged.headers.get('etag'),tag);
+assert.equal(unchanged.headers.get('cross-origin-embedder-policy'),'require-corp');
+assert.equal(await unchanged.text(),'');
+const asset = await fetch(origin+'/scram/scramjet.wasm',{headers:{'Accept-Encoding':'br'}});
+assert.equal(asset.status,200);
+assert.equal(asset.headers.get('content-encoding'),'br');
+const assetTag = asset.headers.get('etag');
+assert.ok(assetTag);
+const bytes = await asset.arrayBuffer();
+const cached = await fetch(origin+'/scram/scramjet.wasm',{headers:{'Accept-Encoding':'br','If-None-Match':assetTag}});
+assert.equal(cached.status,304);
+assert.match(cached.headers.get('vary'),/Accept-Encoding/i);
+const identity = await fetch(origin+'/scram/scramjet.wasm',{headers:{'Accept-Encoding':'identity','If-None-Match':assetTag}});
+assert.equal(identity.status,200);
+assert.notEqual(identity.headers.get('etag'),assetTag);
+assert.deepEqual(await identity.arrayBuffer(),bytes);
+console.log('PASS: exact-representation validators, conditional 304, compression and isolation');
 for (const path of ['/package.json','/.env','/native/Cargo.toml','/scram/unknown']) {
   assert.equal((await fetch(origin+path)).status,404);
 }

@@ -18,3 +18,7 @@ For an isolated Docker deployment (not the current Render service), build using 
 ## Testing and limitations
 
 CI builds and tests the native binary, compares it with Node using the same browser assets and network environment, checks TLS and origin/egress policy, and records the benchmark on this isolated branch. A local runner comparison does not establish Render performance or sustained throughput. No claim of production readiness. In particular, the upstream multiplexer has an unbounded pending stream channel, and a browser Origin check is not authentication. Review upstream queue behavior, add authentication and rate limiting/network egress controls, and load-test the candidate before public use. Runtime memory consumption is a trade-off for preloading assets. Rust does not accelerate the unchanged browser-side rewriting, GPU or destination network latency.
+
+## Native tuning
+
+Representation-specific ETags are calculated once at startup and support conditional GET/HEAD without retransmitting unchanged assets. Responses preserve cross-origin isolation and encoding negotiation. Native forwarding uses a bounded 16 KiB TCP read buffer and staggers at most four already-validated TCP connection attempts by 250 ms, preferring IPv4 and cancelling the rest on success. This is intended to reduce slow-address connection stalls, not make healthy TLS connections faster. DNS is still resolved and checked per stream; there is no shared destination cache or relaxed network policy. The tuning branch remains experimental until CI and the benchmark pass.

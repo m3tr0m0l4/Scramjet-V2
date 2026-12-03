@@ -30,7 +30,34 @@ const SHELL: &[&str] = &[
     "/webgpu-test.html","/webgpu-test.js","/webgpu-probe.js","/webgpu-worker.js",
 ];
 
-struct Asset { plain: Bytes, br: Option<Bytes>, gzip: Option<Bytes>, mime: &'static str, runtime: bool }
+struct Asset {
+    plain: Bytes, br: Option<Bytes>, gzip: Option<Bytes>,
+    plain_tag: String, br_tag: Option<String>, gzip_tag: Option<String>,
+    mime: &'static str, runtime: bool,
+}
+fn etag(data: &[u8]) -> String {
+    // Non-security use: identify an exact HTTP representation.
+    format!("\"{:x}\"", Sha1::digest(data))
+}
+impl Asset {
+    fn new(plain: Bytes, br: Option<Bytes>, gzip: Option<Bytes>, mime: &'static str, runtime: bool) -> Self {
+        Self {
+            plain_tag: etag(&plain), br_tag: br.as_deref().map(etag), gzip_tag: gzip.as_deref().map(etag),
+            plain, br, gzip, mime, runtime
+        }
+    }
+    fn tag(&self, encoding: Option<&str>) -> &str {
+        match encoding {
+            Some("br") => self.br_tag.as_deref().expect("selected Brotli representation"),
+            Some("gzip") => self.gzip_tag.as_deref().expect("selected gzip representation"),
+            _ => &self.plain_tag
+        }
+    }
+}
+// GET/HEAD use weak comparison, including wildcard, as specified by HTTP.
+fn not_modified(header: &str, tag: &str) -> bool {
+    header.split(',').map(str::trim).any(|v| v == "*" || v.strip_prefix("W/").unwrap_or(v) == tag)
+}
 struct State {
     assets: HashMap<String, Asset>,
     public_origin: Option<String>,
@@ -58,7 +85,7 @@ async fn assets(root: &Path) -> Result<HashMap<String, Asset>> {
         let runtime = RUNTIME.contains(path);
         let br = if runtime { optional_file(&root.join(format!("{}.br",path.trim_start_matches('/')))).await? } else { None };
         let gzip = if runtime { optional_file(&root.join(format!("{}.gz",path.trim_start_matches('/')))).await? } else { None };
-        result.insert(path.to_string(), Asset { plain: plain.into(), br, gzip, mime: mime(path), runtime });
+        result.insert(path.to_string(), Asset::new(plain.into(), br, gzip, mime(path), runtime));
     }
     Ok(result)
 }
@@ -120,14 +147,17 @@ async fn forward<W: TransportWrite>(host: String, port: u16, stream: MuxStream<W
     };
     let closer = stream.get_close_handle();
     let (rx,tx) = stream.into_async_rw().into_split();
-    let (mut tr,mut tw) = socket.into_split();
+    let (tr,mut tw) = socket.into_split();
+    // A moderately larger buffered read reduces copy/wake overhead for downloads.
+    // Bound memory use: 16 KiB per admitted TCP stream.
+    let mut tr = io::BufReader::with_capacity(16 * 1024,tr);
     let mut rx = rx.compat();
     let mut tx = tx.compat_write();
     // Either side ending closes the Wisp stream. The library handles framing
     // and flow control; TCP payloads are not decrypted or transformed here.
     let result = tokio::select! {
         x = tokio::io::copy(&mut rx,&mut tw) => x,
-        x = tokio::io::copy(&mut tr,&mut tx) => x,
+        x = tokio::io::copy_buf(&mut tr,&mut tx) => x,
     };
     let _ = closer.close(if result.is_ok() {CloseReason::Voluntary} else {CloseReason::Unexpected}).await;
 }
@@ -141,12 +171,12 @@ async fn session(upgraded: hyper::upgrade::Upgraded, state: Arc<State>, _permit:
     let mut actor = tokio::spawn(actor);
     let mut tasks = JoinSet::new();
     let mut hosts: HashMap<String,Arc<Semaphore>> = HashMap::new();
-    loop {
+    let outcome: Result<()> = loop {
         tokio::select! {
-            result = &mut actor => { result??; break; }
+            result = &mut actor => { break result.map_err(anyhow::Error::from).and_then(|r| r.map_err(anyhow::Error::from)); }
             _ = tasks.join_next(), if !tasks.is_empty() => {}
             next = mux.wait_for_stream() => {
-                let Some((packet,stream)) = next else { break; };
+                let Some((packet,stream)) = next else { break Ok(()); };
                 let host = match policy::validate(&packet) {
                     Ok(host) => host,
                     Err(reason) => { let _ = stream.close(reason).await; continue; }
@@ -166,10 +196,11 @@ async fn session(upgraded: hyper::upgrade::Upgraded, state: Arc<State>, _permit:
                 tasks.spawn(forward(host,packet.port,stream,global,per_host));
             }
         }
-    }
+    };
     tasks.abort_all();
     actor.abort();
-    Ok(())
+    while tasks.join_next().await.is_some() {}
+    outcome
 }
 async fn route(mut req: Request<Incoming>, state: Arc<State>) -> Resp {
     let head = req.method() == Method::HEAD;
@@ -224,8 +255,14 @@ async fn route(mut req: Request<Incoming>, state: Arc<State>) -> Resp {
     let Some((data,encoding)) = chosen else {
         return text(StatusCode::NOT_ACCEPTABLE,"No acceptable content encoding",head);
     };
-    let mut res = base(StatusCode::OK,data.clone(),head,asset.mime,
+    let tag = asset.tag(encoding);
+    let unchanged = req.headers().get_all(header::IF_NONE_MATCH).iter()
+        .any(|v| v.to_str().is_ok_and(|s| not_modified(s,tag)));
+    let mut res = base(if unchanged {StatusCode::NOT_MODIFIED} else {StatusCode::OK},
+        data.clone(),head || unchanged,asset.mime,
         if asset.runtime && !path.ends_with(".sw.js") {"public, max-age=3600, must-revalidate"} else {"no-cache"});
+    res.headers_mut().insert(header::ETAG,header::HeaderValue::from_str(tag).expect("valid ETag"));
+    if unchanged { res.headers_mut().remove(header::CONTENT_LENGTH); }
     if asset.runtime { res.headers_mut().insert(header::VARY,header::HeaderValue::from_static("Accept-Encoding")); }
     if let Some(encoding) = encoding { res.headers_mut().insert(header::CONTENT_ENCODING,header::HeaderValue::from_static(encoding)); }
     if path == "/sw.js" { res.headers_mut().insert("Service-Worker-Allowed",header::HeaderValue::from_static("/")); }
@@ -276,11 +313,17 @@ mod tests {
     use super::*;
     #[test]
     fn content_encoding_selection() {
-        let a = Asset {plain:Bytes::from_static(b"plain"),br:Some(Bytes::from_static(b"br")),
-            gzip:Some(Bytes::from_static(b"gzip")),mime:"application/wasm",runtime:true};
+        let a = Asset::new(Bytes::from_static(b"plain"),Some(Bytes::from_static(b"br")),
+            Some(Bytes::from_static(b"gzip")),"application/wasm",true);
         assert_eq!(representation(&a,"br,gzip").unwrap().1,Some("br"));
         assert_eq!(representation(&a,"gzip,br;q=0").unwrap().1,Some("gzip"));
         assert_eq!(representation(&a,"identity").unwrap().1,None);
         assert!(representation(&a,"*;q=0").is_none());
+        assert_ne!(a.tag(Some("br")),a.tag(Some("gzip")));
+        assert_ne!(a.tag(None),a.tag(Some("br")));
+        assert!(not_modified(&format!("W/{}",a.tag(None)),a.tag(None)));
+        assert!(not_modified(&format!("\"different\", {}",a.tag(None)),a.tag(None)));
+        assert!(not_modified("*",a.tag(None)));
+        assert!(!not_modified(a.tag(Some("br")),a.tag(None)));
     }
 }
