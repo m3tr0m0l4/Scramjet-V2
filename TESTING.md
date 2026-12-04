@@ -42,3 +42,7 @@ The runner saves the initial and final screenshots, console and page errors, fai
 ## WebGPU regression coverage
 
 Added a native/proxied diagnostic for `navigator.gpu`, adapter/device creation, WGSL compute dispatch and numeric readback, canvas rendering and a dedicated module worker. The HTTP test covers all four diagnostic assets and their MIME/isolation headers. Updated local results: 37/37 Node tests passed; all JS syntax checks and Python compilation of the WebGPU smoke runner passed. Actual direct and proxied WebGPU execution remain unverified (Chromium navigation policy and unavailable npm dependencies). Do not interpret the HTTP test as GPU execution.
+
+## Historical report note
+
+The table above describes the original authoring environment, not the current deployment. Subsequent GitHub Actions runs produced both lockfiles, passed actual Node and Rust TLS tests, and completed IANA/Wikipedia comparisons. See `AUDIT.md` for the new candidate and its acceptance gates; the historic local failures do not establish a present regression.

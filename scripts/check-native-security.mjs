@@ -7,6 +7,10 @@ const origin = new URL(process.argv[2] || 'http://127.0.0.1:8082').origin;
 const base = origin.replace(/^http/, 'ws');
 const health = await fetch(origin + '/healthz');
 assert.equal((await health.json()).backend,'rust');
+const head = await fetch(origin+'/index.html',{method:'HEAD'});
+assert.equal(head.status,200);
+assert.ok(Number(head.headers.get('content-length'))>0);
+assert.equal(await head.text(),'');
 const shell = await fetch(origin + '/?url=https%3A%2F%2Fexample.com');
 assert.equal(shell.headers.get('cross-origin-embedder-policy'),'require-corp');
 assert.match(await shell.text(), /proxy-frame/);
@@ -46,7 +50,7 @@ try {
   assert.equal(greeting.readUInt32LE(1),0);
   assert.ok(greeting.readUInt32LE(5)>0);
   let id=0;
-  for (const [host,port,type] of [['127.0.0.1',80,1],['169.254.169.254',80,1],['example.com',22,1],['example.com',443,2],['[::1]',80,1]]) {
+  for (const [host,port,type] of [['127.0.0.1',80,1],['169.254.169.254',80,1],['example.com',22,1],['example.com',443,2],['[::1]',80,1],['foo.localhost',80,1],['router.home.arpa',80,1]]) {
     id++;
     const packet=Buffer.alloc(8);
     packet[0]=1; packet.writeUInt32LE(id,1);packet[5]=type;packet.writeUInt16LE(port,6);

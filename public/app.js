@@ -10,6 +10,7 @@ let frame;
 let navigationTimer;
 let navigationStarted = null;
 let previousDocument = null;
+let navigationGeneration = 0;
 const loadTime = document.querySelector('#load-time');
 
 function showTime(message, error = false) {
@@ -62,6 +63,7 @@ function navigate(url, started = performance.now()) {
   address.value = url;
   try { previousDocument = iframe.contentDocument; } catch { previousDocument = null; }
   navigationStarted = started;
+  const generation = ++navigationGeneration;
   showTime('loading...');
   say('Opening website...');
   try {
@@ -73,6 +75,7 @@ function navigate(url, started = performance.now()) {
   welcome.hidden = true;
   iframe.hidden = false;
   navigationTimer = setTimeout(() => {
+    if (generation !== navigationGeneration || navigationStarted === null) return;
     showTime(Math.round(performance.now() - navigationStarted) + ' ms (still loading)', true);
     say('Still loading. The destination or tunnel may be unavailable; try again or reset.', true);
   }, 30000);
@@ -95,9 +98,14 @@ iframe.addEventListener('load', () => {
   clearTimeout(navigationTimer);
   const started = navigationStarted;
   navigationStarted = null;
-  if (timing?.responseStatus >= 400 || doc.body?.textContent?.startsWith('Internal Service Worker Error:')) {
+  // Avoid flattening the complete DOM on every navigation just to detect a
+  // plain-text proxy error. Restrict the fallback scan to plain-text documents.
+  const plainError = doc.contentType === 'text/plain' &&
+    doc.body?.textContent?.startsWith('Internal Service Worker Error:');
+  if (timing?.responseStatus >= 400 || plainError) {
     showTime('failed', true);
-    say('Website returned an error. Check the page or console.', true);
+    const code = timing?.responseStatus;
+    say(code >= 400 ? `Website request returned HTTP ${code}.` : 'Website returned an error. Check the page or console.', true);
     return;
   }
   // Use the parent clock for submitted URLs, and the frame clock for document

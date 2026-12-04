@@ -1,0 +1,16 @@
+# Optional blueprint: creates a separate service, never replaces scramjet-v2.
+services:
+  - type: web
+    name: scramjet-v2-native
+    runtime: docker
+    dockerfilePath: ./Dockerfile.native
+    healthCheckPath: /healthz
+    envVars:
+      - key: PUBLIC_ORIGIN
+        sync: false
+      - key: MAX_WISP_CONNECTIONS
+        value: '100'
+      - key: MAX_NATIVE_STREAMS
+        value: '512'
+      - key: MAX_HTTP_CONNECTIONS
+        value: '256'

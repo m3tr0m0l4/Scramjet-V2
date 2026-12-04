@@ -1,0 +1,83 @@
+name: Eight-pass regression and performance audit
+on:
+  push:
+    branches: [eight-pass-optimization]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  comparison:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: candidate
+      - uses: actions/checkout@v4
+        with:
+          ref: d5703e8122c6e39320260284e06b16b96866cd1f
+          path: baseline
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: npm ci && npm run build
+        working-directory: baseline
+      - run: npm ci && npm run check && npm test && npm run build
+        working-directory: candidate
+      - run: pip install -r candidate/requirements-browser.txt && python -m playwright install --with-deps chromium
+      - name: Compare old and optimized Node backends
+        run: |
+          (cd baseline && exec env PORT=8081 node src/index.mjs) > baseline.log 2>&1 &
+          a=$!
+          (cd candidate && exec env PORT=8082 node src/index.mjs) > candidate.log 2>&1 &
+          b=$!
+          trap 'kill "$a" "$b" 2>/dev/null || true; cat baseline.log candidate.log' EXIT
+          for i in $(seq 1 30); do
+            if curl -fsS http://127.0.0.1:8081/healthz && curl -fsS http://127.0.0.1:8082/healthz; then break; fi
+            sleep 1
+          done
+          result=0
+          python candidate/scripts/benchmark-rewriter.py http://127.0.0.1:8081 http://127.0.0.1:8082 --out rewriter-results.json > rewriter-performance.txt || result=1
+          node candidate/scripts/benchmark-assets.mjs http://127.0.0.1:8081 http://127.0.0.1:8082 > asset-performance.json || result=1
+          python candidate/scripts/benchmark-proxy.py http://127.0.0.1:8081 http://127.0.0.1:8082 --runs 5 --out iana.json || result=1
+          python candidate/scripts/benchmark-proxy.py http://127.0.0.1:8081 http://127.0.0.1:8082 --runs 5 --target https://www.wikipedia.org/ --expected Wikipedia --out wikipedia.json || result=1
+          for f in rewriter-results.json asset-performance.json iana.json wikipedia.json; do
+            if test -f "$f"; then cat "$f" >> "$GITHUB_STEP_SUMMARY"; fi
+          done
+          exit "$result"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: eight-pass-performance
+          path: |
+            rewriter-performance.txt
+            rewriter-results.json
+            asset-performance.json
+            iana.json
+            wikipedia.json
+            baseline.log
+            candidate.log
+  docker:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci
+      - run: docker build -f Dockerfile.native -t scramjet-native-test .
+      - name: Verify the final runtime image
+        run: |
+          docker run -d --name scramjet-native-test -p 127.0.0.1:8082:8080 scramjet-native-test
+          trap 'docker logs scramjet-native-test; docker rm -f scramjet-native-test' EXIT
+          for i in $(seq 1 30); do
+            if curl -fsS http://127.0.0.1:8082/healthz; then break; fi
+            sleep 1
+          done
+          docker exec scramjet-native-test sh -c '! command -v node'
+          node scripts/check-native-security.mjs http://127.0.0.1:8082
+          node scripts/check-wisp-tls.mjs http://127.0.0.1:8082

@@ -9,7 +9,7 @@ import { loadRuntime } from '../src/runtime.mjs';
 
 const require = createRequire(import.meta.url);
 const WebSocket = createRequire(require.resolve('@mercuryworkshop/wisp-js/server'))('ws');
-const target = 'example.com';
+const target = 'www.iana.org';
 let server, ws, tunnel, tls;
 const deadline = setTimeout(() => {
   console.error('Wisp TLS test timed out');
@@ -65,12 +65,12 @@ try {
   console.log('Verified destination TLS: ' + tls.getProtocol());
   const chunks = [];
   tls.on('data', chunk => chunks.push(chunk));
-  tls.write('GET / HTTP/1.1\r\nHost: example.com\r\nConnection: close\r\n\r\n');
+  tls.write('GET /domains/reserved HTTP/1.1\r\nHost: www.iana.org\r\nConnection: close\r\n\r\n');
   await once(tls, 'end');
   const response = Buffer.concat(chunks).toString('utf8');
   assert.match(response, /^HTTP\/1\.[01] 200\b/);
-  assert.match(response, /Example Domain/i);
-  console.log('PASS: HTTPS Example Domain via real Wisp tunnel');
+  assert.match(response, /IANA-managed Reserved Domains/i);
+  console.log('PASS: HTTPS IANA reserved domains via real Wisp tunnel');
 } finally {
   clearTimeout(deadline);
   tls?.destroy();

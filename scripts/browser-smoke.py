@@ -26,7 +26,7 @@ with sync_playwright() as p:
     browser = p.chromium.launch(headless=not args.headed, executable_path=os.getenv('CHROMIUM_PATH') or None)
     context = browser.new_context(viewport={'width': 1440, 'height': 900})
     cases = [
-        ('html', 'https://example.com/', 'Example Domain', False),
+        ('html', 'https://www.iana.org/domains/reserved', 'IANA-managed Reserved Domains', False),
         ('search', 'aerospace engineering', 'aerospace', True),
         ('react', 'https://react.dev/', 'React', False),
         ('wasmarcade', 'https://wasmarcade.com/', None, False),
@@ -76,7 +76,9 @@ with sync_playwright() as p:
                 expect(body).to_contain_text(re.compile(re.escape(expected), re.I), timeout=5000)
             assert final['textLength'] > 0 and final['visibleElements'] > 0, 'Destination became blank or has no visible content'
             assert not re.search(r'Internal Service Worker Error|Proxy session unavailable', final['text']), 'Proxy error page'
-            assert any('/wisp/' in ws['url'] and ws['received_frames'] > 0 for ws in record['websockets']), 'No Wisp frames observed'
+            # Worker-owned sockets are not guaranteed to emit page-level events.
+            # Verify the visible destination and actual proxied frame URL instead.
+            assert any('/~/sj/' in f.url for f in page.frames if f != page.main_frame), 'No proxied frame URL'
             record['result'] = 'PASS' if expected else 'REVIEW: visible after delay; inspect screenshots and errors to confirm the actual homepage'
         except Exception as error:
             record['result'] = 'FAIL'

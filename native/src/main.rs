@@ -63,6 +63,7 @@ struct State {
     public_origin: Option<String>,
     connections: Arc<Semaphore>,
     streams: Arc<Semaphore>,
+    http_connections: Arc<Semaphore>,
 }
 fn mime(path: &str) -> &'static str {
     if path.ends_with(".html") { "text/html; charset=utf-8" }
@@ -104,8 +105,11 @@ fn representation<'a>(asset: &'a Asset, accept: &str) -> Option<(&'a Bytes, Opti
     let gzip = quality(accept,"gzip").unwrap_or(star);
     let explicit_identity = quality(accept,"identity");
     let identity = explicit_identity.unwrap_or(if quality(accept,"*") == Some(0.0) {0.0} else {1.0});
-    let mut options = [(br,asset.br.as_ref(),"br"),(gzip,asset.gzip.as_ref(),"gzip")];
-    options.sort_by(|a,b| b.0.total_cmp(&a.0));
+    let options = if br >= gzip {
+        [(br,asset.br.as_ref(),"br"),(gzip,asset.gzip.as_ref(),"gzip")]
+    } else {
+        [(gzip,asset.gzip.as_ref(),"gzip"),(br,asset.br.as_ref(),"br")]
+    };
     for (q, data, encoding) in options {
         if q > 0.0 && explicit_identity.is_none_or(|i| i <= q) {
             if let Some(data) = data { return Some((data,Some(encoding))); }
@@ -249,7 +253,11 @@ async fn route(mut req: Request<Incoming>, state: Arc<State>) -> Resp {
         return text(StatusCode::NOT_FOUND,"Not found",head);
     }
     let path = if path == "/" {"/index.html"} else {path};
-    let Some(asset) = state.assets.get(path) else { return text(StatusCode::NOT_FOUND,"Not found",head); };
+    let Some(asset) = state.assets.get(path) else {
+        return text(StatusCode::NOT_FOUND, if path.starts_with("/~/sj/") {
+            "Proxy session unavailable. Reload the proxy home page and try again."
+        } else {"Not found"},head);
+    };
     let accept = req.headers().get(header::ACCEPT_ENCODING).and_then(|v|v.to_str().ok()).unwrap_or("");
     let chosen = if asset.runtime {representation(asset,accept)} else {Some((&asset.plain,None))};
     let Some((data,encoding)) = chosen else {
@@ -289,13 +297,27 @@ async fn main() -> Result<()> {
         public_origin: origin,
         connections: Arc::new(Semaphore::new(positive_env("MAX_WISP_CONNECTIONS",100,1000)?)),
         streams: Arc::new(Semaphore::new(positive_env("MAX_NATIVE_STREAMS",512,10000)?)),
+        http_connections: Arc::new(Semaphore::new(positive_env("MAX_HTTP_CONNECTIONS",256,4096)?)),
     });
     let listener = TcpListener::bind(("0.0.0.0",port)).await?;
     println!("Scramjet 2.1.0 native Rust backend listening on {port}");
     loop {
-        let (socket,_) = listener.accept().await?;
+        let (socket,_) = match listener.accept().await {
+            Ok(connection) => connection,
+            Err(err) => {
+                eprintln!("Accept failed: {err}");
+                tokio::time::sleep(Duration::from_millis(100)).await;
+                continue;
+            }
+        };
+        let Ok(http_permit) = state.http_connections.clone().try_acquire_owned() else {
+            // Do not create an unbounded task for every idle HTTP connection.
+            drop(socket);
+            continue;
+        };
         let state = state.clone();
         tokio::spawn(async move {
+            let _http_permit = http_permit;
             let _ = socket.set_nodelay(true);
             if let Err(err) = http1::Builder::new().timer(TokioTimer::new()).header_read_timeout(Duration::from_secs(30))
                 .serve_connection(TokioIo::new(socket),service_fn(move |req| {
