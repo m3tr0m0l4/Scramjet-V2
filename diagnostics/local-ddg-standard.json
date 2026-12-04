@@ -1,0 +1,278 @@
+[
+  {
+    "browser": "chromium",
+    "after_ms": 5000,
+    "shell_url": "http://127.0.0.1:8080/?url=https%3A%2F%2Fduckduckgo.com%2F%3Fq%3Daerospace%2520engineering",
+    "status": "Frame load finished. If the website is blank or displays an error, check the console.",
+    "load_time": "1201 ms",
+    "frames": [
+      {
+        "url": "http://127.0.0.1:8080/?url=https%3A%2F%2Fduckduckgo.com%2F%3Fq%3Daerospace%2520engineering",
+        "title": "Scramjet V2",
+        "html": "\n  <header>\n    <h1 class=\"brand\">scramjet v2</h1>\n    <form id=\"address-form\" role=\"search\">\n      <label for=\"address\" class=\"visually-hidden\">Website or search</label>\n      <input id=\"address\" type=\"text\" autocomplete=\"off\" autocapitalize=\"off\" spellcheck=\"false\" placeholder=\"Search or enter a URL\" required=\"\">\n      <label for=\"search-engine\" class=\"visually-hidden\">Search engine</label>\n      <select id=\"search-engine\" aria-label=\"Search engine\" title=\"Search engine\">\n        <option value=\"duckduckgo\">DuckDuckGo</option>\n        <option value=\"html\">DuckDuckGo HTML</option>\n        <option value=\"ecosia\">Ecosia</option>\n      </select>\n      <button id=\"go\" type=\"submit\">go</button>\n      <a class=\"home\" href=\"/\">reset</a>\n    </form>\n  </header>\n  <div class=\"stats\">\n    <p id=\"status\" role=\"status\" aria-live=\"polite\" data-error=\"false\">Frame load finished. If the website is blank or displays an error, check the console.</p>\n    <p class=\"load-stat\"><b>load time:</b> <output id"
+      },
+      {
+        "url": "http://127.0.0.1:8080/~/sj/n5tpqnll/3a3dejxm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F418.html%3Fbno%3D84f2%26is_tor%3D0%26is_ar%3D0%26is_netp%3D0?%24io=https%3A%2F%2Fduckduckgo.com&%24rfs=",
+        "title": "DuckDuckGo - Protection. Privacy. Peace of mind.",
+        "html": "<div id=\"__next\"><main data-testid=\"home-error\" class=\"hero-layout-module-scss-module__058cYq__heroWrap error-homepage-module-scss-module__AZrxxG__hero\"><div class=\"header-shell-module-scss-module__JLplXW__headerWrapper\"><input type=\"checkbox\" id=\"sidemenu-toggle\" class=\"header-shell-module-scss-module__JLplXW__toggle\" data-pixel-onclick=\"static.sidemenu.open\"><header class=\"header-module-scss-module__k0sHQa__header\"><div class=\"header-module-scss-module__k0sHQa__content\"><label for=\"sidemenu-toggle\" class=\"header-shell-module-scss-module__JLplXW__menuButton\" aria-label=\"Menu\" data-testid=\"sidemenu-button\"><svg fill=\"none\" viewBox=\"0 0 20 20\" xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" color=\"currentColor\" aria-hidden=\"true\"><path fill=\"currentColor\" d=\"M2 4.75A.75.75 0 0 1 2.75 4h14.5a.75.75 0 0 1 0 1.5H2.75A.75.75 0 0 1 2 4.75m0 10.5a.75.75 0 0 1 .75-.75h14.5a.75.75 0 0 1 0 1.5H2.75a.75.75 0 0 1-.75-.75m.75-6a.75.75 0 0 0 0 1.5h14.5a.75.75 0 0 0 0-1.5z\"></path></svg></l"
+      }
+    ],
+    "console": [
+      {
+        "type": "log",
+        "text": "running libcurl.js v0.7.5"
+      },
+      {
+        "type": "error",
+        "text": "Error was not caught SyntaxError: \"undefined\" is not valid JSON\n    at JSON.parse (<anonymous>)\n    at http://127.0.0.1:8080/~/sj/n5tpqnll/3a3dejxm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F2ur1r3swv8mrx.js?%24io=https%3A%2F%2Fduckduckgo.com:2:17889\n    at Object.<anonymous> (http://127.0.0.1:8080/~/sj/n5tpqnll/3a3dejxm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F0el6m4h1288us.js?%24io=https%3A%2F%2Fduckduckgo.com:2:8505)\n    at n (http://127.0.0.1:8080/~/sj/n5tpqnll/3a3dejxm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F0el6m4h1288us.js?%24io=https%3A%2F%2Fduckduckgo.com:2:865)\n    at u (http://127.0.0.1:8080/~/sj/n5tpqnll/3a3dejxm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F0el6m4h1288us.js?%24io=https%3A%2F%2Fduckduckgo.com:2:1182)\n    at http://127.0.0.1:8080/~/sj/n5tpqnll/3a3dejxm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F0el6m4h1288us.js?%24io=https%3A%2F%2Fduckduckgo.com:2:1270\n    at new Promise (<anonymous>)\n    at http://127.0.0.1:8080/~/sj/n5tpqnll/3a3dejxm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F0el6m4h1288us.js?%24io=https%3A%2F%2Fduckduckgo.com:2:1063\n    at et (http://127.0.0.1:8080/~/sj/n5tpqnll/3a3dejxm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F2ur1r3swv8mrx.js?%24io=https%3A%2F%2Fduckduckgo.com:2:18683)\n    at module evaluation (http://127.0.0.1:8080/~/sj/n5tpqnll/3a3dejxm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F2ur1r3swv8mrx.js?%24io=https%3A%2F%2Fduckduckgo.com:2:27360)\n    at ee (http://127.0.0.1:8080/~/sj/n5tpqnll/3a3dejxm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2Fturbopack-1bywgigy1_p3-.js?%24io=https%3A%2F%2Fduckduckgo.com:2:21360)\n    at http://127.0.0.1:8080/~/sj/n5tpqnll/3a3dejxm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2Fturbopack-1bywgigy1_p3-.js?%24io=https%3A%2F%2Fduckduckgo.com:2:11841\n    at http://127.0.0.1:8080/~/sj/n5tpqnll/3a3dejxm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2Fturbopack-1bywgigy1_p3-.js?%24io=https%3A%2F%2Fduckduckgo.com:2:11859\n    at Object.<anonymous> (http://127.0.0.1:8080/~/sj/n5tpqnll/3a3dejxm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2Fturbopack-1bywgigy1_p3-.js?%24io=https%3A%2F%2Fduckduckgo.com:2:24207)\n    at A (http://127.0.0.1:8080/~/sj/n5tpqnll/3a3dejxm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2Fturbopack-1bywgigy1_p3-.js?%24io=https%3A%2F%2Fduckduckgo.com:2:22516)\n    at a (http://127.0.0.1:8080/~/sj/n5tpqnll/3a3dejxm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2Fturbopack-1bywgigy1_p3-.js?%24io=https%3A%2F%2Fduckduckgo.com:2:22836)"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "browser": "chromium",
+    "after_ms": 15000,
+    "shell_url": "http://127.0.0.1:8080/?url=https%3A%2F%2Fduckduckgo.com%2F%3Fq%3Daerospace%2520engineering",
+    "status": "Frame load finished. If the website is blank or displays an error, check the console.",
+    "load_time": "1201 ms",
+    "frames": [
+      {
+        "url": "http://127.0.0.1:8080/?url=https%3A%2F%2Fduckduckgo.com%2F%3Fq%3Daerospace%2520engineering",
+        "title": "Scramjet V2",
+        "html": "\n  <header>\n    <h1 class=\"brand\">scramjet v2</h1>\n    <form id=\"address-form\" role=\"search\">\n      <label for=\"address\" class=\"visually-hidden\">Website or search</label>\n      <input id=\"address\" type=\"text\" autocomplete=\"off\" autocapitalize=\"off\" spellcheck=\"false\" placeholder=\"Search or enter a URL\" required=\"\">\n      <label for=\"search-engine\" class=\"visually-hidden\">Search engine</label>\n      <select id=\"search-engine\" aria-label=\"Search engine\" title=\"Search engine\">\n        <option value=\"duckduckgo\">DuckDuckGo</option>\n        <option value=\"html\">DuckDuckGo HTML</option>\n        <option value=\"ecosia\">Ecosia</option>\n      </select>\n      <button id=\"go\" type=\"submit\">go</button>\n      <a class=\"home\" href=\"/\">reset</a>\n    </form>\n  </header>\n  <div class=\"stats\">\n    <p id=\"status\" role=\"status\" aria-live=\"polite\" data-error=\"false\">Frame load finished. If the website is blank or displays an error, check the console.</p>\n    <p class=\"load-stat\"><b>load time:</b> <output id"
+      },
+      {
+        "url": "http://127.0.0.1:8080/~/sj/n5tpqnll/3a3dejxm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F418.html%3Fbno%3D84f2%26is_tor%3D0%26is_ar%3D0%26is_netp%3D0?%24io=https%3A%2F%2Fduckduckgo.com&%24rfs=",
+        "title": "DuckDuckGo - Protection. Privacy. Peace of mind.",
+        "html": "<div id=\"__next\"><main data-testid=\"home-error\" class=\"hero-layout-module-scss-module__058cYq__heroWrap error-homepage-module-scss-module__AZrxxG__hero\"><div class=\"header-shell-module-scss-module__JLplXW__headerWrapper\"><input type=\"checkbox\" id=\"sidemenu-toggle\" class=\"header-shell-module-scss-module__JLplXW__toggle\" data-pixel-onclick=\"static.sidemenu.open\"><header class=\"header-module-scss-module__k0sHQa__header\"><div class=\"header-module-scss-module__k0sHQa__content\"><label for=\"sidemenu-toggle\" class=\"header-shell-module-scss-module__JLplXW__menuButton\" aria-label=\"Menu\" data-testid=\"sidemenu-button\"><svg fill=\"none\" viewBox=\"0 0 20 20\" xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" color=\"currentColor\" aria-hidden=\"true\"><path fill=\"currentColor\" d=\"M2 4.75A.75.75 0 0 1 2.75 4h14.5a.75.75 0 0 1 0 1.5H2.75A.75.75 0 0 1 2 4.75m0 10.5a.75.75 0 0 1 .75-.75h14.5a.75.75 0 0 1 0 1.5H2.75a.75.75 0 0 1-.75-.75m.75-6a.75.75 0 0 0 0 1.5h14.5a.75.75 0 0 0 0-1.5z\"></path></svg></l"
+      }
+    ],
+    "console": [
+      {
+        "type": "log",
+        "text": "running libcurl.js v0.7.5"
+      },
+      {
+        "type": "error",
+        "text": "Error was not caught SyntaxError: \"undefined\" is not valid JSON\n    at JSON.parse (<anonymous>)\n    at http://127.0.0.1:8080/~/sj/n5tpqnll/3a3dejxm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F2ur1r3swv8mrx.js?%24io=https%3A%2F%2Fduckduckgo.com:2:17889\n    at Object.<anonymous> (http://127.0.0.1:8080/~/sj/n5tpqnll/3a3dejxm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F0el6m4h1288us.js?%24io=https%3A%2F%2Fduckduckgo.com:2:8505)\n    at n (http://127.0.0.1:8080/~/sj/n5tpqnll/3a3dejxm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F0el6m4h1288us.js?%24io=https%3A%2F%2Fduckduckgo.com:2:865)\n    at u (http://127.0.0.1:8080/~/sj/n5tpqnll/3a3dejxm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F0el6m4h1288us.js?%24io=https%3A%2F%2Fduckduckgo.com:2:1182)\n    at http://127.0.0.1:8080/~/sj/n5tpqnll/3a3dejxm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F0el6m4h1288us.js?%24io=https%3A%2F%2Fduckduckgo.com:2:1270\n    at new Promise (<anonymous>)\n    at http://127.0.0.1:8080/~/sj/n5tpqnll/3a3dejxm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F0el6m4h1288us.js?%24io=https%3A%2F%2Fduckduckgo.com:2:1063\n    at et (http://127.0.0.1:8080/~/sj/n5tpqnll/3a3dejxm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F2ur1r3swv8mrx.js?%24io=https%3A%2F%2Fduckduckgo.com:2:18683)\n    at module evaluation (http://127.0.0.1:8080/~/sj/n5tpqnll/3a3dejxm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F2ur1r3swv8mrx.js?%24io=https%3A%2F%2Fduckduckgo.com:2:27360)\n    at ee (http://127.0.0.1:8080/~/sj/n5tpqnll/3a3dejxm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2Fturbopack-1bywgigy1_p3-.js?%24io=https%3A%2F%2Fduckduckgo.com:2:21360)\n    at http://127.0.0.1:8080/~/sj/n5tpqnll/3a3dejxm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2Fturbopack-1bywgigy1_p3-.js?%24io=https%3A%2F%2Fduckduckgo.com:2:11841\n    at http://127.0.0.1:8080/~/sj/n5tpqnll/3a3dejxm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2Fturbopack-1bywgigy1_p3-.js?%24io=https%3A%2F%2Fduckduckgo.com:2:11859\n    at Object.<anonymous> (http://127.0.0.1:8080/~/sj/n5tpqnll/3a3dejxm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2Fturbopack-1bywgigy1_p3-.js?%24io=https%3A%2F%2Fduckduckgo.com:2:24207)\n    at A (http://127.0.0.1:8080/~/sj/n5tpqnll/3a3dejxm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2Fturbopack-1bywgigy1_p3-.js?%24io=https%3A%2F%2Fduckduckgo.com:2:22516)\n    at a (http://127.0.0.1:8080/~/sj/n5tpqnll/3a3dejxm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2Fturbopack-1bywgigy1_p3-.js?%24io=https%3A%2F%2Fduckduckgo.com:2:22836)"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "browser": "chromium",
+    "after_ms": 30000,
+    "shell_url": "http://127.0.0.1:8080/?url=https%3A%2F%2Fduckduckgo.com%2F%3Fq%3Daerospace%2520engineering",
+    "status": "Frame load finished. If the website is blank or displays an error, check the console.",
+    "load_time": "1201 ms",
+    "frames": [
+      {
+        "url": "http://127.0.0.1:8080/?url=https%3A%2F%2Fduckduckgo.com%2F%3Fq%3Daerospace%2520engineering",
+        "title": "Scramjet V2",
+        "html": "\n  <header>\n    <h1 class=\"brand\">scramjet v2</h1>\n    <form id=\"address-form\" role=\"search\">\n      <label for=\"address\" class=\"visually-hidden\">Website or search</label>\n      <input id=\"address\" type=\"text\" autocomplete=\"off\" autocapitalize=\"off\" spellcheck=\"false\" placeholder=\"Search or enter a URL\" required=\"\">\n      <label for=\"search-engine\" class=\"visually-hidden\">Search engine</label>\n      <select id=\"search-engine\" aria-label=\"Search engine\" title=\"Search engine\">\n        <option value=\"duckduckgo\">DuckDuckGo</option>\n        <option value=\"html\">DuckDuckGo HTML</option>\n        <option value=\"ecosia\">Ecosia</option>\n      </select>\n      <button id=\"go\" type=\"submit\">go</button>\n      <a class=\"home\" href=\"/\">reset</a>\n    </form>\n  </header>\n  <div class=\"stats\">\n    <p id=\"status\" role=\"status\" aria-live=\"polite\" data-error=\"false\">Frame load finished. If the website is blank or displays an error, check the console.</p>\n    <p class=\"load-stat\"><b>load time:</b> <output id"
+      },
+      {
+        "url": "http://127.0.0.1:8080/~/sj/n5tpqnll/3a3dejxm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F418.html%3Fbno%3D84f2%26is_tor%3D0%26is_ar%3D0%26is_netp%3D0?%24io=https%3A%2F%2Fduckduckgo.com&%24rfs=",
+        "title": "DuckDuckGo - Protection. Privacy. Peace of mind.",
+        "html": "<div id=\"__next\"><main data-testid=\"home-error\" class=\"hero-layout-module-scss-module__058cYq__heroWrap error-homepage-module-scss-module__AZrxxG__hero\"><div class=\"header-shell-module-scss-module__JLplXW__headerWrapper\"><input type=\"checkbox\" id=\"sidemenu-toggle\" class=\"header-shell-module-scss-module__JLplXW__toggle\" data-pixel-onclick=\"static.sidemenu.open\"><header class=\"header-module-scss-module__k0sHQa__header\"><div class=\"header-module-scss-module__k0sHQa__content\"><label for=\"sidemenu-toggle\" class=\"header-shell-module-scss-module__JLplXW__menuButton\" aria-label=\"Menu\" data-testid=\"sidemenu-button\"><svg fill=\"none\" viewBox=\"0 0 20 20\" xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" color=\"currentColor\" aria-hidden=\"true\"><path fill=\"currentColor\" d=\"M2 4.75A.75.75 0 0 1 2.75 4h14.5a.75.75 0 0 1 0 1.5H2.75A.75.75 0 0 1 2 4.75m0 10.5a.75.75 0 0 1 .75-.75h14.5a.75.75 0 0 1 0 1.5H2.75a.75.75 0 0 1-.75-.75m.75-6a.75.75 0 0 0 0 1.5h14.5a.75.75 0 0 0 0-1.5z\"></path></svg></l"
+      }
+    ],
+    "console": [
+      {
+        "type": "log",
+        "text": "running libcurl.js v0.7.5"
+      },
+      {
+        "type": "error",
+        "text": "Error was not caught SyntaxError: \"undefined\" is not valid JSON\n    at JSON.parse (<anonymous>)\n    at http://127.0.0.1:8080/~/sj/n5tpqnll/3a3dejxm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F2ur1r3swv8mrx.js?%24io=https%3A%2F%2Fduckduckgo.com:2:17889\n    at Object.<anonymous> (http://127.0.0.1:8080/~/sj/n5tpqnll/3a3dejxm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F0el6m4h1288us.js?%24io=https%3A%2F%2Fduckduckgo.com:2:8505)\n    at n (http://127.0.0.1:8080/~/sj/n5tpqnll/3a3dejxm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F0el6m4h1288us.js?%24io=https%3A%2F%2Fduckduckgo.com:2:865)\n    at u (http://127.0.0.1:8080/~/sj/n5tpqnll/3a3dejxm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F0el6m4h1288us.js?%24io=https%3A%2F%2Fduckduckgo.com:2:1182)\n    at http://127.0.0.1:8080/~/sj/n5tpqnll/3a3dejxm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F0el6m4h1288us.js?%24io=https%3A%2F%2Fduckduckgo.com:2:1270\n    at new Promise (<anonymous>)\n    at http://127.0.0.1:8080/~/sj/n5tpqnll/3a3dejxm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F0el6m4h1288us.js?%24io=https%3A%2F%2Fduckduckgo.com:2:1063\n    at et (http://127.0.0.1:8080/~/sj/n5tpqnll/3a3dejxm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F2ur1r3swv8mrx.js?%24io=https%3A%2F%2Fduckduckgo.com:2:18683)\n    at module evaluation (http://127.0.0.1:8080/~/sj/n5tpqnll/3a3dejxm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F2ur1r3swv8mrx.js?%24io=https%3A%2F%2Fduckduckgo.com:2:27360)\n    at ee (http://127.0.0.1:8080/~/sj/n5tpqnll/3a3dejxm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2Fturbopack-1bywgigy1_p3-.js?%24io=https%3A%2F%2Fduckduckgo.com:2:21360)\n    at http://127.0.0.1:8080/~/sj/n5tpqnll/3a3dejxm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2Fturbopack-1bywgigy1_p3-.js?%24io=https%3A%2F%2Fduckduckgo.com:2:11841\n    at http://127.0.0.1:8080/~/sj/n5tpqnll/3a3dejxm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2Fturbopack-1bywgigy1_p3-.js?%24io=https%3A%2F%2Fduckduckgo.com:2:11859\n    at Object.<anonymous> (http://127.0.0.1:8080/~/sj/n5tpqnll/3a3dejxm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2Fturbopack-1bywgigy1_p3-.js?%24io=https%3A%2F%2Fduckduckgo.com:2:24207)\n    at A (http://127.0.0.1:8080/~/sj/n5tpqnll/3a3dejxm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2Fturbopack-1bywgigy1_p3-.js?%24io=https%3A%2F%2Fduckduckgo.com:2:22516)\n    at a (http://127.0.0.1:8080/~/sj/n5tpqnll/3a3dejxm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2Fturbopack-1bywgigy1_p3-.js?%24io=https%3A%2F%2Fduckduckgo.com:2:22836)"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "browser": "firefox",
+    "after_ms": 5000,
+    "shell_url": "http://127.0.0.1:8080/?url=https%3A%2F%2Fduckduckgo.com%2F%3Fq%3Daerospace%2520engineering",
+    "status": "Website request returned HTTP 500.",
+    "load_time": "failed",
+    "frames": [
+      {
+        "url": "http://127.0.0.1:8080/?url=https%3A%2F%2Fduckduckgo.com%2F%3Fq%3Daerospace%2520engineering",
+        "title": "Scramjet V2",
+        "html": "\n  <header>\n    <h1 class=\"brand\">scramjet v2</h1>\n    <form id=\"address-form\" role=\"search\">\n      <label for=\"address\" class=\"visually-hidden\">Website or search</label>\n      <input id=\"address\" type=\"text\" autocomplete=\"off\" autocapitalize=\"none\" spellcheck=\"false\" placeholder=\"Search or enter a URL\" required=\"\">\n      <label for=\"search-engine\" class=\"visually-hidden\">Search engine</label>\n      <select id=\"search-engine\" aria-label=\"Search engine\" title=\"Search engine\">\n        <option value=\"duckduckgo\">DuckDuckGo</option>\n        <option value=\"html\">DuckDuckGo HTML</option>\n        <option value=\"ecosia\">Ecosia</option>\n      </select>\n      <button id=\"go\" type=\"submit\">go</button>\n      <a class=\"home\" href=\"/\">reset</a>\n    </form>\n  </header>\n  <div class=\"stats\">\n    <p id=\"status\" role=\"status\" aria-live=\"polite\" data-error=\"true\">Website request returned HTTP 500.</p>\n    <p class=\"load-stat\"><b>load time:</b> <output id=\"load-time\" aria-live=\"polite\" title=\"Time from su"
+      },
+      {
+        "url": "http://127.0.0.1:8080/~/sj/alicnemb/43p09vor/https%3A%2F%2Fduckduckgo.com%2F%3Fq%3Daerospace%2520engineering",
+        "title": "",
+        "html": "<pre>Internal Service Worker Error: TypeError: Request failed with error code 35: SSL connect error</pre>"
+      }
+    ],
+    "console": [
+      {
+        "type": "warning",
+        "text": "[JavaScript Warning: \"Feature Policy: Skipping unsupported feature name \u201cautoplay\u201d.\" {file: \"http://127.0.0.1:8080/?url=https%3A%2F%2Fduckduckgo.com%2F%3Fq%3Daerospace%2520engineering\" line: 0}]"
+      },
+      {
+        "type": "warning",
+        "text": "[JavaScript Warning: \"Feature Policy: Skipping unsupported feature name \u201ccross-origin-isolated\u201d.\" {file: \"http://127.0.0.1:8080/?url=https%3A%2F%2Fduckduckgo.com%2F%3Fq%3Daerospace%2520engineering\" line: 0}]"
+      },
+      {
+        "type": "warning",
+        "text": "[JavaScript Warning: \"Feature Policy: Skipping unsupported feature name \u201cautoplay\u201d.\" {file: \"http://127.0.0.1:8080/?url=https%3A%2F%2Fduckduckgo.com%2F%3Fq%3Daerospace%2520engineering\" line: 0}]"
+      },
+      {
+        "type": "warning",
+        "text": "[JavaScript Warning: \"Feature Policy: Skipping unsupported feature name \u201ccross-origin-isolated\u201d.\" {file: \"http://127.0.0.1:8080/?url=https%3A%2F%2Fduckduckgo.com%2F%3Fq%3Daerospace%2520engineering\" line: 0}]"
+      },
+      {
+        "type": "warning",
+        "text": "[JavaScript Warning: \"Feature Policy: Skipping unsupported feature name \u201cautoplay\u201d.\" {file: \"http://127.0.0.1:8080/controller/controller.api.js\" line: 40}]"
+      },
+      {
+        "type": "warning",
+        "text": "[JavaScript Warning: \"Feature Policy: Skipping unsupported feature name \u201ccross-origin-isolated\u201d.\" {file: \"http://127.0.0.1:8080/controller/controller.api.js\" line: 40}]"
+      },
+      {
+        "type": "log",
+        "text": "running libcurl.js v0.7.5"
+      },
+      {
+        "type": "error",
+        "text": "Request \"https://duckduckgo.com/?q=aerospace%20engineering\" failed with error code 35: SSL connect error"
+      },
+      {
+        "type": "error",
+        "text": "Error in controller request handler: Error"
+      },
+      {
+        "type": "error",
+        "text": "Error"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "browser": "firefox",
+    "after_ms": 15000,
+    "shell_url": "http://127.0.0.1:8080/?url=https%3A%2F%2Fduckduckgo.com%2F%3Fq%3Daerospace%2520engineering",
+    "status": "Website request returned HTTP 500.",
+    "load_time": "failed",
+    "frames": [
+      {
+        "url": "http://127.0.0.1:8080/?url=https%3A%2F%2Fduckduckgo.com%2F%3Fq%3Daerospace%2520engineering",
+        "title": "Scramjet V2",
+        "html": "\n  <header>\n    <h1 class=\"brand\">scramjet v2</h1>\n    <form id=\"address-form\" role=\"search\">\n      <label for=\"address\" class=\"visually-hidden\">Website or search</label>\n      <input id=\"address\" type=\"text\" autocomplete=\"off\" autocapitalize=\"none\" spellcheck=\"false\" placeholder=\"Search or enter a URL\" required=\"\">\n      <label for=\"search-engine\" class=\"visually-hidden\">Search engine</label>\n      <select id=\"search-engine\" aria-label=\"Search engine\" title=\"Search engine\">\n        <option value=\"duckduckgo\">DuckDuckGo</option>\n        <option value=\"html\">DuckDuckGo HTML</option>\n        <option value=\"ecosia\">Ecosia</option>\n      </select>\n      <button id=\"go\" type=\"submit\">go</button>\n      <a class=\"home\" href=\"/\">reset</a>\n    </form>\n  </header>\n  <div class=\"stats\">\n    <p id=\"status\" role=\"status\" aria-live=\"polite\" data-error=\"true\">Website request returned HTTP 500.</p>\n    <p class=\"load-stat\"><b>load time:</b> <output id=\"load-time\" aria-live=\"polite\" title=\"Time from su"
+      },
+      {
+        "url": "http://127.0.0.1:8080/~/sj/alicnemb/43p09vor/https%3A%2F%2Fduckduckgo.com%2F%3Fq%3Daerospace%2520engineering",
+        "title": "",
+        "html": "<pre>Internal Service Worker Error: TypeError: Request failed with error code 35: SSL connect error</pre>"
+      }
+    ],
+    "console": [
+      {
+        "type": "warning",
+        "text": "[JavaScript Warning: \"Feature Policy: Skipping unsupported feature name \u201cautoplay\u201d.\" {file: \"http://127.0.0.1:8080/?url=https%3A%2F%2Fduckduckgo.com%2F%3Fq%3Daerospace%2520engineering\" line: 0}]"
+      },
+      {
+        "type": "warning",
+        "text": "[JavaScript Warning: \"Feature Policy: Skipping unsupported feature name \u201ccross-origin-isolated\u201d.\" {file: \"http://127.0.0.1:8080/?url=https%3A%2F%2Fduckduckgo.com%2F%3Fq%3Daerospace%2520engineering\" line: 0}]"
+      },
+      {
+        "type": "warning",
+        "text": "[JavaScript Warning: \"Feature Policy: Skipping unsupported feature name \u201cautoplay\u201d.\" {file: \"http://127.0.0.1:8080/?url=https%3A%2F%2Fduckduckgo.com%2F%3Fq%3Daerospace%2520engineering\" line: 0}]"
+      },
+      {
+        "type": "warning",
+        "text": "[JavaScript Warning: \"Feature Policy: Skipping unsupported feature name \u201ccross-origin-isolated\u201d.\" {file: \"http://127.0.0.1:8080/?url=https%3A%2F%2Fduckduckgo.com%2F%3Fq%3Daerospace%2520engineering\" line: 0}]"
+      },
+      {
+        "type": "warning",
+        "text": "[JavaScript Warning: \"Feature Policy: Skipping unsupported feature name \u201cautoplay\u201d.\" {file: \"http://127.0.0.1:8080/controller/controller.api.js\" line: 40}]"
+      },
+      {
+        "type": "warning",
+        "text": "[JavaScript Warning: \"Feature Policy: Skipping unsupported feature name \u201ccross-origin-isolated\u201d.\" {file: \"http://127.0.0.1:8080/controller/controller.api.js\" line: 40}]"
+      },
+      {
+        "type": "log",
+        "text": "running libcurl.js v0.7.5"
+      },
+      {
+        "type": "error",
+        "text": "Request \"https://duckduckgo.com/?q=aerospace%20engineering\" failed with error code 35: SSL connect error"
+      },
+      {
+        "type": "error",
+        "text": "Error in controller request handler: Error"
+      },
+      {
+        "type": "error",
+        "text": "Error"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "browser": "firefox",
+    "after_ms": 30000,
+    "shell_url": "http://127.0.0.1:8080/?url=https%3A%2F%2Fduckduckgo.com%2F%3Fq%3Daerospace%2520engineering",
+    "status": "Website request returned HTTP 500.",
+    "load_time": "failed",
+    "frames": [
+      {
+        "url": "http://127.0.0.1:8080/?url=https%3A%2F%2Fduckduckgo.com%2F%3Fq%3Daerospace%2520engineering",
+        "title": "Scramjet V2",
+        "html": "\n  <header>\n    <h1 class=\"brand\">scramjet v2</h1>\n    <form id=\"address-form\" role=\"search\">\n      <label for=\"address\" class=\"visually-hidden\">Website or search</label>\n      <input id=\"address\" type=\"text\" autocomplete=\"off\" autocapitalize=\"none\" spellcheck=\"false\" placeholder=\"Search or enter a URL\" required=\"\">\n      <label for=\"search-engine\" class=\"visually-hidden\">Search engine</label>\n      <select id=\"search-engine\" aria-label=\"Search engine\" title=\"Search engine\">\n        <option value=\"duckduckgo\">DuckDuckGo</option>\n        <option value=\"html\">DuckDuckGo HTML</option>\n        <option value=\"ecosia\">Ecosia</option>\n      </select>\n      <button id=\"go\" type=\"submit\">go</button>\n      <a class=\"home\" href=\"/\">reset</a>\n    </form>\n  </header>\n  <div class=\"stats\">\n    <p id=\"status\" role=\"status\" aria-live=\"polite\" data-error=\"true\">Website request returned HTTP 500.</p>\n    <p class=\"load-stat\"><b>load time:</b> <output id=\"load-time\" aria-live=\"polite\" title=\"Time from su"
+      },
+      {
+        "url": "http://127.0.0.1:8080/~/sj/alicnemb/43p09vor/https%3A%2F%2Fduckduckgo.com%2F%3Fq%3Daerospace%2520engineering",
+        "title": "",
+        "html": "<pre>Internal Service Worker Error: TypeError: Request failed with error code 35: SSL connect error</pre>"
+      }
+    ],
+    "console": [
+      {
+        "type": "warning",
+        "text": "[JavaScript Warning: \"Feature Policy: Skipping unsupported feature name \u201cautoplay\u201d.\" {file: \"http://127.0.0.1:8080/?url=https%3A%2F%2Fduckduckgo.com%2F%3Fq%3Daerospace%2520engineering\" line: 0}]"
+      },
+      {
+        "type": "warning",
+        "text": "[JavaScript Warning: \"Feature Policy: Skipping unsupported feature name \u201ccross-origin-isolated\u201d.\" {file: \"http://127.0.0.1:8080/?url=https%3A%2F%2Fduckduckgo.com%2F%3Fq%3Daerospace%2520engineering\" line: 0}]"
+      },
+      {
+        "type": "warning",
+        "text": "[JavaScript Warning: \"Feature Policy: Skipping unsupported feature name \u201cautoplay\u201d.\" {file: \"http://127.0.0.1:8080/?url=https%3A%2F%2Fduckduckgo.com%2F%3Fq%3Daerospace%2520engineering\" line: 0}]"
+      },
+      {
+        "type": "warning",
+        "text": "[JavaScript Warning: \"Feature Policy: Skipping unsupported feature name \u201ccross-origin-isolated\u201d.\" {file: \"http://127.0.0.1:8080/?url=https%3A%2F%2Fduckduckgo.com%2F%3Fq%3Daerospace%2520engineering\" line: 0}]"
+      },
+      {
+        "type": "warning",
+        "text": "[JavaScript Warning: \"Feature Policy: Skipping unsupported feature name \u201cautoplay\u201d.\" {file: \"http://127.0.0.1:8080/controller/controller.api.js\" line: 40}]"
+      },
+      {
+        "type": "warning",
+        "text": "[JavaScript Warning: \"Feature Policy: Skipping unsupported feature name \u201ccross-origin-isolated\u201d.\" {file: \"http://127.0.0.1:8080/controller/controller.api.js\" line: 40}]"
+      },
+      {
+        "type": "log",
+        "text": "running libcurl.js v0.7.5"
+      },
+      {
+        "type": "error",
+        "text": "Request \"https://duckduckgo.com/?q=aerospace%20engineering\" failed with error code 35: SSL connect error"
+      },
+      {
+        "type": "error",
+        "text": "Error in controller request handler: Error"
+      },
+      {
+        "type": "error",
+        "text": "Error"
+      }
+    ],
+    "errors": []
+  }
+]

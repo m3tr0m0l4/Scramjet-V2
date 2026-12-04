@@ -1,0 +1,3109 @@
+[
+  {
+    "browser": "chromium",
+    "deployment": "direct",
+    "engine": "standard",
+    "target": "https://duckduckgo.com/?q=aerospace%20engineering",
+    "shell_response": 200,
+    "shell_url": "https://duckduckgo.com/static-pages/home-error/418.html?bno=84f2&is_tor=0&is_ar=0&is_netp=0",
+    "shell_title": "DuckDuckGo - Protection. Privacy. Peace of mind.",
+    "status": "NAVIGATION_ERROR",
+    "error": "Locator.inner_text: Timeout 5000ms exceeded.\nCall log:\n  - waiting for locator(\"#proxy-frame\").content_frame.locator(\"body\")\n",
+    "requests": [
+      {
+        "url": "https://duckduckgo.com/?q=aerospace%20engineering",
+        "method": "GET",
+        "resource": "document"
+      },
+      {
+        "url": "https://duckduckgo.com/static-pages/home-error/418.html?bno=84f2&is_tor=0&is_ar=0&is_netp=0",
+        "method": "GET",
+        "resource": "document"
+      },
+      {
+        "url": "https://duckduckgo.com/static-assets/font/DuckSansProduct-Regular.woff2",
+        "method": "GET",
+        "resource": "font"
+      },
+      {
+        "url": "https://duckduckgo.com/static-assets/font/DuckSansProduct-Bold.woff2",
+        "method": "GET",
+        "resource": "font"
+      },
+      {
+        "url": "https://duckduckgo.com/static-assets/font/DuckSansDisplay-Regular.woff2",
+        "method": "GET",
+        "resource": "font"
+      },
+      {
+        "url": "https://duckduckgo.com/static-assets/font/DuckSansDisplay-Bold.woff2",
+        "method": "GET",
+        "resource": "font"
+      },
+      {
+        "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/0el6m4h1288us.js",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "https://duckduckgo.com/country.json",
+        "method": "GET",
+        "resource": "xhr"
+      },
+      {
+        "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/1ozno-eluw_ye.js",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/01b9kk0hb6wp4.js",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/2ur1r3swv8mrx.js",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/turbopack-1bywgigy1_p3-.js",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/30i82jguqd95b.js",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/3hdlsz4cn6qtf.js",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/1br6qy0924s8g.js",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/turbopack-21uthtjcov2na.js",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "https://duckduckgo.com/static-pages/home-error/_next/static/GrmLdrymVZLYHqEJCRk4v/_buildManifest.js",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "https://duckduckgo.com/static-pages/home-error/_next/static/GrmLdrymVZLYHqEJCRk4v/_ssgManifest.js",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "https://duckduckgo.com/static-pages/home-error/_next/static/GrmLdrymVZLYHqEJCRk4v/_clientMiddlewareManifest.js",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "https://improving.duckduckgo.com/t/page_home_searchbox_ai_impression?l=en-US&origin=funnel_home_website&app=home-error&_=4696453",
+        "method": "POST",
+        "resource": "ping"
+      },
+      {
+        "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/018qs-lauzj50.js",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/1aqzlor70m8la.css",
+        "method": "GET",
+        "resource": "stylesheet"
+      },
+      {
+        "url": "https://improving.duckduckgo.com/t/staticerr_418_onload?l=en-US&origin=funnel_home_website&app=home-error&_=1464399",
+        "method": "POST",
+        "resource": "ping"
+      },
+      {
+        "url": "https://improving.duckduckgo.com/t/atb_home_error_download_impression?l=en-US&origin=funnel_home_website&app=home-error&_=8702637",
+        "method": "POST",
+        "resource": "ping"
+      },
+      {
+        "url": "https://improving.duckduckgo.com/t/staticerr_418_1sec?l=en-US&origin=funnel_home_website&app=home-error&_=2329598",
+        "method": "POST",
+        "resource": "ping"
+      },
+      {
+        "url": "https://improving.duckduckgo.com/t/staticerr_418_2sec?l=en-US&origin=funnel_home_website&app=home-error&_=6040410",
+        "method": "POST",
+        "resource": "ping"
+      }
+    ],
+    "responses": [
+      {
+        "url": "https://duckduckgo.com/?q=aerospace%20engineering",
+        "status": 302,
+        "resource": "document",
+        "headers": {
+          "content-type": "text/html",
+          "location": "https://duckduckgo.com/static-pages/home-error/418.html?bno=84f2&is_tor=0&is_ar=0&is_netp=0",
+          "server": "nginx"
+        },
+        "body_error": "Response.text: Response body is unavailable for redirect responses"
+      },
+      {
+        "url": "https://duckduckgo.com/country.json",
+        "status": 200,
+        "resource": "xhr",
+        "headers": {
+          "content-encoding": "br",
+          "content-type": "application/json",
+          "server": "nginx"
+        }
+      },
+      {
+        "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/1ozno-eluw_ye.js",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "content-encoding": "br",
+          "content-type": "application/x-javascript",
+          "server": "nginx"
+        }
+      },
+      {
+        "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/0el6m4h1288us.js",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "content-encoding": "br",
+          "content-type": "application/x-javascript",
+          "server": "nginx"
+        }
+      },
+      {
+        "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/01b9kk0hb6wp4.js",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "content-encoding": "br",
+          "content-type": "application/x-javascript",
+          "server": "nginx"
+        }
+      },
+      {
+        "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/turbopack-1bywgigy1_p3-.js",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "content-encoding": "br",
+          "content-type": "application/x-javascript",
+          "server": "nginx"
+        }
+      },
+      {
+        "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/30i82jguqd95b.js",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "content-encoding": "br",
+          "content-type": "application/x-javascript",
+          "server": "nginx"
+        }
+      },
+      {
+        "url": "https://duckduckgo.com/static-pages/home-error/_next/static/GrmLdrymVZLYHqEJCRk4v/_clientMiddlewareManifest.js",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "content-encoding": "br",
+          "content-type": "application/x-javascript",
+          "server": "nginx"
+        }
+      },
+      {
+        "url": "https://duckduckgo.com/static-pages/home-error/_next/static/GrmLdrymVZLYHqEJCRk4v/_ssgManifest.js",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "content-encoding": "br",
+          "content-type": "application/x-javascript",
+          "server": "nginx"
+        }
+      },
+      {
+        "url": "https://duckduckgo.com/static-pages/home-error/_next/static/GrmLdrymVZLYHqEJCRk4v/_buildManifest.js",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "content-encoding": "br",
+          "content-type": "application/x-javascript",
+          "server": "nginx"
+        }
+      },
+      {
+        "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/turbopack-21uthtjcov2na.js",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "content-encoding": "br",
+          "content-type": "application/x-javascript",
+          "server": "nginx"
+        }
+      },
+      {
+        "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/3hdlsz4cn6qtf.js",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "content-encoding": "br",
+          "content-type": "application/x-javascript",
+          "server": "nginx"
+        }
+      },
+      {
+        "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/1br6qy0924s8g.js",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "content-encoding": "br",
+          "content-type": "application/x-javascript",
+          "server": "nginx"
+        }
+      },
+      {
+        "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/2ur1r3swv8mrx.js",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "content-encoding": "br",
+          "content-type": "application/x-javascript",
+          "server": "nginx"
+        }
+      },
+      {
+        "url": "https://duckduckgo.com/static-pages/home-error/418.html?bno=84f2&is_tor=0&is_ar=0&is_netp=0",
+        "status": 200,
+        "resource": "document",
+        "headers": {
+          "content-encoding": "br",
+          "content-type": "text/html; charset=UTF-8",
+          "server": "nginx"
+        },
+        "body": "<!DOCTYPE html><html lang=\"en-US\"><head><meta charSet=\"utf-8\" data-next-head=\"\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1, user-scalable=1\" data-next-head=\"\"/><title data-next-head=\"\">DuckDuckGo - Protection. Privacy. Peace of mind.</title><meta name=\"description\" content=\"The Internet privacy company that empowers you to seamlessly take control of your personal information online, without any tradeoffs.\" data-next-head=\"\"/><meta name=\"twitter:card\" content=\"summary_large_image\" data-next-head=\"\"/><meta name=\"twitter:site\" content=\"@duckduckgo\" data-next-head=\"\"/><meta name=\"twitter:title\" content=\"DuckDuckGo - Protection. Privacy. Peace of mind.\" data-next-head=\"\"/><meta name=\"twitter:description\" content=\"The Internet privacy company that empowers you to seamlessly take control of your personal information online, without any tradeoffs.\" data-next-head=\"\"/><meta name=\"twitter:image\" content=\"https://duckduckgo.com/assets/logo_social-media.png\" data-next-head=\"\"/><meta property=\"og:url\" content=\"https://duckduckgo.com\" data-next-head=\"\"/><meta property=\"og:type\" content=\"website\" data-next-head=\"\"/><meta property=\"og:site_name\" content=\"DuckDuckGo\" data-next-head=\"\"/><meta property=\"og:title\" content=\"DuckDuckGo - Protection. Privacy. Peace of mind.\" data-next-head=\"\"/><meta property=\"og:description\" content=\"The Internet privacy company that empowers you to seamlessly take control of your personal information online, without any tradeoffs.\" data-next-head=\"\"/><meta property=\"og:image\" content=\"https://duckduckgo.com/assets/logo_social-media.png\" "
+      },
+      {
+        "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/018qs-lauzj50.js",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "content-encoding": "br",
+          "content-type": "application/x-javascript",
+          "server": "nginx"
+        }
+      }
+    ],
+    "request_failures": [],
+    "page_errors": [],
+    "console_errors": [],
+    "websockets": []
+  },
+  {
+    "browser": "chromium",
+    "deployment": "direct",
+    "engine": "html",
+    "target": "https://html.duckduckgo.com/html/?q=aerospace%20engineering",
+    "shell_response": 403,
+    "shell_url": "https://html.duckduckgo.com/html/?q=aerospace%20engineering",
+    "shell_title": "",
+    "status": "NAVIGATION_ERROR",
+    "error": "Locator.inner_text: Timeout 5000ms exceeded.\nCall log:\n  - waiting for locator(\"#proxy-frame\").content_frame.locator(\"body\")\n",
+    "requests": [
+      {
+        "url": "https://html.duckduckgo.com/html/?q=aerospace%20engineering",
+        "method": "GET",
+        "resource": "document"
+      }
+    ],
+    "responses": [
+      {
+        "url": "https://html.duckduckgo.com/html/?q=aerospace%20engineering",
+        "status": 403,
+        "resource": "document",
+        "headers": {
+          "content-encoding": "br",
+          "content-type": "text/html; charset=UTF-8",
+          "server": "nginx"
+        },
+        "body": "If this persists, please <a href=\"mailto:error-lite+84f2@duckduckgo.com?subject=Error getting results\">email us</a>.<br />\nOur support email address includes an anonymized error code that helps us understand the context of your search.\n"
+      }
+    ],
+    "request_failures": [],
+    "page_errors": [],
+    "console_errors": [
+      {
+        "type": "error",
+        "text": "Failed to load resource: the server responded with a status of 403 ()"
+      }
+    ],
+    "websockets": []
+  },
+  {
+    "browser": "chromium",
+    "deployment": "local",
+    "engine": "standard",
+    "target": "https://duckduckgo.com/?q=aerospace%20engineering",
+    "shell_response": 200,
+    "shell_url": "http://127.0.0.1:8080/?url=https%3A%2F%2Fduckduckgo.com%2F%3Fq%3Daerospace%2520engineering",
+    "shell_title": "Scramjet V2",
+    "frame_url": "http://127.0.0.1:8080/~/sj/jgvhrh3o/o3jbd9o4/https%3A%2F%2Fduckduckgo.com%2F%3Fq%3Daerospace%2520engineering",
+    "frame_text": "",
+    "result_count": 0,
+    "status": "DESTINATION_RESPONSE_WITHOUT_RESULTS",
+    "service_workers": [
+      "http://127.0.0.1:8080/sw.js"
+    ],
+    "frame_count": 2,
+    "status_text": "Opening website...",
+    "load_time": "loading...",
+    "requests": [
+      {
+        "url": "http://127.0.0.1:8080/?url=https%3A%2F%2Fduckduckgo.com%2F%3Fq%3Daerospace%2520engineering",
+        "method": "GET",
+        "resource": "document"
+      },
+      {
+        "url": "http://127.0.0.1:8080/style.css",
+        "method": "GET",
+        "resource": "stylesheet"
+      },
+      {
+        "url": "http://127.0.0.1:8080/scram/scramjet.js",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8080/controller/controller.api.js",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8080/scram/scramjet.wasm",
+        "method": "GET",
+        "resource": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8080/libcurl/index.mjs",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8080/app.js",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8080/navigation.js",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8080/~/sj/jgvhrh3o/o3jbd9o4/https%3A%2F%2Fduckduckgo.com%2F%3Fq%3Daerospace%2520engineering",
+        "method": "GET",
+        "resource": "document"
+      }
+    ],
+    "responses": [
+      {
+        "url": "http://127.0.0.1:8080/?url=https%3A%2F%2Fduckduckgo.com%2F%3Fq%3Daerospace%2520engineering",
+        "status": 200,
+        "resource": "document",
+        "headers": {
+          "content-type": "text/html; charset=utf-8"
+        },
+        "body": "<!doctype html>\r\n<html lang=\"en\">\r\n<head>\r\n  <meta charset=\"utf-8\">\r\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\r\n  <title>Scramjet V2</title>\r\n  <link rel=\"stylesheet\" href=\"/style.css\">\r\n  <link rel=\"preload\" href=\"/scram/scramjet.js\" as=\"script\">\r\n  <link rel=\"preload\" href=\"/controller/controller.api.js\" as=\"script\">\r\n  <link rel=\"preload\" href=\"/scram/scramjet.wasm\" as=\"fetch\" crossorigin=\"anonymous\">\r\n  <link rel=\"modulepreload\" href=\"/libcurl/index.mjs\">\r\n  <script type=\"module\" src=\"/app.js\"></script>\r\n</head>\r\n<body>\r\n  <header>\r\n    <h1 class=\"brand\">scramjet v2</h1>\r\n    <form id=\"address-form\" role=\"search\">\r\n      <label for=\"address\" class=\"visually-hidden\">Website or search</label>\r\n      <input id=\"address\" type=\"text\" autocomplete=\"off\" autocapitalize=\"off\" spellcheck=\"false\" placeholder=\"Search or enter a URL\" required>\r\n      <label for=\"search-engine\" class=\"visually-hidden\">Search engine</label>\r\n      <select id=\"search-engine\" aria-label=\"Search engine\" title=\"Search engine\">\r\n        <option value=\"duckduckgo\">DuckDuckGo</option>\r\n        <option value=\"html\">DuckDuckGo HTML</option>\r\n        <option value=\"ecosia\">Ecosia</option>\r\n      </select>\r\n      <button id=\"go\" type=\"submit\" disabled>go</button>\r\n      <a class=\"home\" href=\"/\">reset</a>\r\n    </form>\r\n  </header>\r\n  <div class=\"stats\">\r\n    <p id=\"status\" role=\"status\" aria-live=\"polite\">Starting proxy...</p>\r\n    <p class=\"load-stat\"><b>load time:</b> <output id=\"load-time\" aria-live=\"polite\" title=\"Time from submission to the frame load event; quick links include "
+      },
+      {
+        "url": "http://127.0.0.1:8080/scram/scramjet.js",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "content-type": "text/javascript; charset=utf-8"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:8080/controller/controller.api.js",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "content-type": "text/javascript; charset=utf-8"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:8080/app.js",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "content-type": "text/javascript; charset=utf-8"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:8080/libcurl/index.mjs",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "content-type": "text/javascript; charset=utf-8"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:8080/navigation.js",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "content-type": "text/javascript; charset=utf-8"
+        }
+      }
+    ],
+    "request_failures": [],
+    "page_errors": [],
+    "console_errors": [],
+    "websockets": [
+      {
+        "url": "ws://127.0.0.1:8080/wisp/"
+      }
+    ]
+  },
+  {
+    "browser": "chromium",
+    "deployment": "local",
+    "engine": "html",
+    "target": "https://html.duckduckgo.com/html/?q=aerospace%20engineering",
+    "shell_response": 200,
+    "shell_url": "http://127.0.0.1:8080/?url=https%3A%2F%2Fhtml.duckduckgo.com%2Fhtml%2F%3Fq%3Daerospace%2520engineering",
+    "shell_title": "Scramjet V2",
+    "frame_url": "http://127.0.0.1:8080/~/sj/m1dlc53p/iyfm4vwf/https%3A%2F%2Fhtml.duckduckgo.com%2Fhtml%2F%3Fq%3Daerospace%2520engineering",
+    "frame_text": "",
+    "result_count": 0,
+    "status": "DESTINATION_RESPONSE_WITHOUT_RESULTS",
+    "service_workers": [
+      "http://127.0.0.1:8080/sw.js"
+    ],
+    "frame_count": 2,
+    "status_text": "Opening website...",
+    "load_time": "loading...",
+    "requests": [
+      {
+        "url": "http://127.0.0.1:8080/?url=https%3A%2F%2Fhtml.duckduckgo.com%2Fhtml%2F%3Fq%3Daerospace%2520engineering",
+        "method": "GET",
+        "resource": "document"
+      },
+      {
+        "url": "http://127.0.0.1:8080/style.css",
+        "method": "GET",
+        "resource": "stylesheet"
+      },
+      {
+        "url": "http://127.0.0.1:8080/scram/scramjet.js",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8080/controller/controller.api.js",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8080/scram/scramjet.wasm",
+        "method": "GET",
+        "resource": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8080/libcurl/index.mjs",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8080/app.js",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8080/navigation.js",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8080/~/sj/m1dlc53p/iyfm4vwf/https%3A%2F%2Fhtml.duckduckgo.com%2Fhtml%2F%3Fq%3Daerospace%2520engineering",
+        "method": "GET",
+        "resource": "document"
+      }
+    ],
+    "responses": [
+      {
+        "url": "http://127.0.0.1:8080/?url=https%3A%2F%2Fhtml.duckduckgo.com%2Fhtml%2F%3Fq%3Daerospace%2520engineering",
+        "status": 200,
+        "resource": "document",
+        "headers": {
+          "content-type": "text/html; charset=utf-8"
+        },
+        "body": "<!doctype html>\r\n<html lang=\"en\">\r\n<head>\r\n  <meta charset=\"utf-8\">\r\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\r\n  <title>Scramjet V2</title>\r\n  <link rel=\"stylesheet\" href=\"/style.css\">\r\n  <link rel=\"preload\" href=\"/scram/scramjet.js\" as=\"script\">\r\n  <link rel=\"preload\" href=\"/controller/controller.api.js\" as=\"script\">\r\n  <link rel=\"preload\" href=\"/scram/scramjet.wasm\" as=\"fetch\" crossorigin=\"anonymous\">\r\n  <link rel=\"modulepreload\" href=\"/libcurl/index.mjs\">\r\n  <script type=\"module\" src=\"/app.js\"></script>\r\n</head>\r\n<body>\r\n  <header>\r\n    <h1 class=\"brand\">scramjet v2</h1>\r\n    <form id=\"address-form\" role=\"search\">\r\n      <label for=\"address\" class=\"visually-hidden\">Website or search</label>\r\n      <input id=\"address\" type=\"text\" autocomplete=\"off\" autocapitalize=\"off\" spellcheck=\"false\" placeholder=\"Search or enter a URL\" required>\r\n      <label for=\"search-engine\" class=\"visually-hidden\">Search engine</label>\r\n      <select id=\"search-engine\" aria-label=\"Search engine\" title=\"Search engine\">\r\n        <option value=\"duckduckgo\">DuckDuckGo</option>\r\n        <option value=\"html\">DuckDuckGo HTML</option>\r\n        <option value=\"ecosia\">Ecosia</option>\r\n      </select>\r\n      <button id=\"go\" type=\"submit\" disabled>go</button>\r\n      <a class=\"home\" href=\"/\">reset</a>\r\n    </form>\r\n  </header>\r\n  <div class=\"stats\">\r\n    <p id=\"status\" role=\"status\" aria-live=\"polite\">Starting proxy...</p>\r\n    <p class=\"load-stat\"><b>load time:</b> <output id=\"load-time\" aria-live=\"polite\" title=\"Time from submission to the frame load event; quick links include "
+      },
+      {
+        "url": "http://127.0.0.1:8080/controller/controller.api.js",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "content-type": "text/javascript; charset=utf-8"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:8080/scram/scramjet.js",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "content-type": "text/javascript; charset=utf-8"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:8080/app.js",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "content-type": "text/javascript; charset=utf-8"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:8080/libcurl/index.mjs",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "content-type": "text/javascript; charset=utf-8"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:8080/navigation.js",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "content-type": "text/javascript; charset=utf-8"
+        }
+      }
+    ],
+    "request_failures": [],
+    "page_errors": [],
+    "console_errors": [],
+    "websockets": [
+      {
+        "url": "ws://127.0.0.1:8080/wisp/"
+      }
+    ]
+  },
+  {
+    "browser": "chromium",
+    "deployment": "production",
+    "engine": "standard",
+    "target": "https://duckduckgo.com/?q=aerospace%20engineering",
+    "shell_response": 503,
+    "shell_url": "https://scramjet-v2-a21w.onrender.com/?url=https%3A%2F%2Fduckduckgo.com%2F%3Fq%3Daerospace%2520engineering",
+    "shell_title": "Render - Application loading",
+    "frame_url": "https://scramjet-v2-a21w.onrender.com/~/sj/1a389tlv/va99mqll/https%3A%2F%2Fduckduckgo.com%2F%3Fq%3Daerospace%2520engineering",
+    "frame_text": "",
+    "result_count": 0,
+    "status": "DESTINATION_RESPONSE_WITHOUT_RESULTS",
+    "service_workers": [
+      "https://scramjet-v2-a21w.onrender.com/sw.js"
+    ],
+    "frame_count": 2,
+    "status_text": "Opening website...",
+    "load_time": "loading...",
+    "requests": [
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/?url=https%3A%2F%2Fduckduckgo.com%2F%3Fq%3Daerospace%2520engineering",
+        "method": "GET",
+        "resource": "document"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/?url=https%3A%2F%2Fduckduckgo.com%2F%3Fq%3Daerospace%2520engineering",
+        "method": "HEAD",
+        "resource": "fetch"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/?url=https%3A%2F%2Fduckduckgo.com%2F%3Fq%3Daerospace%2520engineering",
+        "method": "HEAD",
+        "resource": "fetch"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/?url=https%3A%2F%2Fduckduckgo.com%2F%3Fq%3Daerospace%2520engineering",
+        "method": "HEAD",
+        "resource": "fetch"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/?url=https%3A%2F%2Fduckduckgo.com%2F%3Fq%3Daerospace%2520engineering",
+        "method": "GET",
+        "resource": "document"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/style.css",
+        "method": "GET",
+        "resource": "stylesheet"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/scram/scramjet.js",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/controller/controller.api.js",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/scram/scramjet.wasm",
+        "method": "GET",
+        "resource": "other"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/libcurl/index.mjs",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/app.js",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/navigation.js",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/~/sj/1a389tlv/va99mqll/https%3A%2F%2Fduckduckgo.com%2F%3Fq%3Daerospace%2520engineering",
+        "method": "GET",
+        "resource": "document"
+      }
+    ],
+    "responses": [
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/?url=https%3A%2F%2Fduckduckgo.com%2F%3Fq%3Daerospace%2520engineering",
+        "status": 503,
+        "resource": "document",
+        "headers": {
+          "content-type": "text/html; charset=utf-8",
+          "server": "cloudflare"
+        },
+        "body": "<!doctype html>\n<html lang=\"en\" data-theme=\"dark\">\n  <head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <title>Render - Application loading</title>\n    <style>@font-face {\n  font-family: \"Roobert\";\n  font-weight: 500;\n  font-style: normal;\n  font-stretch: normal;\n  src: url(\"data:font/woff2;base64,d09GMk9UVE8AAKewAAwAAAABa6QAAKdfAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAADYKmehqCHhuC4UocpRQGYACLBgE2AiQDkygEBgWFRwcgW8pqkQKZcr0u0nk2H+gc25rBL5CqkDOqYXNqo87dNmL1mgByHi4yIGwcgLFJz2f/////f/pSkaHKgl52HEgorIWX0m0/lzuLglQtUxbMiGh9qonlnolc+1JbmihzmbbylQ/Xs2Knu/rUH62ibhOWZkpgVpo4nLnvzMOZ87/06Lk2hMnbe1EpM1cUezJlZtqCZIKYIPYeoS6VhFPJXNa5j7Y8LmH67MF2qJYI49/FNzQbwX7cqeRUbzyDffdLybw5cxRTIbdy4y5BVskcP6vu3uo+6GtnQl/up3nkVnDZmKlEpYHB1w/usr46inVsWjdEIE2gBgoC36WYsC4qXJjwYb9YbH9vayYROp/tXkp72nOEOvigu6g0+gsN/z6hg7+Ga7wNb8j2p2kypxDmhZipdHuzSaKxAmIassxsPiDbztOUdESnEj+YhrsptpjfP0Hqxu9m0n7j/zGR6I7LbDy56KLRVoGx6yFqcqyz6j2en9u998cYY4wxBowxxhjRI2rAqBAp6RKUahWwULEQCwsLURAJI7GwEBUQEbERFaMoFbH8cO4rM0neNG3/64f8LjCoVbsH5AAVoJck1Am96tS5Ewp5/mF/fL/2uW8SlSAksKRJEJMRiTj+oOqP9PRt+r2XqlLltmKcWHH6TePrrCjDuW1E1+Rwc7uLp0Y7RKah1PglWKQC0fXMo55+7/+vZ+37yMGHaBE2ZfcLB44vHEqhQSjQOuQzQG775+BYcg6W4IKTebAdEwfgWicJolLiRrRt23qkaT71l61FtqRhYy5t+Bpr/6is9/jn+3t+a58//z6NEs6TBPNAm0QSSNOE0oAiPfrfsmXq3t38JLtDK7IIzUNV4QROoVAoFMbd/Jr66cnLNcf+5VNw3oqIye6cBFBpEfIEs25//m2OYpvurr26vKLeojZnH4tFsYCH4AkeIWITm8iI2icKxtruvRkk0WyNELuGEpipmlpOXUlOtfelKy3MVHcvIARtmSVFHAuALQOHwRAwYiwzhMhaIGy5ZuH//5+uv1lZ3Zd18tes5OlJEC0qBSZATfEiNdSD2B06npEy42UkmK0KNbkVjzU1Uk/Loh3TfcMuM8PP+XnALQcQXl4x1PYzpz0A8HdDSXJ2aka"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/?url=https%3A%2F%2Fduckduckgo.com%2F%3Fq%3Daerospace%2520engineering",
+        "status": 200,
+        "resource": "fetch",
+        "headers": {
+          "content-encoding": "br",
+          "content-type": "text/html; charset=utf-8",
+          "server": "cloudflare"
+        }
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/?url=https%3A%2F%2Fduckduckgo.com%2F%3Fq%3Daerospace%2520engineering",
+        "status": 200,
+        "resource": "document",
+        "headers": {
+          "content-encoding": "br",
+          "content-type": "text/html; charset=utf-8",
+          "server": "cloudflare"
+        },
+        "body": "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>Scramjet V2</title>\n  <link rel=\"stylesheet\" href=\"/style.css\">\n  <link rel=\"preload\" href=\"/scram/scramjet.js\" as=\"script\">\n  <link rel=\"preload\" href=\"/controller/controller.api.js\" as=\"script\">\n  <link rel=\"preload\" href=\"/scram/scramjet.wasm\" as=\"fetch\" crossorigin=\"anonymous\">\n  <link rel=\"modulepreload\" href=\"/libcurl/index.mjs\">\n  <script type=\"module\" src=\"/app.js\"></script>\n</head>\n<body>\n  <header>\n    <h1 class=\"brand\">scramjet v2</h1>\n    <form id=\"address-form\" role=\"search\">\n      <label for=\"address\" class=\"visually-hidden\">Website or search</label>\n      <input id=\"address\" type=\"text\" autocomplete=\"off\" autocapitalize=\"off\" spellcheck=\"false\" placeholder=\"Search or enter a URL\" required>\n      <label for=\"search-engine\" class=\"visually-hidden\">Search engine</label>\n      <select id=\"search-engine\" aria-label=\"Search engine\" title=\"Search engine\">\n        <option value=\"duckduckgo\">DuckDuckGo</option>\n        <option value=\"html\">DuckDuckGo HTML</option>\n        <option value=\"ecosia\">Ecosia</option>\n      </select>\n      <button id=\"go\" type=\"submit\" disabled>go</button>\n      <a class=\"home\" href=\"/\">reset</a>\n    </form>\n  </header>\n  <div class=\"stats\">\n    <p id=\"status\" role=\"status\" aria-live=\"polite\">Starting proxy...</p>\n    <p class=\"load-stat\"><b>load time:</b> <output id=\"load-time\" aria-live=\"polite\" title=\"Time from submission to the frame load event; quick links include proxy initialization.\">\u2014</outpu"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/controller/controller.api.js",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "content-encoding": "br",
+          "content-type": "text/javascript; charset=utf-8",
+          "server": "cloudflare"
+        }
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/app.js",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "content-encoding": "br",
+          "content-type": "text/javascript; charset=utf-8",
+          "server": "cloudflare"
+        }
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/scram/scramjet.js",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "content-encoding": "br",
+          "content-type": "text/javascript; charset=utf-8",
+          "server": "cloudflare"
+        }
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/navigation.js",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "content-encoding": "br",
+          "content-type": "text/javascript; charset=utf-8",
+          "server": "cloudflare"
+        }
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/libcurl/index.mjs",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "content-encoding": "br",
+          "content-type": "text/javascript; charset=utf-8",
+          "server": "cloudflare"
+        }
+      }
+    ],
+    "request_failures": [
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/?url=https%3A%2F%2Fduckduckgo.com%2F%3Fq%3Daerospace%2520engineering",
+        "failure": "net::ERR_ABORTED",
+        "resource": "fetch"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/?url=https%3A%2F%2Fduckduckgo.com%2F%3Fq%3Daerospace%2520engineering",
+        "failure": "net::ERR_ABORTED",
+        "resource": "fetch"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/?url=https%3A%2F%2Fduckduckgo.com%2F%3Fq%3Daerospace%2520engineering",
+        "failure": "net::ERR_ABORTED",
+        "resource": "fetch"
+      }
+    ],
+    "page_errors": [],
+    "console_errors": [
+      {
+        "type": "error",
+        "text": "Failed to load resource: the server responded with a status of 503 ()"
+      }
+    ],
+    "websockets": [
+      {
+        "url": "wss://scramjet-v2-a21w.onrender.com/wisp/"
+      }
+    ]
+  },
+  {
+    "browser": "chromium",
+    "deployment": "production",
+    "engine": "html",
+    "target": "https://html.duckduckgo.com/html/?q=aerospace%20engineering",
+    "shell_response": 200,
+    "shell_url": "https://scramjet-v2-a21w.onrender.com/?url=https%3A%2F%2Fhtml.duckduckgo.com%2Fhtml%2F%3Fq%3Daerospace%2520engineering",
+    "shell_title": "Scramjet V2",
+    "frame_url": "https://scramjet-v2-a21w.onrender.com/~/sj/mr8agtn2/dwjlisj2/https%3A%2F%2Fhtml.duckduckgo.com%2Fhtml%2F%3Fq%3Daerospace%2520engineering",
+    "frame_text": "",
+    "result_count": 0,
+    "status": "DESTINATION_RESPONSE_WITHOUT_RESULTS",
+    "service_workers": [
+      "https://scramjet-v2-a21w.onrender.com/sw.js"
+    ],
+    "frame_count": 2,
+    "status_text": "Opening website...",
+    "load_time": "loading...",
+    "requests": [
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/?url=https%3A%2F%2Fhtml.duckduckgo.com%2Fhtml%2F%3Fq%3Daerospace%2520engineering",
+        "method": "GET",
+        "resource": "document"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/style.css",
+        "method": "GET",
+        "resource": "stylesheet"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/scram/scramjet.js",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/controller/controller.api.js",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/scram/scramjet.wasm",
+        "method": "GET",
+        "resource": "other"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/libcurl/index.mjs",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/app.js",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/navigation.js",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/~/sj/mr8agtn2/dwjlisj2/https%3A%2F%2Fhtml.duckduckgo.com%2Fhtml%2F%3Fq%3Daerospace%2520engineering",
+        "method": "GET",
+        "resource": "document"
+      }
+    ],
+    "responses": [
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/?url=https%3A%2F%2Fhtml.duckduckgo.com%2Fhtml%2F%3Fq%3Daerospace%2520engineering",
+        "status": 200,
+        "resource": "document",
+        "headers": {
+          "content-encoding": "br",
+          "content-type": "text/html; charset=utf-8",
+          "server": "cloudflare"
+        },
+        "body": "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>Scramjet V2</title>\n  <link rel=\"stylesheet\" href=\"/style.css\">\n  <link rel=\"preload\" href=\"/scram/scramjet.js\" as=\"script\">\n  <link rel=\"preload\" href=\"/controller/controller.api.js\" as=\"script\">\n  <link rel=\"preload\" href=\"/scram/scramjet.wasm\" as=\"fetch\" crossorigin=\"anonymous\">\n  <link rel=\"modulepreload\" href=\"/libcurl/index.mjs\">\n  <script type=\"module\" src=\"/app.js\"></script>\n</head>\n<body>\n  <header>\n    <h1 class=\"brand\">scramjet v2</h1>\n    <form id=\"address-form\" role=\"search\">\n      <label for=\"address\" class=\"visually-hidden\">Website or search</label>\n      <input id=\"address\" type=\"text\" autocomplete=\"off\" autocapitalize=\"off\" spellcheck=\"false\" placeholder=\"Search or enter a URL\" required>\n      <label for=\"search-engine\" class=\"visually-hidden\">Search engine</label>\n      <select id=\"search-engine\" aria-label=\"Search engine\" title=\"Search engine\">\n        <option value=\"duckduckgo\">DuckDuckGo</option>\n        <option value=\"html\">DuckDuckGo HTML</option>\n        <option value=\"ecosia\">Ecosia</option>\n      </select>\n      <button id=\"go\" type=\"submit\" disabled>go</button>\n      <a class=\"home\" href=\"/\">reset</a>\n    </form>\n  </header>\n  <div class=\"stats\">\n    <p id=\"status\" role=\"status\" aria-live=\"polite\">Starting proxy...</p>\n    <p class=\"load-stat\"><b>load time:</b> <output id=\"load-time\" aria-live=\"polite\" title=\"Time from submission to the frame load event; quick links include proxy initialization.\">\u2014</outpu"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/app.js",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "content-encoding": "br",
+          "content-type": "text/javascript; charset=utf-8",
+          "server": "cloudflare"
+        }
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/controller/controller.api.js",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "content-encoding": "br",
+          "content-type": "text/javascript; charset=utf-8",
+          "server": "cloudflare"
+        }
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/navigation.js",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "content-encoding": "br",
+          "content-type": "text/javascript; charset=utf-8",
+          "server": "cloudflare"
+        }
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/scram/scramjet.js",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "content-encoding": "br",
+          "content-type": "text/javascript; charset=utf-8",
+          "server": "cloudflare"
+        }
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/libcurl/index.mjs",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "content-encoding": "br",
+          "content-type": "text/javascript; charset=utf-8",
+          "server": "cloudflare"
+        }
+      }
+    ],
+    "request_failures": [],
+    "page_errors": [],
+    "console_errors": [],
+    "websockets": [
+      {
+        "url": "wss://scramjet-v2-a21w.onrender.com/wisp/"
+      }
+    ]
+  },
+  {
+    "browser": "firefox",
+    "deployment": "direct",
+    "engine": "standard",
+    "target": "https://duckduckgo.com/?q=aerospace%20engineering",
+    "shell_response": 200,
+    "shell_url": "https://duckduckgo.com/?q=aerospace+engineering",
+    "shell_title": "aerospace engineering at DuckDuckGo",
+    "status": "NAVIGATION_ERROR",
+    "error": "Locator.inner_text: Timeout 5000ms exceeded.\nCall log:\n  - waiting for locator(\"#proxy-frame\").content_frame.locator(\"body\")\n",
+    "requests": [
+      {
+        "url": "https://duckduckgo.com/?q=aerospace%20engineering",
+        "method": "GET",
+        "resource": "document"
+      },
+      {
+        "url": "https://duckduckgo.com/dist/s.69e26b4f1d97263507b9.css",
+        "method": "GET",
+        "resource": "stylesheet"
+      },
+      {
+        "url": "https://duckduckgo.com/dist/r.ba4f60e00249ec362752.css",
+        "method": "GET",
+        "resource": "stylesheet"
+      },
+      {
+        "url": "https://duckduckgo.com/dist/wpl.main.cd2e3da837220d6cd731.css",
+        "method": "GET",
+        "resource": "stylesheet"
+      },
+      {
+        "url": "https://duckduckgo.com/font/DuckSansProduct-Regular.woff2",
+        "method": "GET",
+        "resource": "font"
+      },
+      {
+        "url": "https://duckduckgo.com/font/DuckSansProduct-Medium.woff2",
+        "method": "GET",
+        "resource": "font"
+      },
+      {
+        "url": "https://duckduckgo.com/font/DuckSansProduct-Bold.woff2",
+        "method": "GET",
+        "resource": "font"
+      },
+      {
+        "url": "https://duckduckgo.com/dist/b.712f4ace87ddf3097af1.js",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "https://links.duckduckgo.com/d.js?q=aerospace%20engineering&t=A&l=us-en&s=0&ct=US&vqd=4-278077995709957435708487810214263288090&bing_market=en-US&p_ent=occupation&ex=-1&dp=TBOdrCsxQSwrgQ8v4v6tefKNW9d75P-kscFADYuOtbeaEFYy-IupmNfGgckBlYiaDtMQKb2Mt5HhQR8uQVI8z2x4tS2arMpUpw_e_pwmr0hVBBxKEXN1c_9r72KV8MniXLPU5xnKmVFdYSpXk0-QEajEXakRXZxocI5D8Hy_-0sFqlwZRZJquOT2nt4aqtI_WWwOJJknKN0NqOyOfqN8q69MCEpyovilbq7hxaB0AQw.YDf10MVwM7x2W9sQ0csjlw&wpa=Aerospace%20engineering&wpl=en&perf_id=875f767da4344533&parent_perf_id=52d8cd1ee8139c85&perf_sampled=0&host_region=usw&sp=0&dfrsp=1&baa=1&bpa=1&wrap=1&aps=0&journey_id=ea099c01d6d63a02fa899625e14f518a&biaexp=b&desktopadclickablecontentexp=b&discussionsciexp=b&litexp=b&msvrtexp=b&searchbarexp=b&weatherexp=b&you_news_verticalexp=b",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "https://duckduckgo.com/dist/lib/l.91ac3e5be1882af0958c.js",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "https://duckduckgo.com/dist/locale/en_US.e3d82de8967f9193968145078bf10df2.js",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "https://duckduckgo.com/dist/util/u.34a5704c516b86d37e93.js",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "https://duckduckgo.com/dist/wpmv.6fd934370f71967264af.js",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "https://duckduckgo.com/dist/wpm.main.984ad889379c5ba4523f.js",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "https://duckduckgo.com/dist/d.ce11ad1732b112b7ecdd.js",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "https://duckduckgo.com/dist/g.e16e52ecb4e7b1073aec.js",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "https://duckduckgo.com/assets/logo_header.v109.svg",
+        "method": "GET",
+        "resource": "image"
+      },
+      {
+        "url": "https://duckduckgo.com/t.js?q=aerospace%20engineering&t=A&l=us-en&s=0&ct=US&bing_market=en-US&p_ent=occupation&ex=-1&wpa=Aerospace%20engineering&wpl=en&perf_id=875f767da4344533&parent_perf_id=52d8cd1ee8139c85&perf_sampled=0&host_region=usw&dfrsp=1&baa=1&aps=0&journey_id=ea099c01d6d63a02fa899625e14f518a&biaexp=b&desktopadclickablecontentexp=b&discussionsciexp=b&litexp=b&msvrtexp=b&searchbarexp=b&weatherexp=b&you_news_verticalexp=b&jsa=eyJ2IjoyLCJoIjoxNTU5MzcsImIiOjI4NSwidSI6MTU4LCJoYiI6NTQ3LCJwIjo0NywiYSI6MjIwNCwiZCI6eyJqIjo3fX0%3D&jsa_hash=eyJhIjoiMGY5NzI0N2YyZmZmZWY3Mzk2OGVjODEyNjM3MjZkYjgiLCJiIjoiNzBkYWQyNDAwNzk5NWE4NjE4OWMxNTBhOWU5MGZmYTEiLCJoIjoiOTJkYzFmZjZlZTVmMWRhMWE1MjcyOWEwMGE4ZDk5MjQiLCJoYiI6IjU2MTY4NDk5M2EyYzkxYjYwNWFiNDlmNDZiNjkyZTk4IiwicCI6ImYyMWJiMTg4MDJmNDBkZjA5ZTNiM2YxYmE2OWE0MWUyIiwidXAiOiIxYTI4OWViODNiODA5OGRjOTUyZDFmY2E1ZTMwYWJlMiIsInVzIjoiMjcyMTEzNTkyODo2MzVkZGNlMjc0NDdhY2IyZjMwNWRlNzY1YTJmMWYyMSIsInYiOjJ9&dp=CzLvW05L2Z8EV_sVAFIzjyYuEBWWLg4f4uvt1o5WQ1jQwDrCwA3wgq6UqjyB2KWNbsVTFT2Fd-M1Bwut6xWCsI4C3H3pIq2o2PJ0GLnFpBWKIdMqAFc_mp_Mbs7O4DORMLS57JTPs9jK8sNi-8DvyFFXzuSJLSSsokR2RLErsKUGlJn6F2LFwJU_YD7uR_yR1pJlo1GV6h4_yXdMlcXeG8wllV99XKGly1X-ysVZViQ.Lr2B_IVFKWInv_DK-dfIRg",
+        "method": "GET",
+        "resource": "fetch"
+      },
+      {
+        "url": "https://duckduckgo.com/post3.html",
+        "method": "GET",
+        "resource": "document"
+      },
+      {
+        "url": "https://duckduckgo.com/dist/wpm.14.53935ffd73ba38c74033.js",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "https://duckduckgo.com/dist/wpm.sidemenu-promo.53b4fc6de3d986102a7b.css",
+        "method": "GET",
+        "resource": "stylesheet"
+      },
+      {
+        "url": "https://duckduckgo.com/dist/wpm.sidemenu-promo.36bb2ae5e607943746db.js",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "https://duckduckgo.com/dist/react-assets/6cff0b21e095177bcf13.svg",
+        "method": "GET",
+        "resource": "image"
+      },
+      {
+        "url": "https://duckduckgo.com/dist/react-assets/a233a54db98ce69d2a6c.svg",
+        "method": "GET",
+        "resource": "image"
+      },
+      {
+        "url": "https://duckduckgo.com/dist/react-assets/2f5048aeb157d8fa8e2b.svg",
+        "method": "GET",
+        "resource": "image"
+      },
+      {
+        "url": "https://duckduckgo.com/dist/s.1af3a30909bf34e4f1ea.js",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "https://duckduckgo.com/dist/wpm.serp-footer-promotion.44335595feb59240c36f.css",
+        "method": "GET",
+        "resource": "stylesheet"
+      },
+      {
+        "url": "https://duckduckgo.com/dist/wpm.serp-footer-promotion.263f4cfcc8c56f80417c.js",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "https://duckduckgo.com/dist/p.b399c36e524f8cd84914.js",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "https://duckduckgo.com/dist/wpm.duckassist-ia.c594ad4638e24fcb5699.css",
+        "method": "GET",
+        "resource": "stylesheet"
+      },
+      {
+        "url": "https://duckduckgo.com/assets/icons/meta/DDG-iOS-icon_152x152.png?v=2",
+        "method": "GET",
+        "resource": "image"
+      },
+      {
+        "url": "https://duckduckgo.com/dist/wpm.1374.71f1e7e9d57ea70ddf8b.js",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "https://duckduckgo.com/dist/wpm.966.d2bc1d349b7f48a3b744.js",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "https://duckduckgo.com/dist/wpm.5531.20395c91ae1224754ed8.js",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "https://duckduckgo.com/dist/wpm.9848.06140ad385f0de7aee7e.js",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "https://duckduckgo.com/dist/wpm.1945.bb2e5e4eaee260bfe9fe.js",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "https://duckduckgo.com/dist/wpm.9009.cce86e03556a06aa31b9.js",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "https://duckduckgo.com/dist/wpm.811.f3022cc29a686a4b0da4.js",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "https://duckduckgo.com/dist/wpm.duckassist-ia.a42b17acbd5304e58720.js",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "https://duckduckgo.com/font/DuckSansDisplay-Regular.woff2",
+        "method": "GET",
+        "resource": "font"
+      },
+      {
+        "url": "https://duckduckgo.com/font/DuckSansDisplay-Bold.woff2",
+        "method": "GET",
+        "resource": "font"
+      },
+      {
+        "url": "https://duckduckgo.com/i/1131e185a9f65738.jpg",
+        "method": "GET",
+        "resource": "image"
+      },
+      {
+        "url": "https://duckduckgo.com/assets/icons/favicons/wikipedia.png?v=2",
+        "method": "GET",
+        "resource": "image"
+      },
+      {
+        "url": "https://external-content.duckduckgo.com/ip3/www.britannica.com.ico",
+        "method": "GET",
+        "resource": "image"
+      },
+      {
+        "url": "https://external-content.duckduckgo.com/ip3/www.bls.gov.ico",
+        "method": "GET",
+        "resource": "image"
+      },
+      {
+        "url": "https://external-content.duckduckgo.com/ip3/mae.ucsd.edu.ico",
+        "method": "GET",
+        "resource": "image"
+      },
+      {
+        "url": "https://external-content.duckduckgo.com/ip3/aerospace.sdsu.edu.ico",
+        "method": "GET",
+        "resource": "image"
+      },
+      {
+        "url": "https://external-content.duckduckgo.com/ip3/engineersuniverse.com.ico",
+        "method": "GET",
+        "resource": "image"
+      },
+      {
+        "url": "https://improving.duckduckgo.com/t/si?3493532&b=firefox&atbi=false&i=false&d=d&l=en_US&p=windows&pre_atb=v563-6&ax=false&ak=false&serp_return=0&pre_va=_&pre_atbva=_&blay=a2w10r1,e1&dsig=about:m,wikinlp:l&isig=deep_answer:m&aboutiamainlineexp=a&aiheaderexp=b&ama5exp=b&biaexp=b&desktopadclickablecontentexp=b&disableredditmetadataexp=b&discussionsciexp=b&duckaiinautocomplete=b&duckchat_alpha=b&externalmapsexp=b&litexp=b&msvrtexp=b&searchbarexp=b&serpperfexp=g&toolexp=b&weatherexp=b&you_news_verticalexp=b",
+        "method": "POST",
+        "resource": "other"
+      },
+      {
+        "url": "https://improving.duckduckgo.com/t/ba?3148320&ads=false",
+        "method": "POST",
+        "resource": "other"
+      },
+      {
+        "url": "https://improving.duckduckgo.com/t/web_conversion_search?7196786&origin=&locale=en-US&petal=randomize&aboutiamainlineexp=a&aiheaderexp=b&ama5exp=b&biaexp=b&desktopadclickablecontentexp=b&disableredditmetadataexp=b&discussionsciexp=b&duckaiinautocomplete=b&duckchat_alpha=b&externalmapsexp=b&litexp=b&msvrtexp=b&searchbarexp=b&serpperfexp=g&toolexp=b&weatherexp=b&you_news_verticalexp=b",
+        "method": "POST",
+        "resource": "other"
+      },
+      {
+        "url": "https://improving.duckduckgo.com/t/apss_f?8344846&preloaded=1&aboutiamainlineexp=a&aiheaderexp=b&ama5exp=b&biaexp=b&desktopadclickablecontentexp=b&disableredditmetadataexp=b&discussionsciexp=b&duckaiinautocomplete=b&duckchat_alpha=b&externalmapsexp=b&litexp=b&msvrtexp=b&searchbarexp=b&serpperfexp=g&toolexp=b&weatherexp=b&you_news_verticalexp=b",
+        "method": "POST",
+        "resource": "other"
+      },
+      {
+        "url": "https://improving.duckduckgo.com/t/l_d_wt?15410&iao=1&nr=1&rl=us-en&dl=&ck=0&atbi=false&i=false&q=aerospace%20engineering&ct=US&kl=wt-wt&kp=-1&serp_return=0&djsd=0&blay=a2w10r1,e1&dsig=about:m,wikinlp:l&isig=deep_answer:m&aboutiamainlineexp=a&aiheaderexp=b&ama5exp=b&biaexp=b&desktopadclickablecontentexp=b&disableredditmetadataexp=b&discussionsciexp=b&duckaiinautocomplete=b&duckchat_alpha=b&externalmapsexp=b&litexp=b&msvrtexp=b&searchbarexp=b&serpperfexp=g&toolexp=b&weatherexp=b&you_news_verticalexp=b",
+        "method": "POST",
+        "resource": "other"
+      },
+      {
+        "url": "https://improving.duckduckgo.com/t/perf?1546591&redirect_time_ms=0&connect_time_ms=0&dns_time_ms=0&ttfb_ms=0&transfer_time_ms=1306&protocol=&transfer_size_bytes=0&encoded_size_bytes=0&decoded_size_bytes=0&page=serp&resource=%2Fd.js&timer.deepFinished=1319&d=d&pre_va=_&pre_atbva=_&aboutiamainlineexp=a&aiheaderexp=b&ama5exp=b&biaexp=b&desktopadclickablecontentexp=b&disableredditmetadataexp=b&discussionsciexp=b&duckaiinautocomplete=b&duckchat_alpha=b&externalmapsexp=b&litexp=b&msvrtexp=b&searchbarexp=b&serpperfexp=g&toolexp=b&weatherexp=b&you_news_verticalexp=b",
+        "method": "POST",
+        "resource": "other"
+      },
+      {
+        "url": "https://improving.duckduckgo.com/t/deep_request_success_from_preload_200_1?766485&duration=542&aboutiamainlineexp=a&aiheaderexp=b&ama5exp=b&biaexp=b&desktopadclickablecontentexp=b&disableredditmetadataexp=b&discussionsciexp=b&duckaiinautocomplete=b&duckchat_alpha=b&externalmapsexp=b&litexp=b&msvrtexp=b&searchbarexp=b&serpperfexp=g&toolexp=b&weatherexp=b&you_news_verticalexp=b",
+        "method": "POST",
+        "resource": "other"
+      },
+      {
+        "url": "https://improving.duckduckgo.com/t/ias_web?6632186&fromWebTab=1&initialState=active&timeSincePageLoad=442&timeSinceDeepStarted=152&timeSinceDeepFinished=0&tabPosition=0&isBack=false&recommendedTabOrder=images,news,videos,maps_expanded,products&maxVisibleTabs=3&displayedTabOrder=web,images,news,videos,maps_expanded,products&q=aerospace%20engineering&ct=US&d=d&kl=wt-wt&rl=us-en&blay=a2w10r1,e1&dsig=about:m,wikinlp:l&isig=deep_answer:m&aboutiamainlineexp=a&aiheaderexp=b&ama5exp=b&biaexp=b&desktopadclickablecontentexp=b&disableredditmetadataexp=b&discussionsciexp=b&duckaiinautocomplete=b&duckchat_alpha=b&externalmapsexp=b&litexp=b&msvrtexp=b&searchbarexp=b&serpperfexp=g&toolexp=b&weatherexp=b&you_news_verticalexp=b",
+        "method": "POST",
+        "resource": "other"
+      },
+      {
+        "url": "https://improving.duckduckgo.com/t/ias_images?2599476&fromWebTab=1&initialState=inactive&timeSincePageLoad=442&timeSinceDeepStarted=152&timeSinceDeepFinished=0&tabPosition=1&isBack=false&recommendedTabOrder=images,news,videos,maps_expanded,products&maxVisibleTabs=3&displayedTabOrder=web,images,news,videos,maps_expanded,products&q=aerospace%20engineering&ct=US&d=d&kl=wt-wt&rl=us-en&blay=a2w10r1,e1&dsig=about:m,wikinlp:l&isig=deep_answer:m&aboutiamainlineexp=a&aiheaderexp=b&ama5exp=b&biaexp=b&desktopadclickablecontentexp=b&disableredditmetadataexp=b&discussionsciexp=b&duckaiinautocomplete=b&duckchat_alpha=b&externalmapsexp=b&litexp=b&msvrtexp=b&searchbarexp=b&serpperfexp=g&toolexp=b&weatherexp=b&you_news_verticalexp=b",
+        "method": "POST",
+        "resource": "other"
+      },
+      {
+        "url": "https://improving.duckduckgo.com/t/ias_news?473671&fromWebTab=1&initialState=inactive&timeSincePageLoad=442&timeSinceDeepStarted=152&timeSinceDeepFinished=0&tabPosition=2&isBack=false&recommendedTabOrder=images,news,videos,maps_expanded,products&maxVisibleTabs=3&displayedTabOrder=web,images,news,videos,maps_expanded,products&q=aerospace%20engineering&ct=US&d=d&kl=wt-wt&rl=us-en&blay=a2w10r1,e1&dsig=about:m,wikinlp:l&isig=deep_answer:m&aboutiamainlineexp=a&aiheaderexp=b&ama5exp=b&biaexp=b&desktopadclickablecontentexp=b&disableredditmetadataexp=b&discussionsciexp=b&duckaiinautocomplete=b&duckchat_alpha=b&externalmapsexp=b&litexp=b&msvrtexp=b&searchbarexp=b&serpperfexp=g&toolexp=b&weatherexp=b&you_news_verticalexp=b",
+        "method": "POST",
+        "resource": "other"
+      },
+      {
+        "url": "https://improving.duckduckgo.com/t/ias_videos?8936131&fromWebTab=1&initialState=inactive&timeSincePageLoad=442&timeSinceDeepStarted=152&timeSinceDeepFinished=0&tabPosition=3&isBack=false&recommendedTabOrder=images,news,videos,maps_expanded,products&maxVisibleTabs=3&displayedTabOrder=web,images,news,videos,maps_expanded,products&q=aerospace%20engineering&ct=US&d=d&kl=wt-wt&rl=us-en&blay=a2w10r1,e1&dsig=about:m,wikinlp:l&isig=deep_answer:m&aboutiamainlineexp=a&aiheaderexp=b&ama5exp=b&biaexp=b&desktopadclickablecontentexp=b&disableredditmetadataexp=b&discussionsciexp=b&duckaiinautocomplete=b&duckchat_alpha=b&externalmapsexp=b&litexp=b&msvrtexp=b&searchbarexp=b&serpperfexp=g&toolexp=b&weatherexp=b&you_news_verticalexp=b",
+        "method": "POST",
+        "resource": "other"
+      },
+      {
+        "url": "https://improving.duckduckgo.com/t/ias_chat?8847444&fromWebTab=1&initialState=inactive&timeSincePageLoad=443&timeSinceDeepStarted=153&timeSinceDeepFinished=0&tabPosition=-1&isBack=false&recommendedTabOrder=images,news,videos,maps_expanded,products&maxVisibleTabs=3&displayedTabOrder=web,images,news,videos,maps_expanded,products&q=aerospace%20engineering&ct=US&d=d&kl=wt-wt&rl=us-en&blay=a2w10r1,e1&dsig=about:m,wikinlp:l&isig=deep_answer:m&aboutiamainlineexp=a&aiheaderexp=b&ama5exp=b&biaexp=b&desktopadclickablecontentexp=b&disableredditmetadataexp=b&discussionsciexp=b&duckaiinautocomplete=b&duckchat_alpha=b&externalmapsexp=b&litexp=b&msvrtexp=b&searchbarexp=b&serpperfexp=g&toolexp=b&weatherexp=b&you_news_verticalexp=b",
+        "method": "POST",
+        "resource": "other"
+      },
+      {
+        "url": "https://improving.duckduckgo.com/t/ias_wikinlp?268273&fromWebTab=1&initialState=inactive&timeSincePageLoad=444&timeSinceDeepStarted=154&timeSinceDeepFinished=0&tabPosition=-1&isBack=false&recommendedTabOrder=images,news,videos,maps_expanded,products&maxVisibleTabs=3&displayedTabOrder=web,images,news,videos,maps_expanded,products&fsig=low&precheck_counts=5&flow=c&intent=0&q=aerospace%20engineering&ct=US&d=d&kl=wt-wt&rl=us-en&blay=a2w10r1,e1&dsig=about:m,wikinlp:l&isig=deep_answer:m&aboutiamainlineexp=a&aiheaderexp=b&ama5exp=b&biaexp=b&desktopadclickablecontentexp=b&disableredditmetadataexp=b&discussionsciexp=b&duckaiinautocomplete=b&duckchat_alpha=b&externalmapsexp=b&litexp=b&msvrtexp=b&searchbarexp=b&serpperfexp=g&toolexp=b&weatherexp=b&you_news_verticalexp=b",
+        "method": "POST",
+        "resource": "other"
+      },
+      {
+        "url": "https://improving.duckduckgo.com/t/iaoi_wikipedia_fathead_deep?7283887&id=about&fot=i&lot=i&dev=sidebar:relocated&fsig=m&ss=0&sp=0&im=1&ism=1&px=0&ul=0&wt=Aerospace%20engineering&ibv=1&entity_type=Q12015335&adc=2&default=1&area=mainline&wide=0&index=0&vertical=web&placeholder=0&placeholdertimeout=0&loadingTime=0&was_filtered=false&q=aerospace%20engineering&ct=US&d=d&kl=wt-wt&rl=us-en&kp=-1&serp_return=0&bing_market=en-US&blay=a2w10r1,e1&dsig=about:m,wikinlp:l&isig=deep_answer:m&aboutiamainlineexp=a&aiheaderexp=b&ama5exp=b&biaexp=b&desktopadclickablecontentexp=b&disableredditmetadataexp=b&discussionsciexp=b&duckaiinautocomplete=b&duckchat_alpha=b&externalmapsexp=b&litexp=b&msvrtexp=b&searchbarexp=b&serpperfexp=g&toolexp=b&weatherexp=b&you_news_verticalexp=b",
+        "method": "POST",
+        "resource": "other"
+      },
+      {
+        "url": "https://improving.duckduckgo.com/t/iaoi_wikinlp?3104958&id=wikinlp&fot=i&lot=i&dev=extras:triggering&fsig=l&flow=c&intent=0&precheck_counts=5&kbe=2&is_upgradable=0&default=1&area=mainline&wide=0&index=11&vertical=web&placeholder=1&placeholdertimeout=0&loadingTime=0&q=aerospace%20engineering&ct=US&d=d&kl=wt-wt&rl=us-en&kp=-1&serp_return=0&bing_market=en-US&blay=a2w10r1,e1&dsig=about:m,wikinlp:l&isig=deep_answer:m&serpPixelVersion=1&aboutiamainlineexp=a&aiheaderexp=b&ama5exp=b&biaexp=b&desktopadclickablecontentexp=b&disableredditmetadataexp=b&discussionsciexp=b&duckaiinautocomplete=b&duckchat_alpha=b&externalmapsexp=b&litexp=b&msvrtexp=b&searchbarexp=b&serpperfexp=g&toolexp=b&weatherexp=b&you_news_verticalexp=b",
+        "method": "POST",
+        "resource": "other"
+      },
+      {
+        "url": "https://improving.duckduckgo.com/t/iaoi_related_searches?9022346&id=related_searches&fot=i&lot=i&dev=mainline:slotted&fsig=na&ss=0&sp=0&im=1&ism=0&px=0&ul=0&adc=2&default=1&area=mainline&wide=0&index=12&vertical=web&placeholder=0&placeholdertimeout=0&loadingTime=0&q=aerospace%20engineering&ct=US&d=d&kl=wt-wt&rl=us-en&kp=-1&serp_return=0&bing_market=en-US&blay=a2w10r1,e1&dsig=about:m,wikinlp:l&isig=deep_answer:m&aboutiamainlineexp=a&aiheaderexp=b&ama5exp=b&biaexp=b&desktopadclickablecontentexp=b&disableredditmetadataexp=b&discussionsciexp=b&duckaiinautocomplete=b&duckchat_alpha=b&externalmapsexp=b&litexp=b&msvrtexp=b&searchbarexp=b&serpperfexp=g&toolexp=b&weatherexp=b&you_news_verticalexp=b",
+        "method": "POST",
+        "resource": "other"
+      },
+      {
+        "url": "https://improving.duckduckgo.com/t/moreresults?3966627&aboutiamainlineexp=a&aiheaderexp=b&ama5exp=b&biaexp=b&desktopadclickablecontentexp=b&disableredditmetadataexp=b&discussionsciexp=b&duckaiinautocomplete=b&duckchat_alpha=b&externalmapsexp=b&litexp=b&msvrtexp=b&searchbarexp=b&serpperfexp=g&toolexp=b&weatherexp=b&you_news_verticalexp=b",
+        "method": "POST",
+        "resource": "other"
+      },
+      {
+        "url": "https://improving.duckduckgo.com/t/l2_d_wt?5740406&osl=0&u=bingv7aa&rc=10&oll=en:10&duckassist_is_upgradable=0&q=aerospace%20engineering&ct=US&rl=us-en&serp_return=0&organic_above_fold=1&organic_or_module_above_fold=1&bing_market=en-US&has_rich_facts=false&djsd=0&blay=a2w10r1,e1&dsig=about:m,wikinlp:l&isig=deep_answer:m&results_with_ad_images=&fsig=about%3Am%2Crelated_searches%3An%2Cwikinlp%3Al&serpPixelVersion=1&aboutiamainlineexp=a&aiheaderexp=b&ama5exp=b&biaexp=b&desktopadclickablecontentexp=b&disableredditmetadataexp=b&discussionsciexp=b&duckaiinautocomplete=b&duckchat_alpha=b&externalmapsexp=b&litexp=b&msvrtexp=b&searchbarexp=b&serpperfexp=g&toolexp=b&weatherexp=b&you_news_verticalexp=b",
+        "method": "POST",
+        "resource": "other"
+      },
+      {
+        "url": "https://improving.duckduckgo.com/t/adsummary?7629754&page=1&mainline_ad=2&mainline_bottom=0&mainline_products=0&mainline_products_middle=0&mainline_autoads=0&sidebar_ad=0&sidebar_products=0&sidebar_products_middle=0&sidebar_autoads=0&pole_products=0&q=aerospace%20engineering&ct=US&blay=a2w10r1,e1&dsig=about:m,wikinlp:l&isig=deep_answer:m&aboutiamainlineexp=a&aiheaderexp=b&ama5exp=b&biaexp=b&desktopadclickablecontentexp=b&disableredditmetadataexp=b&discussionsciexp=b&duckaiinautocomplete=b&duckchat_alpha=b&externalmapsexp=b&litexp=b&msvrtexp=b&searchbarexp=b&serpperfexp=g&toolexp=b&weatherexp=b&you_news_verticalexp=b",
+        "method": "POST",
+        "resource": "other"
+      },
+      {
+        "url": "https://improving.duckduckgo.com/t/dev?4314868&fsig=about%3Am%2Crelated_searches%3An%2Cwikinlp%3Al&nerrors=0&ntimeouts=0&nconflicts=0&nextras=0&nsuperseded=0&pole=na&wide=na&extras=na&mainline=a2about1w10wikinlp1r1&sidebar=na&nshifts=0&d=related_searches%3Amodule%3Amainline%3Aslotted%3A0%2Cabout%3Amodule%3Asidebar%3Arelocated%3A0%2Cwikinlp%3Amodule%3Aextras%3Atriggering%3A0&q=aerospace%20engineering&serp_return=0&organic_above_fold=1&blay=a2w10r1,e1&dsig=about:m,wikinlp:l&isig=deep_answer:m&aboutiamainlineexp=a&aiheaderexp=b&ama5exp=b&biaexp=b&desktopadclickablecontentexp=b&disableredditmetadataexp=b&discussionsciexp=b&duckaiinautocomplete=b&duckchat_alpha=b&externalmapsexp=b&litexp=b&msvrtexp=b&searchbarexp=b&serpperfexp=g&toolexp=b&weatherexp=b&you_news_verticalexp=b",
+        "method": "POST",
+        "resource": "other"
+      },
+      {
+        "url": "https://improving.duckduckgo.com/t/iaui?4339627&missing=en_wikipedia_queries%2Cnlp_fathead%2Cnlp_wiki&shown=about%2Cwikinlp%2Crelated_searches&r0=en_wikipedia_queries,nlp_fathead,nlp_wiki,wikinlp&r1=wikinlp&q=aerospace%20engineering&ct=US&d=d&kl=wt-wt&rl=us-en&blay=a2w10r1,e1&dsig=about:m,wikinlp:l&isig=deep_answer:m&aboutiamainlineexp=a&aiheaderexp=b&ama5exp=b&biaexp=b&desktopadclickablecontentexp=b&disableredditmetadataexp=b&discussionsciexp=b&duckaiinautocomplete=b&duckchat_alpha=b&externalmapsexp=b&litexp=b&msvrtexp=b&searchbarexp=b&serpperfexp=g&toolexp=b&weatherexp=b&you_news_verticalexp=b",
+        "method": "POST",
+        "resource": "other"
+      },
+      {
+        "url": "https://improving.duckduckgo.com/t/ba?7073315&ads=true",
+        "method": "POST",
+        "resource": "other"
+      },
+      {
+        "url": "https://improving.duckduckgo.com/t/perf?526860&redirects_count=0&redirect_time_ms=0&connect_time_ms=101&dns_time_ms=8&tls_handshake_time_ms=53&ttfb_ms=198&transfer_time_ms=0&net_rtt_ms=143&cohort=n&protocol=h2&transfer_size_bytes=12754&encoded_size_bytes=12454&decoded_size_bytes=36319&dom_interactive_time_ms=478&dom_content_loaded_time_ms=576&dom_complete_time_ms=1642&first_contentful_paint_ms=1007&type=navigate&page=serp&d=d&pre_va=_&pre_atbva=_&aboutiamainlineexp=a&aiheaderexp=b&ama5exp=b&biaexp=b&desktopadclickablecontentexp=b&disableredditmetadataexp=b&discussionsciexp=b&duckaiinautocomplete=b&duckchat_alpha=b&externalmapsexp=b&litexp=b&msvrtexp=b&searchbarexp=b&serpperfexp=g&toolexp=b&weatherexp=b&you_news_verticalexp=b",
+        "method": "POST",
+        "resource": "other"
+      },
+      {
+        "url": "https://improving.duckduckgo.com/t/duckassist_highlight_impression_wikinlp?1825279&id=wikinlp&fot=i&lot=i&dev=extras:triggering&fsig=l&flow=c&intent=0&precheck_counts=5&kbe=2&is_upgradable=0&default=1&area=mainline&wide=0&index=11&vertical=web&placeholder=1&placeholdertimeout=0&variant=highlight&from_cache=1&mag=0",
+        "method": "POST",
+        "resource": "other"
+      },
+      {
+        "url": "https://improving.duckduckgo.com/t/duckassist_answer_wikinlp?9569570&id=wikinlp&fot=i&lot=i&dev=extras:triggering&fsig=l&flow=c&intent=0&precheck_counts=5&kbe=2&is_upgradable=0&default=1&area=mainline&wide=0&index=11&vertical=web&placeholder=1&placeholdertimeout=0&sources=2&error=0&error_code=na&from_cta=0&did_auto_answer=0&answer_generation_duration=0&answer_generation_with_retry_duration=0&async_generation=0&dw=1&organics_source=xa&has_image=0&assistexp=na&from_cache=1&assist_expanded=0&q=aerospace%20engineering&ct=US&rl=us-en&aboutiamainlineexp=a&aiheaderexp=b&ama5exp=b&biaexp=b&desktopadclickablecontentexp=b&disableredditmetadataexp=b&discussionsciexp=b&duckaiinautocomplete=b&duckchat_alpha=b&externalmapsexp=b&litexp=b&msvrtexp=b&searchbarexp=b&serpperfexp=g&toolexp=b&weatherexp=b&you_news_verticalexp=b",
+        "method": "POST",
+        "resource": "other"
+      },
+      {
+        "url": "https://duckduckgo.com/qna.js?q=aerospace+engineering&vqd=4-278077995709957435708487810214263288090&signal=low&upgradable=0&run_id=81b7c6c1-1163-4811-ae54-d7a2eda50509&ikey=l3oAqQ&perf_id=875f767da4344533&perf_sampled=0&jsa=eyJ2IjoyLCJoIjoxNTU5MzcsImIiOjI4NSwidSI6MTU4LCJoYiI6NTQ3LCJwIjo0NywiYSI6MjIwNCwiZCI6eyJqIjo3fX0%3D&jsa_hash=eyJhIjoiMGY5NzI0N2YyZmZmZWY3Mzk2OGVjODEyNjM3MjZkYjgiLCJiIjoiNzBkYWQyNDAwNzk5NWE4NjE4OWMxNTBhOWU5MGZmYTEiLCJoIjoiOTJkYzFmZjZlZTVmMWRhMWE1MjcyOWEwMGE4ZDk5MjQiLCJoYiI6IjU2MTY4NDk5M2EyYzkxYjYwNWFiNDlmNDZiNjkyZTk4IiwicCI6ImYyMWJiMTg4MDJmNDBkZjA5ZTNiM2YxYmE2OWE0MWUyIiwidXAiOiIxYTI4OWViODNiODA5OGRjOTUyZDFmY2E1ZTMwYWJlMiIsInVzIjoiMjcyMTEzNTkyODo2MzVkZGNlMjc0NDdhY2IyZjMwNWRlNzY1YTJmMWYyMSIsInYiOjJ9&dp=CzLvW05L2Z8EV_sVAFIzjyYuEBWWLg4f4uvt1o5WQ1jQwDrCwA3wgq6UqjyB2KWNbsVTFT2Fd-M1Bwut6xWCsI4C3H3pIq2o2PJ0GLnFpBWKIdMqAFc_mp_Mbs7O4DORMLS57JTPs9jK8sNi-8DvyFFXzuSJLSSsokR2RLErsKUGlJn6F2LFwJU_YD7uR_yR1pJlo1GV6h4_yXdMlcXeG8wllV99XKGly1X-ysVZViQ.Lr2B_IVFKWInv_DK-dfIRg&questions_only=1",
+        "method": "POST",
+        "resource": "fetch"
+      },
+      {
+        "url": "https://duckduckgo.com/dist/wpm.4621.957c7adb4a4386d502cc.js",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "https://improving.duckduckgo.com/t/ask_ai_chat_impression_wikinlp?1053668&aboutiamainlineexp=a&aiheaderexp=b&ama5exp=b&biaexp=b&desktopadclickablecontentexp=b&disableredditmetadataexp=b&discussionsciexp=b&duckaiinautocomplete=b&duckchat_alpha=b&externalmapsexp=b&litexp=b&msvrtexp=b&searchbarexp=b&serpperfexp=g&toolexp=b&weatherexp=b&you_news_verticalexp=b",
+        "method": "POST",
+        "resource": "other"
+      },
+      {
+        "url": "https://external-content.duckduckgo.com/ip3/www.allassignmenthelp.com.ico",
+        "method": "GET",
+        "resource": "image"
+      },
+      {
+        "url": "https://external-content.duckduckgo.com/ip3/educatingengineers.com.ico",
+        "method": "GET",
+        "resource": "image"
+      },
+      {
+        "url": "https://improving.duckduckgo.com/t/duckassist_answer_render_type_impression?3961158&render_type=full&height=100_150&area=mainline&index=11&from_pill=0&in_view=0&error=0&d=d",
+        "method": "POST",
+        "resource": "other"
+      },
+      {
+        "url": "https://improving.duckduckgo.com/t/explore_more_module_impression?3196791&questionCount=3&fromCache=1&duckassist_area=mainline&duckassist_index=11&fqm=om4&fqp=3f843a&q=aerospace%20engineering&ct=US&d=d&rl=us-en&aboutiamainlineexp=a&aiheaderexp=b&ama5exp=b&biaexp=b&desktopadclickablecontentexp=b&disableredditmetadataexp=b&discussionsciexp=b&duckaiinautocomplete=b&duckchat_alpha=b&externalmapsexp=b&litexp=b&msvrtexp=b&searchbarexp=b&serpperfexp=g&toolexp=b&weatherexp=b&you_news_verticalexp=b",
+        "method": "POST",
+        "resource": "other"
+      },
+      {
+        "url": "https://improving.duckduckgo.com/t/iaoi_explore_more?8393045&id=explore_more&fot=i&lot=i&default=1&area=sidebar&wide=0&index=0&vertical=web&placeholder=0&placeholdertimeout=0&q=aerospace%20engineering&ct=US&d=d&kl=wt-wt&rl=us-en&kp=-1&serp_return=0&bing_market=en-US&blay=a2w10r1,e1&dsig=about:m,wikinlp:l&isig=deep_answer:m&aboutiamainlineexp=a&aiheaderexp=b&ama5exp=b&biaexp=b&desktopadclickablecontentexp=b&disableredditmetadataexp=b&discussionsciexp=b&duckaiinautocomplete=b&duckchat_alpha=b&externalmapsexp=b&litexp=b&msvrtexp=b&searchbarexp=b&serpperfexp=g&toolexp=b&weatherexp=b&you_news_verticalexp=b",
+        "method": "POST",
+        "resource": "other"
+      }
+    ],
+    "responses": [
+      {
+        "url": "https://duckduckgo.com/?q=aerospace%20engineering",
+        "status": 200,
+        "resource": "document",
+        "headers": {
+          "server": "nginx",
+          "content-type": "text/html; charset=UTF-8",
+          "content-encoding": "br"
+        },
+        "body": "<!DOCTYPE html><html lang=\"en-US\" class=\"no-js has-zcm  no-theme is-link-style-exp is-link-order-exp is-link-breadcrumb-exp is-related-search-exp is-vertical-tabs-exp   \"><head><meta name=\"description\" content=\"DuckDuckGo. Privacy, Simplified.\"><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"><script>window.journey_id=\"ea099c01d6d63a02fa899625e14f518a\";</script><title>aerospace engineering at DuckDuckGo</title><style>@media (prefers-color-scheme: dark) { html.no-theme { background: #161616; } html.no-theme .header-wrap { background: var(--theme-col-bg-header, #161616); } } html.set-theme--dark .header-wrap, html.set-theme--terminal .header-wrap { background: var(--theme-col-bg-header, #161616); }</style><meta name=\"apple-itunes-app\" content=\"app-id=663592361, app-argument=https://duckduckgo.com/?q=aerospace%20engineering&smartbanner=1\"><link rel=\"stylesheet\" href=\"/dist/s.69e26b4f1d97263507b9.css\" type=\"text/css\"><link rel=\"stylesheet\" href=\"/dist/r.ba4f60e00249ec362752.css\" type=\"text/css\"><link rel=\"stylesheet\" href=\"/dist/wpl.main.cd2e3da837220d6cd731.css\" type=\"text/css\" data-handle-css-custom-properties=\"true\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"referrer\" content=\"origin\"><meta name=\"apple-mobile-web-app-title\" content=\"aerospace engineering\"><link rel=\"preconnect\" href=\"https://links.duckduckgo.com\"><link rel=\"preload\" href=\"/font/DuckSansProduct-Regular.woff2\" as=\"font\" type=\"font/woff2\" crossorigin=\"anonymous\" /><link rel=\"preload\" href=\"/font/DuckSansProduct-Medium.woff2\" as=\"font\" type=\"font/woff2\" crossorigin=\"anonymous\" /"
+      },
+      {
+        "url": "https://duckduckgo.com/dist/b.712f4ace87ddf3097af1.js",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "server": "nginx",
+          "content-type": "application/x-javascript",
+          "content-encoding": "br"
+        }
+      },
+      {
+        "url": "https://duckduckgo.com/dist/lib/l.91ac3e5be1882af0958c.js",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "server": "nginx",
+          "content-type": "application/x-javascript",
+          "content-encoding": "br"
+        }
+      },
+      {
+        "url": "https://duckduckgo.com/dist/locale/en_US.e3d82de8967f9193968145078bf10df2.js",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "server": "nginx",
+          "content-type": "application/x-javascript",
+          "content-encoding": "br"
+        }
+      },
+      {
+        "url": "https://duckduckgo.com/dist/util/u.34a5704c516b86d37e93.js",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "server": "nginx",
+          "content-type": "application/x-javascript",
+          "content-encoding": "br"
+        }
+      },
+      {
+        "url": "https://duckduckgo.com/dist/wpmv.6fd934370f71967264af.js",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "server": "nginx",
+          "content-type": "application/x-javascript",
+          "content-encoding": "br"
+        }
+      },
+      {
+        "url": "https://duckduckgo.com/dist/wpm.main.984ad889379c5ba4523f.js",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "server": "nginx",
+          "content-type": "application/x-javascript",
+          "content-encoding": "br"
+        }
+      },
+      {
+        "url": "https://duckduckgo.com/dist/d.ce11ad1732b112b7ecdd.js",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "server": "nginx",
+          "content-type": "application/x-javascript",
+          "content-encoding": "br"
+        }
+      },
+      {
+        "url": "https://duckduckgo.com/dist/g.e16e52ecb4e7b1073aec.js",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "server": "nginx",
+          "content-type": "application/x-javascript",
+          "content-encoding": "br"
+        }
+      },
+      {
+        "url": "https://duckduckgo.com/t.js?q=aerospace%20engineering&t=A&l=us-en&s=0&ct=US&bing_market=en-US&p_ent=occupation&ex=-1&wpa=Aerospace%20engineering&wpl=en&perf_id=875f767da4344533&parent_perf_id=52d8cd1ee8139c85&perf_sampled=0&host_region=usw&dfrsp=1&baa=1&aps=0&journey_id=ea099c01d6d63a02fa899625e14f518a&biaexp=b&desktopadclickablecontentexp=b&discussionsciexp=b&litexp=b&msvrtexp=b&searchbarexp=b&weatherexp=b&you_news_verticalexp=b&jsa=eyJ2IjoyLCJoIjoxNTU5MzcsImIiOjI4NSwidSI6MTU4LCJoYiI6NTQ3LCJwIjo0NywiYSI6MjIwNCwiZCI6eyJqIjo3fX0%3D&jsa_hash=eyJhIjoiMGY5NzI0N2YyZmZmZWY3Mzk2OGVjODEyNjM3MjZkYjgiLCJiIjoiNzBkYWQyNDAwNzk5NWE4NjE4OWMxNTBhOWU5MGZmYTEiLCJoIjoiOTJkYzFmZjZlZTVmMWRhMWE1MjcyOWEwMGE4ZDk5MjQiLCJoYiI6IjU2MTY4NDk5M2EyYzkxYjYwNWFiNDlmNDZiNjkyZTk4IiwicCI6ImYyMWJiMTg4MDJmNDBkZjA5ZTNiM2YxYmE2OWE0MWUyIiwidXAiOiIxYTI4OWViODNiODA5OGRjOTUyZDFmY2E1ZTMwYWJlMiIsInVzIjoiMjcyMTEzNTkyODo2MzVkZGNlMjc0NDdhY2IyZjMwNWRlNzY1YTJmMWYyMSIsInYiOjJ9&dp=CzLvW05L2Z8EV_sVAFIzjyYuEBWWLg4f4uvt1o5WQ1jQwDrCwA3wgq6UqjyB2KWNbsVTFT2Fd-M1Bwut6xWCsI4C3H3pIq2o2PJ0GLnFpBWKIdMqAFc_mp_Mbs7O4DORMLS57JTPs9jK8sNi-8DvyFFXzuSJLSSsokR2RLErsKUGlJn6F2LFwJU_YD7uR_yR1pJlo1GV6h4_yXdMlcXeG8wllV99XKGly1X-ysVZViQ.Lr2B_IVFKWInv_DK-dfIRg",
+        "status": 200,
+        "resource": "fetch",
+        "headers": {
+          "server": "nginx",
+          "content-type": "application/x-javascript"
+        }
+      },
+      {
+        "url": "https://duckduckgo.com/dist/wpm.14.53935ffd73ba38c74033.js",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "server": "nginx",
+          "content-type": "application/x-javascript",
+          "content-encoding": "br"
+        }
+      },
+      {
+        "url": "https://duckduckgo.com/dist/wpm.sidemenu-promo.36bb2ae5e607943746db.js",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "server": "nginx",
+          "content-type": "application/x-javascript",
+          "content-encoding": "br"
+        }
+      },
+      {
+        "url": "https://duckduckgo.com/post3.html",
+        "status": 200,
+        "resource": "document",
+        "headers": {
+          "server": "nginx",
+          "content-type": "text/html; charset=UTF-8",
+          "content-encoding": "br"
+        },
+        "body": "<html>\n<head><meta name=\"referrer\" content=\"origin\"></head>\n<body>\n<script type=\"text/JavaScript\" src=\"/dist/p.b399c36e524f8cd84914.js\"></script>\n</body>\n</html>\n"
+      },
+      {
+        "url": "https://duckduckgo.com/dist/s.1af3a30909bf34e4f1ea.js",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "server": "nginx",
+          "content-type": "application/x-javascript",
+          "content-encoding": "br"
+        }
+      },
+      {
+        "url": "https://links.duckduckgo.com/d.js?q=aerospace%20engineering&t=A&l=us-en&s=0&ct=US&vqd=4-278077995709957435708487810214263288090&bing_market=en-US&p_ent=occupation&ex=-1&dp=TBOdrCsxQSwrgQ8v4v6tefKNW9d75P-kscFADYuOtbeaEFYy-IupmNfGgckBlYiaDtMQKb2Mt5HhQR8uQVI8z2x4tS2arMpUpw_e_pwmr0hVBBxKEXN1c_9r72KV8MniXLPU5xnKmVFdYSpXk0-QEajEXakRXZxocI5D8Hy_-0sFqlwZRZJquOT2nt4aqtI_WWwOJJknKN0NqOyOfqN8q69MCEpyovilbq7hxaB0AQw.YDf10MVwM7x2W9sQ0csjlw&wpa=Aerospace%20engineering&wpl=en&perf_id=875f767da4344533&parent_perf_id=52d8cd1ee8139c85&perf_sampled=0&host_region=usw&sp=0&dfrsp=1&baa=1&bpa=1&wrap=1&aps=0&journey_id=ea099c01d6d63a02fa899625e14f518a&biaexp=b&desktopadclickablecontentexp=b&discussionsciexp=b&litexp=b&msvrtexp=b&searchbarexp=b&weatherexp=b&you_news_verticalexp=b",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "server": "nginx",
+          "content-type": "application/x-javascript; charset=UTF-8",
+          "content-encoding": "br"
+        }
+      },
+      {
+        "url": "https://duckduckgo.com/dist/wpm.serp-footer-promotion.263f4cfcc8c56f80417c.js",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "server": "nginx",
+          "content-type": "application/x-javascript",
+          "content-encoding": "br"
+        }
+      },
+      {
+        "url": "https://duckduckgo.com/dist/p.b399c36e524f8cd84914.js",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "server": "nginx",
+          "content-type": "application/x-javascript",
+          "content-encoding": "br"
+        }
+      },
+      {
+        "url": "https://duckduckgo.com/dist/wpm.1374.71f1e7e9d57ea70ddf8b.js",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "server": "nginx",
+          "content-type": "application/x-javascript",
+          "content-encoding": "br"
+        }
+      },
+      {
+        "url": "https://duckduckgo.com/dist/wpm.966.d2bc1d349b7f48a3b744.js",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "server": "nginx",
+          "content-type": "application/x-javascript",
+          "content-encoding": "br"
+        }
+      },
+      {
+        "url": "https://duckduckgo.com/dist/wpm.5531.20395c91ae1224754ed8.js",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "server": "nginx",
+          "content-type": "application/x-javascript",
+          "content-encoding": "br"
+        }
+      },
+      {
+        "url": "https://duckduckgo.com/dist/wpm.9848.06140ad385f0de7aee7e.js",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "server": "nginx",
+          "content-type": "application/x-javascript",
+          "content-encoding": "br"
+        }
+      },
+      {
+        "url": "https://duckduckgo.com/dist/wpm.1945.bb2e5e4eaee260bfe9fe.js",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "server": "nginx",
+          "content-type": "application/x-javascript",
+          "content-encoding": "br"
+        }
+      },
+      {
+        "url": "https://duckduckgo.com/dist/wpm.9009.cce86e03556a06aa31b9.js",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "server": "nginx",
+          "content-type": "application/x-javascript",
+          "content-encoding": "br"
+        }
+      },
+      {
+        "url": "https://duckduckgo.com/dist/wpm.811.f3022cc29a686a4b0da4.js",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "server": "nginx",
+          "content-type": "application/x-javascript",
+          "content-encoding": "br"
+        }
+      },
+      {
+        "url": "https://duckduckgo.com/dist/wpm.duckassist-ia.a42b17acbd5304e58720.js",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "server": "nginx",
+          "content-type": "application/x-javascript",
+          "content-encoding": "br"
+        }
+      },
+      {
+        "url": "https://duckduckgo.com/dist/wpm.4621.957c7adb4a4386d502cc.js",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "server": "nginx",
+          "content-type": "application/x-javascript",
+          "content-encoding": "br"
+        }
+      },
+      {
+        "url": "https://duckduckgo.com/qna.js?q=aerospace+engineering&vqd=4-278077995709957435708487810214263288090&signal=low&upgradable=0&run_id=81b7c6c1-1163-4811-ae54-d7a2eda50509&ikey=l3oAqQ&perf_id=875f767da4344533&perf_sampled=0&jsa=eyJ2IjoyLCJoIjoxNTU5MzcsImIiOjI4NSwidSI6MTU4LCJoYiI6NTQ3LCJwIjo0NywiYSI6MjIwNCwiZCI6eyJqIjo3fX0%3D&jsa_hash=eyJhIjoiMGY5NzI0N2YyZmZmZWY3Mzk2OGVjODEyNjM3MjZkYjgiLCJiIjoiNzBkYWQyNDAwNzk5NWE4NjE4OWMxNTBhOWU5MGZmYTEiLCJoIjoiOTJkYzFmZjZlZTVmMWRhMWE1MjcyOWEwMGE4ZDk5MjQiLCJoYiI6IjU2MTY4NDk5M2EyYzkxYjYwNWFiNDlmNDZiNjkyZTk4IiwicCI6ImYyMWJiMTg4MDJmNDBkZjA5ZTNiM2YxYmE2OWE0MWUyIiwidXAiOiIxYTI4OWViODNiODA5OGRjOTUyZDFmY2E1ZTMwYWJlMiIsInVzIjoiMjcyMTEzNTkyODo2MzVkZGNlMjc0NDdhY2IyZjMwNWRlNzY1YTJmMWYyMSIsInYiOjJ9&dp=CzLvW05L2Z8EV_sVAFIzjyYuEBWWLg4f4uvt1o5WQ1jQwDrCwA3wgq6UqjyB2KWNbsVTFT2Fd-M1Bwut6xWCsI4C3H3pIq2o2PJ0GLnFpBWKIdMqAFc_mp_Mbs7O4DORMLS57JTPs9jK8sNi-8DvyFFXzuSJLSSsokR2RLErsKUGlJn6F2LFwJU_YD7uR_yR1pJlo1GV6h4_yXdMlcXeG8wllV99XKGly1X-ysVZViQ.Lr2B_IVFKWInv_DK-dfIRg&questions_only=1",
+        "status": 200,
+        "resource": "fetch",
+        "headers": {
+          "server": "nginx",
+          "content-type": "application/json",
+          "content-encoding": "br"
+        }
+      }
+    ],
+    "request_failures": [],
+    "page_errors": [],
+    "console_errors": [
+      {
+        "type": "error",
+        "text": "[JavaScript Error: \"Content-Security-Policy: The page\u2019s settings blocked the loading of a resource (default-src) at https://duckduckgo.com/dist/wpm.1374.71f1e7e9d57ea70ddf8b.js because it violates the following directive: \u201cdefault-src 'none'\u201d\" {file: \"https://duckduckgo.com/dist/wpm.main.984ad889379c5ba4523f.js\" line: 1}]"
+      },
+      {
+        "type": "error",
+        "text": "[JavaScript Error: \"Content-Security-Policy: The page\u2019s settings blocked the loading of a resource (default-src) at https://duckduckgo.com/dist/wpm.966.d2bc1d349b7f48a3b744.js because it violates the following directive: \u201cdefault-src 'none'\u201d\" {file: \"https://duckduckgo.com/dist/wpm.main.984ad889379c5ba4523f.js\" line: 1}]"
+      },
+      {
+        "type": "error",
+        "text": "[JavaScript Error: \"Content-Security-Policy: The page\u2019s settings blocked the loading of a resource (default-src) at https://duckduckgo.com/dist/wpm.5531.20395c91ae1224754ed8.js because it violates the following directive: \u201cdefault-src 'none'\u201d\" {file: \"https://duckduckgo.com/dist/wpm.main.984ad889379c5ba4523f.js\" line: 1}]"
+      },
+      {
+        "type": "error",
+        "text": "[JavaScript Error: \"Content-Security-Policy: The page\u2019s settings blocked the loading of a resource (default-src) at https://duckduckgo.com/dist/wpm.9848.06140ad385f0de7aee7e.js because it violates the following directive: \u201cdefault-src 'none'\u201d\" {file: \"https://duckduckgo.com/dist/wpm.main.984ad889379c5ba4523f.js\" line: 1}]"
+      },
+      {
+        "type": "error",
+        "text": "[JavaScript Error: \"Content-Security-Policy: The page\u2019s settings blocked the loading of a resource (default-src) at https://duckduckgo.com/dist/wpm.1945.bb2e5e4eaee260bfe9fe.js because it violates the following directive: \u201cdefault-src 'none'\u201d\" {file: \"https://duckduckgo.com/dist/wpm.main.984ad889379c5ba4523f.js\" line: 1}]"
+      },
+      {
+        "type": "error",
+        "text": "[JavaScript Error: \"Content-Security-Policy: The page\u2019s settings blocked the loading of a resource (default-src) at https://duckduckgo.com/dist/wpm.9009.cce86e03556a06aa31b9.js because it violates the following directive: \u201cdefault-src 'none'\u201d\" {file: \"https://duckduckgo.com/dist/wpm.main.984ad889379c5ba4523f.js\" line: 1}]"
+      },
+      {
+        "type": "error",
+        "text": "[JavaScript Error: \"Content-Security-Policy: The page\u2019s settings blocked the loading of a resource (default-src) at https://duckduckgo.com/dist/wpm.811.f3022cc29a686a4b0da4.js because it violates the following directive: \u201cdefault-src 'none'\u201d\" {file: \"https://duckduckgo.com/dist/wpm.main.984ad889379c5ba4523f.js\" line: 1}]"
+      },
+      {
+        "type": "error",
+        "text": "[JavaScript Error: \"Content-Security-Policy: The page\u2019s settings blocked the loading of a resource (default-src) at https://duckduckgo.com/dist/wpm.duckassist-ia.a42b17acbd5304e58720.js because it violates the following directive: \u201cdefault-src 'none'\u201d\" {file: \"https://duckduckgo.com/dist/wpm.main.984ad889379c5ba4523f.js\" line: 1}]"
+      },
+      {
+        "type": "error",
+        "text": "[JavaScript Error: \"Content-Security-Policy: The page\u2019s settings blocked the loading of a resource (default-src) at https://duckduckgo.com/dist/wpm.1514.c2892c6e1c319ae21275.js because it violates the following directive: \u201cdefault-src 'none'\u201d\" {file: \"https://duckduckgo.com/dist/wpm.main.984ad889379c5ba4523f.js\" line: 1}]"
+      },
+      {
+        "type": "error",
+        "text": "[JavaScript Error: \"Content-Security-Policy: The page\u2019s settings blocked the loading of a resource (default-src) at https://duckduckgo.com/dist/wpm.3637.f55b4f83dc6382106823.js because it violates the following directive: \u201cdefault-src 'none'\u201d\" {file: \"https://duckduckgo.com/dist/wpm.main.984ad889379c5ba4523f.js\" line: 1}]"
+      },
+      {
+        "type": "error",
+        "text": "[JavaScript Error: \"Content-Security-Policy: The page\u2019s settings blocked the loading of a resource (default-src) at https://duckduckgo.com/dist/wpm.9156.e2ddf9ba23d646bda9e0.js because it violates the following directive: \u201cdefault-src 'none'\u201d\" {file: \"https://duckduckgo.com/dist/wpm.main.984ad889379c5ba4523f.js\" line: 1}]"
+      },
+      {
+        "type": "error",
+        "text": "[JavaScript Error: \"Content-Security-Policy: The page\u2019s settings blocked the loading of a resource (default-src) at https://duckduckgo.com/dist/wpm.images-vertical.68b9383a0f32ae681619.js because it violates the following directive: \u201cdefault-src 'none'\u201d\" {file: \"https://duckduckgo.com/dist/wpm.main.984ad889379c5ba4523f.js\" line: 1}]"
+      },
+      {
+        "type": "error",
+        "text": "[JavaScript Error: \"Content-Security-Policy: The page\u2019s settings blocked the loading of a resource (default-src) at https://duckduckgo.com/dist/wpm.shopping-vertical.670b984bfd91332fe328.js because it violates the following directive: \u201cdefault-src 'none'\u201d\" {file: \"https://duckduckgo.com/dist/wpm.main.984ad889379c5ba4523f.js\" line: 1}]"
+      }
+    ],
+    "websockets": []
+  },
+  {
+    "browser": "firefox",
+    "deployment": "direct",
+    "engine": "html",
+    "target": "https://html.duckduckgo.com/html/?q=aerospace%20engineering",
+    "shell_response": 202,
+    "shell_url": "https://html.duckduckgo.com/html/?q=aerospace%20engineering",
+    "shell_title": "DuckDuckGo",
+    "status": "NAVIGATION_ERROR",
+    "error": "Locator.inner_text: Timeout 5000ms exceeded.\nCall log:\n  - waiting for locator(\"#proxy-frame\").content_frame.locator(\"body\")\n",
+    "requests": [
+      {
+        "url": "https://html.duckduckgo.com/html/?q=aerospace%20engineering",
+        "method": "GET",
+        "resource": "document"
+      },
+      {
+        "url": "https://html.duckduckgo.com/font/ProximaNova-Reg-webfont.woff2",
+        "method": "GET",
+        "resource": "font"
+      },
+      {
+        "url": "https://html.duckduckgo.com/font/ProximaNova-Sbold-webfont.woff2",
+        "method": "GET",
+        "resource": "font"
+      },
+      {
+        "url": "https://duckduckgo.com/dist/l.4db20359cb90b7c3b91a.css",
+        "method": "GET",
+        "resource": "stylesheet"
+      },
+      {
+        "url": "https://duckduckgo.com/dist/lc.e4363f4c4e05cdc2a4be.css",
+        "method": "GET",
+        "resource": "stylesheet"
+      },
+      {
+        "url": "https://html.duckduckgo.com/assets/anomaly/images/challenge/4923621cb563c298f847b6d1ead40d9b.jpg",
+        "method": "GET",
+        "resource": "image"
+      },
+      {
+        "url": "https://html.duckduckgo.com/assets/anomaly/images/challenge/3f4e636b925ff5fd2f9a041dabc0384d.jpg",
+        "method": "GET",
+        "resource": "image"
+      },
+      {
+        "url": "https://html.duckduckgo.com/assets/anomaly/images/challenge/ade481a4479bffd15eb32fbfc11b2ea2.jpg",
+        "method": "GET",
+        "resource": "image"
+      },
+      {
+        "url": "https://html.duckduckgo.com/assets/anomaly/images/challenge/fb90195b3858aaa346c66ce8337292bd.jpg",
+        "method": "GET",
+        "resource": "image"
+      },
+      {
+        "url": "https://html.duckduckgo.com/assets/anomaly/images/challenge/e9de66e7e80d3a4e67f51a6e5edaf1b9.jpg",
+        "method": "GET",
+        "resource": "image"
+      },
+      {
+        "url": "https://html.duckduckgo.com/assets/anomaly/images/challenge/5194e2cbb422bc09bf79d439a9ca361b.jpg",
+        "method": "GET",
+        "resource": "image"
+      },
+      {
+        "url": "https://html.duckduckgo.com/assets/anomaly/images/challenge/d43c874aa8139cc89d89030b110188cc.jpg",
+        "method": "GET",
+        "resource": "image"
+      },
+      {
+        "url": "https://html.duckduckgo.com/assets/anomaly/images/challenge/592f6dfca8ef5d728aa78eea6e6bba2c.jpg",
+        "method": "GET",
+        "resource": "image"
+      },
+      {
+        "url": "https://html.duckduckgo.com/assets/anomaly/images/challenge/934fdfa0db39ab0a726a77299cba568f.jpg",
+        "method": "GET",
+        "resource": "image"
+      },
+      {
+        "url": "https://duckduckgo.com/t/tqadb?2043544&s=lite&o=VthtUiLkllzNrkMx%2BbX%2B2AU1J71LUV%2BKNmXWaV6lWfN2tEnSyuQTPrdDz52exhzMPHJiIbKRSLHA%0AJRd5s%2FE2uw%3D%3D%0A&iadb=0&i=-1&cc=sre&p=4923621cb563c298f847b6d1ead40d9b-3f4e636b925ff5fd2f9a041dabc0384d-ade481a4479bffd15eb32fbfc11b2ea2-fb90195b3858aaa346c66ce8337292bd-e9de66e7e80d3a4e67f51a6e5edaf1b9-5194e2cbb422bc09bf79d439a9ca361b-d43c874aa8139cc89d89030b110188cc-592f6dfca8ef5d728aa78eea6e6bba2c-934fdfa0db39ab0a726a77299cba568f&e=0&r=usw&c=dadb&gk=d4cd0dabcf4caa22ad92fab40844c786&sc=1",
+        "method": "GET",
+        "resource": "image"
+      },
+      {
+        "url": "https://duckduckgo.com/assets/icons/meta/DDG-iOS-icon_152x152.png?v=2",
+        "method": "GET",
+        "resource": "image"
+      }
+    ],
+    "responses": [
+      {
+        "url": "https://html.duckduckgo.com/html/?q=aerospace%20engineering",
+        "status": 202,
+        "resource": "document",
+        "headers": {
+          "server": "nginx",
+          "content-type": "text/html; charset=UTF-8"
+        },
+        "body": "<!-- <!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\" \"http://www.w3.org/TR/html4/loose.dtd\"> -->\n<!DOCTYPE html>\n<html lang=\"en\">\n\n<head>\n    <link rel=\"canonical\" href=\"https://duckduckgo.com/\">\n    <meta http-equiv=\"content-type\" content=\"text/html; charset=UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, maximum-scale=3.0, user-scalable=1\">\n    <meta name=\"referrer\" content=\"origin\">\n    <title>\n        DuckDuckGo\n    </title>\n    <link rel=\"preload\" href=\"/font/ProximaNova-Reg-webfont.woff2\" as=\"font\" type=\"font/woff2\" crossorigin=\"anonymous\">\n    <link rel=\"preload\" href=\"/font/ProximaNova-Sbold-webfont.woff2\" as=\"font\" type=\"font/woff2\" crossorigin=\"anonymous\">\n    <link title=\"DuckDuckGo (Lite)\" type=\"application/opensearchdescription+xml\" rel=\"search\" href=\"//duckduckgo.com/opensearch_lite_v2.xml\">\n    <link rel=\"icon\" href=\"//duckduckgo.com/favicon.ico\" type=\"image/x-icon\"/>\n    <link id=\"icon60\" rel=\"apple-touch-icon\" href=\"//duckduckgo.com/assets/icons/meta/DDG-iOS-icon_60x60.png?v=2\"/>\n    <link id=\"icon76\" rel=\"apple-touch-icon\" sizes=\"76x76\" href=\"//duckduckgo.com/assets/icons/meta/DDG-iOS-icon_76x76.png?v=2\"/>\n    <link id=\"icon120\" rel=\"apple-touch-icon\" sizes=\"120x120\" href=\"//duckduckgo.com/assets/icons/meta/DDG-iOS-icon_120x120.png?v=2\"/>\n    <link id=\"icon152\" rel=\"apple-touch-icon\" sizes=\"152x152\" href=\"//duckduckgo.com/assets/icons/meta/DDG-iOS-icon_152x152.png?v=2\"/>\n    <link rel=\"image_src\" href=\"//duckduckgo.com/assets/icons/meta/DDG-icon_256x256.png\">\n    <link rel=\"stylesheet\" media=\"handheld, all\" "
+      }
+    ],
+    "request_failures": [],
+    "page_errors": [],
+    "console_errors": [],
+    "websockets": []
+  },
+  {
+    "browser": "firefox",
+    "deployment": "local",
+    "engine": "standard",
+    "target": "https://duckduckgo.com/?q=aerospace%20engineering",
+    "shell_response": 200,
+    "shell_url": "http://127.0.0.1:8080/?url=https%3A%2F%2Fduckduckgo.com%2F%3Fq%3Daerospace%2520engineering",
+    "shell_title": "Scramjet V2",
+    "frame_url": "http://127.0.0.1:8080/~/sj/60gn2km7/3ulcw5q8/https%3A%2F%2Fduckduckgo.com%2F%3Fq%3Daerospace%2520engineering",
+    "frame_text": "",
+    "result_count": 0,
+    "status": "DESTINATION_RESPONSE_WITHOUT_RESULTS",
+    "service_workers": [],
+    "frame_count": 2,
+    "status_text": "Opening website...",
+    "load_time": "loading...",
+    "requests": [
+      {
+        "url": "http://127.0.0.1:8080/?url=https%3A%2F%2Fduckduckgo.com%2F%3Fq%3Daerospace%2520engineering",
+        "method": "GET",
+        "resource": "document"
+      },
+      {
+        "url": "http://127.0.0.1:8080/style.css",
+        "method": "GET",
+        "resource": "stylesheet"
+      },
+      {
+        "url": "http://127.0.0.1:8080/scram/scramjet.js",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8080/controller/controller.api.js",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8080/scram/scramjet.wasm",
+        "method": "GET",
+        "resource": "fetch"
+      },
+      {
+        "url": "http://127.0.0.1:8080/libcurl/index.mjs",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8080/app.js",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8080/navigation.js",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8080/wisp/",
+        "method": "GET",
+        "resource": "websocket"
+      },
+      {
+        "url": "http://127.0.0.1:8080/~/sj/60gn2km7/3ulcw5q8/https%3A%2F%2Fduckduckgo.com%2F%3Fq%3Daerospace%2520engineering",
+        "method": "GET",
+        "resource": "document"
+      },
+      {
+        "url": "http://127.0.0.1:8080/scram/scramjet.js",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8080/controller/controller.inject.js",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8080/scram/scramjet.wasm",
+        "method": "GET",
+        "resource": "fetch"
+      },
+      {
+        "url": "http://127.0.0.1:8080/~/sj/60gn2km7/3ulcw5q8/scramjet.wasm.js",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8080/~/sj/60gn2km7/3ulcw5q8/https%3A%2F%2Fduckduckgo.com%2Ffont%2FDuckSansProduct-Regular.woff2?%24io=https%3A%2F%2Fduckduckgo.com",
+        "method": "GET",
+        "resource": "font"
+      },
+      {
+        "url": "http://127.0.0.1:8080/~/sj/60gn2km7/3ulcw5q8/https%3A%2F%2Fduckduckgo.com%2Ffont%2FDuckSansProduct-Medium.woff2?%24io=https%3A%2F%2Fduckduckgo.com",
+        "method": "GET",
+        "resource": "font"
+      },
+      {
+        "url": "http://127.0.0.1:8080/~/sj/60gn2km7/3ulcw5q8/https%3A%2F%2Fduckduckgo.com%2Ffont%2FDuckSansProduct-Bold.woff2?%24io=https%3A%2F%2Fduckduckgo.com",
+        "method": "GET",
+        "resource": "font"
+      },
+      {
+        "url": "http://127.0.0.1:8080/~/sj/60gn2km7/3ulcw5q8/https%3A%2F%2Fduckduckgo.com%2Fdist%2Fb.712f4ace87ddf3097af1.js?%24io=https%3A%2F%2Fduckduckgo.com",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8080/~/sj/60gn2km7/3ulcw5q8/https%3A%2F%2Fduckduckgo.com%2Fdist%2Fs.69e26b4f1d97263507b9.css?%24io=https%3A%2F%2Fduckduckgo.com",
+        "method": "GET",
+        "resource": "stylesheet"
+      },
+      {
+        "url": "http://127.0.0.1:8080/~/sj/60gn2km7/3ulcw5q8/https%3A%2F%2Fduckduckgo.com%2Fdist%2Flib%2Fl.91ac3e5be1882af0958c.js?%24io=https%3A%2F%2Fduckduckgo.com",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8080/~/sj/60gn2km7/3ulcw5q8/https%3A%2F%2Fduckduckgo.com%2Fdist%2Futil%2Fu.34a5704c516b86d37e93.js?%24io=https%3A%2F%2Fduckduckgo.com",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8080/~/sj/60gn2km7/3ulcw5q8/https%3A%2F%2Fduckduckgo.com%2Fdist%2Fr.ba4f60e00249ec362752.css?%24io=https%3A%2F%2Fduckduckgo.com",
+        "method": "GET",
+        "resource": "stylesheet"
+      },
+      {
+        "url": "http://127.0.0.1:8080/~/sj/60gn2km7/3ulcw5q8/https%3A%2F%2Flinks.duckduckgo.com%2Fd.js%3Fq%3Daerospace%2520engineering%26t%3DA%26l%3Dus-en%26s%3D0%26ct%3DUS%26vqd%3D4-278077995709957435708487810214263288090%26bing_market%3Den-US%26p_ent%3Doccupation%26ex%3D-1%26dp%3DdAdi_q3ybRvp9GvIvUCGw8lW0h3DXBiK7O8a-xyCSSu6jdLvZk452H7oGww9mA0pWJdQWHjvCG8DhXmLDCLIlkJOwPf-XJZNDzyAJe09f1qWCSqF376y6GENmZzZ4pxa7gl6LEcW3e1Pb0yGL19BUbaKyme57GwClwh24p-UStAFbqMsjn0mf0ge1_Iav7mXNSc9lPybs8fbE0YDBSYmDsvIavEoR4KEc1cdnIK_PHs.lHnwyc6aIwl8pygcAi74eQ%26wpa%3DAerospace%2520engineering%26wpl%3Den%26perf_id%3D1036905580300455%26parent_perf_id%3D8b9401bfc58c6a69%26perf_sampled%3D0%26host_region%3Dusw%26sp%3D0%26dfrsp%3D1%26baa%3D1%26bpa%3D1%26wrap%3D1%26aps%3D0%26journey_id%3D9754dfdc5c2c4d3621a29b1f4a7ff9f8%26biaexp%3Db%26desktopadclickablecontentexp%3Db%26discussionsciexp%3Db%26litexp%3Dc%26msvrtexp%3Db%26searchbarexp%3Db%26weatherexp%3Db%26you_news_verticalexp%3Db?%24io=https%3A%2F%2Fduckduckgo.com",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8080/~/sj/60gn2km7/3ulcw5q8/https%3A%2F%2Fduckduckgo.com%2Fdist%2Flocale%2Fen_US.e3d82de8967f9193968145078bf10df2.js?%24io=https%3A%2F%2Fduckduckgo.com",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8080/~/sj/60gn2km7/3ulcw5q8/https%3A%2F%2Fduckduckgo.com%2Fdist%2Fwpl.main.cd2e3da837220d6cd731.css?%24io=https%3A%2F%2Fduckduckgo.com",
+        "method": "GET",
+        "resource": "stylesheet"
+      },
+      {
+        "url": "http://127.0.0.1:8080/~/sj/60gn2km7/3ulcw5q8/https%3A%2F%2Fduckduckgo.com%2Fdist%2Fd.ce11ad1732b112b7ecdd.js?%24io=https%3A%2F%2Fduckduckgo.com",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8080/~/sj/60gn2km7/3ulcw5q8/https%3A%2F%2Fduckduckgo.com%2Fdist%2Fwpmv.6fd934370f71967264af.js?%24module=module&%24io=https%3A%2F%2Fduckduckgo.com",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8080/~/sj/60gn2km7/3ulcw5q8/https%3A%2F%2Fduckduckgo.com%2Fdist%2Fg.e16e52ecb4e7b1073aec.js?%24io=https%3A%2F%2Fduckduckgo.com",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8080/~/sj/60gn2km7/3ulcw5q8/https%3A%2F%2Fduckduckgo.com%2Fdist%2Fwpm.main.984ad889379c5ba4523f.js?%24module=module&%24io=https%3A%2F%2Fduckduckgo.com",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8080/~/sj/60gn2km7/3ulcw5q8/https%3A%2F%2Fduckduckgo.com%2Fassets%2Flogo_header.v109.svg?%24io=https%3A%2F%2Fduckduckgo.com",
+        "method": "GET",
+        "resource": "image"
+      }
+    ],
+    "responses": [
+      {
+        "url": "http://127.0.0.1:8080/?url=https%3A%2F%2Fduckduckgo.com%2F%3Fq%3Daerospace%2520engineering",
+        "status": 200,
+        "resource": "document",
+        "headers": {
+          "content-type": "text/html; charset=utf-8"
+        },
+        "body": "<!doctype html>\r\n<html lang=\"en\">\r\n<head>\r\n  <meta charset=\"utf-8\">\r\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\r\n  <title>Scramjet V2</title>\r\n  <link rel=\"stylesheet\" href=\"/style.css\">\r\n  <link rel=\"preload\" href=\"/scram/scramjet.js\" as=\"script\">\r\n  <link rel=\"preload\" href=\"/controller/controller.api.js\" as=\"script\">\r\n  <link rel=\"preload\" href=\"/scram/scramjet.wasm\" as=\"fetch\" crossorigin=\"anonymous\">\r\n  <link rel=\"modulepreload\" href=\"/libcurl/index.mjs\">\r\n  <script type=\"module\" src=\"/app.js\"></script>\r\n</head>\r\n<body>\r\n  <header>\r\n    <h1 class=\"brand\">scramjet v2</h1>\r\n    <form id=\"address-form\" role=\"search\">\r\n      <label for=\"address\" class=\"visually-hidden\">Website or search</label>\r\n      <input id=\"address\" type=\"text\" autocomplete=\"off\" autocapitalize=\"off\" spellcheck=\"false\" placeholder=\"Search or enter a URL\" required>\r\n      <label for=\"search-engine\" class=\"visually-hidden\">Search engine</label>\r\n      <select id=\"search-engine\" aria-label=\"Search engine\" title=\"Search engine\">\r\n        <option value=\"duckduckgo\">DuckDuckGo</option>\r\n        <option value=\"html\">DuckDuckGo HTML</option>\r\n        <option value=\"ecosia\">Ecosia</option>\r\n      </select>\r\n      <button id=\"go\" type=\"submit\" disabled>go</button>\r\n      <a class=\"home\" href=\"/\">reset</a>\r\n    </form>\r\n  </header>\r\n  <div class=\"stats\">\r\n    <p id=\"status\" role=\"status\" aria-live=\"polite\">Starting proxy...</p>\r\n    <p class=\"load-stat\"><b>load time:</b> <output id=\"load-time\" aria-live=\"polite\" title=\"Time from submission to the frame load event; quick links include "
+      },
+      {
+        "url": "http://127.0.0.1:8080/scram/scramjet.js",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "content-type": "text/javascript; charset=utf-8"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:8080/controller/controller.api.js",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "content-type": "text/javascript; charset=utf-8"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:8080/libcurl/index.mjs",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "content-type": "text/javascript; charset=utf-8"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:8080/scram/scramjet.wasm",
+        "status": 200,
+        "resource": "fetch",
+        "headers": {
+          "content-type": "application/wasm"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:8080/app.js",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "content-type": "text/javascript; charset=utf-8"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:8080/navigation.js",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "content-type": "text/javascript; charset=utf-8"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:8080/~/sj/60gn2km7/3ulcw5q8/https%3A%2F%2Fduckduckgo.com%2F%3Fq%3Daerospace%2520engineering",
+        "status": 200,
+        "resource": "document",
+        "headers": {
+          "server": "nginx",
+          "content-type": "text/html; charset=utf-8",
+          "content-encoding": "br"
+        },
+        "body_error": "Response.text: Protocol error (Network.getResponseBody): Component returned failure code: 0x804b001b (NS_ERROR_INVALID_CONTENT_ENCODING) [nsIStreamListener.onDataAvailable]"
+      },
+      {
+        "url": "http://127.0.0.1:8080/scram/scramjet.js",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "content-type": "text/javascript; charset=utf-8"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:8080/controller/controller.inject.js",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "content-type": "text/javascript; charset=utf-8"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:8080/scram/scramjet.wasm",
+        "status": 200,
+        "resource": "fetch",
+        "headers": {
+          "content-type": "application/wasm"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:8080/~/sj/60gn2km7/3ulcw5q8/scramjet.wasm.js",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "content-type": "application/javascript"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:8080/~/sj/60gn2km7/3ulcw5q8/https%3A%2F%2Fduckduckgo.com%2Fdist%2Fb.712f4ace87ddf3097af1.js?%24io=https%3A%2F%2Fduckduckgo.com",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "server": "nginx",
+          "content-type": "application/x-javascript",
+          "content-encoding": "br"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:8080/~/sj/60gn2km7/3ulcw5q8/https%3A%2F%2Fduckduckgo.com%2Fdist%2Flib%2Fl.91ac3e5be1882af0958c.js?%24io=https%3A%2F%2Fduckduckgo.com",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "server": "nginx",
+          "content-type": "application/x-javascript",
+          "content-encoding": "br"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:8080/~/sj/60gn2km7/3ulcw5q8/https%3A%2F%2Fduckduckgo.com%2Fdist%2Futil%2Fu.34a5704c516b86d37e93.js?%24io=https%3A%2F%2Fduckduckgo.com",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "server": "nginx",
+          "content-type": "application/x-javascript",
+          "content-encoding": "br"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:8080/~/sj/60gn2km7/3ulcw5q8/https%3A%2F%2Flinks.duckduckgo.com%2Fd.js%3Fq%3Daerospace%2520engineering%26t%3DA%26l%3Dus-en%26s%3D0%26ct%3DUS%26vqd%3D4-278077995709957435708487810214263288090%26bing_market%3Den-US%26p_ent%3Doccupation%26ex%3D-1%26dp%3DdAdi_q3ybRvp9GvIvUCGw8lW0h3DXBiK7O8a-xyCSSu6jdLvZk452H7oGww9mA0pWJdQWHjvCG8DhXmLDCLIlkJOwPf-XJZNDzyAJe09f1qWCSqF376y6GENmZzZ4pxa7gl6LEcW3e1Pb0yGL19BUbaKyme57GwClwh24p-UStAFbqMsjn0mf0ge1_Iav7mXNSc9lPybs8fbE0YDBSYmDsvIavEoR4KEc1cdnIK_PHs.lHnwyc6aIwl8pygcAi74eQ%26wpa%3DAerospace%2520engineering%26wpl%3Den%26perf_id%3D1036905580300455%26parent_perf_id%3D8b9401bfc58c6a69%26perf_sampled%3D0%26host_region%3Dusw%26sp%3D0%26dfrsp%3D1%26baa%3D1%26bpa%3D1%26wrap%3D1%26aps%3D0%26journey_id%3D9754dfdc5c2c4d3621a29b1f4a7ff9f8%26biaexp%3Db%26desktopadclickablecontentexp%3Db%26discussionsciexp%3Db%26litexp%3Dc%26msvrtexp%3Db%26searchbarexp%3Db%26weatherexp%3Db%26you_news_verticalexp%3Db?%24io=https%3A%2F%2Fduckduckgo.com",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "server": "nginx",
+          "content-type": "application/x-javascript; charset=UTF-8",
+          "content-encoding": "br"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:8080/~/sj/60gn2km7/3ulcw5q8/https%3A%2F%2Fduckduckgo.com%2Fdist%2Flocale%2Fen_US.e3d82de8967f9193968145078bf10df2.js?%24io=https%3A%2F%2Fduckduckgo.com",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "server": "nginx",
+          "content-type": "application/x-javascript",
+          "content-encoding": "br"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:8080/~/sj/60gn2km7/3ulcw5q8/https%3A%2F%2Fduckduckgo.com%2Fdist%2Fd.ce11ad1732b112b7ecdd.js?%24io=https%3A%2F%2Fduckduckgo.com",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "server": "nginx",
+          "content-type": "application/x-javascript",
+          "content-encoding": "br"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:8080/~/sj/60gn2km7/3ulcw5q8/https%3A%2F%2Fduckduckgo.com%2Fdist%2Fwpmv.6fd934370f71967264af.js?%24module=module&%24io=https%3A%2F%2Fduckduckgo.com",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "server": "nginx",
+          "content-type": "application/x-javascript",
+          "content-encoding": "br"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:8080/~/sj/60gn2km7/3ulcw5q8/https%3A%2F%2Fduckduckgo.com%2Fdist%2Fg.e16e52ecb4e7b1073aec.js?%24io=https%3A%2F%2Fduckduckgo.com",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "server": "nginx",
+          "content-type": "application/x-javascript",
+          "content-encoding": "br"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:8080/~/sj/60gn2km7/3ulcw5q8/https%3A%2F%2Fduckduckgo.com%2Fdist%2Fwpm.main.984ad889379c5ba4523f.js?%24module=module&%24io=https%3A%2F%2Fduckduckgo.com",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "server": "nginx",
+          "content-type": "application/x-javascript",
+          "content-encoding": "br"
+        }
+      }
+    ],
+    "request_failures": [],
+    "page_errors": [],
+    "console_errors": [],
+    "websockets": [
+      {
+        "url": "ws://127.0.0.1:8080/wisp/"
+      }
+    ]
+  },
+  {
+    "browser": "firefox",
+    "deployment": "local",
+    "engine": "html",
+    "target": "https://html.duckduckgo.com/html/?q=aerospace%20engineering",
+    "shell_response": 200,
+    "shell_url": "http://127.0.0.1:8080/?url=https%3A%2F%2Fhtml.duckduckgo.com%2Fhtml%2F%3Fq%3Daerospace%2520engineering",
+    "shell_title": "Scramjet V2",
+    "frame_url": "http://127.0.0.1:8080/~/sj/r6zguqhn/lczikh07/https%3A%2F%2Fhtml.duckduckgo.com%2Fhtml%2F%3Fq%3Daerospace%2520engineering",
+    "frame_text": " \nAerospace engineering\nAerospace engineering is the primary field of engineering concerned with the development of aircraft and spacecraft. It has two major and overlapping branches: aeronautical engineering and astronautical engineering. Avionics engineering is similar, but deals with the electronics side of aerospace engineering. \"Aeronautical engineering\" was the original term for the field. More at Wikipedia\nAerospace engineering - Wikipedia\n en.wikipedia.org/wiki/Aerospace_engineering\nAerospace engineering is the primary field of engineering concerned with the development of aircraft and spacecraft. [3] It has two major and overlapping branches: aeronautical engineering and astronautical engineering.\nAerospace engineering | Design, Manufacturing & Testing | Britannica\n www.britannica.com/technology/aerospace-engineering\nAerospace engineering, field of engineering concerned with the design, development, construction, testing, and operation of vehicles operating in the Earth's atmosphere or in outer space.\nWelcome! | Department of Aerospace Engineering | SDSU\n aerospace.sdsu.edu\nAerospace Engineering Come Fly With US! The Aerospace Engineering Department at SDSU provides education and training in aerospace engineering principles and state-of-the-art practice that emphasizes problem solving, multidisciplinary team work, and ethical engineering practice.\nWhat Is Aerospace Engineering? A Complete Overview\n engineersuniverse.com/studios/aerospace/what-is-aerospace-engineering\nWhat aerospace engineers actually design and build, the difference between aeronautical and astrona",
+    "result_count": 10,
+    "status": "PASS",
+    "service_workers": [],
+    "frame_count": 2,
+    "status_text": "Opening website...",
+    "load_time": "loading...",
+    "requests": [
+      {
+        "url": "http://127.0.0.1:8080/?url=https%3A%2F%2Fhtml.duckduckgo.com%2Fhtml%2F%3Fq%3Daerospace%2520engineering",
+        "method": "GET",
+        "resource": "document"
+      },
+      {
+        "url": "http://127.0.0.1:8080/style.css",
+        "method": "GET",
+        "resource": "stylesheet"
+      },
+      {
+        "url": "http://127.0.0.1:8080/scram/scramjet.js",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8080/controller/controller.api.js",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8080/scram/scramjet.wasm",
+        "method": "GET",
+        "resource": "fetch"
+      },
+      {
+        "url": "http://127.0.0.1:8080/libcurl/index.mjs",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8080/app.js",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8080/navigation.js",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8080/wisp/",
+        "method": "GET",
+        "resource": "websocket"
+      },
+      {
+        "url": "http://127.0.0.1:8080/~/sj/r6zguqhn/lczikh07/https%3A%2F%2Fhtml.duckduckgo.com%2Fhtml%2F%3Fq%3Daerospace%2520engineering",
+        "method": "GET",
+        "resource": "document"
+      },
+      {
+        "url": "http://127.0.0.1:8080/scram/scramjet.js",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8080/controller/controller.inject.js",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8080/scram/scramjet.wasm",
+        "method": "GET",
+        "resource": "fetch"
+      },
+      {
+        "url": "http://127.0.0.1:8080/~/sj/r6zguqhn/lczikh07/scramjet.wasm.js",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8080/~/sj/r6zguqhn/lczikh07/https%3A%2F%2Fi.duckduckgo.com%2Fi%2F1131e185a9f65738.jpg?%24io=https%3A%2F%2Fhtml.duckduckgo.com",
+        "method": "GET",
+        "resource": "image"
+      },
+      {
+        "url": "http://127.0.0.1:8080/~/sj/r6zguqhn/lczikh07/https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fen.wikipedia.org.ico?%24io=https%3A%2F%2Fhtml.duckduckgo.com",
+        "method": "GET",
+        "resource": "image"
+      },
+      {
+        "url": "http://127.0.0.1:8080/~/sj/r6zguqhn/lczikh07/https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fmae.ucsd.edu.ico?%24io=https%3A%2F%2Fhtml.duckduckgo.com",
+        "method": "GET",
+        "resource": "image"
+      },
+      {
+        "url": "http://127.0.0.1:8080/~/sj/r6zguqhn/lczikh07/https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.bls.gov.ico?%24io=https%3A%2F%2Fhtml.duckduckgo.com",
+        "method": "GET",
+        "resource": "image"
+      },
+      {
+        "url": "http://127.0.0.1:8080/~/sj/r6zguqhn/lczikh07/https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.britannica.com.ico?%24io=https%3A%2F%2Fhtml.duckduckgo.com",
+        "method": "GET",
+        "resource": "image"
+      },
+      {
+        "url": "http://127.0.0.1:8080/~/sj/r6zguqhn/lczikh07/https%3A%2F%2Fduckduckgo.com%2Fdist%2Fh.40db1dfa329743dc7d0b.css?%24io=https%3A%2F%2Fhtml.duckduckgo.com",
+        "method": "GET",
+        "resource": "stylesheet"
+      },
+      {
+        "url": "http://127.0.0.1:8080/~/sj/r6zguqhn/lczikh07/https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fengineersuniverse.com.ico?%24io=https%3A%2F%2Fhtml.duckduckgo.com",
+        "method": "GET",
+        "resource": "image"
+      },
+      {
+        "url": "http://127.0.0.1:8080/~/sj/r6zguqhn/lczikh07/https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Faerospace.sdsu.edu.ico?%24io=https%3A%2F%2Fhtml.duckduckgo.com",
+        "method": "GET",
+        "resource": "image"
+      },
+      {
+        "url": "http://127.0.0.1:8080/~/sj/r6zguqhn/lczikh07/https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.careerexplorer.com.ico?%24io=https%3A%2F%2Fhtml.duckduckgo.com",
+        "method": "GET",
+        "resource": "image"
+      },
+      {
+        "url": "http://127.0.0.1:8080/~/sj/r6zguqhn/lczikh07/https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fedurank.org.ico?%24io=https%3A%2F%2Fhtml.duckduckgo.com",
+        "method": "GET",
+        "resource": "image"
+      },
+      {
+        "url": "http://127.0.0.1:8080/~/sj/r6zguqhn/lczikh07/https%3A%2F%2Fduckduckgo.com%2Ft%2Fsl_h?%24io=https%3A%2F%2Fhtml.duckduckgo.com",
+        "method": "GET",
+        "resource": "image"
+      },
+      {
+        "url": "http://127.0.0.1:8080/~/sj/r6zguqhn/lczikh07/https%3A%2F%2Fduckduckgo.com%2Fassets%2Flogo_header.v109.svg?%24io=https%3A%2F%2Fduckduckgo.com",
+        "method": "GET",
+        "resource": "image"
+      },
+      {
+        "url": "http://127.0.0.1:8080/~/sj/r6zguqhn/lczikh07/https%3A%2F%2Fduckduckgo.com%2Fassets%2Floupe_gray.png?%24io=https%3A%2F%2Fduckduckgo.com",
+        "method": "GET",
+        "resource": "image"
+      },
+      {
+        "url": "http://127.0.0.1:8080/~/sj/r6zguqhn/lczikh07/https%3A%2F%2Fduckduckgo.com%2Fassets%2Fchevron.png?%24io=https%3A%2F%2Fduckduckgo.com",
+        "method": "GET",
+        "resource": "image"
+      }
+    ],
+    "responses": [
+      {
+        "url": "http://127.0.0.1:8080/?url=https%3A%2F%2Fhtml.duckduckgo.com%2Fhtml%2F%3Fq%3Daerospace%2520engineering",
+        "status": 200,
+        "resource": "document",
+        "headers": {
+          "content-type": "text/html; charset=utf-8"
+        },
+        "body": "<!doctype html>\r\n<html lang=\"en\">\r\n<head>\r\n  <meta charset=\"utf-8\">\r\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\r\n  <title>Scramjet V2</title>\r\n  <link rel=\"stylesheet\" href=\"/style.css\">\r\n  <link rel=\"preload\" href=\"/scram/scramjet.js\" as=\"script\">\r\n  <link rel=\"preload\" href=\"/controller/controller.api.js\" as=\"script\">\r\n  <link rel=\"preload\" href=\"/scram/scramjet.wasm\" as=\"fetch\" crossorigin=\"anonymous\">\r\n  <link rel=\"modulepreload\" href=\"/libcurl/index.mjs\">\r\n  <script type=\"module\" src=\"/app.js\"></script>\r\n</head>\r\n<body>\r\n  <header>\r\n    <h1 class=\"brand\">scramjet v2</h1>\r\n    <form id=\"address-form\" role=\"search\">\r\n      <label for=\"address\" class=\"visually-hidden\">Website or search</label>\r\n      <input id=\"address\" type=\"text\" autocomplete=\"off\" autocapitalize=\"off\" spellcheck=\"false\" placeholder=\"Search or enter a URL\" required>\r\n      <label for=\"search-engine\" class=\"visually-hidden\">Search engine</label>\r\n      <select id=\"search-engine\" aria-label=\"Search engine\" title=\"Search engine\">\r\n        <option value=\"duckduckgo\">DuckDuckGo</option>\r\n        <option value=\"html\">DuckDuckGo HTML</option>\r\n        <option value=\"ecosia\">Ecosia</option>\r\n      </select>\r\n      <button id=\"go\" type=\"submit\" disabled>go</button>\r\n      <a class=\"home\" href=\"/\">reset</a>\r\n    </form>\r\n  </header>\r\n  <div class=\"stats\">\r\n    <p id=\"status\" role=\"status\" aria-live=\"polite\">Starting proxy...</p>\r\n    <p class=\"load-stat\"><b>load time:</b> <output id=\"load-time\" aria-live=\"polite\" title=\"Time from submission to the frame load event; quick links include "
+      },
+      {
+        "url": "http://127.0.0.1:8080/controller/controller.api.js",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "content-type": "text/javascript; charset=utf-8"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:8080/scram/scramjet.js",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "content-type": "text/javascript; charset=utf-8"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:8080/scram/scramjet.wasm",
+        "status": 200,
+        "resource": "fetch",
+        "headers": {
+          "content-type": "application/wasm"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:8080/libcurl/index.mjs",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "content-type": "text/javascript; charset=utf-8"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:8080/app.js",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "content-type": "text/javascript; charset=utf-8"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:8080/navigation.js",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "content-type": "text/javascript; charset=utf-8"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:8080/~/sj/r6zguqhn/lczikh07/https%3A%2F%2Fhtml.duckduckgo.com%2Fhtml%2F%3Fq%3Daerospace%2520engineering",
+        "status": 200,
+        "resource": "document",
+        "headers": {
+          "server": "nginx",
+          "content-type": "text/html; charset=utf-8",
+          "content-encoding": "br"
+        },
+        "body_error": "Response.text: Protocol error (Network.getResponseBody): Component returned failure code: 0x804b001b (NS_ERROR_INVALID_CONTENT_ENCODING) [nsIStreamListener.onDataAvailable]"
+      },
+      {
+        "url": "http://127.0.0.1:8080/scram/scramjet.js",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "content-type": "text/javascript; charset=utf-8"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:8080/controller/controller.inject.js",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "content-type": "text/javascript; charset=utf-8"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:8080/scram/scramjet.wasm",
+        "status": 200,
+        "resource": "fetch",
+        "headers": {
+          "content-type": "application/wasm"
+        }
+      },
+      {
+        "url": "http://127.0.0.1:8080/~/sj/r6zguqhn/lczikh07/scramjet.wasm.js",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "content-type": "application/javascript"
+        }
+      }
+    ],
+    "request_failures": [],
+    "page_errors": [],
+    "console_errors": [],
+    "websockets": [
+      {
+        "url": "ws://127.0.0.1:8080/wisp/"
+      }
+    ]
+  },
+  {
+    "browser": "firefox",
+    "deployment": "production",
+    "engine": "standard",
+    "target": "https://duckduckgo.com/?q=aerospace%20engineering",
+    "shell_response": 200,
+    "shell_url": "https://scramjet-v2-a21w.onrender.com/?url=https%3A%2F%2Fduckduckgo.com%2F%3Fq%3Daerospace%2520engineering",
+    "shell_title": "Scramjet V2",
+    "frame_url": "https://scramjet-v2-a21w.onrender.com/~/sj/aqkdzmve/cdd8jjsa/https%3A%2F%2Fduckduckgo.com%2F%3Fq%3Daerospace%2520engineering",
+    "frame_text": "",
+    "result_count": 0,
+    "status": "DESTINATION_RESPONSE_WITHOUT_RESULTS",
+    "service_workers": [],
+    "frame_count": 2,
+    "status_text": "Opening website...",
+    "load_time": "loading...",
+    "requests": [
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/?url=https%3A%2F%2Fduckduckgo.com%2F%3Fq%3Daerospace%2520engineering",
+        "method": "GET",
+        "resource": "document"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/style.css",
+        "method": "GET",
+        "resource": "stylesheet"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/scram/scramjet.js",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/controller/controller.api.js",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/scram/scramjet.wasm",
+        "method": "GET",
+        "resource": "fetch"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/libcurl/index.mjs",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/app.js",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/navigation.js",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/wisp/",
+        "method": "GET",
+        "resource": "websocket"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/~/sj/aqkdzmve/cdd8jjsa/https%3A%2F%2Fduckduckgo.com%2F%3Fq%3Daerospace%2520engineering",
+        "method": "GET",
+        "resource": "document"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/scram/scramjet.js",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/controller/controller.inject.js",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/scram/scramjet.wasm",
+        "method": "GET",
+        "resource": "fetch"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/~/sj/aqkdzmve/cdd8jjsa/scramjet.wasm.js",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/~/sj/aqkdzmve/cdd8jjsa/https%3A%2F%2Fduckduckgo.com%2Ffont%2FDuckSansProduct-Regular.woff2?%24io=https%3A%2F%2Fduckduckgo.com",
+        "method": "GET",
+        "resource": "font"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/~/sj/aqkdzmve/cdd8jjsa/https%3A%2F%2Fduckduckgo.com%2Ffont%2FDuckSansProduct-Medium.woff2?%24io=https%3A%2F%2Fduckduckgo.com",
+        "method": "GET",
+        "resource": "font"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/~/sj/aqkdzmve/cdd8jjsa/https%3A%2F%2Fduckduckgo.com%2Ffont%2FDuckSansProduct-Bold.woff2?%24io=https%3A%2F%2Fduckduckgo.com",
+        "method": "GET",
+        "resource": "font"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/~/sj/aqkdzmve/cdd8jjsa/https%3A%2F%2Fduckduckgo.com%2Fdist%2Fb.712f4ace87ddf3097af1.js?%24io=https%3A%2F%2Fduckduckgo.com",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/~/sj/aqkdzmve/cdd8jjsa/https%3A%2F%2Flinks.duckduckgo.com%2Fd.js%3Fq%3Daerospace%2520engineering%26t%3DA%26l%3Dus-en%26s%3D0%26ct%3DUS%26vqd%3D4-278077995709957435708487810214263288090%26bing_market%3Den-US%26p_ent%3Doccupation%26ex%3D-1%26dp%3DdAdi_q3ybRvp9GvIvUCGw8lW0h3DXBiK7O8a-xyCSSu6jdLvZk452H7oGww9mA0pWJdQWHjvCG8DhXmLDCLIlkJOwPf-XJZNDzyAJe09f1qWCSqF376y6GENmZzZ4pxa7gl6LEcW3e1Pb0yGL19BUbaKyme57GwClwh24p-UStAFbqMsjn0mf0ge1_Iav7mXNSc9lPybs8fbE0YDBSYmDsvIavEoR4KEc1cdnIK_PHs.lHnwyc6aIwl8pygcAi74eQ%26wpa%3DAerospace%2520engineering%26wpl%3Den%26perf_id%3D1036905580300455%26parent_perf_id%3D8b9401bfc58c6a69%26perf_sampled%3D0%26host_region%3Dusw%26sp%3D0%26dfrsp%3D1%26baa%3D1%26bpa%3D1%26wrap%3D1%26aps%3D0%26journey_id%3D9754dfdc5c2c4d3621a29b1f4a7ff9f8%26biaexp%3Db%26desktopadclickablecontentexp%3Db%26discussionsciexp%3Db%26litexp%3Dc%26msvrtexp%3Db%26searchbarexp%3Db%26weatherexp%3Db%26you_news_verticalexp%3Db?%24io=https%3A%2F%2Fduckduckgo.com",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/~/sj/aqkdzmve/cdd8jjsa/https%3A%2F%2Fduckduckgo.com%2Fdist%2Fs.69e26b4f1d97263507b9.css?%24io=https%3A%2F%2Fduckduckgo.com",
+        "method": "GET",
+        "resource": "stylesheet"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/~/sj/aqkdzmve/cdd8jjsa/https%3A%2F%2Fduckduckgo.com%2Fdist%2Flib%2Fl.91ac3e5be1882af0958c.js?%24io=https%3A%2F%2Fduckduckgo.com",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/~/sj/aqkdzmve/cdd8jjsa/https%3A%2F%2Fduckduckgo.com%2Fdist%2Futil%2Fu.34a5704c516b86d37e93.js?%24io=https%3A%2F%2Fduckduckgo.com",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/~/sj/aqkdzmve/cdd8jjsa/https%3A%2F%2Fduckduckgo.com%2Fdist%2Fr.ba4f60e00249ec362752.css?%24io=https%3A%2F%2Fduckduckgo.com",
+        "method": "GET",
+        "resource": "stylesheet"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/~/sj/aqkdzmve/cdd8jjsa/https%3A%2F%2Fduckduckgo.com%2Fdist%2Flocale%2Fen_US.e3d82de8967f9193968145078bf10df2.js?%24io=https%3A%2F%2Fduckduckgo.com",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/~/sj/aqkdzmve/cdd8jjsa/https%3A%2F%2Fduckduckgo.com%2Fdist%2Fwpl.main.cd2e3da837220d6cd731.css?%24io=https%3A%2F%2Fduckduckgo.com",
+        "method": "GET",
+        "resource": "stylesheet"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/~/sj/aqkdzmve/cdd8jjsa/https%3A%2F%2Fduckduckgo.com%2Fdist%2Fd.ce11ad1732b112b7ecdd.js?%24io=https%3A%2F%2Fduckduckgo.com",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/~/sj/aqkdzmve/cdd8jjsa/https%3A%2F%2Fduckduckgo.com%2Fdist%2Fg.e16e52ecb4e7b1073aec.js?%24io=https%3A%2F%2Fduckduckgo.com",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/~/sj/aqkdzmve/cdd8jjsa/https%3A%2F%2Fduckduckgo.com%2Fdist%2Fwpmv.6fd934370f71967264af.js?%24module=module&%24io=https%3A%2F%2Fduckduckgo.com",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/~/sj/aqkdzmve/cdd8jjsa/https%3A%2F%2Fduckduckgo.com%2Fdist%2Fwpm.main.984ad889379c5ba4523f.js?%24module=module&%24io=https%3A%2F%2Fduckduckgo.com",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/~/sj/aqkdzmve/cdd8jjsa/https%3A%2F%2Fduckduckgo.com%2Fassets%2Flogo_header.v109.svg?%24io=https%3A%2F%2Fduckduckgo.com",
+        "method": "GET",
+        "resource": "image"
+      }
+    ],
+    "responses": [
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/?url=https%3A%2F%2Fduckduckgo.com%2F%3Fq%3Daerospace%2520engineering",
+        "status": 200,
+        "resource": "document",
+        "headers": {
+          "content-type": "text/html; charset=utf-8",
+          "content-encoding": "br",
+          "server": "cloudflare"
+        },
+        "body": "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>Scramjet V2</title>\n  <link rel=\"stylesheet\" href=\"/style.css\">\n  <link rel=\"preload\" href=\"/scram/scramjet.js\" as=\"script\">\n  <link rel=\"preload\" href=\"/controller/controller.api.js\" as=\"script\">\n  <link rel=\"preload\" href=\"/scram/scramjet.wasm\" as=\"fetch\" crossorigin=\"anonymous\">\n  <link rel=\"modulepreload\" href=\"/libcurl/index.mjs\">\n  <script type=\"module\" src=\"/app.js\"></script>\n</head>\n<body>\n  <header>\n    <h1 class=\"brand\">scramjet v2</h1>\n    <form id=\"address-form\" role=\"search\">\n      <label for=\"address\" class=\"visually-hidden\">Website or search</label>\n      <input id=\"address\" type=\"text\" autocomplete=\"off\" autocapitalize=\"off\" spellcheck=\"false\" placeholder=\"Search or enter a URL\" required>\n      <label for=\"search-engine\" class=\"visually-hidden\">Search engine</label>\n      <select id=\"search-engine\" aria-label=\"Search engine\" title=\"Search engine\">\n        <option value=\"duckduckgo\">DuckDuckGo</option>\n        <option value=\"html\">DuckDuckGo HTML</option>\n        <option value=\"ecosia\">Ecosia</option>\n      </select>\n      <button id=\"go\" type=\"submit\" disabled>go</button>\n      <a class=\"home\" href=\"/\">reset</a>\n    </form>\n  </header>\n  <div class=\"stats\">\n    <p id=\"status\" role=\"status\" aria-live=\"polite\">Starting proxy...</p>\n    <p class=\"load-stat\"><b>load time:</b> <output id=\"load-time\" aria-live=\"polite\" title=\"Time from submission to the frame load event; quick links include proxy initialization.\">\u2014</outpu"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/controller/controller.api.js",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "content-type": "text/javascript; charset=utf-8",
+          "content-encoding": "br",
+          "server": "cloudflare"
+        }
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/scram/scramjet.js",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "content-type": "text/javascript; charset=utf-8",
+          "content-encoding": "br",
+          "server": "cloudflare"
+        }
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/libcurl/index.mjs",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "content-type": "text/javascript; charset=utf-8",
+          "content-encoding": "br",
+          "server": "cloudflare"
+        }
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/scram/scramjet.wasm",
+        "status": 200,
+        "resource": "fetch",
+        "headers": {
+          "content-type": "application/wasm",
+          "content-encoding": "br",
+          "server": "cloudflare"
+        }
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/app.js",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "content-type": "text/javascript; charset=utf-8",
+          "content-encoding": "br",
+          "server": "cloudflare"
+        }
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/navigation.js",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "content-type": "text/javascript; charset=utf-8",
+          "content-encoding": "br",
+          "server": "cloudflare"
+        }
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/~/sj/aqkdzmve/cdd8jjsa/https%3A%2F%2Fduckduckgo.com%2F%3Fq%3Daerospace%2520engineering",
+        "status": 200,
+        "resource": "document",
+        "headers": {
+          "server": "nginx",
+          "content-type": "text/html; charset=utf-8",
+          "content-encoding": "br"
+        },
+        "body_error": "Response.text: Protocol error (Network.getResponseBody): Component returned failure code: 0x804b001b (NS_ERROR_INVALID_CONTENT_ENCODING) [nsIStreamListener.onDataAvailable]"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/scram/scramjet.js",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "content-type": "text/javascript; charset=utf-8",
+          "content-encoding": "br",
+          "server": "cloudflare"
+        }
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/scram/scramjet.wasm",
+        "status": 200,
+        "resource": "fetch",
+        "headers": {
+          "content-type": "application/wasm",
+          "content-encoding": "br",
+          "server": "cloudflare"
+        }
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/~/sj/aqkdzmve/cdd8jjsa/scramjet.wasm.js",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "content-type": "application/javascript"
+        }
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/controller/controller.inject.js",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "content-type": "text/javascript; charset=utf-8",
+          "content-encoding": "br",
+          "server": "cloudflare"
+        }
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/~/sj/aqkdzmve/cdd8jjsa/https%3A%2F%2Fduckduckgo.com%2Fdist%2Fb.712f4ace87ddf3097af1.js?%24io=https%3A%2F%2Fduckduckgo.com",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "server": "nginx",
+          "content-type": "application/x-javascript",
+          "content-encoding": "br"
+        }
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/~/sj/aqkdzmve/cdd8jjsa/https%3A%2F%2Flinks.duckduckgo.com%2Fd.js%3Fq%3Daerospace%2520engineering%26t%3DA%26l%3Dus-en%26s%3D0%26ct%3DUS%26vqd%3D4-278077995709957435708487810214263288090%26bing_market%3Den-US%26p_ent%3Doccupation%26ex%3D-1%26dp%3DdAdi_q3ybRvp9GvIvUCGw8lW0h3DXBiK7O8a-xyCSSu6jdLvZk452H7oGww9mA0pWJdQWHjvCG8DhXmLDCLIlkJOwPf-XJZNDzyAJe09f1qWCSqF376y6GENmZzZ4pxa7gl6LEcW3e1Pb0yGL19BUbaKyme57GwClwh24p-UStAFbqMsjn0mf0ge1_Iav7mXNSc9lPybs8fbE0YDBSYmDsvIavEoR4KEc1cdnIK_PHs.lHnwyc6aIwl8pygcAi74eQ%26wpa%3DAerospace%2520engineering%26wpl%3Den%26perf_id%3D1036905580300455%26parent_perf_id%3D8b9401bfc58c6a69%26perf_sampled%3D0%26host_region%3Dusw%26sp%3D0%26dfrsp%3D1%26baa%3D1%26bpa%3D1%26wrap%3D1%26aps%3D0%26journey_id%3D9754dfdc5c2c4d3621a29b1f4a7ff9f8%26biaexp%3Db%26desktopadclickablecontentexp%3Db%26discussionsciexp%3Db%26litexp%3Dc%26msvrtexp%3Db%26searchbarexp%3Db%26weatherexp%3Db%26you_news_verticalexp%3Db?%24io=https%3A%2F%2Fduckduckgo.com",
+        "status": 202,
+        "resource": "script",
+        "headers": {
+          "server": "nginx",
+          "content-type": "application/x-javascript; charset=UTF-8"
+        }
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/~/sj/aqkdzmve/cdd8jjsa/https%3A%2F%2Fduckduckgo.com%2Fdist%2Flib%2Fl.91ac3e5be1882af0958c.js?%24io=https%3A%2F%2Fduckduckgo.com",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "server": "nginx",
+          "content-type": "application/x-javascript",
+          "content-encoding": "br"
+        }
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/~/sj/aqkdzmve/cdd8jjsa/https%3A%2F%2Fduckduckgo.com%2Fdist%2Futil%2Fu.34a5704c516b86d37e93.js?%24io=https%3A%2F%2Fduckduckgo.com",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "server": "nginx",
+          "content-type": "application/x-javascript",
+          "content-encoding": "br"
+        }
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/~/sj/aqkdzmve/cdd8jjsa/https%3A%2F%2Fduckduckgo.com%2Fdist%2Flocale%2Fen_US.e3d82de8967f9193968145078bf10df2.js?%24io=https%3A%2F%2Fduckduckgo.com",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "server": "nginx",
+          "content-type": "application/x-javascript",
+          "content-encoding": "br"
+        }
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/~/sj/aqkdzmve/cdd8jjsa/https%3A%2F%2Fduckduckgo.com%2Fdist%2Fd.ce11ad1732b112b7ecdd.js?%24io=https%3A%2F%2Fduckduckgo.com",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "server": "nginx",
+          "content-type": "application/x-javascript",
+          "content-encoding": "br"
+        }
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/~/sj/aqkdzmve/cdd8jjsa/https%3A%2F%2Fduckduckgo.com%2Fdist%2Fg.e16e52ecb4e7b1073aec.js?%24io=https%3A%2F%2Fduckduckgo.com",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "server": "nginx",
+          "content-type": "application/x-javascript",
+          "content-encoding": "br"
+        }
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/~/sj/aqkdzmve/cdd8jjsa/https%3A%2F%2Fduckduckgo.com%2Fdist%2Fwpmv.6fd934370f71967264af.js?%24module=module&%24io=https%3A%2F%2Fduckduckgo.com",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "server": "nginx",
+          "content-type": "application/x-javascript",
+          "content-encoding": "br"
+        }
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/~/sj/aqkdzmve/cdd8jjsa/https%3A%2F%2Fduckduckgo.com%2Fdist%2Fwpm.main.984ad889379c5ba4523f.js?%24module=module&%24io=https%3A%2F%2Fduckduckgo.com",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "server": "nginx",
+          "content-type": "application/x-javascript",
+          "content-encoding": "br"
+        }
+      }
+    ],
+    "request_failures": [],
+    "page_errors": [],
+    "console_errors": [],
+    "websockets": [
+      {
+        "url": "wss://scramjet-v2-a21w.onrender.com/wisp/"
+      }
+    ]
+  },
+  {
+    "browser": "firefox",
+    "deployment": "production",
+    "engine": "html",
+    "target": "https://html.duckduckgo.com/html/?q=aerospace%20engineering",
+    "shell_response": 200,
+    "shell_url": "https://scramjet-v2-a21w.onrender.com/?url=https%3A%2F%2Fhtml.duckduckgo.com%2Fhtml%2F%3Fq%3Daerospace%2520engineering",
+    "shell_title": "Scramjet V2",
+    "frame_url": "https://scramjet-v2-a21w.onrender.com/~/sj/aweuply8/7whdmf93/https%3A%2F%2Fhtml.duckduckgo.com%2Fhtml%2F%3Fq%3Daerospace%2520engineering",
+    "frame_text": "\nDuckDuckGo\n\n\nUnfortunately, bots use DuckDuckGo too.\nPlease complete the following challenge to confirm this search was made by a human.\nSelect all squares containing a duck:\nSubmit\n\nImages not loading?\n\n",
+    "result_count": 0,
+    "status": "DESTINATION_RESPONSE_WITHOUT_RESULTS",
+    "service_workers": [],
+    "frame_count": 3,
+    "status_text": "Frame load finished. If the website is blank or displays an error, check the console.",
+    "load_time": "2751 ms",
+    "requests": [
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/?url=https%3A%2F%2Fhtml.duckduckgo.com%2Fhtml%2F%3Fq%3Daerospace%2520engineering",
+        "method": "GET",
+        "resource": "document"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/style.css",
+        "method": "GET",
+        "resource": "stylesheet"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/scram/scramjet.js",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/controller/controller.api.js",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/scram/scramjet.wasm",
+        "method": "GET",
+        "resource": "fetch"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/libcurl/index.mjs",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/app.js",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/navigation.js",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/wisp/",
+        "method": "GET",
+        "resource": "websocket"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/~/sj/aweuply8/7whdmf93/https%3A%2F%2Fhtml.duckduckgo.com%2Fhtml%2F%3Fq%3Daerospace%2520engineering",
+        "method": "GET",
+        "resource": "document"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/scram/scramjet.js",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/controller/controller.inject.js",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/scram/scramjet.wasm",
+        "method": "GET",
+        "resource": "fetch"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/~/sj/aweuply8/7whdmf93/https%3A%2F%2Fhtml.duckduckgo.com%2Ffont%2FProximaNova-Reg-webfont.woff2?%24io=https%3A%2F%2Fhtml.duckduckgo.com",
+        "method": "GET",
+        "resource": "font"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/~/sj/aweuply8/7whdmf93/https%3A%2F%2Fhtml.duckduckgo.com%2Ffont%2FProximaNova-Sbold-webfont.woff2?%24io=https%3A%2F%2Fhtml.duckduckgo.com",
+        "method": "GET",
+        "resource": "font"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/~/sj/aweuply8/7whdmf93/scramjet.wasm.js",
+        "method": "GET",
+        "resource": "script"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/~/sj/aweuply8/7whdmf93/https%3A%2F%2Fhtml.duckduckgo.com%2Fassets%2Fanomaly%2Fimages%2Fchallenge%2F5194e2cbb422bc09bf79d439a9ca361b.jpg?%24io=https%3A%2F%2Fhtml.duckduckgo.com",
+        "method": "GET",
+        "resource": "image"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/~/sj/aweuply8/7whdmf93/https%3A%2F%2Fhtml.duckduckgo.com%2Fassets%2Fanomaly%2Fimages%2Fchallenge%2F58bf6548953cd75254c1fa9a29d73ad7.jpg?%24io=https%3A%2F%2Fhtml.duckduckgo.com",
+        "method": "GET",
+        "resource": "image"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/~/sj/aweuply8/7whdmf93/https%3A%2F%2Fhtml.duckduckgo.com%2Fassets%2Fanomaly%2Fimages%2Fchallenge%2Fe088dcbdbc88abbc9b2b1a6da9d80fa5.jpg?%24io=https%3A%2F%2Fhtml.duckduckgo.com",
+        "method": "GET",
+        "resource": "image"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/~/sj/aweuply8/7whdmf93/https%3A%2F%2Fhtml.duckduckgo.com%2Fassets%2Fanomaly%2Fimages%2Fchallenge%2F7b4d8a614a53951afa11107fe8f0c83d.jpg?%24io=https%3A%2F%2Fhtml.duckduckgo.com",
+        "method": "GET",
+        "resource": "image"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/~/sj/aweuply8/7whdmf93/https%3A%2F%2Fduckduckgo.com%2Fdist%2Fl.4db20359cb90b7c3b91a.css?%24io=https%3A%2F%2Fhtml.duckduckgo.com",
+        "method": "GET",
+        "resource": "stylesheet"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/~/sj/aweuply8/7whdmf93/https%3A%2F%2Fhtml.duckduckgo.com%2Fassets%2Fanomaly%2Fimages%2Fchallenge%2Fd57d5bf363955f2d2ce7f7db6f1bd9d9.jpg?%24io=https%3A%2F%2Fhtml.duckduckgo.com",
+        "method": "GET",
+        "resource": "image"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/~/sj/aweuply8/7whdmf93/https%3A%2F%2Fhtml.duckduckgo.com%2Fassets%2Fanomaly%2Fimages%2Fchallenge%2F592f6dfca8ef5d728aa78eea6e6bba2c.jpg?%24io=https%3A%2F%2Fhtml.duckduckgo.com",
+        "method": "GET",
+        "resource": "image"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/~/sj/aweuply8/7whdmf93/https%3A%2F%2Fhtml.duckduckgo.com%2Fassets%2Fanomaly%2Fimages%2Fchallenge%2Fa51b8384b55e03aaa74acd0fdeb64e38.jpg?%24io=https%3A%2F%2Fhtml.duckduckgo.com",
+        "method": "GET",
+        "resource": "image"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/~/sj/aweuply8/7whdmf93/https%3A%2F%2Fduckduckgo.com%2Fdist%2Flc.e4363f4c4e05cdc2a4be.css?%24io=https%3A%2F%2Fhtml.duckduckgo.com",
+        "method": "GET",
+        "resource": "stylesheet"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/~/sj/aweuply8/7whdmf93/https%3A%2F%2Fhtml.duckduckgo.com%2Fassets%2Fanomaly%2Fimages%2Fchallenge%2F3d060c8a662c0eebee05e939a4833282.jpg?%24io=https%3A%2F%2Fhtml.duckduckgo.com",
+        "method": "GET",
+        "resource": "image"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/~/sj/aweuply8/7whdmf93/https%3A%2F%2Fhtml.duckduckgo.com%2Fassets%2Fanomaly%2Fimages%2Fchallenge%2F35cc3e263c8eec596bf09e1254441e69.jpg?%24io=https%3A%2F%2Fhtml.duckduckgo.com",
+        "method": "GET",
+        "resource": "image"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/~/sj/aweuply8/7whdmf93/https%3A%2F%2Fduckduckgo.com%2Ft%2Ftqadb%3F2325669%26s%3Dlite%26e%3D0%26o%3DGdXrb7eHqLVoe94Ir7g1mWMy2Y3Fb7DK8Ay6Fnnke58%253D%250A%26r%3Dusw%26gk%3Dd4cd0dabcf4caa22ad92fab40844c786%26iadb%3D0%26sc%3D1%26cc%3Dbotnet%26p%3D5194e2cbb422bc09bf79d439a9ca361b-58bf6548953cd75254c1fa9a29d73ad7-e088dcbdbc88abbc9b2b1a6da9d80fa5-7b4d8a614a53951afa11107fe8f0c83d-d57d5bf363955f2d2ce7f7db6f1bd9d9-592f6dfca8ef5d728aa78eea6e6bba2c-a51b8384b55e03aaa74acd0fdeb64e38-3d060c8a662c0eebee05e939a4833282-35cc3e263c8eec596bf09e1254441e69%26i%3D-1%26c%3Ddadb?%24io=https%3A%2F%2Fhtml.duckduckgo.com",
+        "method": "GET",
+        "resource": "image"
+      }
+    ],
+    "responses": [
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/?url=https%3A%2F%2Fhtml.duckduckgo.com%2Fhtml%2F%3Fq%3Daerospace%2520engineering",
+        "status": 200,
+        "resource": "document",
+        "headers": {
+          "content-type": "text/html; charset=utf-8",
+          "content-encoding": "br",
+          "server": "cloudflare"
+        },
+        "body": "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>Scramjet V2</title>\n  <link rel=\"stylesheet\" href=\"/style.css\">\n  <link rel=\"preload\" href=\"/scram/scramjet.js\" as=\"script\">\n  <link rel=\"preload\" href=\"/controller/controller.api.js\" as=\"script\">\n  <link rel=\"preload\" href=\"/scram/scramjet.wasm\" as=\"fetch\" crossorigin=\"anonymous\">\n  <link rel=\"modulepreload\" href=\"/libcurl/index.mjs\">\n  <script type=\"module\" src=\"/app.js\"></script>\n</head>\n<body>\n  <header>\n    <h1 class=\"brand\">scramjet v2</h1>\n    <form id=\"address-form\" role=\"search\">\n      <label for=\"address\" class=\"visually-hidden\">Website or search</label>\n      <input id=\"address\" type=\"text\" autocomplete=\"off\" autocapitalize=\"off\" spellcheck=\"false\" placeholder=\"Search or enter a URL\" required>\n      <label for=\"search-engine\" class=\"visually-hidden\">Search engine</label>\n      <select id=\"search-engine\" aria-label=\"Search engine\" title=\"Search engine\">\n        <option value=\"duckduckgo\">DuckDuckGo</option>\n        <option value=\"html\">DuckDuckGo HTML</option>\n        <option value=\"ecosia\">Ecosia</option>\n      </select>\n      <button id=\"go\" type=\"submit\" disabled>go</button>\n      <a class=\"home\" href=\"/\">reset</a>\n    </form>\n  </header>\n  <div class=\"stats\">\n    <p id=\"status\" role=\"status\" aria-live=\"polite\">Starting proxy...</p>\n    <p class=\"load-stat\"><b>load time:</b> <output id=\"load-time\" aria-live=\"polite\" title=\"Time from submission to the frame load event; quick links include proxy initialization.\">\u2014</outpu"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/scram/scramjet.wasm",
+        "status": 200,
+        "resource": "fetch",
+        "headers": {
+          "content-type": "application/wasm",
+          "content-encoding": "br",
+          "server": "cloudflare"
+        }
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/controller/controller.api.js",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "content-type": "text/javascript; charset=utf-8",
+          "content-encoding": "br",
+          "server": "cloudflare"
+        }
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/scram/scramjet.js",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "content-type": "text/javascript; charset=utf-8",
+          "content-encoding": "br",
+          "server": "cloudflare"
+        }
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/libcurl/index.mjs",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "content-type": "text/javascript; charset=utf-8",
+          "content-encoding": "br",
+          "server": "cloudflare"
+        }
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/app.js",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "content-type": "text/javascript; charset=utf-8",
+          "content-encoding": "br",
+          "server": "cloudflare"
+        }
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/navigation.js",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "content-type": "text/javascript; charset=utf-8",
+          "content-encoding": "br",
+          "server": "cloudflare"
+        }
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/~/sj/aweuply8/7whdmf93/https%3A%2F%2Fhtml.duckduckgo.com%2Fhtml%2F%3Fq%3Daerospace%2520engineering",
+        "status": 202,
+        "resource": "document",
+        "headers": {
+          "server": "nginx",
+          "content-type": "text/html; charset=utf-8"
+        },
+        "body": "<!-- <!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\" \"http://www.w3.org/TR/html4/loose.dtd\"> -->\n<!DOCTYPE html>\n<html lang=\"en\">\n\n<head><script src=\"/scram/scramjet.js\" scramjet-injected=\"true\"></script><script src=\"https://scramjet-v2-a21w.onrender.com/~/sj/aweuply8/7whdmf93/scramjet.wasm.js\" scramjet-injected=\"true\"></script><script src=\"/controller/controller.inject.js\" scramjet-injected=\"true\"></script><script src=\"data:text/javascript;charset=utf-8;base64,CgkJCQkJZG9jdW1lbnQucXVlcnlTZWxlY3RvckFsbCgic2NyaXB0W3NjcmFtamV0LWluamVjdGVkXSIpLmZvckVhY2goc2NyaXB0ID0+IHNjcmlwdC5yZW1vdmUoKSk7CgkJCQkJJHNjcmFtamV0Q29udHJvbGxlci5sb2FkKHsKCQkJCQkJY29uZmlnOiB7InByZWZpeCI6Ii9+L3NqLyIsInZpcnR1YWxXYXNtUGF0aCI6InNjcmFtamV0Lndhc20uanMiLCJjb2RlYyI6e30sInNjcmFtamV0UGF0aCI6Ii9zY3JhbS9zY3JhbWpldC5qcyIsIndhc21QYXRoIjoiL3NjcmFtL3NjcmFtamV0Lndhc20iLCJpbmplY3RQYXRoIjoiL2NvbnRyb2xsZXIvY29udHJvbGxlci5pbmplY3QuanMifSwKCQkJCQkJc2pjb25maWc6IHsiZ2xvYmFscyI6eyJ3cmFwZm4iOiIkc2NyYW1qZXQkd3JhcCIsIndyYXBwcm9wZXJ0eWJhc2UiOiIkc2NyYW1qZXRfXyIsIndyYXBwcm9wZXJ0eWZuIjoiJHNjcmFtamV0JHByb3AiLCJjbGVhbnJlc3RmbiI6IiRzY3JhbWpldCRjbGVhbiIsImltcG9ydGZuIjoiJHNjcmFtamV0JGltcG9ydCIsInJld3JpdGVmbiI6IiRzY3JhbWpldCRyZXdyaXRlIiwibWV0YWZuIjoiJHNjcmFtamV0JG1ldGEiLCJ3cmFwcG9zdG1lc3NhZ2VmbiI6IiRzY3JhbWpldCR3cmFwcG9zdG1lc3NhZ2UiLCJwdXNoc291cmNlbWFwZm4iOiIkc2NyYW1qZXQkcHVzaHNvdXJjZW1hcCIsInRyeXNldGZuIjoiJHNjcmFtamV0JHRyeXNldCIsInRlbXBsb2NpZCI6IiRzY3JhbWpldCR0ZW1wbG9jIiwidGVtcHVudXNlZGlkIjoiJHNjcmFtamV0JHRlbXB1bnVzZWQifSwiZmxhZ3MiOnsic3luY3hociI6ZmFsc2UsImRpc2FibGVDb21wdXRlZFdyYXAiOmZhbHNlLCJyZXdyaXRlckxvZ3MiOmZhbHNlLCJ"
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/scram/scramjet.js",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "content-type": "text/javascript; charset=utf-8",
+          "content-encoding": "br",
+          "server": "cloudflare"
+        }
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/scram/scramjet.wasm",
+        "status": 200,
+        "resource": "fetch",
+        "headers": {
+          "content-type": "application/wasm",
+          "content-encoding": "br",
+          "server": "cloudflare"
+        }
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/controller/controller.inject.js",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "content-type": "text/javascript; charset=utf-8",
+          "content-encoding": "br",
+          "server": "cloudflare"
+        }
+      },
+      {
+        "url": "https://scramjet-v2-a21w.onrender.com/~/sj/aweuply8/7whdmf93/scramjet.wasm.js",
+        "status": 200,
+        "resource": "script",
+        "headers": {
+          "content-type": "application/javascript"
+        }
+      }
+    ],
+    "request_failures": [],
+    "page_errors": [],
+    "console_errors": [],
+    "websockets": [
+      {
+        "url": "wss://scramjet-v2-a21w.onrender.com/wisp/"
+      }
+    ]
+  }
+]

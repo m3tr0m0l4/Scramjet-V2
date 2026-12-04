@@ -1,0 +1,96 @@
+"""Cross-browser DuckDuckGo probe for direct, local, and production paths."""
+import json
+import sys
+from pathlib import Path
+from urllib.parse import quote
+from playwright.sync_api import sync_playwright, TimeoutError as PlaywrightTimeout
+
+QUERY = "aerospace engineering"
+DESTINATIONS = {
+    "standard": "https://duckduckgo.com/?q=" + quote(QUERY),
+    "html": "https://html.duckduckgo.com/html/?q=" + quote(QUERY),
+}
+BASES = {"local": "http://127.0.0.1:8080", "production": "https://scramjet-v2-a21w.onrender.com"}
+OUT = Path("diagnostics/browser-duckduckgo.json")
+
+
+def clipped(value, size=1600):
+    return str(value)[:size]
+
+
+def run(pw, browser_type, label, base, kind, target):
+    result = {"browser": browser_type, "deployment": label, "engine": kind, "target": target}
+    browser = getattr(pw, browser_type).launch()
+    context = browser.new_context()
+    requests, responses, failures, errors, console = [], [], [], [], []
+    workers, websockets = [], []
+    context.on("serviceworker", lambda worker: workers.append(worker.url))
+    page = context.new_page()
+    page.on("console", lambda msg: console.append({"type": msg.type, "text": clipped(msg.text)}))
+    page.on("pageerror", lambda error: errors.append(clipped(error)))
+    page.on("request", lambda req: requests.append({"url": req.url, "method": req.method, "resource": req.resource_type}))
+    page.on("requestfailed", lambda req: failures.append({"url": req.url, "failure": req.failure, "resource": req.resource_type}))
+    page.on("websocket", lambda ws: (websockets.append({"url": ws.url}), ws.on("socketerror", lambda err: errors.append("websocket: " + clipped(err)))))
+    def response_event(response):
+        req = response.request
+        if req.resource_type in ("document", "xhr", "fetch", "script"):
+            item = {"url": response.url, "status": response.status, "resource": req.resource_type, "headers": {k: v for k, v in response.headers.items() if k.lower() in ("location", "content-type", "content-encoding", "server", "via")}}
+            if req.resource_type == "document":
+                try:
+                    item["body"] = clipped(response.text())
+                except Exception as exc:
+                    item["body_error"] = clipped(exc)
+            responses.append(item)
+    page.on("response", response_event)
+    nav = target if base is None else base + "/?url=" + quote(target, safe="")
+    try:
+        response = page.goto(nav, wait_until="domcontentloaded", timeout=90000)
+        result["shell_response"] = response.status if response else None
+        result["shell_url"] = page.url
+        result["shell_title"] = page.title()
+        if base is None:
+            result["frame_text"] = clipped(page.locator("body").inner_text(timeout=5000))
+            result["result_count"] = page.locator("a[data-testid='result-title-a'], a.result__a, article h2 a").count()
+            result["status"] = "PASS" if result["result_count"] else "DESTINATION_RESPONSE_WITHOUT_RESULTS"
+        else:
+            try:
+                page.locator("#proxy-frame").content_frame.locator("body").wait_for(timeout=25000)
+                frame = page.locator("#proxy-frame").content_frame
+                result["frame_url"] = page.locator("#proxy-frame").get_attribute("src")
+                result["frame_text"] = clipped(frame.locator("body").inner_text(timeout=5000))
+                result["result_count"] = frame.locator("a[data-testid='result-title-a'], a.result__a, article h2 a").count()
+                result["status"] = "PASS" if result["result_count"] else "DESTINATION_RESPONSE_WITHOUT_RESULTS"
+            except PlaywrightTimeout as exc:
+                result["status"] = "TIMEOUT"
+                result["error"] = clipped(exc)
+                result["frame_text"] = clipped(page.locator("#proxy-frame").content_frame.locator("body").inner_text(timeout=5000))
+        result["service_workers"] = list(dict.fromkeys(workers + [worker.url for worker in context.service_workers]))
+        result["frame_count"] = len(page.frames)
+        result["status_text"] = page.locator("#status").inner_text()
+        result["load_time"] = page.locator("#load-time").inner_text()
+    except Exception as exc:
+        result["status"] = "NAVIGATION_ERROR"
+        result["error"] = clipped(exc)
+    result.update({"requests": requests[:250], "responses": responses[:250], "request_failures": failures[:100], "page_errors": errors[:100], "console_errors": [x for x in console if x["type"] == "error"], "websockets": websockets})
+    context.close()
+    browser.close()
+    return result
+
+
+def main():
+    OUT.parent.mkdir(exist_ok=True)
+    records = []
+    with sync_playwright() as pw:
+        for browser_type in ("chromium", "firefox"):
+            browser = getattr(pw, browser_type).launch()
+            browser.close()
+            for label, base in [("direct", None), *BASES.items()]:
+                for kind, target in DESTINATIONS.items():
+                    print(browser_type, label, kind, flush=True)
+                    records.append(run(pw, browser_type, label, base, kind, target))
+                    OUT.write_text(json.dumps(records, indent=2), encoding="utf-8")
+    print(json.dumps([{k: r.get(k) for k in ("browser", "deployment", "engine", "status", "result_count", "shell_response", "status_text", "load_time")} for r in records], indent=2))
+
+
+if __name__ == "__main__":
+    main()
