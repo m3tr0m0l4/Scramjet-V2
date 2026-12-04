@@ -32,6 +32,7 @@ jobs:
           }
           try {optimizeSource(source);console.log('Patch matched')} catch(e){console.log(e.message)}
           JS
+          npm run build >> diagnostics/rewriter-initializer.txt 2>&1 || true
           cat diagnostics/rewriter-initializer.txt
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
