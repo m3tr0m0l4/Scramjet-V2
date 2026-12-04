@@ -115,6 +115,19 @@ test('precompressed runtime asset negotiates encoding, supports HEAD, and preser
     assert.equal(head.headers.get('content-encoding'), 'br');
     assert.equal(Number(head.headers.get('content-length')), brotliCompressSync(body).length);
     assert.equal(await head.text(), '');
+    const br = await fetch(url,{headers:{'Accept-Encoding':'br'}});
+    const tag = br.headers.get('etag');
+    assert.ok(tag);
+    await br.arrayBuffer();
+    const conditional = await fetch(url,{headers:{'Accept-Encoding':'br','If-None-Match':'W/'+tag}});
+    assert.equal(conditional.status,304);
+    assert.equal(conditional.headers.get('etag'),tag);
+    assert.equal(conditional.headers.get('cross-origin-embedder-policy'),'require-corp');
+    assert.equal(await conditional.text(),'');
+    const other = await fetch(url,{headers:{'Accept-Encoding':'identity','If-None-Match':tag}});
+    assert.equal(other.status,200);
+    assert.notEqual(other.headers.get('etag'),tag);
+    assert.equal(await other.text(),body);
     const unacceptable = await fetch(url, {headers: {'Accept-Encoding':'*;q=0'}});
     assert.equal(unacceptable.status, 406);
   } finally {

@@ -5,8 +5,9 @@ import { stat } from 'node:fs/promises';
 const require = createRequire(import.meta.url);
 
 export async function loadRuntime() {
-  const { scramjetPath } = await import('@mercuryworkshop/scramjet/path');
-  const { controllerPath } = await import('@mercuryworkshop/scramjet-controller/path');
+  const [{ scramjetPath }, { controllerPath }] = await Promise.all([
+    import('@mercuryworkshop/scramjet/path'), import('@mercuryworkshop/scramjet-controller/path'),
+  ]);
   const libcurlPath = dirname(require.resolve('@mercuryworkshop/libcurl-transport'));
   const { server: wisp } = await import('@mercuryworkshop/wisp-js/server');
   // Use the release's documented asset layout. Never import browser transport in Node.
@@ -18,10 +19,10 @@ export async function loadRuntime() {
     ['/controller/controller.sw.js', join(controllerPath, 'controller.sw.js')],
     ['/libcurl/index.mjs', join(libcurlPath, 'index.mjs')],
   ]);
-  for (const [url, file] of assets) {
+  await Promise.all([...assets].map(async ([url, file]) => {
     const info = await stat(file).catch(() => null);
     if (!info?.isFile() || !info.size) throw new Error(`Missing runtime asset ${url}: ${file}`);
-  }
+  }));
   if (typeof wisp.routeRequest !== 'function') throw new Error('Invalid Wisp server export');
   Object.assign(wisp.options, {
     // Wisp connects to one resolved address, without Happy Eyeballs.
