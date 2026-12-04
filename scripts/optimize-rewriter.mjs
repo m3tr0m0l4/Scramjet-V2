@@ -2,10 +2,7 @@
 // wasm-bindgen's initSync accepts {module: BufferSource | WebAssembly.Module};
 // passing bytes lets its existing initialized-module guard run BEFORE compiling.
 // This changes only the verified call site, not the global WebAssembly API.
-import { readFile, writeFile } from 'node:fs/promises';
-import { Script } from 'node:vm';
-import { fileURLToPath } from 'node:url';
-import { resolve } from 'node:path';
+import { readFile, writeFile, rename, rm } from 'node:fs/promises';
 
 export function optimizeSource(source) {
   const marker = 'rewriter wasm does not have wasm magic';
@@ -25,10 +22,16 @@ export async function optimizeRewriter(file) {
     return;
   }
   const source = await readFile(file,'utf8');
-  // Only write after verifying both exact site and whole-bundle syntax.
+  // Only change the verified call site. Chromium, not Node 22, parses this
+  // browser bundle (it already uses inline regexp modifiers unsupported by Node 22).
   if (source.includes('/* scramjet-v2: wasm-init-fastpath */')) return;
   const patched = optimizeSource(source);
-  new Script(patched,{filename:file});
-  await writeFile(file,'/* scramjet-v2: wasm-init-fastpath */\n'+patched);
+  if (!source.includes('using deprecated parameters for `initSync()`'))
+    throw new Error('Unexpected wasm-bindgen initializer; review the installed bundle');
+  const temp = file + '.optimization.tmp';
+  try {
+    await writeFile(temp,'/* scramjet-v2: wasm-init-fastpath */\n'+patched);
+    await rename(temp,file);
+  } finally { await rm(temp,{force:true}); }
   console.log('Optimized Scramjet 2.1.0 WASM initializer; avoids eager repeated Module construction');
 }

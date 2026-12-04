@@ -9,7 +9,7 @@ COPY src/ src/
 COPY scripts/ scripts/
 RUN npm run build && node scripts/stage-native-assets.mjs
 
-FROM rust:1.100-bookworm AS native-build
+FROM rust:1-bookworm AS native-build
 WORKDIR /build
 COPY native/ ./native/
 RUN cargo build --release --locked --manifest-path native/Cargo.toml

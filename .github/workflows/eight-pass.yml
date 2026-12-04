@@ -39,11 +39,12 @@ jobs:
             if curl -fsS http://127.0.0.1:8081/healthz && curl -fsS http://127.0.0.1:8082/healthz; then break; fi
             sleep 1
           done
+          python candidate/scripts/benchmark-rewriter.py http://127.0.0.1:8081 http://127.0.0.1:8082 > rewriter-performance.txt
           node candidate/scripts/benchmark-assets.mjs http://127.0.0.1:8081 http://127.0.0.1:8082 > asset-performance.json
           result=0
           python candidate/scripts/benchmark-proxy.py http://127.0.0.1:8081 http://127.0.0.1:8082 --runs 5 --out iana.json || result=1
           python candidate/scripts/benchmark-proxy.py http://127.0.0.1:8081 http://127.0.0.1:8082 --runs 5 --target https://www.wikipedia.org/ --expected Wikipedia --out wikipedia.json || result=1
-          for f in asset-performance.json iana.json wikipedia.json; do
+          for f in rewriter-performance.txt asset-performance.json iana.json wikipedia.json; do
             if test -f "$f"; then cat "$f" >> "$GITHUB_STEP_SUMMARY"; fi
           done
           exit "$result"
@@ -52,6 +53,7 @@ jobs:
         with:
           name: eight-pass-performance
           path: |
+            rewriter-performance.txt
             asset-performance.json
             iana.json
             wikipedia.json
