@@ -10,14 +10,20 @@ export function validateDestination(input) {
   return url.href;
 }
 
-export function resolveAddress(input) {
+const searchUrls = Object.freeze({
+  duckduckgo: 'https://duckduckgo.com/?q=',
+  html: 'https://html.duckduckgo.com/html/?q=',
+  ecosia: 'https://www.ecosia.org/search?q=',
+});
+export function resolveAddress(input, engine = 'duckduckgo') {
   const value = String(input ?? '').trim();
   if (!value) throw new Error('Enter a website or search query.');
   if (/^https?:/i.test(value)) return validateDestination(value);
   if (value.startsWith('//')) return validateDestination(`https:${value}`);
   if (domain.test(value) && !/\s/u.test(value)) return validateDestination(`https://${value}`);
   if (/^[a-z][a-z\d+.-]*:/i.test(value)) throw new Error('Only HTTP and HTTPS URLs are supported.');
-  return `https://duckduckgo.com/?q=${encodeURIComponent(value)}`;
+  if (!Object.hasOwn(searchUrls,engine)) throw new Error('Unknown search engine.');
+  return searchUrls[engine] + encodeURIComponent(value);
 }
 
 export function launchDestination(search) {

@@ -23,3 +23,10 @@ test('launch accepts HTTP', () => assert.equal(launchDestination('?url=http%3A%2
 test('launch absent', () => assert.equal(launchDestination('?other=x'), null));
 for (const search of ['?url=', '?url=example.com', '?url=javascript%3Aalert(1)', '?url=https%3A%2F%2Fexample.com&url=https%3A%2F%2Fother.com', '?url=%ZZ']) test(`reject launch ${search}`, () => assert.throws(() => launchDestination(search)));
 test('strict launch does not search', () => assert.throws(() => validateDestination('search term')));
+
+test('search engine selection preserves query encoding and URLs',()=>{
+  assert.equal(resolveAddress('café & tea','html'),'https://html.duckduckgo.com/html/?q=caf%C3%A9%20%26%20tea');
+  assert.equal(resolveAddress('aerospace engineering','ecosia'),'https://www.ecosia.org/search?q=aerospace%20engineering');
+  assert.equal(resolveAddress('https://example.com/','html'),'https://example.com/');
+  assert.throws(()=>resolveAddress('search','__proto__'));
+});

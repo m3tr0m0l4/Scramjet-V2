@@ -1,0 +1,153 @@
+[
+  {
+    "case": "candidate-worker-lifecycle",
+    "result": "PASS",
+    "checks": [
+      "initial destination",
+      "navigation after forced worker termination",
+      "navigation after worker replacement"
+    ],
+    "status": "Frame load finished. If the website is blank or displays an error, check the console.",
+    "load_time": "1419 ms",
+    "responseStatus": 200,
+    "text": "Domains\nProtocols\nNumbers\nAbout\nIANA-managed Reserved Domains\n\nCertain domains are set aside, and nominally registered to \u201cIANA\u201d, for specific policy or technical purposes.\n\nExample domains\n\nAs described in RFC 2606 and RFC 6761, a number of domains such as example.com and example.org are maintained for documentation purposes. These domains may be used as illustrative examples in documents without prior coordination with us. They are not available for registration or transfer.\n\nTest IDN top-level domains\n\nThese domains were temporarily delegated by IANA for the IDN Evaluation conducted by ICANN.\n\nDomain\tDomain (A-label)\tLanguage\tScript\n\u0625\u062e\u062a\u0628\u0627\u0631\txn--kgbechtv\tArabic\tArabic\n\u0622\u0632\u0645\u0627\u06cc\u0634\u06cc\txn--hgbk6aj7f53bba\tPersian\tArabic\n\u6d4b\u8bd5\txn--0zwm56d\tChinese\tHan (Simplified variant)\n\u6e2c\u8a66\txn--g6w251d\tChinese\tHan (Trad",
+    "title": "IANA-managed Reserved Domains",
+    "sessionUnavailable": false
+  },
+  {
+    "case": "search",
+    "deployment": "candidate",
+    "engine": "duckduckgo",
+    "result": "FAIL",
+    "error": "Locator.wait_for: Timeout 20000ms exceeded.\nCall log:\n  - waiting for locator(\"#proxy-frame\").content_frame.locator(\"a[data-testid=\\\"result-title-a\\\"], a.result__a, article h2 a\").first to be visible\n",
+    "status": "Frame load finished. If the website is blank or displays an error, check the console.",
+    "load_time": "549 ms",
+    "responseStatus": 200,
+    "text": "SEARCH\nHomepage\nThemes\nSettings\nDOWNLOADS\niOS Browser\nAndroid Browser\nMac Browser\nWindows Browser\nBrowser Extensions\nMORE FROM DUCKDUCKGO\nDuck.ai\nEmail Protection\nNewsletter\nBlog\nPodcast\nCollaborations\nNEW\nLEARN MORE\nWhat\u2019s New\nCompare Privacy\nAbout Our Browser\nAbout DuckDuckGo\nOTHER RESOURCES\nHelp\nCommunity\nCareers\nPrivacy Policy\nTerms of Service\nPress Kit\nAdvertise on Search\n\nUnexpected error. Please try again.\n\nIf error persists, please email us.",
+    "title": "DuckDuckGo - Protection. Privacy. Peace of mind.",
+    "sessionUnavailable": false,
+    "page_errors": [],
+    "navigation_errors": []
+  },
+  {
+    "case": "search",
+    "deployment": "candidate",
+    "engine": "html",
+    "result": "FAIL",
+    "error": "Locator.wait_for: Timeout 20000ms exceeded.\nCall log:\n  - waiting for locator(\"#proxy-frame\").content_frame.locator(\"a.result__a\").first to be visible\n",
+    "status": "Website request returned HTTP 403.",
+    "load_time": "failed",
+    "responseStatus": 403,
+    "text": "If this persists, please email us.\nOur support email address includes an anonymized error code that helps us understand the context of your search.",
+    "title": "",
+    "sessionUnavailable": false,
+    "page_errors": [],
+    "navigation_errors": [
+      {
+        "status": 403,
+        "url": "http://127.0.0.1:8080/~/sj/cp5n6uqm/nag6uyja/https%3A%2F%2Fhtml.duckduckgo.com%2Fhtml%2F%3Fq%3Daerospace%2520engineering"
+      }
+    ]
+  },
+  {
+    "case": "search",
+    "deployment": "candidate",
+    "engine": "ecosia",
+    "result": "FAIL",
+    "error": "Locator.wait_for: Timeout 20000ms exceeded.\nCall log:\n  - waiting for locator(\"#proxy-frame\").content_frame.locator(\"a.result-title, a[data-test-id=\\\"result-link\\\"], a[data-test-id=\\\"result-title\\\"], a[data-testid=\\\"result-link\\\"], article h2 a, a:has(h2)\").first to be visible\n",
+    "status": "Website request returned HTTP 403.",
+    "load_time": "failed",
+    "responseStatus": 403,
+    "text": "Confirm you\u2019re not a robot\n\nOur system has detected unusual traffic from your network. Please solve the challenge below to show you\u2019re not a robot.",
+    "title": "Just a moment...",
+    "sessionUnavailable": false,
+    "page_errors": [
+      "Cannot read properties of undefined (reading 'source')",
+      "Cannot read properties of undefined (reading 'source')",
+      "Cannot read properties of undefined (reading 'source')",
+      "Failed to construct 'URL': Invalid URL",
+      "Cannot read properties of undefined (reading 'source')",
+      "Cannot read properties of undefined (reading 'source')",
+      "Cannot read properties of undefined (reading 'source')",
+      "Failed to construct 'URL': Invalid URL",
+      "Failed to construct 'URL': Invalid URL"
+    ],
+    "navigation_errors": [
+      {
+        "status": 403,
+        "url": "http://127.0.0.1:8080/~/sj/gp2bwpcx/153buz9t/https%3A%2F%2Fwww.ecosia.org%2Fsearch%3Fq%3Daerospace%2520engineering"
+      },
+      {
+        "status": 403,
+        "url": "http://127.0.0.1:8080/~/sj/gp2bwpcx/153buz9t/https%3A%2F%2Fwww.ecosia.org%2Fsearch%3Fq%3Daerospace%2520engineering?%24rfp=same-origin&%24io=https%3A%2F%2Fwww.ecosia.org"
+      },
+      {
+        "status": 403,
+        "url": "http://127.0.0.1:8080/~/sj/gp2bwpcx/153buz9t/https%3A%2F%2Fwww.ecosia.org%2Fsearch%3Fq%3Daerospace%2520engineering?%24rfp=same-origin&%24io=https%3A%2F%2Fwww.ecosia.org"
+      }
+    ]
+  },
+  {
+    "case": "search",
+    "deployment": "live",
+    "engine": "duckduckgo",
+    "result": "FAIL",
+    "error": "Locator.wait_for: Timeout 20000ms exceeded.\nCall log:\n  - waiting for locator(\"#proxy-frame\").content_frame.locator(\"a[data-testid=\\\"result-title-a\\\"], a.result__a, article h2 a\").first to be visible\n",
+    "status": "Opening website...",
+    "load_time": "loading...",
+    "responseStatus": 0,
+    "text": "",
+    "title": "",
+    "sessionUnavailable": false,
+    "page_errors": [],
+    "navigation_errors": []
+  },
+  {
+    "case": "search",
+    "deployment": "live",
+    "engine": "html",
+    "result": "FAIL",
+    "error": "Locator.wait_for: Timeout 20000ms exceeded.\nCall log:\n  - waiting for locator(\"#proxy-frame\").content_frame.locator(\"a.result__a\").first to be visible\n",
+    "status": "Opening website...",
+    "load_time": "loading...",
+    "responseStatus": 0,
+    "text": "",
+    "title": "",
+    "sessionUnavailable": false,
+    "page_errors": [],
+    "navigation_errors": []
+  },
+  {
+    "case": "search",
+    "deployment": "live",
+    "engine": "ecosia",
+    "result": "FAIL",
+    "error": "Locator.wait_for: Timeout 20000ms exceeded.\nCall log:\n  - waiting for locator(\"#proxy-frame\").content_frame.locator(\"a.result-title, a[data-test-id=\\\"result-link\\\"], a[data-test-id=\\\"result-title\\\"], a[data-testid=\\\"result-link\\\"], article h2 a, a:has(h2)\").first to be visible\n",
+    "status": "Website request returned HTTP 403.",
+    "load_time": "failed",
+    "responseStatus": 403,
+    "text": "Confirm you\u2019re not a robot\n\nOur system has detected unusual traffic from your network. Please solve the challenge below to show you\u2019re not a robot.",
+    "title": "Just a moment...",
+    "sessionUnavailable": false,
+    "page_errors": [
+      "Cannot read properties of undefined (reading 'source')",
+      "Cannot read properties of undefined (reading 'source')",
+      "Cannot read properties of undefined (reading 'source')",
+      "Failed to construct 'URL': Invalid URL",
+      "Cannot read properties of undefined (reading 'source')",
+      "Cannot read properties of undefined (reading 'source')",
+      "Cannot read properties of undefined (reading 'source')",
+      "Failed to construct 'URL': Invalid URL"
+    ],
+    "navigation_errors": [
+      {
+        "status": 403,
+        "url": "https://scramjet-v2-a21w.onrender.com/~/sj/jg4mih39/9hyj6fk4/https%3A%2F%2Fwww.ecosia.org%2Fsearch%3Fq%3Daerospace%2520engineering"
+      },
+      {
+        "status": 403,
+        "url": "https://scramjet-v2-a21w.onrender.com/~/sj/jg4mih39/9hyj6fk4/https%3A%2F%2Fwww.ecosia.org%2Fsearch%3Fq%3Daerospace%2520engineering?%24rfp=same-origin&%24io=https%3A%2F%2Fwww.ecosia.org"
+      }
+    ]
+  }
+]
