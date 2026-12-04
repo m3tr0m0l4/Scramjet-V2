@@ -1,0 +1,40 @@
+name: Inspect published rewriter initializer
+on:
+  push:
+    branches: [rewriter-bundle-audit]
+    paths: ['.github/workflows/rewriter-inspect.yml']
+permissions:
+  contents: write
+jobs:
+  inspect:
+    if: github.ref == 'refs/heads/rewriter-bundle-audit'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci
+      - name: Read narrow published bundle excerpts
+        run: |
+          mkdir -p diagnostics
+          node --input-type=module <<'JS' > diagnostics/rewriter-initializer.txt
+          import {loadRuntime} from './src/runtime.mjs';
+          import {readFile} from 'node:fs/promises';
+          import {optimizeSource} from './scripts/optimize-rewriter.mjs';
+          const {assets}=await loadRuntime();
+          const source=await readFile(assets.get('/scram/scramjet.js'),'utf8');
+          const patterns=['rewriter wasm does not have wasm magic','new WebAssembly.Module','WebAssembly.Module('];
+          for (const pattern of patterns) {
+            let i=-1,n=0;
+            while((i=source.indexOf(pattern,i+1))!==-1 && n++<12) console.log(pattern,i,source.slice(Math.max(0,i-250),i+500));
+          }
+          try {optimizeSource(source);console.log('Patch matched')} catch(e){console.log(e.message)}
+          JS
+          cat diagnostics/rewriter-initializer.txt
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -f diagnostics/rewriter-initializer.txt
+          git commit -m 'Record installed bundle initializer shape'
+          git push origin HEAD:rewriter-bundle-audit
