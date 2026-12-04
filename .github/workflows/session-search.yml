@@ -1,0 +1,53 @@
+name: Real session and search audit
+on:
+  push:
+    branches: [session-search-repair]
+    paths: ['public/**','scripts/audit-session-search.py','.github/workflows/session-search.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  audit:
+    if: github.ref == 'refs/heads/session-search-repair'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: npm ci && npm run build
+      - run: pip install -r requirements-browser.txt && python -m playwright install --with-deps chromium
+      - name: Real browser lifecycle and search
+        run: |
+          PORT=8080 node src/index.mjs > session-server.log 2>&1 &
+          pid=$!
+          trap 'kill "$pid" 2>/dev/null || true; cat session-server.log' EXIT
+          for i in $(seq 1 30); do
+            if curl -fsS http://127.0.0.1:8080/healthz; then break; fi
+            sleep 1
+          done
+          python scripts/audit-session-search.py http://127.0.0.1:8080 --live https://scramjet-v2-a21w.onrender.com
+      - name: Save public test diagnostics on isolated branch
+        if: always()
+        run: |
+          if test -f diagnostics/session-search.json; then
+            cat diagnostics/session-search.json >> "$GITHUB_STEP_SUMMARY"
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git add -f diagnostics/session-search.json
+            if ! git diff --cached --quiet; then
+              git commit -m 'Record public session and search audit'
+              git push origin HEAD:session-search-repair
+            fi
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: session-search
+          path: |
+            diagnostics/session-search.json
+            session-server.log
