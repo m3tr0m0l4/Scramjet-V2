@@ -18,3 +18,7 @@ The existing Node deployment and main site are unchanged. The new candidate is n
 ### Browser bundle parser correction
 
 The initial audit failed at Node 22's `vm.Script` check because the unmodified published bundle contains the newer inline regular-expression modifier `(?i:...)`. The published initializer and its guard were inspected in the `rewriter-bundle-audit` branch. The replacement matched exactly. Browser compilation is now checked in Chromium, which is the actual execution environment. The complete build and browser suite must pass before deployment.
+
+### 2026-12-04 validation update
+
+The corrected build passed Node checks, browser-shell tests, native Rust integration and the actual native Docker runtime (including TLS 1.3 and restrictions). The first performance run aborted on the unmodified baseline because the rewriter microbenchmark assumed a particular helper name. It now checks generated source parity, syntax and actual module-construction counts; every trial is saved and a failed microbenchmark cannot skip asset or page-load measurements. No comparative speed claim is made from the failed run.
