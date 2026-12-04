@@ -1,14 +1,14 @@
 name: Native Rust backend audit
 on:
   push:
-    branches: [native-tuning]
-    paths: ['native/**', 'scripts/stage-native-assets.mjs', 'scripts/check-native-security.mjs', 'scripts/benchmark-proxy.py', '.github/workflows/native.yml', 'Dockerfile.native']
+    branches: [eight-pass-optimization]
+    paths: ['native/**', 'public/**', 'src/**', 'scripts/**', '.github/workflows/native.yml', 'Dockerfile.native']
   workflow_dispatch:
 permissions:
-  contents: write
+  contents: read
 jobs:
   audit:
-    if: github.ref == 'refs/heads/native-tuning'
+    if: github.ref == 'refs/heads/eight-pass-optimization'
     runs-on: ubuntu-24.04
     timeout-minutes: 25
     env:
@@ -70,18 +70,12 @@ jobs:
           python scripts/benchmark-proxy.py http://localhost:8081 http://localhost:8082 --runs 5 --target https://www.iana.org/domains/reserved --expected 'IANA-managed Reserved Domains' --out diagnostics/native-performance.json 2>&1 | tee diagnostics/native-browser.txt || result=1
           python scripts/benchmark-proxy.py http://localhost:8081 http://localhost:8082 --runs 5 --target https://www.wikipedia.org/ --expected 'Wikipedia' --out diagnostics/native-performance-wikipedia.json 2>&1 | tee -a diagnostics/native-browser.txt || result=1
           exit "$result"
-      - name: Save diagnostics and initial Cargo lock on isolated branch
+      - name: Report benchmark results
         if: always()
-        shell: bash
         run: |
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          if test -f native/Cargo.lock; then git add -f native/Cargo.lock; fi
-          if test -d diagnostics; then git add -f diagnostics/; fi
-          if ! git diff --cached --quiet; then
-            git commit -m 'Record native backend build and integration results'
-            git push origin HEAD:native-tuning
-          fi
+          for f in diagnostics/native-performance*.json; do
+            if test -f "$f"; then cat "$f" >> "$GITHUB_STEP_SUMMARY"; fi
+          done
       - uses: actions/upload-artifact@v4
         if: always()
         with:

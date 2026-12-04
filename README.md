@@ -2,7 +2,7 @@
 
 A minimal, standalone Scramjet 2.1.0 integration for Node.js and Chromium. It is a separate application, not an upgrade of Scramjet-App. No existing deployment or repository is touched.
 
-**Status:** implementation and dependency-free tests completed; upstream dependency installation, actual proxy startup and real-site browser validation remain blocked in the authoring environment. Do not treat this as deployment-verified or WASM Arcade-compatible yet.
+**Status:** Node is the current deployment path. Prior CI verified Node and Rust TLS and browser navigation on IANA and Wikipedia. The eight-pass candidate is not yet deployment-verified; see `AUDIT.md`. WASM Arcade and hardware WebGPU require separate validation.
 
 ## Architecture and versions
 
@@ -21,20 +21,18 @@ Primary references:
 - [libcurl transport source](https://github.com/MercuryWorkshop/libcurl-transport/blob/main/src/main.ts)
 - [Wisp JS](https://github.com/MercuryWorkshop/wisp-js)
 
-## First install (lockfile not yet generated)
+## First install (committed lockfile)
 
 ```sh
 nvm use 22
-npm install
+npm ci
 npm run check
 npm test
 npm run build
 npm start
 ```
 
-The first `npm install` must run somewhere with access to npm. Commit the resulting `package-lock.json` before deploying. All direct dependencies are pinned; transitive dependencies are **not** reproducible until this lockfile is created. The deployment and CI deliberately require `npm ci` rather than silently resolving new dependencies on every deploy.
-
-Then use `npm ci` for clean installs. `npm run build` checks that each published runtime asset exists and that the Wisp server exports the required entrypoint. No compile step is required because the engine and transport come prebuilt.
+The committed npm lockfile makes dependency installation reproducible. `npm run build` validates the installed runtime assets, applies the guarded rewriter optimization and creates compressed representations. Set `SCRAMJET_OPTIMIZE_WASM=0` on a fresh install to disable the experimental patch.
 
 Visit `http://localhost:8080/` in Chromium. The service must be HTTPS or localhost to allow service workers. `PORT` defaults to 8080.
 
@@ -53,7 +51,7 @@ Use `encodeURIComponent(destination)` exactly once on the main site. The paramet
 Create a separate Node Web Service from `m3tr0m0l4/Scramjet-V2` on Render. Do not connect the old repository. The included `render.yaml` is an optional blueprint; review plan and region choices before provisioning. Manual setup:
 
 - Runtime: Node 22.x; use the current supported patch release. `.node-version`, `.nvmrc` and `engines` express the intended major.
-- Build command: `npm ci && npm run check && npm test && npm run build`
+- Build command: `npm ci && npm run check && npm test && npm run build && npm run test:wisp && npm run test:wisp-tls`
 - Start command: `npm start`
 - Health check: `/healthz` (HTTP process readiness, not end-to-end tunnel readiness).
 - Render supplies `PORT`; the app binds `0.0.0.0`.

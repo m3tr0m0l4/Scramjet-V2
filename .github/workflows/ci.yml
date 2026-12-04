@@ -3,29 +3,27 @@ on:
   push:
   pull_request:
   workflow_dispatch:
+permissions:
+  contents: read
 jobs:
   verify:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+          cache: npm
+      - run: npm ci
       - run: npm run check
       - run: npm test
-      - name: Generate initial lockfile if missing
-        run: test -f package-lock.json || npm install --package-lock-only --ignore-scripts
-      - uses: actions/upload-artifact@v4
-        with:
-          name: package-lock
-          path: package-lock.json
-      - run: npm ci
       - run: npm run build
       - run: npm run test:wisp
       - run: npm run test:wisp-tls
       - name: Start production server and verify health
         run: |
-          npm start > server.log 2>&1 &
+          node src/index.mjs > server.log 2>&1 &
           pid=$!
           trap 'kill "$pid" 2>/dev/null || true; cat server.log' EXIT
           for i in $(seq 1 30); do
@@ -47,3 +45,28 @@ jobs:
       - run: pip install -r requirements-browser.txt
       - run: python -m playwright install --with-deps chromium
       - run: python scripts/test-shell-browser.py
+  native:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    env:
+      CARGO_NET_GIT_FETCH_WITH_CLI: 'true'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: cargo test --locked --manifest-path native/Cargo.toml
+      - run: cargo build --release --locked --manifest-path native/Cargo.toml
+      - run: npm ci && npm run build && node scripts/stage-native-assets.mjs
+      - name: Native production integration
+        run: |
+          PORT=8082 native/target/release/scramjet-native > native.log 2>&1 &
+          pid=$!
+          trap 'kill "$pid" 2>/dev/null || true; cat native.log' EXIT
+          for i in $(seq 1 30); do
+            if curl -fsS http://127.0.0.1:8082/healthz; then break; fi
+            sleep 1
+          done
+          node scripts/check-native-security.mjs http://127.0.0.1:8082
+          node scripts/check-wisp-tls.mjs http://127.0.0.1:8082

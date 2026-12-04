@@ -1,10 +1,15 @@
 # Build-only Node stage: no Node runtime in final image.
 FROM node:22-bookworm-slim AS assets
 WORKDIR /app
-COPY . .
-RUN npm ci && npm run build && node scripts/stage-native-assets.mjs
+COPY package.json package-lock.json ./
+COPY scripts/patch-wisp.mjs scripts/patch-wisp.mjs
+RUN npm ci
+COPY public/ public/
+COPY src/ src/
+COPY scripts/ scripts/
+RUN npm run build && node scripts/stage-native-assets.mjs
 
-FROM rust:1-bookworm AS native-build
+FROM rust:1.100-bookworm AS native-build
 WORKDIR /build
 COPY native/ ./native/
 RUN cargo build --release --locked --manifest-path native/Cargo.toml

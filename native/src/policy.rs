@@ -28,8 +28,13 @@ pub fn public_ip(ip: IpAddr) -> bool {
     match ip { IpAddr::V4(ip) => public_v4(ip), IpAddr::V6(ip) => public_v6(ip) }
 }
 pub fn normalize_host(host: &str) -> Option<String> {
+    // Reject oversized input before allocation and reject special-use hostnames
+    // before consulting DNS. Resolved addresses are still checked below.
+    if host.len() > 254 || !host.is_ascii() { return None; }
     let host = host.strip_suffix('.').unwrap_or(host).to_ascii_lowercase();
-    if host.len() > 253 || !host.contains('.') || host.parse::<IpAddr>().is_ok() {
+    if host.len() > 253 || !host.contains('.') || host.parse::<IpAddr>().is_ok()
+        || host.ends_with(".localhost") || host.ends_with(".local") || host.ends_with(".internal")
+        || host.ends_with(".home.arpa") {
         return None;
     }
     if !host.split('.').all(|part| !part.is_empty() && part.len() <= 63
@@ -68,20 +73,36 @@ pub async fn connect(host: &str, port: u16) -> Result<TcpStream, CloseReason> {
         }
         let mut v4 = ipv4.into_iter();
         let mut v6 = ipv6.into_iter();
-        let mut attempts = JoinSet::new();
+        let mut candidates = Vec::with_capacity(4);
         for i in 0..4 {
             let next = if i % 2 == 0 {v4.next().or_else(||v6.next())}
                 else {v6.next().or_else(||v4.next())};
             let Some(addr) = next else {break;};
-            attempts.spawn(async move {
-                if i != 0 { sleep(Duration::from_millis(i * 250)).await; }
-                timeout(Duration::from_secs(3),TcpStream::connect(addr)).await
-            });
+            candidates.push(addr);
         }
-        while let Some(result) = attempts.join_next().await {
-            if let Ok(Ok(Ok(socket))) = result {
-                let _ = socket.set_nodelay(true);
-                return Ok(socket);
+        let mut candidates = candidates.into_iter();
+        let mut attempts = JoinSet::new();
+        let Some(first) = candidates.next() else {return Err(CloseReason::ServerStreamUnreachable);};
+        attempts.spawn(async move { timeout(Duration::from_secs(3),TcpStream::connect(first)).await });
+        let mut next = candidates.next();
+        while !attempts.is_empty() {
+            tokio::select! {
+                result = attempts.join_next() => {
+                    if let Some(Ok(Ok(Ok(socket)))) = result {
+                        let _ = socket.set_nodelay(true);
+                        return Ok(socket);
+                    }
+                    // An immediate failure need not wait for the next 250 ms slot.
+                    if let Some(addr) = next.take() {
+                        attempts.spawn(async move { timeout(Duration::from_secs(3),TcpStream::connect(addr)).await });
+                        next = candidates.next();
+                    }
+                }
+                _ = sleep(Duration::from_millis(250)), if next.is_some() => {
+                    let addr = next.take().expect("next candidate");
+                    attempts.spawn(async move { timeout(Duration::from_secs(3),TcpStream::connect(addr)).await });
+                    next = candidates.next();
+                }
             }
         }
         Err(CloseReason::ServerStreamUnreachable)
@@ -106,9 +127,8 @@ mod tests {
     #[test]
     fn reject_literal_and_non_web_targets() {
         for host in ["localhost","127.0.0.1","[::1]","2130706433","0177.0.0.1","foo..bar",
-            "example.com:443","-bad.example","bad.example/path","foo.localhost."] {
-            // The last hostname is a DNS name; its resolved loopback address is denied separately.
-            if host == "foo.localhost." { continue; }
+            "example.com:443","-bad.example","bad.example/path","foo.localhost.",
+            "foo.local","foo.internal","router.home.arpa"] {
             assert!(normalize_host(host).is_none(), "{host}");
         }
         assert_eq!(normalize_host("EXAMPLE.COM.").as_deref(),Some("example.com"));
