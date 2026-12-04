@@ -1,0 +1,256 @@
+[
+  {
+    "deployment": "direct",
+    "engine": "standard",
+    "result": "FAIL",
+    "error": "Locator.wait_for: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"a[data-testid=\\\"result-title-a\\\"], a.result__a, article h2 a\").first to be visible\n",
+    "body": "SEARCH\nHomepage\nThemes\nSettings\nDOWNLOADS\niOS Browser\nAndroid Browser\nMac Browser\nWindows Browser\nBrowser Extensions\nMORE FROM DUCKDUCKGO\nDuckDuckGo Subscription\nDuck.ai\nEmail Protection\nNewsletter\nBlog\nPodcast\nCollaborations\nNEW\nLEARN MORE\nWhat\u2019s New\nCompare Privacy\nAbout Our Browser\nAbout DuckDuckGo\nOTHER RESOURCES\nHelp\nCommunity\nCareers\nPrivacy Policy\nTerms of Service\nPress Kit\nAdvertise on Search\n\nUnexpected error. Please try again.\n\nIf error persists, please email us.\n\n\n\n\nNote: Our support email address includes an anonymized error code that helps us understand the context of your search.",
+    "requests": [
+      {
+        "url": "https://duckduckgo.com/",
+        "status": 302,
+        "type": "document",
+        "method": "GET"
+      },
+      {
+        "url": "https://duckduckgo.com/static-pages/home-error/418.html",
+        "status": 200,
+        "type": "document",
+        "method": "GET"
+      },
+      {
+        "url": "https://duckduckgo.com/country.json",
+        "status": 200,
+        "type": "xhr",
+        "method": "GET"
+      },
+      {
+        "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/0el6m4h1288us.js",
+        "status": 200,
+        "type": "script",
+        "method": "GET"
+      },
+      {
+        "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/1ozno-eluw_ye.js",
+        "status": 200,
+        "type": "script",
+        "method": "GET"
+      },
+      {
+        "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/169rz8o1b4unp.js",
+        "status": 200,
+        "type": "script",
+        "method": "GET"
+      },
+      {
+        "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/turbopack-0fj2k86o2mmx2.js",
+        "status": 200,
+        "type": "script",
+        "method": "GET"
+      },
+      {
+        "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/30i82jguqd95b.js",
+        "status": 200,
+        "type": "script",
+        "method": "GET"
+      },
+      {
+        "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/2vp3mjtzjzuu5.js",
+        "status": 200,
+        "type": "script",
+        "method": "GET"
+      },
+      {
+        "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/2-rxkwcbwt09r.js",
+        "status": 200,
+        "type": "script",
+        "method": "GET"
+      },
+      {
+        "url": "https://duckduckgo.com/static-pages/home-error/_next/static/8t2kT5PDOVCennb4lVula/_buildManifest.js",
+        "status": 200,
+        "type": "script",
+        "method": "GET"
+      },
+      {
+        "url": "https://duckduckgo.com/static-pages/home-error/_next/static/8t2kT5PDOVCennb4lVula/_ssgManifest.js",
+        "status": 200,
+        "type": "script",
+        "method": "GET"
+      },
+      {
+        "url": "https://duckduckgo.com/static-pages/home-error/_next/static/8t2kT5PDOVCennb4lVula/_clientMiddlewareManifest.js",
+        "status": 200,
+        "type": "script",
+        "method": "GET"
+      },
+      {
+        "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/turbopack-37hk860l89wxc.js",
+        "status": 200,
+        "type": "script",
+        "method": "GET"
+      },
+      {
+        "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/2ur1r3swv8mrx.js",
+        "status": 200,
+        "type": "script",
+        "method": "GET"
+      }
+    ],
+    "page_errors": []
+  },
+  {
+    "deployment": "direct",
+    "engine": "html",
+    "result": "FAIL",
+    "error": "Locator.wait_for: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"a[data-testid=\\\"result-title-a\\\"], a.result__a, article h2 a\").first to be visible\n",
+    "body": "If this persists, please email us.\nOur support email address includes an anonymized error code that helps us understand the context of your search.",
+    "requests": [
+      {
+        "url": "https://html.duckduckgo.com/html/",
+        "status": 403,
+        "type": "document",
+        "method": "GET"
+      }
+    ],
+    "page_errors": []
+  },
+  {
+    "deployment": "local",
+    "engine": "standard",
+    "result": "FAIL",
+    "error": "Locator.wait_for: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#proxy-frame\").content_frame.locator(\"a[data-testid=\\\"result-title-a\\\"], a.result__a, article h2 a\").first to be visible\n",
+    "body": "SEARCH\nHomepage\nThemes\nSettings\nDOWNLOADS\niOS Browser\nAndroid Browser\nMac Browser\nWindows Browser\nBrowser Extensions\nMORE FROM DUCKDUCKGO\nDuck.ai\nEmail Protection\nNewsletter\nBlog\nPodcast\nCollaborations\nNEW\nLEARN MORE\nWhat\u2019s New\nCompare Privacy\nAbout Our Browser\nAbout DuckDuckGo\nOTHER RESOURCES\nHelp\nCommunity\nCareers\nPrivacy Policy\nTerms of Service\nPress Kit\nAdvertise on Search\n\nUnexpected error. Please try again.\n\nIf error persists, please email us.",
+    "shell_status": "Frame load finished. If the website is blank or displays an error, check the console.",
+    "requests": [
+      {
+        "url": "https://duckduckgo.com/",
+        "status": 302,
+        "type": "document",
+        "method": "GET"
+      },
+      {
+        "url": "https://duckduckgo.com/static-pages/home-error/418.html",
+        "status": 200,
+        "type": "document",
+        "method": "GET"
+      },
+      {
+        "url": "https://duckduckgo.com/country.json",
+        "status": 200,
+        "type": "xhr",
+        "method": "GET"
+      },
+      {
+        "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/0el6m4h1288us.js",
+        "status": 200,
+        "type": "script",
+        "method": "GET"
+      },
+      {
+        "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/1ozno-eluw_ye.js",
+        "status": 200,
+        "type": "script",
+        "method": "GET"
+      },
+      {
+        "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/169rz8o1b4unp.js",
+        "status": 200,
+        "type": "script",
+        "method": "GET"
+      },
+      {
+        "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/turbopack-0fj2k86o2mmx2.js",
+        "status": 200,
+        "type": "script",
+        "method": "GET"
+      },
+      {
+        "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/2ur1r3swv8mrx.js",
+        "status": 200,
+        "type": "script",
+        "method": "GET"
+      },
+      {
+        "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/30i82jguqd95b.js",
+        "status": 200,
+        "type": "script",
+        "method": "GET"
+      },
+      {
+        "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/2vp3mjtzjzuu5.js",
+        "status": 200,
+        "type": "script",
+        "method": "GET"
+      },
+      {
+        "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/2-rxkwcbwt09r.js",
+        "status": 200,
+        "type": "script",
+        "method": "GET"
+      },
+      {
+        "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/turbopack-37hk860l89wxc.js",
+        "status": 200,
+        "type": "script",
+        "method": "GET"
+      },
+      {
+        "url": "https://duckduckgo.com/static-pages/home-error/_next/static/8t2kT5PDOVCennb4lVula/_buildManifest.js",
+        "status": 200,
+        "type": "script",
+        "method": "GET"
+      },
+      {
+        "url": "https://duckduckgo.com/static-pages/home-error/_next/static/8t2kT5PDOVCennb4lVula/_ssgManifest.js",
+        "status": 200,
+        "type": "script",
+        "method": "GET"
+      },
+      {
+        "url": "https://duckduckgo.com/static-pages/home-error/_next/static/8t2kT5PDOVCennb4lVula/_clientMiddlewareManifest.js",
+        "status": 200,
+        "type": "script",
+        "method": "GET"
+      }
+    ],
+    "page_errors": []
+  },
+  {
+    "deployment": "local",
+    "engine": "html",
+    "result": "FAIL",
+    "error": "Locator.wait_for: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#proxy-frame\").content_frame.locator(\"a[data-testid=\\\"result-title-a\\\"], a.result__a, article h2 a\").first to be visible\n",
+    "body": "If this persists, please email us.\nOur support email address includes an anonymized error code that helps us understand the context of your search.",
+    "shell_status": "Website request returned HTTP 403.",
+    "requests": [
+      {
+        "url": "https://html.duckduckgo.com/html/",
+        "status": 403,
+        "type": "document",
+        "method": "GET"
+      }
+    ],
+    "page_errors": []
+  },
+  {
+    "deployment": "live",
+    "engine": "standard",
+    "result": "FAIL",
+    "error": "Locator.wait_for: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#proxy-frame\").content_frame.locator(\"a[data-testid=\\\"result-title-a\\\"], a.result__a, article h2 a\").first to be visible\n",
+    "body": "",
+    "shell_status": "Opening website...",
+    "requests": [],
+    "page_errors": []
+  },
+  {
+    "deployment": "live",
+    "engine": "html",
+    "result": "FAIL",
+    "error": "Locator.wait_for: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#proxy-frame\").content_frame.locator(\"a[data-testid=\\\"result-title-a\\\"], a.result__a, article h2 a\").first to be visible\n",
+    "body": "",
+    "shell_status": "Opening website...",
+    "requests": [],
+    "page_errors": []
+  }
+]
