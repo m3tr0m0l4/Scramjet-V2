@@ -48,3 +48,35 @@ iframe { display: block; flex: 1; width: 100%; min-height: 0; border: 1px solid 
 .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 
 #search-engine { max-width: 38%; min-width: 0; padding: 3px; }
+
+/* View controls stay available without changing or recreating the proxy frame. */
+.title-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.view-controls { display: flex; flex: 0 0 auto; gap: 4px; }
+.view-toggle {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  border-radius: 4px;
+}
+.view-toggle svg { width: 17px; height: 17px; pointer-events: none; }
+.view-toggle .icon-on, .view-toggle[aria-pressed="true"] .icon-off { display: none; }
+.view-toggle[aria-pressed="true"] .icon-on { display: block; }
+.view-toggle:hover:not(:disabled), .view-toggle[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); }
+.view-toggle:disabled { cursor: not-allowed; }
+body.menu-hidden { margin: 0; height: 100dvh; }
+body.menu-hidden .brand,
+body.menu-hidden #address-form,
+body.menu-hidden .stats { display: none; }
+body.menu-hidden .title-row { height: 0; }
+body.menu-hidden .view-controls {
+  position: fixed;
+  top: max(8px, env(safe-area-inset-top));
+  right: max(8px, env(safe-area-inset-right));
+  z-index: 10;
+  background: var(--control);
+  border-radius: 4px;
+}
+body.menu-hidden iframe { border: 0; }
+body.menu-hidden #welcome { padding: 10px 80px 10px 10px; }
