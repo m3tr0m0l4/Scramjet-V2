@@ -1,0 +1,266 @@
+[
+  {
+    "deployment": "local",
+    "case": "runtime identity",
+    "http": 200,
+    "recovery_patch": true
+  },
+  {
+    "deployment": "local",
+    "case": "initial",
+    "result": "PASS",
+    "environment": {
+      "userAgent": "Mozilla/5.0 (X11; Linux x86_64; rv:144.0) Gecko/20100101 Firefox/144.0",
+      "isolated": true,
+      "controlled": true,
+      "transferableStreams": true
+    },
+    "status": "Opening website...",
+    "load_time": "loading...",
+    "frame": {
+      "text": "Domains\nProtocols\nNumbers\nAbout\nIANA-managed Reserved Domains\n\nCertain domains are set aside, and nominally registered to \u201cIANA\u201d, for specific policy or technical purposes.\n\nExample domains\n\nAs described in RFC 2606 and RFC 6761, a number of domains such as example.com and example.org are maintained for documentation purposes. These domains may be used as illustrative examples in documents without prior coordination with us. They are not available for registration or transfer.\n\nTest IDN top-level domains\n\nThese domains were temporarily delegated by IANA for the IDN Evaluation conducted by ICANN.\n\nDomain\tDomain (A-label)\tLanguage\tScript\n\u0625\u062e\u062a\u0628\u0627\u0631\txn--kgbechtv\tArabic\tArabic\n\u0622\u0632\u0645\u0627\u06cc\u0634\u06cc\txn--hgbk6aj7f5",
+      "responseStatus": 200
+    },
+    "events": [
+      {
+        "console": "warning",
+        "text": "[JavaScript Warning: \"Feature Policy: Skipping unsupported feature name \u201cautoplay\u201d.\" {file: \"http://127.0.0.1:8080/?url=https%3A%2F%2Fwww.iana.org%2Fdomains%2Freserved\" line: 0}]"
+      },
+      {
+        "console": "warning",
+        "text": "[JavaScript Warning: \"Feature Policy: Skipping unsupported feature name \u201ccross-origin-isolated\u201d.\" {file: \"http://127.0.0.1:8080/?url=https%3A%2F%2Fwww.iana.org%2Fdomains%2Freserved\" line: 0}]"
+      },
+      {
+        "console": "warning",
+        "text": "[JavaScript Warning: \"Feature Policy: Skipping unsupported feature name \u201cautoplay\u201d.\" {file: \"http://127.0.0.1:8080/?url=https%3A%2F%2Fwww.iana.org%2Fdomains%2Freserved\" line: 0}]"
+      },
+      {
+        "console": "warning",
+        "text": "[JavaScript Warning: \"Feature Policy: Skipping unsupported feature name \u201ccross-origin-isolated\u201d.\" {file: \"http://127.0.0.1:8080/?url=https%3A%2F%2Fwww.iana.org%2Fdomains%2Freserved\" line: 0}]"
+      },
+      {
+        "console": "warning",
+        "text": "[JavaScript Warning: \"Feature Policy: Skipping unsupported feature name \u201cautoplay\u201d.\" {file: \"http://127.0.0.1:8080/controller/controller.api.js\" line: 40}]"
+      },
+      {
+        "console": "warning",
+        "text": "[JavaScript Warning: \"Feature Policy: Skipping unsupported feature name \u201ccross-origin-isolated\u201d.\" {file: \"http://127.0.0.1:8080/controller/controller.api.js\" line: 40}]"
+      }
+    ]
+  },
+  {
+    "deployment": "local",
+    "case": "same_tab_navigation",
+    "result": "PASS",
+    "status": "Opening website...",
+    "load_time": "loading...",
+    "frame": {
+      "text": "Wikipedia\nThe Free Encyclopedia\nEnglish\n7,267,000+ articles\n\u65e5\u672c\u8a9e\n1,528,000+ \u8a18\u4e8b\nDeutsch\n3.168.000+ Artikel\n\u0420\u0443\u0441\u0441\u043a\u0438\u0439\n2\u00a0130\u00a0000+ \u0441\u0442\u0430\u0442\u0435\u0439\nFran\u00e7ais\n2\u202f790\u202f000+ articles\nEspa\u00f1ol\n2.151.000+ art\u00edculos\n\u4e2d\u6587\n1,567,000+ \u6761\u76ee / \u689d\u76ee\nItaliano\n1.997.000+ voci\n\u0641\u0627\u0631\u0633\u06cc\n\u06f1\u066c\u06f1\u06f0\u06f4\u066c\u06f0\u06f0\u06f0+ \u0645\u0642\u0627\u0644\u0647\nPolski\n1\u00a0715\u00a0000+ hase\u0142\nSearch Wikipedia\nEN\n Search\n Read Wikipedia in your language \nDonate now\n|\nI already donated\nThe internet is changing.\n\nAn important update for readers in the United States.\n\nYou deserve an explanation, so please don't skip this 1-minute read. This year, Wikipedia has had fewer visitors and fewer new supporters, so your visit today means a lot. We hope that Wikipedia's given you at least $2.75 of knowledge recentl",
+      "responseStatus": 200
+    },
+    "events": [
+      {
+        "request_failed": "http://127.0.0.1:8080/~/sj/fmmjp733/9oo2vzfk/https%3A%2F%2Fwww.iana.org%2Fstatic%2Ffonts%2FNotoSans-Latin.b72e420edb95.ttf?%24io=https%3A%2F%2Fwww.iana.org",
+        "reason": "NS_BINDING_ABORTED"
+      },
+      {
+        "console": "error",
+        "text": "[JavaScript Error: \"Failed to load \u2018\u2019. A ServiceWorker intercepted the request and encountered an unexpected error.\" {file: \"http://127.0.0.1:8080/sw.js\" line: 49}]"
+      },
+      {
+        "request_failed": "http://127.0.0.1:8080/~/sj/fmmjp733/9oo2vzfk/https%3A%2F%2Fwww.iana.org%2Fstatic%2Ffonts%2FNotoSans-Latin.b72e420edb95.ttf?%24io=https%3A%2F%2Fwww.iana.org",
+        "reason": "NS_BINDING_ABORTED"
+      },
+      {
+        "console": "warning",
+        "text": "[JavaScript Warning: \"Feature Policy: Skipping unsupported feature name \u201cautoplay\u201d.\" {file: \"http://127.0.0.1:8080/controller/controller.api.js\" line: 40}]"
+      },
+      {
+        "console": "warning",
+        "text": "[JavaScript Warning: \"Feature Policy: Skipping unsupported feature name \u201ccross-origin-isolated\u201d.\" {file: \"http://127.0.0.1:8080/controller/controller.api.js\" line: 40}]"
+      },
+      {
+        "console": "error",
+        "text": "[JavaScript Error: \"downloadable font: download failed (font-family: \"Noto\" style:normal weight:400 stretch:100 src index:2): status=2152398850 source: http://127.0.0.1:8080/~/sj/fmmjp733/9oo2vzfk/https%3A%2F%2Fwww.iana.org%2Fstatic%2Ffonts%2FNotoSans-Latin.b72e420edb95.ttf?%24io=https%3A%2F%2Fwww.iana.org\"]"
+      }
+    ]
+  },
+  {
+    "deployment": "local",
+    "case": "after_idle",
+    "result": "PASS",
+    "status": "Opening website...",
+    "load_time": "loading...",
+    "frame": {
+      "text": "Domains\nProtocols\nNumbers\nAbout\nIANA-managed Reserved Domains\n\nCertain domains are set aside, and nominally registered to \u201cIANA\u201d, for specific policy or technical purposes.\n\nExample domains\n\nAs described in RFC 2606 and RFC 6761, a number of domains such as example.com and example.org are maintained for documentation purposes. These domains may be used as illustrative examples in documents without prior coordination with us. They are not available for registration or transfer.\n\nTest IDN top-level domains\n\nThese domains were temporarily delegated by IANA for the IDN Evaluation conducted by ICANN.\n\nDomain\tDomain (A-label)\tLanguage\tScript\n\u0625\u062e\u062a\u0628\u0627\u0631\txn--kgbechtv\tArabic\tArabic\n\u0622\u0632\u0645\u0627\u06cc\u0634\u06cc\txn--hgbk6aj7f5",
+      "responseStatus": 200
+    },
+    "events": [
+      {
+        "console": "warning",
+        "text": "[JavaScript Warning: \"Feature Policy: Skipping unsupported feature name \u201cautoplay\u201d.\" {file: \"http://127.0.0.1:8080/controller/controller.api.js\" line: 40}]"
+      },
+      {
+        "console": "warning",
+        "text": "[JavaScript Warning: \"Feature Policy: Skipping unsupported feature name \u201ccross-origin-isolated\u201d.\" {file: \"http://127.0.0.1:8080/controller/controller.api.js\" line: 40}]"
+      }
+    ]
+  },
+  {
+    "deployment": "local",
+    "case": "after_worker_update",
+    "result": "PASS",
+    "status": "Frame load finished. If the website is blank or displays an error, check the console.",
+    "load_time": "208 ms",
+    "frame": {
+      "text": "Wikipedia\nThe Free Encyclopedia\nEnglish\n7,267,000+ articles\n\u65e5\u672c\u8a9e\n1,528,000+ \u8a18\u4e8b\nDeutsch\n3.168.000+ Artikel\n\u0420\u0443\u0441\u0441\u043a\u0438\u0439\n2\u00a0130\u00a0000+ \u0441\u0442\u0430\u0442\u0435\u0439\nFran\u00e7ais\n2\u202f790\u202f000+ articles\nEspa\u00f1ol\n2.151.000+ art\u00edculos\n\u4e2d\u6587\n1,567,000+ \u6761\u76ee / \u689d\u76ee\nItaliano\n1.997.000+ voci\n\u0641\u0627\u0631\u0633\u06cc\n\u06f1\u066c\u06f1\u06f0\u06f4\u066c\u06f0\u06f0\u06f0+ \u0645\u0642\u0627\u0644\u0647\nPolski\n1\u00a0715\u00a0000+ hase\u0142\nSearch Wikipedia\nEN\n Search\n Read Wikipedia in your language \nDonate now\n|\nI already donated\nThe internet is changing.\n\nAn important update for readers in the United States.\n\nYou deserve an explanation, so please don't skip this 1-minute read. This year, Wikipedia has had fewer visitors and fewer new supporters, so your visit today means a lot. We hope that Wikipedia's given you at least $2.75 of knowledge recentl",
+      "responseStatus": 200
+    },
+    "events": [
+      {
+        "console": "error",
+        "text": "[JavaScript Error: \"downloadable font: gvar: table overruns end of file (font-family: \"Noto\" style:normal weight:400 stretch:100 src index:2) source: http://127.0.0.1:8080/~/sj/fmmjp733/9oo2vzfk/https%3A%2F%2Fwww.iana.org%2Fstatic%2Ffonts%2FNotoSans-Latin.b72e420edb95.ttf?%24io=https%3A%2F%2Fwww.iana.org\"]"
+      },
+      {
+        "console": "error",
+        "text": "[JavaScript Error: \"downloadable font: rejected by sanitizer (font-family: \"Noto\" style:normal weight:400 stretch:100 src index:2) source: http://127.0.0.1:8080/~/sj/fmmjp733/9oo2vzfk/https%3A%2F%2Fwww.iana.org%2Fstatic%2Ffonts%2FNotoSans-Latin.b72e420edb95.ttf?%24io=https%3A%2F%2Fwww.iana.org\"]"
+      },
+      {
+        "console": "warning",
+        "text": "[JavaScript Warning: \"Feature Policy: Skipping unsupported feature name \u201cautoplay\u201d.\" {file: \"http://127.0.0.1:8080/controller/controller.api.js\" line: 40}]"
+      },
+      {
+        "console": "warning",
+        "text": "[JavaScript Warning: \"Feature Policy: Skipping unsupported feature name \u201ccross-origin-isolated\u201d.\" {file: \"http://127.0.0.1:8080/controller/controller.api.js\" line: 40}]"
+      }
+    ]
+  },
+  {
+    "deployment": "live",
+    "case": "runtime identity",
+    "http": 200,
+    "recovery_patch": true
+  },
+  {
+    "deployment": "live",
+    "case": "initial",
+    "result": "PASS",
+    "environment": {
+      "userAgent": "Mozilla/5.0 (X11; Linux x86_64; rv:144.0) Gecko/20100101 Firefox/144.0",
+      "isolated": true,
+      "controlled": true,
+      "transferableStreams": true
+    },
+    "status": "Opening website...",
+    "load_time": "loading...",
+    "frame": {
+      "text": "Domains\nProtocols\nNumbers\nAbout\nIANA-managed Reserved Domains\n\nCertain domains are set aside, and nominally registered to \u201cIANA\u201d, for specific policy or technical purposes.\n\nExample domains\n\nAs described in RFC 2606 and RFC 6761, a number of domains such as example.com and example.org are maintained for documentation purposes. These domains may be used as illustrative examples in documents without prior coordination with us. They are not available for registration or transfer.\n\nTest IDN top-level domains\n\nThese domains were temporarily delegated by IANA for the IDN Evaluation conducted by ICANN.\n\nDomain\tDomain (A-label)\tLanguage\tScript\n\u0625\u062e\u062a\u0628\u0627\u0631\txn--kgbechtv\tArabic\tArabic\n\u0622\u0632\u0645\u0627\u06cc\u0634\u06cc\txn--hgbk6aj7f5",
+      "responseStatus": 200
+    },
+    "events": [
+      {
+        "console": "warning",
+        "text": "[JavaScript Warning: \"Feature Policy: Skipping unsupported feature name \u201cautoplay\u201d.\" {file: \"https://scramjet-v2-a21w.onrender.com/?url=https%3A%2F%2Fwww.iana.org%2Fdomains%2Freserved\" line: 0}]"
+      },
+      {
+        "console": "warning",
+        "text": "[JavaScript Warning: \"Feature Policy: Skipping unsupported feature name \u201ccross-origin-isolated\u201d.\" {file: \"https://scramjet-v2-a21w.onrender.com/?url=https%3A%2F%2Fwww.iana.org%2Fdomains%2Freserved\" line: 0}]"
+      },
+      {
+        "console": "warning",
+        "text": "[JavaScript Warning: \"Feature Policy: Skipping unsupported feature name \u201cautoplay\u201d.\" {file: \"https://scramjet-v2-a21w.onrender.com/?url=https%3A%2F%2Fwww.iana.org%2Fdomains%2Freserved\" line: 0}]"
+      },
+      {
+        "console": "warning",
+        "text": "[JavaScript Warning: \"Feature Policy: Skipping unsupported feature name \u201ccross-origin-isolated\u201d.\" {file: \"https://scramjet-v2-a21w.onrender.com/?url=https%3A%2F%2Fwww.iana.org%2Fdomains%2Freserved\" line: 0}]"
+      },
+      {
+        "console": "warning",
+        "text": "[JavaScript Warning: \"Feature Policy: Skipping unsupported feature name \u201cautoplay\u201d.\" {file: \"https://scramjet-v2-a21w.onrender.com/controller/controller.api.js\" line: 40}]"
+      },
+      {
+        "console": "warning",
+        "text": "[JavaScript Warning: \"Feature Policy: Skipping unsupported feature name \u201ccross-origin-isolated\u201d.\" {file: \"https://scramjet-v2-a21w.onrender.com/controller/controller.api.js\" line: 40}]"
+      }
+    ]
+  },
+  {
+    "deployment": "live",
+    "case": "same_tab_navigation",
+    "result": "PASS",
+    "status": "Frame load finished. If the website is blank or displays an error, check the console.",
+    "load_time": "931 ms",
+    "frame": {
+      "text": "Wikipedia\nThe Free Encyclopedia\nEnglish\n7,267,000+ articles\n\u65e5\u672c\u8a9e\n1,528,000+ \u8a18\u4e8b\nDeutsch\n3.168.000+ Artikel\n\u0420\u0443\u0441\u0441\u043a\u0438\u0439\n2\u00a0130\u00a0000+ \u0441\u0442\u0430\u0442\u0435\u0439\nFran\u00e7ais\n2\u202f790\u202f000+ articles\nEspa\u00f1ol\n2.151.000+ art\u00edculos\n\u4e2d\u6587\n1,567,000+ \u6761\u76ee / \u689d\u76ee\nItaliano\n1.997.000+ voci\n\u0641\u0627\u0631\u0633\u06cc\n\u06f1\u066c\u06f1\u06f0\u06f4\u066c\u06f0\u06f0\u06f0+ \u0645\u0642\u0627\u0644\u0647\nPolski\n1\u00a0715\u00a0000+ hase\u0142\nSearch Wikipedia\nEN\n Search\n Read Wikipedia in your language \nDonate now\n|\nI already donated\nThe internet is changing.\n\nAn important update for readers in the United States.\n\nYou deserve an explanation, so please don't skip this 1-minute read. This year, Wikipedia has had fewer visitors and fewer new supporters, so your visit today means a lot. We hope that Wikipedia's given you at least $2.75 of knowledge recentl",
+      "responseStatus": 200
+    },
+    "events": [
+      {
+        "request_failed": "https://scramjet-v2-a21w.onrender.com/~/sj/s1vml8me/nnl5121a/https%3A%2F%2Fwww.iana.org%2Fstatic%2Ffonts%2FNotoSans-Latin.b72e420edb95.ttf?%24io=https%3A%2F%2Fwww.iana.org",
+        "reason": "NS_BINDING_ABORTED"
+      },
+      {
+        "request_failed": "https://scramjet-v2-a21w.onrender.com/~/sj/s1vml8me/nnl5121a/https%3A%2F%2Fwww.iana.org%2Fstatic%2Ffonts%2FIBMPlexMono-Italic.3decba874151.ttf?%24io=https%3A%2F%2Fwww.iana.org",
+        "reason": "NS_BINDING_ABORTED"
+      },
+      {
+        "console": "warning",
+        "text": "[JavaScript Warning: \"Feature Policy: Skipping unsupported feature name \u201cautoplay\u201d.\" {file: \"https://scramjet-v2-a21w.onrender.com/controller/controller.api.js\" line: 40}]"
+      },
+      {
+        "console": "warning",
+        "text": "[JavaScript Warning: \"Feature Policy: Skipping unsupported feature name \u201ccross-origin-isolated\u201d.\" {file: \"https://scramjet-v2-a21w.onrender.com/controller/controller.api.js\" line: 40}]"
+      },
+      {
+        "console": "error",
+        "text": "[JavaScript Error: \"downloadable font: download failed (font-family: \"Noto\" style:normal weight:400 stretch:100 src index:2): status=2152398850 source: https://scramjet-v2-a21w.onrender.com/~/sj/s1vml8me/nnl5121a/https%3A%2F%2Fwww.iana.org%2Fstatic%2Ffonts%2FNotoSans-Latin.b72e420edb95.ttf?%24io=https%3A%2F%2Fwww.iana.org\"]"
+      },
+      {
+        "console": "error",
+        "text": "[JavaScript Error: \"downloadable font: download failed (font-family: \"IBM Plex Mono\" style:italic weight:400 stretch:100 src index:2): status=2152398850 source: https://scramjet-v2-a21w.onrender.com/~/sj/s1vml8me/nnl5121a/https%3A%2F%2Fwww.iana.org%2Fstatic%2Ffonts%2FIBMPlexMono-Italic.3decba874151.ttf?%24io=https%3A%2F%2Fwww.iana.org\"]"
+      }
+    ]
+  },
+  {
+    "deployment": "live",
+    "case": "after_idle",
+    "result": "PASS",
+    "status": "Opening website...",
+    "load_time": "loading...",
+    "frame": {
+      "text": "Domains\nProtocols\nNumbers\nAbout\nIANA-managed Reserved Domains\n\nCertain domains are set aside, and nominally registered to \u201cIANA\u201d, for specific policy or technical purposes.\n\nExample domains\n\nAs described in RFC 2606 and RFC 6761, a number of domains such as example.com and example.org are maintained for documentation purposes. These domains may be used as illustrative examples in documents without prior coordination with us. They are not available for registration or transfer.\n\nTest IDN top-level domains\n\nThese domains were temporarily delegated by IANA for the IDN Evaluation conducted by ICANN.\n\nDomain\tDomain (A-label)\tLanguage\tScript\n\u0625\u062e\u062a\u0628\u0627\u0631\txn--kgbechtv\tArabic\tArabic\n\u0622\u0632\u0645\u0627\u06cc\u0634\u06cc\txn--hgbk6aj7f5",
+      "responseStatus": 200
+    },
+    "events": [
+      {
+        "console": "warning",
+        "text": "[JavaScript Warning: \"Feature Policy: Skipping unsupported feature name \u201cautoplay\u201d.\" {file: \"https://scramjet-v2-a21w.onrender.com/controller/controller.api.js\" line: 40}]"
+      },
+      {
+        "console": "warning",
+        "text": "[JavaScript Warning: \"Feature Policy: Skipping unsupported feature name \u201ccross-origin-isolated\u201d.\" {file: \"https://scramjet-v2-a21w.onrender.com/controller/controller.api.js\" line: 40}]"
+      }
+    ]
+  },
+  {
+    "deployment": "live",
+    "case": "after_worker_update",
+    "result": "PASS",
+    "status": "Frame load finished. If the website is blank or displays an error, check the console.",
+    "load_time": "372 ms",
+    "frame": {
+      "text": "Wikipedia\nThe Free Encyclopedia\nEnglish\n7,267,000+ articles\n\u65e5\u672c\u8a9e\n1,528,000+ \u8a18\u4e8b\nDeutsch\n3.168.000+ Artikel\n\u0420\u0443\u0441\u0441\u043a\u0438\u0439\n2\u00a0130\u00a0000+ \u0441\u0442\u0430\u0442\u0435\u0439\nFran\u00e7ais\n2\u202f790\u202f000+ articles\nEspa\u00f1ol\n2.151.000+ art\u00edculos\n\u4e2d\u6587\n1,567,000+ \u6761\u76ee / \u689d\u76ee\nItaliano\n1.997.000+ voci\n\u0641\u0627\u0631\u0633\u06cc\n\u06f1\u066c\u06f1\u06f0\u06f4\u066c\u06f0\u06f0\u06f0+ \u0645\u0642\u0627\u0644\u0647\nPolski\n1\u00a0715\u00a0000+ hase\u0142\nSearch Wikipedia\nEN\n Search\n Read Wikipedia in your language \nDonate now\n|\nI already donated\nThe internet is changing.\n\nAn important update for readers in the United States.\n\nYou deserve an explanation, so please don't skip this 1-minute read. This year, Wikipedia has had fewer visitors and fewer new supporters, so your visit today means a lot. We hope that Wikipedia's given you at least $2.75 of knowledge recentl",
+      "responseStatus": 200
+    },
+    "events": [
+      {
+        "console": "warning",
+        "text": "[JavaScript Warning: \"Feature Policy: Skipping unsupported feature name \u201cautoplay\u201d.\" {file: \"https://scramjet-v2-a21w.onrender.com/controller/controller.api.js\" line: 40}]"
+      },
+      {
+        "console": "warning",
+        "text": "[JavaScript Warning: \"Feature Policy: Skipping unsupported feature name \u201ccross-origin-isolated\u201d.\" {file: \"https://scramjet-v2-a21w.onrender.com/controller/controller.api.js\" line: 40}]"
+      }
+    ]
+  }
+]
