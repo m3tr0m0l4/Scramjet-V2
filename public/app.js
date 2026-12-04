@@ -15,6 +15,44 @@ let navigationStarted = null;
 let previousDocument = null;
 let navigationGeneration = 0;
 const loadTime = document.querySelector('#load-time');
+const menuToggle = document.querySelector('#menu-toggle');
+const fullscreenToggle = document.querySelector('#fullscreen-toggle');
+
+function setMenuHidden(hidden) {
+  document.body.classList.toggle('menu-hidden', hidden);
+  menuToggle.setAttribute('aria-pressed', String(hidden));
+  menuToggle.title = hidden ? 'Show menu bar' : 'Hide menu bar';
+}
+menuToggle.addEventListener('click', () => {
+  setMenuHidden(!document.body.classList.contains('menu-hidden'));
+});
+
+function syncFullscreen() {
+  const active = Boolean(document.fullscreenElement);
+  fullscreenToggle.setAttribute('aria-pressed', String(active));
+  fullscreenToggle.title = active ? 'Exit fullscreen' : 'Enter fullscreen';
+}
+const fullscreenSupported = Boolean(document.fullscreenEnabled &&
+  document.documentElement.requestFullscreen && document.exitFullscreen);
+fullscreenToggle.disabled = !fullscreenSupported;
+if (!fullscreenSupported) fullscreenToggle.title = 'Fullscreen unavailable in this browser';
+else {
+  document.addEventListener('fullscreenchange', syncFullscreen);
+  fullscreenToggle.addEventListener('click', async () => {
+    try {
+      if (document.fullscreenElement) await document.exitFullscreen();
+      else await document.documentElement.requestFullscreen();
+    } catch (error) {
+      console.warn('Fullscreen request failed:', error);
+      // Reveal the status row so a denied request is not a silent failure.
+      setMenuHidden(false);
+      say('Fullscreen unavailable. Check your browser permissions.', true);
+    } finally {
+      syncFullscreen();
+    }
+  });
+}
+
 
 function showTime(message, error = false) {
   loadTime.textContent = message;
