@@ -1,0 +1,44 @@
+name: DuckDuckGo request diagnostics
+on:
+  push:
+    branches: [duckduckgo-diagnostics]
+    paths: ['scripts/audit-duckduckgo.py','.github/workflows/duckduckgo-diagnostics.yml']
+permissions:
+  contents: write
+jobs:
+  audit:
+    if: github.ref == 'refs/heads/duckduckgo-diagnostics'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: npm ci && npm run build
+      - run: pip install -r requirements-browser.txt && python -m playwright install --with-deps chromium
+      - name: Compare direct and proxied public searches
+        run: |
+          PORT=8080 node src/index.mjs > ddg-server.log 2>&1 &
+          pid=$!
+          trap 'kill "$pid" 2>/dev/null || true' EXIT
+          for i in $(seq 1 30); do
+            if curl -fsS http://127.0.0.1:8080/healthz; then break; fi
+            sleep 1
+          done
+          python scripts/audit-duckduckgo.py http://127.0.0.1:8080 https://scramjet-v2-a21w.onrender.com
+      - name: Save observations on diagnostic branch
+        if: always()
+        run: |
+          if test -f diagnostics/duckduckgo.json; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git add -f diagnostics/duckduckgo.json
+            if ! git diff --cached --quiet; then
+              git commit -m 'Record DuckDuckGo request observations'
+              git push origin HEAD:duckduckgo-diagnostics
+            fi
+          fi
