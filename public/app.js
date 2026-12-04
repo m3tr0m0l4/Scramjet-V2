@@ -7,6 +7,9 @@ const status = document.querySelector('#status');
 const welcome = document.querySelector('#welcome');
 const iframe = document.querySelector('#proxy-frame');
 let frame;
+let controller;
+let lastRebind = -Infinity;
+const searchEngine = document.querySelector('#search-engine');
 let navigationTimer;
 let navigationStarted = null;
 let previousDocument = null;
@@ -57,6 +60,37 @@ async function activeWorker() {
     }), 'Service worker did not take control. Reload this page.');
   } finally { if (onChange) sw.removeEventListener('controllerchange', onChange); }
 }
+// Controller 0.1.0 retains the original ServiceWorker object and has a
+// five-second revive guard. Rebind only when the browser changes controller
+// or the worker reports that our exact session is missing.
+function rebindWorker(worker, force=false) {
+  if (!controller || !worker || worker.state === 'redundant') return;
+  const replaced = controller.serviceWorkerController !== worker;
+  if (!replaced && (!force || performance.now()-lastRebind<750)) return;
+  if (typeof controller.setupMessagePort !== 'function') {
+    failNavigation('Proxy session expired. Reset the proxy and try again.');
+    return;
+  }
+  try {
+    controller.serviceWorkerController = worker;
+    controller.guardServiceWorkerRevive = true;
+    controller.setupMessagePort();
+    lastRebind = performance.now();
+  } catch (error) {
+    console.error('Unable to recover proxy session:',error);
+    failNavigation('Proxy session expired. Reset the proxy and try again.');
+  }
+}
+function installWorkerRecovery() {
+  const sw=navigator.serviceWorker;
+  sw.addEventListener('controllerchange',()=>rebindWorker(sw.controller));
+  sw.addEventListener('message',event=>{
+    if (event.source !== sw.controller || event.data?.type !== 'scramjet-session-recover'
+        || event.data.prefix !== controller?.prefix) return;
+    rebindWorker(sw.controller,true);
+  });
+  rebindWorker(sw.controller);
+}
 function navigate(url, started = performance.now()) {
   if (!frame) throw new Error('Proxy is not ready. Reload the page.');
   clearTimeout(navigationTimer);
@@ -100,12 +134,14 @@ iframe.addEventListener('load', () => {
   navigationStarted = null;
   // Avoid flattening the complete DOM on every navigation just to detect a
   // plain-text proxy error. Restrict the fallback scan to plain-text documents.
-  const plainError = doc.contentType === 'text/plain' &&
-    doc.body?.textContent?.startsWith('Internal Service Worker Error:');
+  const plainText = doc.contentType === 'text/plain' ? doc.body?.textContent ?? '' : '';
+  const sessionError = plainText.startsWith('Proxy session unavailable.');
+  const plainError = plainText.startsWith('Internal Service Worker Error:') || sessionError;
   if (timing?.responseStatus >= 400 || plainError) {
     showTime('failed', true);
     const code = timing?.responseStatus;
-    say(code >= 400 ? `Website request returned HTTP ${code}.` : 'Website returned an error. Check the page or console.', true);
+    say(sessionError ? 'Proxy session unavailable. Reset the proxy and try again.' :
+      code >= 400 ? `Website request returned HTTP ${code}.` : 'Website returned an error. Check the page or console.', true);
     return;
   }
   // Use the parent clock for submitted URLs, and the frame clock for document
@@ -117,7 +153,7 @@ iframe.addEventListener('load', () => {
 });
 form.addEventListener('submit', event => {
   event.preventDefault();
-  try { navigate(resolveAddress(address.value)); }
+  try { navigate(resolveAddress(address.value, searchEngine.value)); }
   catch (error) { say(error.message, true); }
 });
 async function boot() {
@@ -134,7 +170,7 @@ async function boot() {
   const { Controller } = window.$scramjetController;
   const wisp = new URL('/wisp/', location.href);
   wisp.protocol = location.protocol === 'https:' ? 'wss:' : 'ws:';
-  const controller = new Controller({
+  controller = new Controller({
     serviceworker,
     transport: new LibcurlClient({ wisp: wisp.href }),
     config: {
@@ -143,6 +179,7 @@ async function boot() {
       injectPath: '/controller/controller.inject.js',
     },
   });
+  installWorkerRecovery();
   await withTimeout(controller.wait(), 'Scramjet initialization timed out. Reload and check the console.');
   frame = controller.createFrame(iframe);
   go.disabled = false;

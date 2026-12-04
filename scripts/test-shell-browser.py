@@ -45,6 +45,24 @@ try:
         expect(page.frame_locator('#proxy-frame').locator('body')).to_have_text('https://duckduckgo.com/?q=aerospace%20engineering')
         expect(page.locator('#load-time')).to_have_text(re.compile(r'^\d+ ms$'))
         print('PASS: search')
+        page.locator('#search-engine').select_option('html')
+        page.locator('#address').fill('café & tea')
+        page.locator('#go').click()
+        expect(page.frame_locator('#proxy-frame').locator('body')).to_have_text('https://html.duckduckgo.com/html/?q=caf%C3%A9%20%26%20tea')
+        page.locator('#search-engine').select_option('ecosia')
+        page.locator('#address').fill('aerospace engineering')
+        page.locator('#go').click()
+        expect(page.frame_locator('#proxy-frame').locator('body')).to_have_text('https://www.ecosia.org/search?q=aerospace%20engineering')
+        # Simulate lost in-memory registrations without changing the worker object.
+        page.evaluate("""() => new Promise(resolve=>{
+          const channel=new MessageChannel();
+          channel.port1.onmessage=()=>resolve();
+          navigator.serviceWorker.controller.postMessage({type:'fixture-drop'},[channel.port2]);
+        })""")
+        page.locator('#address').fill('https://recovered.example/')
+        page.locator('#go').click()
+        expect(page.frame_locator('#proxy-frame').locator('body')).to_have_text('https://recovered.example/',timeout=10000)
+        print('PASS: missing controller registration recovered')
         page.locator('#address').fill('javascript:alert(1)')
         page.locator('#go').click()
         expect(page.locator('#status')).to_have_text('Only HTTP and HTTPS URLs are supported.')
