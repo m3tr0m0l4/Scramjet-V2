@@ -44,9 +44,16 @@ with sync_playwright() as pw:
             record={'deployment':label,'engine':kind,'result':'FAIL'}
             try:
                 url=target if base is None else base+'/?url='+quote(target,safe='')
-                page.goto(url,wait_until='domcontentloaded',timeout=90000)
+                response=page.goto(url,wait_until='domcontentloaded',timeout=90000)
                 selector='a[data-testid="result-title-a"], a.result__a, article h2 a'
-                frame=page if base is None else page.frame_locator('#proxy-frame')
+                if base is None:
+                    page.locator('body').wait_for(state='visible',timeout=10000)
+                    frame=page
+                else:
+                    page.locator('#go').wait_for(state='visible',timeout=30000)
+                    page.wait_for_function("() => document.querySelector('#go') && !document.querySelector('#go').disabled",timeout=30000)
+                    page.locator('#proxy-frame').wait_for(state='visible',timeout=30000)
+                    frame=page.frame_locator('#proxy-frame')
                 try:
                     frame.locator(selector).first.wait_for(state='visible',timeout=30000)
                     record['result']='PASS'
@@ -54,6 +61,8 @@ with sync_playwright() as pw:
                 except Exception as exc:
                     record['error']=str(exc)[:400]
                 record['body']=frame.locator('body').inner_text(timeout=5000)[:1200]
+                record['navigation_complete']=True
+                record['navigation_status']=response.status if response else None
                 if base:
                     record['shell_status']=page.locator('#status').inner_text()
             except Exception as exc:

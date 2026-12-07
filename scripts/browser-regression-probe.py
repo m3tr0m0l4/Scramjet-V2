@@ -17,9 +17,12 @@ with sync_playwright() as pw:
                 row = {"browser": browser_name, "deployment": label, "target": name}
                 try:
                     response = page.goto(base + "/?url=" + quote(target, safe=""), wait_until="domcontentloaded", timeout=90000)
+                    page.locator("#go").wait_for(state="visible", timeout=30000)
+                    page.wait_for_function("() => document.querySelector('#go') && !document.querySelector('#go').disabled", timeout=30000)
+                    page.locator("#proxy-frame").wait_for(state="visible", timeout=30000)
                     frame = page.locator("#proxy-frame").content_frame
                     frame.locator("body").wait_for(timeout=30000)
-                    row.update(status=response.status if response else None, title=frame.locator("title").text_content(), text=frame.locator("body").inner_text()[:300], page_errors=errors)
+                    row.update(status="PASS", shell_status=response.status if response else None, navigation_complete=True, title=frame.locator("title").text_content(), text=frame.locator("body").inner_text()[:300], page_errors=errors)
                 except Exception as exc:
                     row.update(status="FAIL", error=str(exc)[:500], page_errors=errors)
                 out.append(row)

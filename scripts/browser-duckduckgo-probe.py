@@ -49,21 +49,35 @@ def run(pw, browser_type, label, base, kind, target):
         result["shell_url"] = page.url
         result["shell_title"] = page.title()
         if base is None:
-            result["frame_text"] = clipped(page.locator("body").inner_text(timeout=5000))
+            body = page.locator("body")
+            body.wait_for(state="visible", timeout=10000)
+            result["frame_text"] = clipped(body.inner_text(timeout=5000))
             result["result_count"] = page.locator("a[data-testid='result-title-a'], a.result__a, article h2 a").count()
+            result["navigation_complete"] = True
             result["status"] = "PASS" if result["result_count"] else "DESTINATION_RESPONSE_WITHOUT_RESULTS"
         else:
             try:
+                page.locator("#go").wait_for(state="visible", timeout=30000)
+                page.locator("#go").wait_for(state="attached", timeout=30000)
+                page.wait_for_function("() => document.querySelector('#go') && !document.querySelector('#go').disabled", timeout=30000)
+                page.locator("#proxy-frame").wait_for(state="visible", timeout=30000)
                 page.locator("#proxy-frame").content_frame.locator("body").wait_for(timeout=25000)
                 frame = page.locator("#proxy-frame").content_frame
                 result["frame_url"] = page.locator("#proxy-frame").get_attribute("src")
                 result["frame_text"] = clipped(frame.locator("body").inner_text(timeout=5000))
                 result["result_count"] = frame.locator("a[data-testid='result-title-a'], a.result__a, article h2 a").count()
+                result["navigation_complete"] = True
                 result["status"] = "PASS" if result["result_count"] else "DESTINATION_RESPONSE_WITHOUT_RESULTS"
             except PlaywrightTimeout as exc:
-                result["status"] = "TIMEOUT"
+                result["status"] = "NAVIGATION_TIMEOUT"
                 result["error"] = clipped(exc)
-                result["frame_text"] = clipped(page.locator("#proxy-frame").content_frame.locator("body").inner_text(timeout=5000))
+                if base is None:
+                    result["frame_text"] = clipped(page.locator("body").inner_text(timeout=5000))
+                else:
+                    try:
+                        result["frame_text"] = clipped(page.locator("#proxy-frame").content_frame.locator("body").inner_text(timeout=1000))
+                    except Exception:
+                        result["frame_text"] = ""
         result["service_workers"] = list(dict.fromkeys(workers + [worker.url for worker in context.service_workers]))
         result["frame_count"] = len(page.frames)
         result["status_text"] = page.locator("#status").inner_text()
