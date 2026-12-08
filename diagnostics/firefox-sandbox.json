@@ -1,0 +1,15 @@
+[
+  {
+    "mode": "normal",
+    "overrides": {},
+    "status": "FAIL",
+    "error": "Browser.new_page: Cannot read properties of undefined (reading '_page')"
+  },
+  {
+    "mode": "content_only_workaround",
+    "overrides": {
+      "MOZ_DISABLE_CONTENT_SANDBOX": "1"
+    },
+    "status": "PASS"
+  }
+]

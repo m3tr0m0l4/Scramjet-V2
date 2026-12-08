@@ -1,0 +1,282 @@
+{
+  "utc": "2026-12-08T04:49:48.909Z",
+  "fixture": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/",
+  "results": [
+    {
+      "endpoint": "plain",
+      "status": 200,
+      "headers": {
+        "date": "Tue, 08 Dec 2026 04:49:48 GMT",
+        "content-type": "text/html; charset=utf-8",
+        "content-length": "65753",
+        "connection": "keep-alive",
+        "cf-ray": "a6692545fcb23a69-LAX",
+        "cf-cache-status": "DYNAMIC",
+        "cache-control": "no-store, no-transform",
+        "server": "cloudflare",
+        "x-robots-tag": "none, none",
+        "x-compression-fixture": "plain"
+      },
+      "stream_complete": true,
+      "encoded_length": 65753,
+      "encoded_sha256": "cd8599776507e75a99a01682ecdee12d490d3e77c981f79a455ccb82ef52416b",
+      "decoded_length": 65753,
+      "decoded_sha256": "cd8599776507e75a99a01682ecdee12d490d3e77c981f79a455ccb82ef52416b",
+      "expected": {
+        "encodedLength": 65753,
+        "encodedSha256": "cd8599776507e75a99a01682ecdee12d490d3e77c981f79a455ccb82ef52416b",
+        "decodedLength": 65753,
+        "decodedSha256": "cd8599776507e75a99a01682ecdee12d490d3e77c981f79a455ccb82ef52416b",
+        "fixtureTextLength": 65569,
+        "fixtureTextSha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5"
+      },
+      "encoded_preservation": "EXACT",
+      "integrity": "PASS"
+    },
+    {
+      "endpoint": "gzip",
+      "status": 200,
+      "headers": {
+        "date": "Tue, 08 Dec 2026 04:49:48 GMT",
+        "content-type": "text/html; charset=utf-8",
+        "content-length": "336",
+        "connection": "keep-alive",
+        "cf-ray": "a66925469e823a69-LAX",
+        "cf-cache-status": "DYNAMIC",
+        "cache-control": "no-store, no-transform",
+        "content-encoding": "gzip",
+        "server": "cloudflare",
+        "vary": "accept-encoding",
+        "x-robots-tag": "none, none",
+        "x-compression-fixture": "gzip"
+      },
+      "stream_complete": true,
+      "encoded_length": 336,
+      "encoded_sha256": "d971c1adf61508002579feca0f44a0c497657d55abf98492357aa228e0e3fe9a",
+      "decoded_length": 65753,
+      "decoded_sha256": "cd8599776507e75a99a01682ecdee12d490d3e77c981f79a455ccb82ef52416b",
+      "expected": {
+        "encodedLength": 336,
+        "encodedSha256": "d971c1adf61508002579feca0f44a0c497657d55abf98492357aa228e0e3fe9a",
+        "decodedLength": 65753,
+        "decodedSha256": "cd8599776507e75a99a01682ecdee12d490d3e77c981f79a455ccb82ef52416b",
+        "fixtureTextLength": 65569,
+        "fixtureTextSha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5"
+      },
+      "encoded_preservation": "EXACT",
+      "integrity": "PASS"
+    },
+    {
+      "endpoint": "br",
+      "status": 200,
+      "headers": {
+        "date": "Tue, 08 Dec 2026 04:49:48 GMT",
+        "content-type": "text/html; charset=utf-8",
+        "transfer-encoding": "chunked",
+        "connection": "keep-alive",
+        "cf-ray": "a6692546ef943a69-LAX",
+        "cf-cache-status": "DYNAMIC",
+        "cache-control": "no-store, no-transform",
+        "server": "cloudflare",
+        "vary": "accept-encoding",
+        "x-robots-tag": "none, none",
+        "x-compression-fixture": "br"
+      },
+      "stream_complete": true,
+      "encoded_length": 65753,
+      "encoded_sha256": "cd8599776507e75a99a01682ecdee12d490d3e77c981f79a455ccb82ef52416b",
+      "decoded_length": 65753,
+      "decoded_sha256": "cd8599776507e75a99a01682ecdee12d490d3e77c981f79a455ccb82ef52416b",
+      "expected": {
+        "encodedLength": 116,
+        "encodedSha256": "2bf26da77580b95e514469a89893ba0696f2513aea59514d77737576c2cf223e",
+        "decodedLength": 65753,
+        "decodedSha256": "cd8599776507e75a99a01682ecdee12d490d3e77c981f79a455ccb82ef52416b",
+        "fixtureTextLength": 65569,
+        "fixtureTextSha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5"
+      },
+      "encoded_preservation": "NORMALIZED_OR_DIFFERENT",
+      "integrity": "PASS"
+    },
+    {
+      "endpoint": "data.json",
+      "status": 200,
+      "headers": {
+        "date": "Tue, 08 Dec 2026 04:49:48 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "4076",
+        "connection": "keep-alive",
+        "cf-ray": "a669254749013a69-LAX",
+        "cf-cache-status": "DYNAMIC",
+        "cache-control": "no-store, no-transform",
+        "server": "cloudflare",
+        "x-robots-tag": "none, none",
+        "x-compression-fixture": "data.json"
+      },
+      "stream_complete": true,
+      "encoded_length": 4076,
+      "encoded_sha256": "d7f82b4936bcb07de63d06f198f25fc10d8a3ef9675c1c19adda7e5a5a25dea1",
+      "decoded_length": 4076,
+      "decoded_sha256": "d7f82b4936bcb07de63d06f198f25fc10d8a3ef9675c1c19adda7e5a5a25dea1",
+      "expected": {
+        "encodedLength": 4076,
+        "encodedSha256": "d7f82b4936bcb07de63d06f198f25fc10d8a3ef9675c1c19adda7e5a5a25dea1",
+        "decodedLength": 4076,
+        "decodedSha256": "d7f82b4936bcb07de63d06f198f25fc10d8a3ef9675c1c19adda7e5a5a25dea1"
+      },
+      "encoded_preservation": "EXACT",
+      "integrity": "PASS"
+    },
+    {
+      "endpoint": "data.json.gzip",
+      "status": 200,
+      "headers": {
+        "date": "Tue, 08 Dec 2026 04:49:48 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "1930",
+        "connection": "keep-alive",
+        "cf-ray": "a66925479a2c3a69-LAX",
+        "cf-cache-status": "DYNAMIC",
+        "cache-control": "no-store, no-transform",
+        "content-encoding": "gzip",
+        "server": "cloudflare",
+        "vary": "accept-encoding",
+        "x-robots-tag": "none, none",
+        "x-compression-fixture": "data.json.gzip"
+      },
+      "stream_complete": true,
+      "encoded_length": 1930,
+      "encoded_sha256": "958ef0d5a37f647e20cf9dbd5dabb57d11954145ddab356ea06a17e3a07f8909",
+      "decoded_length": 4076,
+      "decoded_sha256": "d7f82b4936bcb07de63d06f198f25fc10d8a3ef9675c1c19adda7e5a5a25dea1",
+      "expected": {
+        "encodedLength": 1930,
+        "encodedSha256": "958ef0d5a37f647e20cf9dbd5dabb57d11954145ddab356ea06a17e3a07f8909",
+        "decodedLength": 4076,
+        "decodedSha256": "d7f82b4936bcb07de63d06f198f25fc10d8a3ef9675c1c19adda7e5a5a25dea1"
+      },
+      "encoded_preservation": "EXACT",
+      "integrity": "PASS"
+    },
+    {
+      "endpoint": "data.json.br",
+      "status": 200,
+      "headers": {
+        "date": "Tue, 08 Dec 2026 04:49:48 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "transfer-encoding": "chunked",
+        "connection": "keep-alive",
+        "cf-ray": "a6692547fb4c3a69-LAX",
+        "cf-cache-status": "DYNAMIC",
+        "cache-control": "no-store, no-transform",
+        "server": "cloudflare",
+        "vary": "accept-encoding",
+        "x-robots-tag": "none, none",
+        "x-compression-fixture": "data.json.br"
+      },
+      "stream_complete": true,
+      "encoded_length": 4076,
+      "encoded_sha256": "d7f82b4936bcb07de63d06f198f25fc10d8a3ef9675c1c19adda7e5a5a25dea1",
+      "decoded_length": 4076,
+      "decoded_sha256": "d7f82b4936bcb07de63d06f198f25fc10d8a3ef9675c1c19adda7e5a5a25dea1",
+      "expected": {
+        "encodedLength": 1451,
+        "encodedSha256": "88ca6bd24fc75de5f6c7ae4668f57f4078a7b5ddc518a9be0783fc1bdb2a75de",
+        "decodedLength": 4076,
+        "decodedSha256": "d7f82b4936bcb07de63d06f198f25fc10d8a3ef9675c1c19adda7e5a5a25dea1"
+      },
+      "encoded_preservation": "NORMALIZED_OR_DIFFERENT",
+      "integrity": "PASS"
+    },
+    {
+      "endpoint": "data.bin",
+      "status": 200,
+      "headers": {
+        "date": "Tue, 08 Dec 2026 04:49:48 GMT",
+        "content-type": "application/octet-stream",
+        "content-length": "65536",
+        "connection": "keep-alive",
+        "cf-ray": "a66925484c393a69-LAX",
+        "cf-cache-status": "DYNAMIC",
+        "cache-control": "no-store, no-transform",
+        "server": "cloudflare",
+        "x-robots-tag": "none, none",
+        "x-compression-fixture": "data.bin"
+      },
+      "stream_complete": true,
+      "encoded_length": 65536,
+      "encoded_sha256": "7daca2095d0438260fa849183dfc67faa459fdf4936e1bc91eec6b281b27e4c2",
+      "decoded_length": 65536,
+      "decoded_sha256": "7daca2095d0438260fa849183dfc67faa459fdf4936e1bc91eec6b281b27e4c2",
+      "expected": {
+        "encodedLength": 65536,
+        "encodedSha256": "7daca2095d0438260fa849183dfc67faa459fdf4936e1bc91eec6b281b27e4c2",
+        "decodedLength": 65536,
+        "decodedSha256": "7daca2095d0438260fa849183dfc67faa459fdf4936e1bc91eec6b281b27e4c2"
+      },
+      "encoded_preservation": "EXACT",
+      "integrity": "PASS"
+    },
+    {
+      "endpoint": "data.bin.gzip",
+      "status": 200,
+      "headers": {
+        "date": "Tue, 08 Dec 2026 04:49:48 GMT",
+        "content-type": "application/octet-stream",
+        "content-length": "597",
+        "connection": "keep-alive",
+        "cf-ray": "a66925488d083a69-LAX",
+        "cf-cache-status": "DYNAMIC",
+        "cache-control": "no-store, no-transform",
+        "content-encoding": "gzip",
+        "server": "cloudflare",
+        "vary": "accept-encoding",
+        "x-robots-tag": "none, none",
+        "x-compression-fixture": "data.bin.gzip"
+      },
+      "stream_complete": true,
+      "encoded_length": 597,
+      "encoded_sha256": "b6ca4e8c7034a9c5c8c7564ac1bc44193063e7930f80f6c25b658667a7239736",
+      "decoded_length": 65536,
+      "decoded_sha256": "7daca2095d0438260fa849183dfc67faa459fdf4936e1bc91eec6b281b27e4c2",
+      "expected": {
+        "encodedLength": 597,
+        "encodedSha256": "b6ca4e8c7034a9c5c8c7564ac1bc44193063e7930f80f6c25b658667a7239736",
+        "decodedLength": 65536,
+        "decodedSha256": "7daca2095d0438260fa849183dfc67faa459fdf4936e1bc91eec6b281b27e4c2"
+      },
+      "encoded_preservation": "EXACT",
+      "integrity": "PASS"
+    },
+    {
+      "endpoint": "data.bin.br",
+      "status": 200,
+      "headers": {
+        "date": "Tue, 08 Dec 2026 04:49:48 GMT",
+        "content-type": "application/octet-stream",
+        "transfer-encoding": "chunked",
+        "connection": "keep-alive",
+        "cf-ray": "a6692548de003a69-LAX",
+        "cf-cache-status": "DYNAMIC",
+        "cache-control": "no-store, no-transform",
+        "server": "cloudflare",
+        "vary": "accept-encoding",
+        "x-robots-tag": "none, none",
+        "x-compression-fixture": "data.bin.br"
+      },
+      "stream_complete": true,
+      "encoded_length": 65536,
+      "encoded_sha256": "7daca2095d0438260fa849183dfc67faa459fdf4936e1bc91eec6b281b27e4c2",
+      "decoded_length": 65536,
+      "decoded_sha256": "7daca2095d0438260fa849183dfc67faa459fdf4936e1bc91eec6b281b27e4c2",
+      "expected": {
+        "encodedLength": 217,
+        "encodedSha256": "189773353744039a18585c842b21fcfecb012d0274f77c1478d7fedf96b6aa9f",
+        "decodedLength": 65536,
+        "decodedSha256": "7daca2095d0438260fa849183dfc67faa459fdf4936e1bc91eec6b281b27e4c2"
+      },
+      "encoded_preservation": "NORMALIZED_OR_DIFFERENT",
+      "integrity": "PASS"
+    }
+  ]
+}

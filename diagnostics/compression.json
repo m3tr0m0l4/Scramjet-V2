@@ -1,0 +1,1242 @@
+{
+  "metadata": {
+    "plain": {
+      "encodedLength": 65711,
+      "encodedSha256": "c56a13c6c8162d88c0d3ebe369327bd91e0db1603971935aa1312f9aef34df0a",
+      "decodedLength": 65711,
+      "decodedSha256": "c56a13c6c8162d88c0d3ebe369327bd91e0db1603971935aa1312f9aef34df0a",
+      "fixtureTextLength": 65569,
+      "fixtureTextSha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5"
+    },
+    "gzip": {
+      "encodedLength": 310,
+      "encodedSha256": "06d252aff6fd8d7b3da36465419fb4377721b018ae8573ce2aa91e8ff1abc5ce",
+      "decodedLength": 65711,
+      "decodedSha256": "c56a13c6c8162d88c0d3ebe369327bd91e0db1603971935aa1312f9aef34df0a",
+      "fixtureTextLength": 65569,
+      "fixtureTextSha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5"
+    },
+    "br": {
+      "encodedLength": 108,
+      "encodedSha256": "54a17ee28a6c2b726946d521338c856460b3fa19fef30764acc7304917cb042f",
+      "decodedLength": 65711,
+      "decodedSha256": "c56a13c6c8162d88c0d3ebe369327bd91e0db1603971935aa1312f9aef34df0a",
+      "fixtureTextLength": 65569,
+      "fixtureTextSha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5"
+    }
+  },
+  "results": [
+    {
+      "browser": "chromium",
+      "deployment": "direct",
+      "encoding": "plain",
+      "target": "https://real-oranges-laugh.loca.lt/plain?bypass-tunnel-reminder=true",
+      "status": "PASS",
+      "response_status": 200,
+      "decoded_length": 65711,
+      "decoded_sha256": "c56a13c6c8162d88c0d3ebe369327bd91e0db1603971935aa1312f9aef34df0a",
+      "expected_decoded_length": 65711,
+      "expected_decoded_sha256": "c56a13c6c8162d88c0d3ebe369327bd91e0db1603971935aa1312f9aef34df0a",
+      "navigation_complete": true
+    },
+    {
+      "browser": "chromium",
+      "deployment": "direct",
+      "encoding": "gzip",
+      "target": "https://real-oranges-laugh.loca.lt/gzip?bypass-tunnel-reminder=true",
+      "status": "PASS",
+      "response_status": 200,
+      "decoded_length": 65711,
+      "decoded_sha256": "c56a13c6c8162d88c0d3ebe369327bd91e0db1603971935aa1312f9aef34df0a",
+      "expected_decoded_length": 65711,
+      "expected_decoded_sha256": "c56a13c6c8162d88c0d3ebe369327bd91e0db1603971935aa1312f9aef34df0a",
+      "navigation_complete": true
+    },
+    {
+      "browser": "chromium",
+      "deployment": "direct",
+      "encoding": "br",
+      "target": "https://real-oranges-laugh.loca.lt/br?bypass-tunnel-reminder=true",
+      "status": "PASS",
+      "response_status": 200,
+      "decoded_length": 65711,
+      "decoded_sha256": "c56a13c6c8162d88c0d3ebe369327bd91e0db1603971935aa1312f9aef34df0a",
+      "expected_decoded_length": 65711,
+      "expected_decoded_sha256": "c56a13c6c8162d88c0d3ebe369327bd91e0db1603971935aa1312f9aef34df0a",
+      "navigation_complete": true
+    },
+    {
+      "browser": "chromium",
+      "deployment": "local",
+      "encoding": "plain",
+      "target": "https://real-oranges-laugh.loca.lt/plain?bypass-tunnel-reminder=true",
+      "destination_body": {
+        "decoded_length": 0,
+        "decoded_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "destination_fixture_text": {
+        "length": 65569,
+        "sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5"
+      },
+      "stream_probe": {
+        "status": 500,
+        "headers": {
+          "content-type": "text/plain;charset=UTF-8"
+        },
+        "bytes": 149,
+        "sha256": "269788a1c5c3aca5c37d74b37e8606eb8824f47e7c89c5a9a0007694f293b279"
+      },
+      "status": "PASS",
+      "shell_status": 200,
+      "frame_text": "scramjet compression fixture v1\\n0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcde",
+      "destination_navigation": {
+        "url": "http://127.0.0.1:8080/~/sj/0j52pt5m/dyoo7mzl/https%3A%2F%2Freal-oranges-laugh.loca.lt%2Fplain%3Fbypass-tunnel-reminder%3Dtrue",
+        "readyState": "complete",
+        "navigation": {
+          "name": "http://127.0.0.1:8080/~/sj/0j52pt5m/dyoo7mzl/https%3A%2F%2Freal-oranges-laugh.loca.lt%2Fplain%3Fbypass-tunnel-reminder%3Dtrue",
+          "entryType": "navigation",
+          "startTime": 0,
+          "duration": 900.2800000011921,
+          "initiatorType": "navigation",
+          "deliveryType": "cache",
+          "nextHopProtocol": "",
+          "renderBlockingStatus": "non-blocking",
+          "contentEncoding": "",
+          "workerStart": 0.9750000014901161,
+          "workerRouterEvaluationStart": 0,
+          "workerCacheLookupStart": 0,
+          "workerMatchedSourceType": "",
+          "workerFinalSourceType": "",
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 1.2150000035762787,
+          "domainLookupStart": 1.2150000035762787,
+          "domainLookupEnd": 1.2150000035762787,
+          "connectStart": 1.2150000035762787,
+          "secureConnectionStart": 0,
+          "connectEnd": 1.2150000035762787,
+          "requestStart": 1.2150000035762787,
+          "responseStart": 739.0200000032783,
+          "firstInterimResponseStart": 739.0200000032783,
+          "finalResponseHeadersStart": 0,
+          "responseEnd": 744.1599999964237,
+          "transferSize": 0,
+          "encodedBodySize": 69580,
+          "decodedBodySize": 69580,
+          "responseStatus": 200,
+          "serverTiming": [],
+          "unloadEventStart": 0,
+          "unloadEventEnd": 0,
+          "domInteractive": 900.1700000017881,
+          "domContentLoadedEventStart": 900.179999999702,
+          "domContentLoadedEventEnd": 900.2100000008941,
+          "domComplete": 900.2749999985099,
+          "loadEventStart": 900.2800000011921,
+          "loadEventEnd": 900.2800000011921,
+          "type": "navigate",
+          "redirectCount": 0,
+          "activationStart": 0,
+          "criticalCHRestart": 0,
+          "notRestoredReasons": null
+        }
+      },
+      "navigation_complete": true,
+      "raw_response_observation": {
+        "source": "response.body",
+        "received_decoded_length": 69580,
+        "received_decoded_sha256": "0892145aeed70a8189885825224c3794ec2e0413f243a47b49c3062b6373a90a",
+        "expected_full_document_length": 65711,
+        "expected_full_document_sha256": "c56a13c6c8162d88c0d3ebe369327bd91e0db1603971935aa1312f9aef34df0a",
+        "note": "Scramjet may rewrite the HTML document; this observation is not used as decoded destination integrity."
+      },
+      "body_integrity": {
+        "status": "PASS",
+        "source": "destination DOM fixture payload",
+        "received_decoded_length": 65569,
+        "expected_decoded_length": 65569,
+        "received_decoded_sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5",
+        "expected_decoded_sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5"
+      },
+      "header_observation": {
+        "status": "NORMALIZED_OR_DIFFERENT",
+        "observed_content_encoding": null,
+        "observed_content_length": null,
+        "expected_content_encoding": null,
+        "expected_encoded_length": 65711
+      }
+    },
+    {
+      "browser": "chromium",
+      "deployment": "local",
+      "encoding": "gzip",
+      "target": "https://real-oranges-laugh.loca.lt/gzip?bypass-tunnel-reminder=true",
+      "destination_body": {
+        "decoded_length": 0,
+        "decoded_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "destination_fixture_text": {
+        "length": 65569,
+        "sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5"
+      },
+      "stream_probe": {
+        "status": 500,
+        "headers": {
+          "content-type": "text/plain;charset=UTF-8"
+        },
+        "bytes": 149,
+        "sha256": "269788a1c5c3aca5c37d74b37e8606eb8824f47e7c89c5a9a0007694f293b279"
+      },
+      "status": "PASS",
+      "shell_status": 200,
+      "frame_text": "scramjet compression fixture v1\\n0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcde",
+      "destination_navigation": {
+        "url": "http://127.0.0.1:8080/~/sj/oc9tzost/e9f0ppni/https%3A%2F%2Freal-oranges-laugh.loca.lt%2Fgzip%3Fbypass-tunnel-reminder%3Dtrue",
+        "readyState": "complete",
+        "navigation": {
+          "name": "http://127.0.0.1:8080/~/sj/oc9tzost/e9f0ppni/https%3A%2F%2Freal-oranges-laugh.loca.lt%2Fgzip%3Fbypass-tunnel-reminder%3Dtrue",
+          "entryType": "navigation",
+          "startTime": 0,
+          "duration": 676.640000000596,
+          "initiatorType": "navigation",
+          "deliveryType": "cache",
+          "nextHopProtocol": "",
+          "renderBlockingStatus": "non-blocking",
+          "contentEncoding": "gzip",
+          "workerStart": 1.1099999994039536,
+          "workerRouterEvaluationStart": 0,
+          "workerCacheLookupStart": 0,
+          "workerMatchedSourceType": "",
+          "workerFinalSourceType": "",
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 1.3299999982118607,
+          "domainLookupStart": 1.3299999982118607,
+          "domainLookupEnd": 1.3299999982118607,
+          "connectStart": 1.3299999982118607,
+          "secureConnectionStart": 0,
+          "connectEnd": 1.3299999982118607,
+          "requestStart": 1.3299999982118607,
+          "responseStart": 546.0649999976158,
+          "firstInterimResponseStart": 546.0649999976158,
+          "finalResponseHeadersStart": 0,
+          "responseEnd": 549.9149999991059,
+          "transferSize": 0,
+          "encodedBodySize": 69612,
+          "decodedBodySize": 69612,
+          "responseStatus": 200,
+          "serverTiming": [],
+          "unloadEventStart": 0,
+          "unloadEventEnd": 0,
+          "domInteractive": 676.429999999702,
+          "domContentLoadedEventStart": 676.4350000023842,
+          "domContentLoadedEventEnd": 676.4650000035763,
+          "domComplete": 676.4750000014901,
+          "loadEventStart": 676.640000000596,
+          "loadEventEnd": 676.640000000596,
+          "type": "navigate",
+          "redirectCount": 0,
+          "activationStart": 0,
+          "criticalCHRestart": 0,
+          "notRestoredReasons": null
+        }
+      },
+      "navigation_complete": true,
+      "raw_response_observation": {
+        "source": "response.body",
+        "received_decoded_length": 69612,
+        "received_decoded_sha256": "45f18c820e3a3d63ef96ef3a0136638eeeabe497b0d94fff05f7fca3ceefbad7",
+        "expected_full_document_length": 65711,
+        "expected_full_document_sha256": "c56a13c6c8162d88c0d3ebe369327bd91e0db1603971935aa1312f9aef34df0a",
+        "note": "Scramjet may rewrite the HTML document; this observation is not used as decoded destination integrity."
+      },
+      "body_integrity": {
+        "status": "PASS",
+        "source": "destination DOM fixture payload",
+        "received_decoded_length": 65569,
+        "expected_decoded_length": 65569,
+        "received_decoded_sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5",
+        "expected_decoded_sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5"
+      },
+      "header_observation": {
+        "status": "NORMALIZED_OR_DIFFERENT",
+        "observed_content_encoding": null,
+        "observed_content_length": null,
+        "expected_content_encoding": "gzip",
+        "expected_encoded_length": 310
+      }
+    },
+    {
+      "browser": "chromium",
+      "deployment": "local",
+      "encoding": "br",
+      "target": "https://real-oranges-laugh.loca.lt/br?bypass-tunnel-reminder=true",
+      "destination_body": {
+        "decoded_length": 0,
+        "decoded_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "destination_fixture_text": {
+        "length": 65569,
+        "sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5"
+      },
+      "stream_probe": {
+        "status": 500,
+        "headers": {
+          "content-type": "text/plain;charset=UTF-8"
+        },
+        "bytes": 149,
+        "sha256": "269788a1c5c3aca5c37d74b37e8606eb8824f47e7c89c5a9a0007694f293b279"
+      },
+      "status": "PASS",
+      "shell_status": 200,
+      "frame_text": "scramjet compression fixture v1\\n0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcde",
+      "destination_navigation": {
+        "url": "http://127.0.0.1:8080/~/sj/s08ahthx/lsqy5hmm/https%3A%2F%2Freal-oranges-laugh.loca.lt%2Fbr%3Fbypass-tunnel-reminder%3Dtrue",
+        "readyState": "complete",
+        "navigation": {
+          "name": "http://127.0.0.1:8080/~/sj/s08ahthx/lsqy5hmm/https%3A%2F%2Freal-oranges-laugh.loca.lt%2Fbr%3Fbypass-tunnel-reminder%3Dtrue",
+          "entryType": "navigation",
+          "startTime": 0,
+          "duration": 669.3999999985099,
+          "initiatorType": "navigation",
+          "deliveryType": "cache",
+          "nextHopProtocol": "",
+          "renderBlockingStatus": "non-blocking",
+          "contentEncoding": "br",
+          "workerStart": 1.2250000014901161,
+          "workerRouterEvaluationStart": 0,
+          "workerCacheLookupStart": 0,
+          "workerMatchedSourceType": "",
+          "workerFinalSourceType": "",
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 1.4750000014901161,
+          "domainLookupStart": 1.4750000014901161,
+          "domainLookupEnd": 1.4750000014901161,
+          "connectStart": 1.4750000014901161,
+          "secureConnectionStart": 0,
+          "connectEnd": 1.4750000014901161,
+          "requestStart": 1.4750000014901161,
+          "responseStart": 539.2250000014901,
+          "firstInterimResponseStart": 539.2250000014901,
+          "finalResponseHeadersStart": 0,
+          "responseEnd": 543.5050000026822,
+          "transferSize": 0,
+          "encodedBodySize": 69604,
+          "decodedBodySize": 69604,
+          "responseStatus": 200,
+          "serverTiming": [],
+          "unloadEventStart": 0,
+          "unloadEventEnd": 0,
+          "domInteractive": 669.1700000017881,
+          "domContentLoadedEventStart": 669.179999999702,
+          "domContentLoadedEventEnd": 669.2100000008941,
+          "domComplete": 669.2300000041723,
+          "loadEventStart": 669.3999999985099,
+          "loadEventEnd": 669.3999999985099,
+          "type": "navigate",
+          "redirectCount": 0,
+          "activationStart": 0,
+          "criticalCHRestart": 0,
+          "notRestoredReasons": null
+        }
+      },
+      "navigation_complete": true,
+      "raw_response_observation": {
+        "source": "response.body",
+        "received_decoded_length": 69604,
+        "received_decoded_sha256": "be9876b10a2049b9cf2f186f9c5ba4cb93044a495314592b7f9739c0e3e74a69",
+        "expected_full_document_length": 65711,
+        "expected_full_document_sha256": "c56a13c6c8162d88c0d3ebe369327bd91e0db1603971935aa1312f9aef34df0a",
+        "note": "Scramjet may rewrite the HTML document; this observation is not used as decoded destination integrity."
+      },
+      "body_integrity": {
+        "status": "PASS",
+        "source": "destination DOM fixture payload",
+        "received_decoded_length": 65569,
+        "expected_decoded_length": 65569,
+        "received_decoded_sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5",
+        "expected_decoded_sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5"
+      },
+      "header_observation": {
+        "status": "NORMALIZED_OR_DIFFERENT",
+        "observed_content_encoding": null,
+        "observed_content_length": null,
+        "expected_content_encoding": "br",
+        "expected_encoded_length": 108
+      }
+    },
+    {
+      "browser": "chromium",
+      "deployment": "production",
+      "encoding": "plain",
+      "target": "https://real-oranges-laugh.loca.lt/plain?bypass-tunnel-reminder=true",
+      "destination_body": {
+        "decoded_length": 0,
+        "decoded_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "destination_fixture_text": {
+        "length": 65569,
+        "sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5"
+      },
+      "stream_probe": {
+        "status": 500,
+        "headers": {
+          "content-type": "text/plain;charset=UTF-8"
+        },
+        "bytes": 149,
+        "sha256": "269788a1c5c3aca5c37d74b37e8606eb8824f47e7c89c5a9a0007694f293b279"
+      },
+      "status": "PASS",
+      "shell_status": 200,
+      "frame_text": "scramjet compression fixture v1\\n0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcde",
+      "destination_navigation": {
+        "url": "https://scramjet-v2-a21w.onrender.com/~/sj/dl737jy0/ch0m7s6r/https%3A%2F%2Freal-oranges-laugh.loca.lt%2Fplain%3Fbypass-tunnel-reminder%3Dtrue",
+        "readyState": "complete",
+        "navigation": {
+          "name": "https://scramjet-v2-a21w.onrender.com/~/sj/dl737jy0/ch0m7s6r/https%3A%2F%2Freal-oranges-laugh.loca.lt%2Fplain%3Fbypass-tunnel-reminder%3Dtrue",
+          "entryType": "navigation",
+          "startTime": 0,
+          "duration": 1056.280000001192,
+          "initiatorType": "navigation",
+          "deliveryType": "cache",
+          "nextHopProtocol": "",
+          "renderBlockingStatus": "non-blocking",
+          "contentEncoding": "",
+          "workerStart": 1.9849999994039536,
+          "workerRouterEvaluationStart": 0,
+          "workerCacheLookupStart": 0,
+          "workerMatchedSourceType": "",
+          "workerFinalSourceType": "",
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 2.309999994933605,
+          "domainLookupStart": 2.309999994933605,
+          "domainLookupEnd": 2.309999994933605,
+          "connectStart": 2.309999994933605,
+          "secureConnectionStart": 2.309999994933605,
+          "connectEnd": 2.309999994933605,
+          "requestStart": 2.309999994933605,
+          "responseStart": 910.0749999955297,
+          "firstInterimResponseStart": 910.0749999955297,
+          "finalResponseHeadersStart": 0,
+          "responseEnd": 914.3949999958277,
+          "transferSize": 0,
+          "encodedBodySize": 69620,
+          "decodedBodySize": 69620,
+          "responseStatus": 200,
+          "serverTiming": [],
+          "unloadEventStart": 0,
+          "unloadEventEnd": 0,
+          "domInteractive": 1056.0049999952316,
+          "domContentLoadedEventStart": 1056.0099999979138,
+          "domContentLoadedEventEnd": 1056.234999999404,
+          "domComplete": 1056.2699999958277,
+          "loadEventStart": 1056.280000001192,
+          "loadEventEnd": 1056.280000001192,
+          "type": "navigate",
+          "redirectCount": 0,
+          "activationStart": 0,
+          "criticalCHRestart": 0,
+          "notRestoredReasons": null
+        }
+      },
+      "navigation_complete": true,
+      "raw_response_observation": {
+        "source": "response.body",
+        "received_decoded_length": 69620,
+        "received_decoded_sha256": "bb35cac1afb787712d7184cce29877d3df8c05911e08892fd64a1034ef567c08",
+        "expected_full_document_length": 65711,
+        "expected_full_document_sha256": "c56a13c6c8162d88c0d3ebe369327bd91e0db1603971935aa1312f9aef34df0a",
+        "note": "Scramjet may rewrite the HTML document; this observation is not used as decoded destination integrity."
+      },
+      "body_integrity": {
+        "status": "PASS",
+        "source": "destination DOM fixture payload",
+        "received_decoded_length": 65569,
+        "expected_decoded_length": 65569,
+        "received_decoded_sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5",
+        "expected_decoded_sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5"
+      },
+      "header_observation": {
+        "status": "NORMALIZED_OR_DIFFERENT",
+        "observed_content_encoding": null,
+        "observed_content_length": null,
+        "expected_content_encoding": null,
+        "expected_encoded_length": 65711
+      }
+    },
+    {
+      "browser": "chromium",
+      "deployment": "production",
+      "encoding": "gzip",
+      "target": "https://real-oranges-laugh.loca.lt/gzip?bypass-tunnel-reminder=true",
+      "destination_body": {
+        "decoded_length": 0,
+        "decoded_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "destination_fixture_text": {
+        "length": 65569,
+        "sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5"
+      },
+      "stream_probe": {
+        "status": 500,
+        "headers": {
+          "content-type": "text/plain;charset=UTF-8"
+        },
+        "bytes": 149,
+        "sha256": "269788a1c5c3aca5c37d74b37e8606eb8824f47e7c89c5a9a0007694f293b279"
+      },
+      "status": "PASS",
+      "shell_status": 200,
+      "frame_text": "scramjet compression fixture v1\\n0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcde",
+      "destination_navigation": {
+        "url": "https://scramjet-v2-a21w.onrender.com/~/sj/afkijmh7/k5amdtxi/https%3A%2F%2Freal-oranges-laugh.loca.lt%2Fgzip%3Fbypass-tunnel-reminder%3Dtrue",
+        "readyState": "complete",
+        "navigation": {
+          "name": "https://scramjet-v2-a21w.onrender.com/~/sj/afkijmh7/k5amdtxi/https%3A%2F%2Freal-oranges-laugh.loca.lt%2Fgzip%3Fbypass-tunnel-reminder%3Dtrue",
+          "entryType": "navigation",
+          "startTime": 0,
+          "duration": 785.570000000298,
+          "initiatorType": "navigation",
+          "deliveryType": "cache",
+          "nextHopProtocol": "",
+          "renderBlockingStatus": "non-blocking",
+          "contentEncoding": "gzip",
+          "workerStart": 1.4350000023841858,
+          "workerRouterEvaluationStart": 0,
+          "workerCacheLookupStart": 0,
+          "workerMatchedSourceType": "",
+          "workerFinalSourceType": "",
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 1.7349999994039536,
+          "domainLookupStart": 1.7349999994039536,
+          "domainLookupEnd": 1.7349999994039536,
+          "connectStart": 1.7349999994039536,
+          "secureConnectionStart": 1.7349999994039536,
+          "connectEnd": 1.7349999994039536,
+          "requestStart": 1.7349999994039536,
+          "responseStart": 644.4699999988079,
+          "firstInterimResponseStart": 644.4699999988079,
+          "finalResponseHeadersStart": 0,
+          "responseEnd": 648.0850000008941,
+          "transferSize": 0,
+          "encodedBodySize": 69652,
+          "decodedBodySize": 69652,
+          "responseStatus": 200,
+          "serverTiming": [],
+          "unloadEventStart": 0,
+          "unloadEventEnd": 0,
+          "domInteractive": 785.5050000026822,
+          "domContentLoadedEventStart": 785.515000000596,
+          "domContentLoadedEventEnd": 785.5450000017881,
+          "domComplete": 785.570000000298,
+          "loadEventStart": 785.570000000298,
+          "loadEventEnd": 785.570000000298,
+          "type": "navigate",
+          "redirectCount": 0,
+          "activationStart": 0,
+          "criticalCHRestart": 0,
+          "notRestoredReasons": null
+        }
+      },
+      "navigation_complete": true,
+      "raw_response_observation": {
+        "source": "response.body",
+        "received_decoded_length": 69652,
+        "received_decoded_sha256": "e98f5047b7bbaf9a56b24a97cc4f376563e36ec983b5faa6aef7ad1fcb36a4e9",
+        "expected_full_document_length": 65711,
+        "expected_full_document_sha256": "c56a13c6c8162d88c0d3ebe369327bd91e0db1603971935aa1312f9aef34df0a",
+        "note": "Scramjet may rewrite the HTML document; this observation is not used as decoded destination integrity."
+      },
+      "body_integrity": {
+        "status": "PASS",
+        "source": "destination DOM fixture payload",
+        "received_decoded_length": 65569,
+        "expected_decoded_length": 65569,
+        "received_decoded_sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5",
+        "expected_decoded_sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5"
+      },
+      "header_observation": {
+        "status": "NORMALIZED_OR_DIFFERENT",
+        "observed_content_encoding": null,
+        "observed_content_length": null,
+        "expected_content_encoding": "gzip",
+        "expected_encoded_length": 310
+      }
+    },
+    {
+      "browser": "chromium",
+      "deployment": "production",
+      "encoding": "br",
+      "target": "https://real-oranges-laugh.loca.lt/br?bypass-tunnel-reminder=true",
+      "destination_body": {
+        "decoded_length": 0,
+        "decoded_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "destination_fixture_text": {
+        "length": 65569,
+        "sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5"
+      },
+      "stream_probe": {
+        "status": 500,
+        "headers": {
+          "content-type": "text/plain;charset=UTF-8"
+        },
+        "bytes": 149,
+        "sha256": "269788a1c5c3aca5c37d74b37e8606eb8824f47e7c89c5a9a0007694f293b279"
+      },
+      "status": "PASS",
+      "shell_status": 200,
+      "frame_text": "scramjet compression fixture v1\\n0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcde",
+      "destination_navigation": {
+        "url": "https://scramjet-v2-a21w.onrender.com/~/sj/jtmhhgof/6dpqamvw/https%3A%2F%2Freal-oranges-laugh.loca.lt%2Fbr%3Fbypass-tunnel-reminder%3Dtrue",
+        "readyState": "complete",
+        "navigation": {
+          "name": "https://scramjet-v2-a21w.onrender.com/~/sj/jtmhhgof/6dpqamvw/https%3A%2F%2Freal-oranges-laugh.loca.lt%2Fbr%3Fbypass-tunnel-reminder%3Dtrue",
+          "entryType": "navigation",
+          "startTime": 0,
+          "duration": 1199.7599999979138,
+          "initiatorType": "navigation",
+          "deliveryType": "cache",
+          "nextHopProtocol": "",
+          "renderBlockingStatus": "non-blocking",
+          "contentEncoding": "br",
+          "workerStart": 1.2100000008940697,
+          "workerRouterEvaluationStart": 0,
+          "workerCacheLookupStart": 0,
+          "workerMatchedSourceType": "",
+          "workerFinalSourceType": "",
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 1.494999997317791,
+          "domainLookupStart": 1.494999997317791,
+          "domainLookupEnd": 1.494999997317791,
+          "connectStart": 1.494999997317791,
+          "secureConnectionStart": 1.494999997317791,
+          "connectEnd": 1.494999997317791,
+          "requestStart": 1.494999997317791,
+          "responseStart": 1062.75,
+          "firstInterimResponseStart": 1062.75,
+          "finalResponseHeadersStart": 0,
+          "responseEnd": 1066.2699999958277,
+          "transferSize": 0,
+          "encodedBodySize": 69644,
+          "decodedBodySize": 69644,
+          "responseStatus": 200,
+          "serverTiming": [],
+          "unloadEventStart": 0,
+          "unloadEventEnd": 0,
+          "domInteractive": 1199.655000001192,
+          "domContentLoadedEventStart": 1199.664999999106,
+          "domContentLoadedEventEnd": 1199.695000000298,
+          "domComplete": 1199.7549999952316,
+          "loadEventStart": 1199.7599999979138,
+          "loadEventEnd": 1199.7599999979138,
+          "type": "navigate",
+          "redirectCount": 0,
+          "activationStart": 0,
+          "criticalCHRestart": 0,
+          "notRestoredReasons": null
+        }
+      },
+      "navigation_complete": true,
+      "raw_response_observation": {
+        "source": "response.body",
+        "received_decoded_length": 69644,
+        "received_decoded_sha256": "4509dd2cf3381cd156c34979395d560f1565b186bac426e4cabc9dc3eebb0343",
+        "expected_full_document_length": 65711,
+        "expected_full_document_sha256": "c56a13c6c8162d88c0d3ebe369327bd91e0db1603971935aa1312f9aef34df0a",
+        "note": "Scramjet may rewrite the HTML document; this observation is not used as decoded destination integrity."
+      },
+      "body_integrity": {
+        "status": "PASS",
+        "source": "destination DOM fixture payload",
+        "received_decoded_length": 65569,
+        "expected_decoded_length": 65569,
+        "received_decoded_sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5",
+        "expected_decoded_sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5"
+      },
+      "header_observation": {
+        "status": "NORMALIZED_OR_DIFFERENT",
+        "observed_content_encoding": null,
+        "observed_content_length": null,
+        "expected_content_encoding": "br",
+        "expected_encoded_length": 108
+      }
+    },
+    {
+      "browser": "firefox",
+      "deployment": "direct",
+      "encoding": "plain",
+      "target": "https://real-oranges-laugh.loca.lt/plain?bypass-tunnel-reminder=true",
+      "status": "PASS",
+      "response_status": 200,
+      "decoded_length": 65711,
+      "decoded_sha256": "c56a13c6c8162d88c0d3ebe369327bd91e0db1603971935aa1312f9aef34df0a",
+      "expected_decoded_length": 65711,
+      "expected_decoded_sha256": "c56a13c6c8162d88c0d3ebe369327bd91e0db1603971935aa1312f9aef34df0a",
+      "navigation_complete": true
+    },
+    {
+      "browser": "firefox",
+      "deployment": "direct",
+      "encoding": "gzip",
+      "target": "https://real-oranges-laugh.loca.lt/gzip?bypass-tunnel-reminder=true",
+      "status": "PASS",
+      "response_status": 200,
+      "decoded_length": 65711,
+      "decoded_sha256": "c56a13c6c8162d88c0d3ebe369327bd91e0db1603971935aa1312f9aef34df0a",
+      "expected_decoded_length": 65711,
+      "expected_decoded_sha256": "c56a13c6c8162d88c0d3ebe369327bd91e0db1603971935aa1312f9aef34df0a",
+      "navigation_complete": true
+    },
+    {
+      "browser": "firefox",
+      "deployment": "direct",
+      "encoding": "br",
+      "target": "https://real-oranges-laugh.loca.lt/br?bypass-tunnel-reminder=true",
+      "status": "PASS",
+      "response_status": 200,
+      "decoded_length": 65711,
+      "decoded_sha256": "c56a13c6c8162d88c0d3ebe369327bd91e0db1603971935aa1312f9aef34df0a",
+      "expected_decoded_length": 65711,
+      "expected_decoded_sha256": "c56a13c6c8162d88c0d3ebe369327bd91e0db1603971935aa1312f9aef34df0a",
+      "navigation_complete": true
+    },
+    {
+      "browser": "firefox",
+      "deployment": "local",
+      "encoding": "plain",
+      "target": "https://real-oranges-laugh.loca.lt/plain?bypass-tunnel-reminder=true",
+      "destination_body": {
+        "decoded_length": 65569,
+        "decoded_sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5"
+      },
+      "destination_fixture_text": {
+        "length": 65569,
+        "sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5"
+      },
+      "stream_probe": {
+        "status": 500,
+        "headers": {
+          "content-type": "text/plain;charset=UTF-8"
+        },
+        "bytes": 149,
+        "sha256": "269788a1c5c3aca5c37d74b37e8606eb8824f47e7c89c5a9a0007694f293b279"
+      },
+      "status": "PASS",
+      "shell_status": 200,
+      "frame_text": "scramjet compression fixture v1\\n0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcde",
+      "destination_navigation": {
+        "url": "http://127.0.0.1:8080/~/sj/t0wa9wqa/zkuuzbod/https%3A%2F%2Freal-oranges-laugh.loca.lt%2Fplain%3Fbypass-tunnel-reminder%3Dtrue",
+        "readyState": "complete",
+        "navigation": {
+          "name": "http://127.0.0.1:8080/~/sj/t0wa9wqa/zkuuzbod/https%3A%2F%2Freal-oranges-laugh.loca.lt%2Fplain%3Fbypass-tunnel-reminder%3Dtrue",
+          "entryType": "navigation",
+          "startTime": 0,
+          "duration": 1280.72,
+          "initiatorType": "navigation",
+          "nextHopProtocol": "",
+          "workerStart": 0,
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 1145.68,
+          "domainLookupStart": 1145.68,
+          "domainLookupEnd": 1145.68,
+          "connectStart": 1145.68,
+          "connectEnd": 1145.68,
+          "secureConnectionStart": 0,
+          "requestStart": 1145.68,
+          "responseStart": 1145.68,
+          "responseEnd": 1145.68,
+          "transferSize": 0,
+          "encodedBodySize": 0,
+          "decodedBodySize": 0,
+          "responseStatus": 200,
+          "contentType": "text/html",
+          "serverTiming": [],
+          "unloadEventStart": 0,
+          "unloadEventEnd": 0,
+          "domInteractive": 1270.16,
+          "domContentLoadedEventStart": 1279.8,
+          "domContentLoadedEventEnd": 1280.14,
+          "domComplete": 1280.24,
+          "loadEventStart": 1280.24,
+          "loadEventEnd": 1280.72,
+          "type": "navigate",
+          "redirectCount": 0
+        }
+      },
+      "navigation_complete": true,
+      "raw_response_observation": {
+        "source": "response.body",
+        "received_decoded_length": 69580,
+        "received_decoded_sha256": "62ae298aa1e17ddeca356ad0a9152a47c36408f7e37b5d3dc2448a1e8b000c98",
+        "expected_full_document_length": 65711,
+        "expected_full_document_sha256": "c56a13c6c8162d88c0d3ebe369327bd91e0db1603971935aa1312f9aef34df0a",
+        "note": "Scramjet may rewrite the HTML document; this observation is not used as decoded destination integrity."
+      },
+      "body_integrity": {
+        "status": "PASS",
+        "source": "destination DOM fixture payload",
+        "received_decoded_length": 65569,
+        "expected_decoded_length": 65569,
+        "received_decoded_sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5",
+        "expected_decoded_sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5"
+      },
+      "header_observation": {
+        "status": "NORMALIZED_OR_DIFFERENT",
+        "observed_content_encoding": null,
+        "observed_content_length": null,
+        "expected_content_encoding": null,
+        "expected_encoded_length": 65711
+      }
+    },
+    {
+      "browser": "firefox",
+      "deployment": "local",
+      "encoding": "gzip",
+      "target": "https://real-oranges-laugh.loca.lt/gzip?bypass-tunnel-reminder=true",
+      "destination_body": {
+        "decoded_length": 65569,
+        "decoded_sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5"
+      },
+      "destination_fixture_text": {
+        "length": 65569,
+        "sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5"
+      },
+      "stream_probe": {
+        "status": 500,
+        "headers": {
+          "content-type": "text/plain;charset=UTF-8"
+        },
+        "bytes": 149,
+        "sha256": "269788a1c5c3aca5c37d74b37e8606eb8824f47e7c89c5a9a0007694f293b279"
+      },
+      "status": "PASS",
+      "shell_status": 200,
+      "frame_text": "scramjet compression fixture v1\\n0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcde",
+      "destination_navigation": {
+        "url": "http://127.0.0.1:8080/~/sj/6ma2xf5x/2y01avy2/https%3A%2F%2Freal-oranges-laugh.loca.lt%2Fgzip%3Fbypass-tunnel-reminder%3Dtrue",
+        "readyState": "complete",
+        "navigation": {
+          "name": "http://127.0.0.1:8080/~/sj/6ma2xf5x/2y01avy2/https%3A%2F%2Freal-oranges-laugh.loca.lt%2Fgzip%3Fbypass-tunnel-reminder%3Dtrue",
+          "entryType": "navigation",
+          "startTime": 0,
+          "duration": 947.3,
+          "initiatorType": "navigation",
+          "nextHopProtocol": "",
+          "workerStart": 0,
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 789.64,
+          "domainLookupStart": 789.64,
+          "domainLookupEnd": 789.64,
+          "connectStart": 789.64,
+          "connectEnd": 789.64,
+          "secureConnectionStart": 0,
+          "requestStart": 789.64,
+          "responseStart": 789.64,
+          "responseEnd": 789.64,
+          "transferSize": 0,
+          "encodedBodySize": 0,
+          "decodedBodySize": 0,
+          "responseStatus": 200,
+          "contentType": "text/html",
+          "serverTiming": [],
+          "unloadEventStart": 0,
+          "unloadEventEnd": 0,
+          "domInteractive": 936.76,
+          "domContentLoadedEventStart": 946.46,
+          "domContentLoadedEventEnd": 946.72,
+          "domComplete": 946.78,
+          "loadEventStart": 946.78,
+          "loadEventEnd": 947.3,
+          "type": "navigate",
+          "redirectCount": 0
+        }
+      },
+      "navigation_complete": true,
+      "raw_response_observation": {
+        "source": "stream_probe",
+        "received_decoded_length": 149,
+        "received_decoded_sha256": "269788a1c5c3aca5c37d74b37e8606eb8824f47e7c89c5a9a0007694f293b279",
+        "expected_full_document_length": 65711,
+        "expected_full_document_sha256": "c56a13c6c8162d88c0d3ebe369327bd91e0db1603971935aa1312f9aef34df0a",
+        "note": "Scramjet may rewrite the HTML document; this observation is not used as decoded destination integrity."
+      },
+      "body_integrity": {
+        "status": "PASS",
+        "source": "destination DOM fixture payload",
+        "received_decoded_length": 65569,
+        "expected_decoded_length": 65569,
+        "received_decoded_sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5",
+        "expected_decoded_sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5"
+      },
+      "header_observation": {
+        "status": "NORMALIZED_OR_DIFFERENT",
+        "observed_content_encoding": null,
+        "observed_content_length": null,
+        "expected_content_encoding": "gzip",
+        "expected_encoded_length": 310
+      }
+    },
+    {
+      "browser": "firefox",
+      "deployment": "local",
+      "encoding": "br",
+      "target": "https://real-oranges-laugh.loca.lt/br?bypass-tunnel-reminder=true",
+      "destination_body": {
+        "decoded_length": 65569,
+        "decoded_sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5"
+      },
+      "destination_fixture_text": {
+        "length": 65569,
+        "sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5"
+      },
+      "stream_probe": {
+        "status": 500,
+        "headers": {
+          "content-type": "text/plain;charset=UTF-8"
+        },
+        "bytes": 149,
+        "sha256": "269788a1c5c3aca5c37d74b37e8606eb8824f47e7c89c5a9a0007694f293b279"
+      },
+      "status": "PASS",
+      "shell_status": 200,
+      "frame_text": "scramjet compression fixture v1\\n0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcde",
+      "destination_navigation": {
+        "url": "http://127.0.0.1:8080/~/sj/ev8luade/qs54orzf/https%3A%2F%2Freal-oranges-laugh.loca.lt%2Fbr%3Fbypass-tunnel-reminder%3Dtrue",
+        "readyState": "complete",
+        "navigation": {
+          "name": "http://127.0.0.1:8080/~/sj/ev8luade/qs54orzf/https%3A%2F%2Freal-oranges-laugh.loca.lt%2Fbr%3Fbypass-tunnel-reminder%3Dtrue",
+          "entryType": "navigation",
+          "startTime": 0,
+          "duration": 887.68,
+          "initiatorType": "navigation",
+          "nextHopProtocol": "",
+          "workerStart": 0,
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 727.46,
+          "domainLookupStart": 727.46,
+          "domainLookupEnd": 727.46,
+          "connectStart": 727.46,
+          "connectEnd": 727.46,
+          "secureConnectionStart": 0,
+          "requestStart": 727.46,
+          "responseStart": 727.46,
+          "responseEnd": 727.46,
+          "transferSize": 0,
+          "encodedBodySize": 0,
+          "decodedBodySize": 0,
+          "responseStatus": 200,
+          "contentType": "text/html",
+          "serverTiming": [],
+          "unloadEventStart": 0,
+          "unloadEventEnd": 0,
+          "domInteractive": 876.68,
+          "domContentLoadedEventStart": 886.64,
+          "domContentLoadedEventEnd": 887,
+          "domComplete": 887.08,
+          "loadEventStart": 887.1,
+          "loadEventEnd": 887.68,
+          "type": "navigate",
+          "redirectCount": 0
+        }
+      },
+      "navigation_complete": true,
+      "raw_response_observation": {
+        "source": "stream_probe",
+        "received_decoded_length": 149,
+        "received_decoded_sha256": "269788a1c5c3aca5c37d74b37e8606eb8824f47e7c89c5a9a0007694f293b279",
+        "expected_full_document_length": 65711,
+        "expected_full_document_sha256": "c56a13c6c8162d88c0d3ebe369327bd91e0db1603971935aa1312f9aef34df0a",
+        "note": "Scramjet may rewrite the HTML document; this observation is not used as decoded destination integrity."
+      },
+      "body_integrity": {
+        "status": "PASS",
+        "source": "destination DOM fixture payload",
+        "received_decoded_length": 65569,
+        "expected_decoded_length": 65569,
+        "received_decoded_sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5",
+        "expected_decoded_sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5"
+      },
+      "header_observation": {
+        "status": "NORMALIZED_OR_DIFFERENT",
+        "observed_content_encoding": null,
+        "observed_content_length": null,
+        "expected_content_encoding": "br",
+        "expected_encoded_length": 108
+      }
+    },
+    {
+      "browser": "firefox",
+      "deployment": "production",
+      "encoding": "plain",
+      "target": "https://real-oranges-laugh.loca.lt/plain?bypass-tunnel-reminder=true",
+      "destination_body": {
+        "decoded_length": 65569,
+        "decoded_sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5"
+      },
+      "destination_fixture_text": {
+        "length": 65569,
+        "sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5"
+      },
+      "stream_probe": {
+        "status": 500,
+        "headers": {
+          "content-type": "text/plain;charset=UTF-8"
+        },
+        "bytes": 149,
+        "sha256": "269788a1c5c3aca5c37d74b37e8606eb8824f47e7c89c5a9a0007694f293b279"
+      },
+      "status": "PASS",
+      "shell_status": 200,
+      "frame_text": "scramjet compression fixture v1\\n0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcde",
+      "destination_navigation": {
+        "url": "https://scramjet-v2-a21w.onrender.com/~/sj/hsh7w5sn/1phuamak/https%3A%2F%2Freal-oranges-laugh.loca.lt%2Fplain%3Fbypass-tunnel-reminder%3Dtrue",
+        "readyState": "complete",
+        "navigation": {
+          "name": "https://scramjet-v2-a21w.onrender.com/~/sj/hsh7w5sn/1phuamak/https%3A%2F%2Freal-oranges-laugh.loca.lt%2Fplain%3Fbypass-tunnel-reminder%3Dtrue",
+          "entryType": "navigation",
+          "startTime": 0,
+          "duration": 1176.8,
+          "initiatorType": "navigation",
+          "nextHopProtocol": "",
+          "workerStart": 0,
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 1033.14,
+          "domainLookupStart": 1033.14,
+          "domainLookupEnd": 1033.14,
+          "connectStart": 1033.14,
+          "connectEnd": 1033.14,
+          "secureConnectionStart": 1033.14,
+          "requestStart": 1033.14,
+          "responseStart": 1033.14,
+          "responseEnd": 1033.14,
+          "transferSize": 0,
+          "encodedBodySize": 0,
+          "decodedBodySize": 0,
+          "responseStatus": 200,
+          "contentType": "text/html",
+          "serverTiming": [],
+          "unloadEventStart": 0,
+          "unloadEventEnd": 0,
+          "domInteractive": 1166.44,
+          "domContentLoadedEventStart": 1176.04,
+          "domContentLoadedEventEnd": 1176.3,
+          "domComplete": 1176.36,
+          "loadEventStart": 1176.36,
+          "loadEventEnd": 1176.8,
+          "type": "navigate",
+          "redirectCount": 0
+        }
+      },
+      "navigation_complete": true,
+      "raw_response_observation": {
+        "source": "response.body",
+        "received_decoded_length": 69620,
+        "received_decoded_sha256": "f129385a4e9c3ca9a9c372ffd20f6bfcd7187c5f153ae0a21f67b2ca0850b908",
+        "expected_full_document_length": 65711,
+        "expected_full_document_sha256": "c56a13c6c8162d88c0d3ebe369327bd91e0db1603971935aa1312f9aef34df0a",
+        "note": "Scramjet may rewrite the HTML document; this observation is not used as decoded destination integrity."
+      },
+      "body_integrity": {
+        "status": "PASS",
+        "source": "destination DOM fixture payload",
+        "received_decoded_length": 65569,
+        "expected_decoded_length": 65569,
+        "received_decoded_sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5",
+        "expected_decoded_sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5"
+      },
+      "header_observation": {
+        "status": "NORMALIZED_OR_DIFFERENT",
+        "observed_content_encoding": null,
+        "observed_content_length": null,
+        "expected_content_encoding": null,
+        "expected_encoded_length": 65711
+      }
+    },
+    {
+      "browser": "firefox",
+      "deployment": "production",
+      "encoding": "gzip",
+      "target": "https://real-oranges-laugh.loca.lt/gzip?bypass-tunnel-reminder=true",
+      "destination_body": {
+        "decoded_length": 65569,
+        "decoded_sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5"
+      },
+      "destination_fixture_text": {
+        "length": 65569,
+        "sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5"
+      },
+      "stream_probe": {
+        "status": 500,
+        "headers": {
+          "content-type": "text/plain;charset=UTF-8"
+        },
+        "bytes": 149,
+        "sha256": "269788a1c5c3aca5c37d74b37e8606eb8824f47e7c89c5a9a0007694f293b279"
+      },
+      "status": "PASS",
+      "shell_status": 200,
+      "frame_text": "scramjet compression fixture v1\\n0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcde",
+      "destination_navigation": {
+        "url": "https://scramjet-v2-a21w.onrender.com/~/sj/o36dnwoa/hhuoq2hp/https%3A%2F%2Freal-oranges-laugh.loca.lt%2Fgzip%3Fbypass-tunnel-reminder%3Dtrue",
+        "readyState": "complete",
+        "navigation": {
+          "name": "https://scramjet-v2-a21w.onrender.com/~/sj/o36dnwoa/hhuoq2hp/https%3A%2F%2Freal-oranges-laugh.loca.lt%2Fgzip%3Fbypass-tunnel-reminder%3Dtrue",
+          "entryType": "navigation",
+          "startTime": 0,
+          "duration": 1083.24,
+          "initiatorType": "navigation",
+          "nextHopProtocol": "",
+          "workerStart": 0,
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 911.98,
+          "domainLookupStart": 911.98,
+          "domainLookupEnd": 911.98,
+          "connectStart": 911.98,
+          "connectEnd": 911.98,
+          "secureConnectionStart": 911.98,
+          "requestStart": 911.98,
+          "responseStart": 911.98,
+          "responseEnd": 911.98,
+          "transferSize": 0,
+          "encodedBodySize": 0,
+          "decodedBodySize": 0,
+          "responseStatus": 200,
+          "contentType": "text/html",
+          "serverTiming": [],
+          "unloadEventStart": 0,
+          "unloadEventEnd": 0,
+          "domInteractive": 1072.3,
+          "domContentLoadedEventStart": 1082.22,
+          "domContentLoadedEventEnd": 1082.6,
+          "domComplete": 1082.74,
+          "loadEventStart": 1082.74,
+          "loadEventEnd": 1083.24,
+          "type": "navigate",
+          "redirectCount": 0
+        }
+      },
+      "navigation_complete": true,
+      "raw_response_observation": {
+        "source": "stream_probe",
+        "received_decoded_length": 149,
+        "received_decoded_sha256": "269788a1c5c3aca5c37d74b37e8606eb8824f47e7c89c5a9a0007694f293b279",
+        "expected_full_document_length": 65711,
+        "expected_full_document_sha256": "c56a13c6c8162d88c0d3ebe369327bd91e0db1603971935aa1312f9aef34df0a",
+        "note": "Scramjet may rewrite the HTML document; this observation is not used as decoded destination integrity."
+      },
+      "body_integrity": {
+        "status": "PASS",
+        "source": "destination DOM fixture payload",
+        "received_decoded_length": 65569,
+        "expected_decoded_length": 65569,
+        "received_decoded_sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5",
+        "expected_decoded_sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5"
+      },
+      "header_observation": {
+        "status": "NORMALIZED_OR_DIFFERENT",
+        "observed_content_encoding": null,
+        "observed_content_length": null,
+        "expected_content_encoding": "gzip",
+        "expected_encoded_length": 310
+      }
+    },
+    {
+      "browser": "firefox",
+      "deployment": "production",
+      "encoding": "br",
+      "target": "https://real-oranges-laugh.loca.lt/br?bypass-tunnel-reminder=true",
+      "destination_body": {
+        "decoded_length": 65569,
+        "decoded_sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5"
+      },
+      "destination_fixture_text": {
+        "length": 65569,
+        "sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5"
+      },
+      "stream_probe": {
+        "status": 500,
+        "headers": {
+          "content-type": "text/plain;charset=UTF-8"
+        },
+        "bytes": 149,
+        "sha256": "269788a1c5c3aca5c37d74b37e8606eb8824f47e7c89c5a9a0007694f293b279"
+      },
+      "status": "PASS",
+      "shell_status": 200,
+      "frame_text": "scramjet compression fixture v1\\n0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcde",
+      "destination_navigation": {
+        "url": "https://scramjet-v2-a21w.onrender.com/~/sj/jymblh12/ppdmbh1a/https%3A%2F%2Freal-oranges-laugh.loca.lt%2Fbr%3Fbypass-tunnel-reminder%3Dtrue",
+        "readyState": "complete",
+        "navigation": {
+          "name": "https://scramjet-v2-a21w.onrender.com/~/sj/jymblh12/ppdmbh1a/https%3A%2F%2Freal-oranges-laugh.loca.lt%2Fbr%3Fbypass-tunnel-reminder%3Dtrue",
+          "entryType": "navigation",
+          "startTime": 0,
+          "duration": 1290,
+          "initiatorType": "navigation",
+          "nextHopProtocol": "",
+          "workerStart": 0,
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 1041.36,
+          "domainLookupStart": 1041.36,
+          "domainLookupEnd": 1041.36,
+          "connectStart": 1041.36,
+          "connectEnd": 1041.36,
+          "secureConnectionStart": 1041.36,
+          "requestStart": 1041.36,
+          "responseStart": 1041.36,
+          "responseEnd": 1041.36,
+          "transferSize": 0,
+          "encodedBodySize": 0,
+          "decodedBodySize": 0,
+          "responseStatus": 200,
+          "contentType": "text/html",
+          "serverTiming": [],
+          "unloadEventStart": 0,
+          "unloadEventEnd": 0,
+          "domInteractive": 1279.16,
+          "domContentLoadedEventStart": 1289.22,
+          "domContentLoadedEventEnd": 1289.48,
+          "domComplete": 1289.54,
+          "loadEventStart": 1289.54,
+          "loadEventEnd": 1290,
+          "type": "navigate",
+          "redirectCount": 0
+        }
+      },
+      "navigation_complete": true,
+      "raw_response_observation": {
+        "source": "stream_probe",
+        "received_decoded_length": 149,
+        "received_decoded_sha256": "269788a1c5c3aca5c37d74b37e8606eb8824f47e7c89c5a9a0007694f293b279",
+        "expected_full_document_length": 65711,
+        "expected_full_document_sha256": "c56a13c6c8162d88c0d3ebe369327bd91e0db1603971935aa1312f9aef34df0a",
+        "note": "Scramjet may rewrite the HTML document; this observation is not used as decoded destination integrity."
+      },
+      "body_integrity": {
+        "status": "PASS",
+        "source": "destination DOM fixture payload",
+        "received_decoded_length": 65569,
+        "expected_decoded_length": 65569,
+        "received_decoded_sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5",
+        "expected_decoded_sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5"
+      },
+      "header_observation": {
+        "status": "NORMALIZED_OR_DIFFERENT",
+        "observed_content_encoding": null,
+        "observed_content_length": null,
+        "expected_content_encoding": "br",
+        "expected_encoded_length": 108
+      }
+    }
+  ]
+}

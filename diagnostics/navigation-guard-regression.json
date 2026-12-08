@@ -1,0 +1,143 @@
+[
+  {
+    "browser": "chromium",
+    "case": "about_blank",
+    "status": "PASS",
+    "navigation_complete": false
+  },
+  {
+    "browser": "chromium",
+    "case": "empty_srcdoc",
+    "status": "PASS",
+    "navigation_complete": false
+  },
+  {
+    "browser": "chromium",
+    "case": "completed_example",
+    "status": "PASS",
+    "navigation_complete": true,
+    "navigation": {
+      "url": "http://127.0.0.1:8080/~/sj/r9k3897u/dioo97e3/https%3A%2F%2Fexample.org%2F",
+      "readyState": "complete",
+      "body_length": 991,
+      "navigation": {
+        "name": "http://127.0.0.1:8080/~/sj/r9k3897u/dioo97e3/https%3A%2F%2Fexample.org%2F",
+        "entryType": "navigation",
+        "startTime": 0,
+        "duration": 362.72999999672174,
+        "initiatorType": "navigation",
+        "deliveryType": "cache",
+        "nextHopProtocol": "",
+        "renderBlockingStatus": "non-blocking",
+        "contentEncoding": "br",
+        "workerStart": 0.9549999982118607,
+        "workerRouterEvaluationStart": 0,
+        "workerCacheLookupStart": 0,
+        "workerMatchedSourceType": "",
+        "workerFinalSourceType": "",
+        "redirectStart": 0,
+        "redirectEnd": 0,
+        "fetchStart": 1.1449999958276749,
+        "domainLookupStart": 1.1449999958276749,
+        "domainLookupEnd": 1.1449999958276749,
+        "connectStart": 1.1449999958276749,
+        "secureConnectionStart": 0,
+        "connectEnd": 1.1449999958276749,
+        "requestStart": 1.1449999958276749,
+        "responseStart": 195.35999999940395,
+        "firstInterimResponseStart": 195.35999999940395,
+        "finalResponseHeadersStart": 0,
+        "responseEnd": 196.5949999988079,
+        "transferSize": 0,
+        "encodedBodySize": 4609,
+        "decodedBodySize": 4609,
+        "responseStatus": 200,
+        "serverTiming": [],
+        "unloadEventStart": 0,
+        "unloadEventEnd": 0,
+        "domInteractive": 362.679999999702,
+        "domContentLoadedEventStart": 362.6849999949336,
+        "domContentLoadedEventEnd": 362.71000000089407,
+        "domComplete": 362.7199999988079,
+        "loadEventStart": 362.72999999672174,
+        "loadEventEnd": 362.72999999672174,
+        "type": "navigate",
+        "redirectCount": 0,
+        "activationStart": 0,
+        "criticalCHRestart": 0,
+        "notRestoredReasons": null
+      }
+    }
+  },
+  {
+    "browser": "chromium",
+    "case": "empty_http_destination",
+    "status": "PASS",
+    "navigation_complete": false
+  },
+  {
+    "browser": "firefox",
+    "case": "about_blank",
+    "status": "PASS",
+    "navigation_complete": false
+  },
+  {
+    "browser": "firefox",
+    "case": "empty_srcdoc",
+    "status": "PASS",
+    "navigation_complete": false
+  },
+  {
+    "browser": "firefox",
+    "case": "completed_example",
+    "status": "PASS",
+    "navigation_complete": true,
+    "navigation": {
+      "url": "http://127.0.0.1:8080/~/sj/0en6uj5h/aw3jndly/https%3A%2F%2Fexample.org%2F",
+      "readyState": "complete",
+      "body_length": 991,
+      "navigation": {
+        "name": "http://127.0.0.1:8080/~/sj/0en6uj5h/aw3jndly/https%3A%2F%2Fexample.org%2F",
+        "entryType": "navigation",
+        "startTime": 0,
+        "duration": 520.5,
+        "initiatorType": "navigation",
+        "nextHopProtocol": "",
+        "workerStart": 0,
+        "redirectStart": 0,
+        "redirectEnd": 0,
+        "fetchStart": 373.66,
+        "domainLookupStart": 373.66,
+        "domainLookupEnd": 373.66,
+        "connectStart": 373.66,
+        "connectEnd": 373.66,
+        "secureConnectionStart": 0,
+        "requestStart": 373.66,
+        "responseStart": 373.66,
+        "responseEnd": 373.66,
+        "transferSize": 0,
+        "encodedBodySize": 0,
+        "decodedBodySize": 0,
+        "responseStatus": 200,
+        "contentType": "text/html",
+        "serverTiming": [],
+        "unloadEventStart": 0,
+        "unloadEventEnd": 0,
+        "domInteractive": 509.5,
+        "domContentLoadedEventStart": 519.4,
+        "domContentLoadedEventEnd": 519.78,
+        "domComplete": 519.9,
+        "loadEventStart": 519.9,
+        "loadEventEnd": 520.5,
+        "type": "navigate",
+        "redirectCount": 0
+      }
+    }
+  },
+  {
+    "browser": "firefox",
+    "case": "empty_http_destination",
+    "status": "PASS",
+    "navigation_complete": false
+  }
+]

@@ -1,0 +1,882 @@
+{
+  "independent_http_checks": [
+    {
+      "url": "https://scramjet-v2-a21w.onrender.com/healthz",
+      "status": 200,
+      "content_length": null
+    },
+    {
+      "url": "https://scramjet-v2-a21w.onrender.com/",
+      "status": 200,
+      "content_length": null
+    },
+    {
+      "url": "https://scramjet-v2-a21w.onrender.com/scram/scramjet.js",
+      "status": 200,
+      "content_length": null
+    },
+    {
+      "url": "https://scramjet-v2-a21w.onrender.com/wisp/",
+      "status": 426,
+      "error": "Upgrade Required"
+    }
+  ],
+  "browser_cases": [
+    {
+      "browser": "chromium",
+      "case": "health",
+      "target": "https://scramjet-v2-a21w.onrender.com/healthz",
+      "status": "PASS",
+      "response_status": 200,
+      "elapsed_ms": 781,
+      "shell_status": null,
+      "load_time": null,
+      "responses": [
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/healthz",
+          "status": 200,
+          "resource": "document"
+        }
+      ],
+      "failures": [],
+      "websockets": [],
+      "console_errors": []
+    },
+    {
+      "browser": "chromium",
+      "case": "shell",
+      "target": "https://scramjet-v2-a21w.onrender.com/",
+      "status": "PASS",
+      "response_status": 200,
+      "elapsed_ms": 1172,
+      "shell_status": "Ready",
+      "load_time": "\u2014",
+      "navigation_complete": null,
+      "navigation_expected": false,
+      "responses": [
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/",
+          "status": 200,
+          "resource": "document"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/style.css",
+          "status": 200,
+          "resource": "stylesheet"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/app.js",
+          "status": 200,
+          "resource": "script"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/controller/controller.api.js",
+          "status": 200,
+          "resource": "script"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/scram/scramjet.wasm",
+          "status": 200,
+          "resource": "other"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/navigation.js",
+          "status": 200,
+          "resource": "script"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/scram/scramjet.js",
+          "status": 200,
+          "resource": "script"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/libcurl/index.mjs",
+          "status": 200,
+          "resource": "script"
+        }
+      ],
+      "failures": [],
+      "websockets": [],
+      "console_errors": []
+    },
+    {
+      "browser": "chromium",
+      "case": "runtime_asset",
+      "target": "https://scramjet-v2-a21w.onrender.com/scram/scramjet.js",
+      "status": "PASS",
+      "response_status": 200,
+      "elapsed_ms": 1578,
+      "shell_status": null,
+      "load_time": null,
+      "responses": [
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/scram/scramjet.js",
+          "status": 200,
+          "resource": "document"
+        }
+      ],
+      "failures": [],
+      "websockets": [],
+      "console_errors": []
+    },
+    {
+      "browser": "chromium",
+      "case": "example",
+      "target": "https://scramjet-v2-a21w.onrender.com/?url=https%3A%2F%2Fexample.org%2F",
+      "status": "PASS",
+      "response_status": 200,
+      "elapsed_ms": 1906,
+      "shell_status": "Frame load finished. If the website is blank or displays an error, check the console.",
+      "load_time": "1218 ms",
+      "navigation_complete": true,
+      "destination_navigation": {
+        "url": "https://scramjet-v2-a21w.onrender.com/~/sj/hrbx89pt/67jazuxx/https%3A%2F%2Fexample.org%2F",
+        "readyState": "complete",
+        "body_length": 991,
+        "navigation": {
+          "name": "https://scramjet-v2-a21w.onrender.com/~/sj/hrbx89pt/67jazuxx/https%3A%2F%2Fexample.org%2F",
+          "entryType": "navigation",
+          "startTime": 0,
+          "duration": 605.2049999982119,
+          "initiatorType": "navigation",
+          "deliveryType": "cache",
+          "nextHopProtocol": "",
+          "renderBlockingStatus": "non-blocking",
+          "contentEncoding": "br",
+          "workerStart": 1.6349999979138374,
+          "workerRouterEvaluationStart": 0,
+          "workerCacheLookupStart": 0,
+          "workerMatchedSourceType": "",
+          "workerFinalSourceType": "",
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 1.8350000008940697,
+          "domainLookupStart": 1.8350000008940697,
+          "domainLookupEnd": 1.8350000008940697,
+          "connectStart": 1.8350000008940697,
+          "secureConnectionStart": 1.8350000008940697,
+          "connectEnd": 1.8350000008940697,
+          "requestStart": 1.8350000008940697,
+          "responseStart": 447.4049999937415,
+          "firstInterimResponseStart": 447.4049999937415,
+          "finalResponseHeadersStart": 0,
+          "responseEnd": 449.25999999791384,
+          "transferSize": 0,
+          "encodedBodySize": 4677,
+          "decodedBodySize": 4677,
+          "responseStatus": 200,
+          "serverTiming": [],
+          "unloadEventStart": 0,
+          "unloadEventEnd": 0,
+          "domInteractive": 604.75,
+          "domContentLoadedEventStart": 604.75,
+          "domContentLoadedEventEnd": 604.765000000596,
+          "domComplete": 605.195000000298,
+          "loadEventStart": 605.2049999982119,
+          "loadEventEnd": 605.2049999982119,
+          "type": "navigate",
+          "redirectCount": 0,
+          "activationStart": 0,
+          "criticalCHRestart": 0,
+          "notRestoredReasons": null
+        }
+      },
+      "frame_url": "https://scramjet-v2-a21w.onrender.com/~/sj/hrbx89pt/67jazuxx/https%3A%2F%2Fexample.org%2F",
+      "frame_text": "This domain is for use in documentation examples without needing permission. This is not a service; avoid relying on it for testing and monitoring purposes.\n\n\u0647\u0630\u0627 \u0627\u0644\u0646\u0637\u0627\u0642 \u0645\u064f\u062e\u0635\u0635 \u0644\u0644\u0627\u0633\u062a\u062e\u062f\u0627\u0645 \u0641\u064a \u0623\u0645\u062b\u0644\u0629 \u0627\u0644\u062a\u0648\u062b\u064a\u0642 \u062f\u0648\u0646 \u0627\u0644\u062d\u0627\u062c\u0629 \u0625\u0644\u0649 \u0625\u0630\u0646. \u0647\u0630\u0647 \u0644\u064a\u0633\u062a \u062e\u062f\u0645\u0629\u060c \u064a\u064f\u0631\u062c\u0649 \u062a\u062c\u0646\u0628 \u0627\u0644\u0627\u0639\u062a\u0645\u0627\u062f \u0639\u0644\u064a\u0647\u0627 \u0644\u0623\u063a\u0631\u0627\u0636 \u0627\u0644\u0627\u062e\u062a\u0628\u0627\u0631 \u0648\u0627\u0644\u0645\u0631\u0627\u0642\u0628\u0629.\n\n\u8be5\u57df\u540d\u4ec5\u7528\u4e8e\u6587\u6863\u793a\u4f8b\uff0c\u65e0\u9700\u83b7\u5f97\u8bb8\u53ef\u3002\u8fd9\u5e76\u975e\u4e00\u9879\u670d\u52a1\uff0c\u8bf7\u52ff\u5c06\u5176\u7528\u4e8e\u6d4b\u8bd5\u548c\u76d1\u63a7\u76ee\u7684\u3002\n\nL\u2019usage de ce domaine est r\u00e9serv\u00e9 \u00e0 des exemples de documentation, sans autorisation pr\u00e9alable. Il ne s\u2019agit pas d\u2019un service ; son utilisation \u00e0 des fins de test ou de surveillance est \u00e0 \u00e9viter.\n\n\u0414\u0430\u043d\u043d\u044b\u0439 \u0434\u043e\u043c\u0435\u043d \u043f\u0440\u0435\u0434\u043d\u0430\u0437\u043d\u0430\u0447\u0435\u043d \u0434\u043b\u044f \u0438\u0441\u043f\u043e\u043b\u044c\u0437\u043e\u0432\u0430\u043d\u0438\u044f \u0432 \u043f\u0440\u0438\u043c\u0435\u0440\u0430\u0445 \u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u0430\u0446\u0438\u0438 \u0431\u0435\u0437 \u043d\u0435\u043e\u0431\u0445\u043e\u0434\u0438\u043c\u043e\u0441\u0442\u0438 \u043f\u043e\u043b\u0443\u0447\u0435\u043d\u0438\u044f \u043f\u0440\u0435\u0434\u0432\u0430\u0440\u0438\u0442\u0435\u043b\u044c\u043d\u043e\u0433\u043e \u0440\u0430\u0437\u0440\u0435\u0448\u0435\u043d\u0438\u044f. \u042d\u0442\u043e \u043d\u0435 \u0441\u0435\u0440\u0432\u0438\u0441; \u043d\u0435 \u0440\u0435\u043a\u043e\u043c\u0435\u043d\u0434\u0443\u0435\u0442\u0441\u044f \u0435\u0433\u043e \u0438\u0441\u043f\u043e\u043b\u044c\u0437\u043e\u0432\u0430\u043d\u0438\u0435 \u0434\u043b\u044f \u0442\u0435\u0441\u0442\u0438\u0440\u043e\u0432\u0430\u043d\u0438\u044f \u0438 \u043c\u043e\u043d\u0438\u0442\u043e\u0440\u0438\u043d\u0433\u0430.\n\nEste dominio est\u00e1 destinado al uso en ejemplos de documentaci\u00f3",
+      "responses": [
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/?url=https%3A%2F%2Fexample.org%2F",
+          "status": 200,
+          "resource": "document"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/scram/scramjet.wasm",
+          "status": 200,
+          "resource": "other"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/style.css",
+          "status": 200,
+          "resource": "stylesheet"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/controller/controller.api.js",
+          "status": 200,
+          "resource": "script"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/app.js",
+          "status": 200,
+          "resource": "script"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/navigation.js",
+          "status": 200,
+          "resource": "script"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/scram/scramjet.js",
+          "status": 200,
+          "resource": "script"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/libcurl/index.mjs",
+          "status": 200,
+          "resource": "script"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/~/sj/hrbx89pt/67jazuxx/https%3A%2F%2Fexample.org%2F",
+          "status": 200,
+          "resource": "document"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/scram/scramjet.wasm",
+          "status": 200,
+          "resource": "fetch"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/scram/scramjet.js",
+          "status": 200,
+          "resource": "script"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/~/sj/hrbx89pt/67jazuxx/scramjet.wasm.js",
+          "status": 200,
+          "resource": "script"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/controller/controller.inject.js",
+          "status": 200,
+          "resource": "script"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/~/sj/hrbx89pt/67jazuxx/https%3A%2F%2Fexample.org%2Fs.js?%24io=https%3A%2F%2Fexample.org",
+          "status": 200,
+          "resource": "script"
+        }
+      ],
+      "failures": [],
+      "websockets": [
+        {
+          "url": "wss://scramjet-v2-a21w.onrender.com/wisp/",
+          "created_ms": 672,
+          "frames_sent": 9,
+          "frames_received": 8,
+          "bytes_sent": 1377,
+          "bytes_received": 6752,
+          "closed": false,
+          "last_frame_ms": 1187
+        }
+      ],
+      "console_errors": []
+    },
+    {
+      "browser": "chromium",
+      "case": "iana",
+      "target": "https://scramjet-v2-a21w.onrender.com/?url=https%3A%2F%2Fwww.iana.org%2Fdomains%2Freserved",
+      "status": "PASS",
+      "response_status": 200,
+      "elapsed_ms": 2329,
+      "shell_status": "Frame load finished. If the website is blank or displays an error, check the console.",
+      "load_time": "1663 ms",
+      "navigation_complete": true,
+      "destination_navigation": {
+        "url": "https://scramjet-v2-a21w.onrender.com/~/sj/97g2yxvz/c7gxbl69/https%3A%2F%2Fwww.iana.org%2Fdomains%2Freserved",
+        "readyState": "complete",
+        "body_length": 3029,
+        "navigation": {
+          "name": "https://scramjet-v2-a21w.onrender.com/~/sj/97g2yxvz/c7gxbl69/https%3A%2F%2Fwww.iana.org%2Fdomains%2Freserved",
+          "entryType": "navigation",
+          "startTime": 0,
+          "duration": 1062.8649999946356,
+          "initiatorType": "navigation",
+          "deliveryType": "cache",
+          "nextHopProtocol": "",
+          "renderBlockingStatus": "non-blocking",
+          "contentEncoding": "br",
+          "workerStart": 1.584999993443489,
+          "workerRouterEvaluationStart": 0,
+          "workerCacheLookupStart": 0,
+          "workerMatchedSourceType": "",
+          "workerFinalSourceType": "",
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 1.839999996125698,
+          "domainLookupStart": 1.839999996125698,
+          "domainLookupEnd": 1.839999996125698,
+          "connectStart": 1.839999996125698,
+          "secureConnectionStart": 1.839999996125698,
+          "connectEnd": 1.839999996125698,
+          "requestStart": 1.839999996125698,
+          "responseStart": 434.47499999403954,
+          "firstInterimResponseStart": 434.47499999403954,
+          "finalResponseHeadersStart": 0,
+          "responseEnd": 436.22499999403954,
+          "transferSize": 0,
+          "encodedBodySize": 24915,
+          "decodedBodySize": 24915,
+          "responseStatus": 200,
+          "serverTiming": [],
+          "unloadEventStart": 0,
+          "unloadEventEnd": 0,
+          "domInteractive": 781.4949999973178,
+          "domContentLoadedEventStart": 816.5849999934435,
+          "domContentLoadedEventEnd": 817.0149999931455,
+          "domComplete": 1062.8549999967217,
+          "loadEventStart": 1062.8649999946356,
+          "loadEventEnd": 1062.8649999946356,
+          "type": "navigate",
+          "redirectCount": 0,
+          "activationStart": 0,
+          "criticalCHRestart": 0,
+          "notRestoredReasons": null
+        }
+      },
+      "frame_url": "https://scramjet-v2-a21w.onrender.com/~/sj/97g2yxvz/c7gxbl69/https%3A%2F%2Fwww.iana.org%2Fdomains%2Freserved",
+      "frame_text": "Domains\nProtocols\nNumbers\nAbout\nIANA-managed Reserved Domains\n\nCertain domains are set aside, and nominally registered to \u201cIANA\u201d, for specific policy or technical purposes.\n\nExample domains\n\nAs described in RFC 2606 and RFC 6761, a number of domains such as example.com and example.org are maintained for documentation purposes. These domains may be used as illustrative examples in documents without prior coordination with us. They are not available for registration or transfer.\n\nTest IDN top-level domains\n\nThese domains were temporarily delegated by IANA for the IDN Evaluation conducted by ICANN.\n\nDomain\tDomain (A-label)\tLanguage\tScript\n\u0625\u062e\u062a\u0628\u0627\u0631\txn--kgbechtv\tArabic\tArabic\n\u0622\u0632\u0645\u0627\u06cc\u0634\u06cc\txn--hgbk6aj7f53bba\tPersian\tArabic\n\u6d4b\u8bd5\txn--0zwm56d\tChinese\tHan (Simplified variant)\n\u6e2c\u8a66\txn--g6w251d\tChinese\tHan (Trad",
+      "responses": [
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/?url=https%3A%2F%2Fwww.iana.org%2Fdomains%2Freserved",
+          "status": 200,
+          "resource": "document"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/controller/controller.api.js",
+          "status": 200,
+          "resource": "script"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/style.css",
+          "status": 200,
+          "resource": "stylesheet"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/scram/scramjet.wasm",
+          "status": 200,
+          "resource": "other"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/app.js",
+          "status": 200,
+          "resource": "script"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/navigation.js",
+          "status": 200,
+          "resource": "script"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/scram/scramjet.js",
+          "status": 200,
+          "resource": "script"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/libcurl/index.mjs",
+          "status": 200,
+          "resource": "script"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/~/sj/97g2yxvz/c7gxbl69/https%3A%2F%2Fwww.iana.org%2Fdomains%2Freserved",
+          "status": 200,
+          "resource": "document"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/scram/scramjet.wasm",
+          "status": 200,
+          "resource": "fetch"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/scram/scramjet.js",
+          "status": 200,
+          "resource": "script"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/~/sj/97g2yxvz/c7gxbl69/scramjet.wasm.js",
+          "status": 200,
+          "resource": "script"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/controller/controller.inject.js",
+          "status": 200,
+          "resource": "script"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/~/sj/97g2yxvz/c7gxbl69/https%3A%2F%2Fwww.iana.org%2Fstatic%2Fcss%2Fiana_website.68dd615b61e5.css?%24io=https%3A%2F%2Fwww.iana.org",
+          "status": 200,
+          "resource": "stylesheet"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/~/sj/97g2yxvz/c7gxbl69/https%3A%2F%2Fwww.iana.org%2Fstatic%2Fimg%2Fiana-logo-header.426b3ac01d35.svg?%24io=https%3A%2F%2Fwww.iana.org",
+          "status": 200,
+          "resource": "image"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/~/sj/97g2yxvz/c7gxbl69/https%3A%2F%2Fwww.iana.org%2Fstatic%2Fjs%2Fjquery.a8e7cabd4d49.js?%24io=https%3A%2F%2Fwww.iana.org",
+          "status": 200,
+          "resource": "script"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/~/sj/97g2yxvz/c7gxbl69/https%3A%2F%2Fwww.iana.org%2Fstatic%2Fjs%2Fdtable.46ee921d4414.js?%24io=https%3A%2F%2Fwww.iana.org",
+          "status": 200,
+          "resource": "script"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/~/sj/97g2yxvz/c7gxbl69/https%3A%2F%2Fwww.iana.org%2Fstatic%2Fjs%2Frelative-time.afe302b05f0d.js?%24io=https%3A%2F%2Fwww.iana.org",
+          "status": 200,
+          "resource": "script"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/~/sj/97g2yxvz/c7gxbl69/https%3A%2F%2Fwww.iana.org%2Fstatic%2Ffonts%2FIBMPlexMono-Regular.560033d0c7f2.ttf?%24io=https%3A%2F%2Fwww.iana.org",
+          "status": 200,
+          "resource": "font"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/~/sj/97g2yxvz/c7gxbl69/https%3A%2F%2Fwww.iana.org%2Fstatic%2Ffonts%2FIBMPlexMono-Italic.3decba874151.ttf?%24io=https%3A%2F%2Fwww.iana.org",
+          "status": 200,
+          "resource": "font"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/~/sj/97g2yxvz/c7gxbl69/https%3A%2F%2Fwww.iana.org%2Fstatic%2Ffonts%2FNotoSans-Latin.b72e420edb95.ttf?%24io=https%3A%2F%2Fwww.iana.org",
+          "status": 200,
+          "resource": "font"
+        }
+      ],
+      "failures": [],
+      "websockets": [
+        {
+          "url": "wss://scramjet-v2-a21w.onrender.com/wisp/",
+          "created_ms": 672,
+          "frames_sent": 23,
+          "frames_received": 57,
+          "bytes_sent": 2559,
+          "bytes_received": 1326012,
+          "closed": false,
+          "last_frame_ms": 1640
+        }
+      ],
+      "console_errors": []
+    },
+    {
+      "browser": "firefox",
+      "case": "health",
+      "target": "https://scramjet-v2-a21w.onrender.com/healthz",
+      "status": "PASS",
+      "response_status": 200,
+      "elapsed_ms": 1406,
+      "shell_status": null,
+      "load_time": null,
+      "responses": [
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/healthz",
+          "status": 200,
+          "resource": "document"
+        }
+      ],
+      "failures": [],
+      "websockets": [],
+      "console_errors": []
+    },
+    {
+      "browser": "firefox",
+      "case": "shell",
+      "target": "https://scramjet-v2-a21w.onrender.com/",
+      "status": "PASS",
+      "response_status": 200,
+      "elapsed_ms": 1750,
+      "shell_status": "Ready",
+      "load_time": "\u2014",
+      "navigation_complete": null,
+      "navigation_expected": false,
+      "responses": [
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/",
+          "status": 200,
+          "resource": "document"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/style.css",
+          "status": 200,
+          "resource": "stylesheet"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/scram/scramjet.js",
+          "status": 200,
+          "resource": "script"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/app.js",
+          "status": 200,
+          "resource": "script"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/controller/controller.api.js",
+          "status": 200,
+          "resource": "script"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/scram/scramjet.wasm",
+          "status": 200,
+          "resource": "fetch"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/libcurl/index.mjs",
+          "status": 200,
+          "resource": "script"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/navigation.js",
+          "status": 200,
+          "resource": "script"
+        }
+      ],
+      "failures": [],
+      "websockets": [],
+      "console_errors": []
+    },
+    {
+      "browser": "firefox",
+      "case": "runtime_asset",
+      "target": "https://scramjet-v2-a21w.onrender.com/scram/scramjet.js",
+      "status": "PASS",
+      "response_status": 200,
+      "elapsed_ms": 1547,
+      "shell_status": null,
+      "load_time": null,
+      "responses": [
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/scram/scramjet.js",
+          "status": 200,
+          "resource": "document"
+        }
+      ],
+      "failures": [],
+      "websockets": [],
+      "console_errors": []
+    },
+    {
+      "browser": "firefox",
+      "case": "example",
+      "target": "https://scramjet-v2-a21w.onrender.com/?url=https%3A%2F%2Fexample.org%2F",
+      "status": "PASS",
+      "response_status": 200,
+      "elapsed_ms": 2500,
+      "shell_status": "Frame load finished. If the website is blank or displays an error, check the console.",
+      "load_time": "1668 ms",
+      "navigation_complete": true,
+      "destination_navigation": {
+        "url": "https://scramjet-v2-a21w.onrender.com/~/sj/3tpyhnz6/63epyf9z/https%3A%2F%2Fexample.org%2F",
+        "readyState": "complete",
+        "body_length": 991,
+        "navigation": {
+          "name": "https://scramjet-v2-a21w.onrender.com/~/sj/3tpyhnz6/63epyf9z/https%3A%2F%2Fexample.org%2F",
+          "entryType": "navigation",
+          "startTime": 0,
+          "duration": 767.2,
+          "initiatorType": "navigation",
+          "nextHopProtocol": "",
+          "workerStart": 0,
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 621.48,
+          "domainLookupStart": 621.48,
+          "domainLookupEnd": 621.48,
+          "connectStart": 621.48,
+          "connectEnd": 621.48,
+          "secureConnectionStart": 621.48,
+          "requestStart": 621.48,
+          "responseStart": 621.48,
+          "responseEnd": 621.48,
+          "transferSize": 0,
+          "encodedBodySize": 0,
+          "decodedBodySize": 0,
+          "responseStatus": 200,
+          "contentType": "text/html",
+          "serverTiming": [],
+          "unloadEventStart": 0,
+          "unloadEventEnd": 0,
+          "domInteractive": 754.32,
+          "domContentLoadedEventStart": 766.42,
+          "domContentLoadedEventEnd": 766.66,
+          "domComplete": 766.74,
+          "loadEventStart": 766.76,
+          "loadEventEnd": 767.2,
+          "type": "navigate",
+          "redirectCount": 0
+        }
+      },
+      "frame_url": "https://scramjet-v2-a21w.onrender.com/~/sj/3tpyhnz6/63epyf9z/https%3A%2F%2Fexample.org%2F",
+      "frame_text": "This domain is for use in documentation examples without needing permission. This is not a service; avoid relying on it for testing and monitoring purposes.\n\n\u0647\u0630\u0627 \u0627\u0644\u0646\u0637\u0627\u0642 \u0645\u064f\u062e\u0635\u0635 \u0644\u0644\u0627\u0633\u062a\u062e\u062f\u0627\u0645 \u0641\u064a \u0623\u0645\u062b\u0644\u0629 \u0627\u0644\u062a\u0648\u062b\u064a\u0642 \u062f\u0648\u0646 \u0627\u0644\u062d\u0627\u062c\u0629 \u0625\u0644\u0649 \u0625\u0630\u0646. \u0647\u0630\u0647 \u0644\u064a\u0633\u062a \u062e\u062f\u0645\u0629\u060c \u064a\u064f\u0631\u062c\u0649 \u062a\u062c\u0646\u0628 \u0627\u0644\u0627\u0639\u062a\u0645\u0627\u062f \u0639\u0644\u064a\u0647\u0627 \u0644\u0623\u063a\u0631\u0627\u0636 \u0627\u0644\u0627\u062e\u062a\u0628\u0627\u0631 \u0648\u0627\u0644\u0645\u0631\u0627\u0642\u0628\u0629.\n\n\u8be5\u57df\u540d\u4ec5\u7528\u4e8e\u6587\u6863\u793a\u4f8b\uff0c\u65e0\u9700\u83b7\u5f97\u8bb8\u53ef\u3002\u8fd9\u5e76\u975e\u4e00\u9879\u670d\u52a1\uff0c\u8bf7\u52ff\u5c06\u5176\u7528\u4e8e\u6d4b\u8bd5\u548c\u76d1\u63a7\u76ee\u7684\u3002\n\nL\u2019usage de ce domaine est r\u00e9serv\u00e9 \u00e0 des exemples de documentation, sans autorisation pr\u00e9alable. Il ne s\u2019agit pas d\u2019un service ; son utilisation \u00e0 des fins de test ou de surveillance est \u00e0 \u00e9viter.\n\n\u0414\u0430\u043d\u043d\u044b\u0439 \u0434\u043e\u043c\u0435\u043d \u043f\u0440\u0435\u0434\u043d\u0430\u0437\u043d\u0430\u0447\u0435\u043d \u0434\u043b\u044f \u0438\u0441\u043f\u043e\u043b\u044c\u0437\u043e\u0432\u0430\u043d\u0438\u044f \u0432 \u043f\u0440\u0438\u043c\u0435\u0440\u0430\u0445 \u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u0430\u0446\u0438\u0438 \u0431\u0435\u0437 \u043d\u0435\u043e\u0431\u0445\u043e\u0434\u0438\u043c\u043e\u0441\u0442\u0438 \u043f\u043e\u043b\u0443\u0447\u0435\u043d\u0438\u044f \u043f\u0440\u0435\u0434\u0432\u0430\u0440\u0438\u0442\u0435\u043b\u044c\u043d\u043e\u0433\u043e \u0440\u0430\u0437\u0440\u0435\u0448\u0435\u043d\u0438\u044f. \u042d\u0442\u043e \u043d\u0435 \u0441\u0435\u0440\u0432\u0438\u0441; \u043d\u0435 \u0440\u0435\u043a\u043e\u043c\u0435\u043d\u0434\u0443\u0435\u0442\u0441\u044f \u0435\u0433\u043e \u0438\u0441\u043f\u043e\u043b\u044c\u0437\u043e\u0432\u0430\u043d\u0438\u0435 \u0434\u043b\u044f \u0442\u0435\u0441\u0442\u0438\u0440\u043e\u0432\u0430\u043d\u0438\u044f \u0438 \u043c\u043e\u043d\u0438\u0442\u043e\u0440\u0438\u043d\u0433\u0430.\n\nEste dominio est\u00e1 destinado al uso en ejemplos de documentaci\u00f3",
+      "responses": [
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/?url=https%3A%2F%2Fexample.org%2F",
+          "status": 200,
+          "resource": "document"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/scram/scramjet.js",
+          "status": 200,
+          "resource": "script"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/app.js",
+          "status": 200,
+          "resource": "script"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/scram/scramjet.wasm",
+          "status": 200,
+          "resource": "fetch"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/style.css",
+          "status": 200,
+          "resource": "stylesheet"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/libcurl/index.mjs",
+          "status": 200,
+          "resource": "script"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/controller/controller.api.js",
+          "status": 200,
+          "resource": "script"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/navigation.js",
+          "status": 200,
+          "resource": "script"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/wisp/",
+          "status": 101,
+          "resource": "websocket"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/~/sj/3tpyhnz6/63epyf9z/https%3A%2F%2Fexample.org%2F",
+          "status": 200,
+          "resource": "document"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/scram/scramjet.js",
+          "status": 200,
+          "resource": "script"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/scram/scramjet.wasm",
+          "status": 200,
+          "resource": "fetch"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/~/sj/3tpyhnz6/63epyf9z/scramjet.wasm.js",
+          "status": 200,
+          "resource": "script"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/~/sj/3tpyhnz6/63epyf9z/https%3A%2F%2Fexample.org%2Fs.js?%24io=https%3A%2F%2Fexample.org",
+          "status": 200,
+          "resource": "script"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/controller/controller.inject.js",
+          "status": 200,
+          "resource": "script"
+        }
+      ],
+      "failures": [],
+      "websockets": [
+        {
+          "url": "wss://scramjet-v2-a21w.onrender.com/wisp/",
+          "created_ms": 938,
+          "frames_sent": 9,
+          "frames_received": 9,
+          "bytes_sent": 1185,
+          "bytes_received": 6733,
+          "closed": false,
+          "last_frame_ms": 1609
+        }
+      ],
+      "console_errors": []
+    },
+    {
+      "browser": "firefox",
+      "case": "iana",
+      "target": "https://scramjet-v2-a21w.onrender.com/?url=https%3A%2F%2Fwww.iana.org%2Fdomains%2Freserved",
+      "status": "PASS",
+      "response_status": 200,
+      "elapsed_ms": 3922,
+      "shell_status": "Frame load finished. If the website is blank or displays an error, check the console.",
+      "load_time": "3098 ms",
+      "navigation_complete": true,
+      "destination_navigation": {
+        "url": "https://scramjet-v2-a21w.onrender.com/~/sj/543etstf/mkeho58r/https%3A%2F%2Fwww.iana.org%2Fdomains%2Freserved",
+        "readyState": "complete",
+        "body_length": 3029,
+        "navigation": {
+          "name": "https://scramjet-v2-a21w.onrender.com/~/sj/543etstf/mkeho58r/https%3A%2F%2Fwww.iana.org%2Fdomains%2Freserved",
+          "entryType": "navigation",
+          "startTime": 0,
+          "duration": 2149.68,
+          "initiatorType": "navigation",
+          "nextHopProtocol": "",
+          "workerStart": 0,
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 724.64,
+          "domainLookupStart": 724.64,
+          "domainLookupEnd": 724.64,
+          "connectStart": 724.64,
+          "connectEnd": 724.64,
+          "secureConnectionStart": 724.64,
+          "requestStart": 724.64,
+          "responseStart": 724.64,
+          "responseEnd": 724.64,
+          "transferSize": 0,
+          "encodedBodySize": 0,
+          "decodedBodySize": 0,
+          "responseStatus": 200,
+          "contentType": "text/html",
+          "serverTiming": [],
+          "unloadEventStart": 0,
+          "unloadEventEnd": 0,
+          "domInteractive": 1033.64,
+          "domContentLoadedEventStart": 1331.44,
+          "domContentLoadedEventEnd": 1333.22,
+          "domComplete": 2149.04,
+          "loadEventStart": 2149.06,
+          "loadEventEnd": 2149.68,
+          "type": "navigate",
+          "redirectCount": 0
+        }
+      },
+      "frame_url": "https://scramjet-v2-a21w.onrender.com/~/sj/543etstf/mkeho58r/https%3A%2F%2Fwww.iana.org%2Fdomains%2Freserved",
+      "frame_text": "Domains\nProtocols\nNumbers\nAbout\nIANA-managed Reserved Domains\n\nCertain domains are set aside, and nominally registered to \u201cIANA\u201d, for specific policy or technical purposes.\n\nExample domains\n\nAs described in RFC 2606 and RFC 6761, a number of domains such as example.com and example.org are maintained for documentation purposes. These domains may be used as illustrative examples in documents without prior coordination with us. They are not available for registration or transfer.\n\nTest IDN top-level domains\n\nThese domains were temporarily delegated by IANA for the IDN Evaluation conducted by ICANN.\n\nDomain\tDomain (A-label)\tLanguage\tScript\n\u0625\u062e\u062a\u0628\u0627\u0631\txn--kgbechtv\tArabic\tArabic\n\u0622\u0632\u0645\u0627\u06cc\u0634\u06cc\txn--hgbk6aj7f53bba\tPersian\tArabic\n\u6d4b\u8bd5\txn--0zwm56d\tChinese\tHan (Simplified variant)\n\u6e2c\u8a66\txn--g6w251d\tChinese\tHan (Trad",
+      "responses": [
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/?url=https%3A%2F%2Fwww.iana.org%2Fdomains%2Freserved",
+          "status": 200,
+          "resource": "document"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/libcurl/index.mjs",
+          "status": 200,
+          "resource": "script"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/scram/scramjet.wasm",
+          "status": 200,
+          "resource": "fetch"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/scram/scramjet.js",
+          "status": 200,
+          "resource": "script"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/style.css",
+          "status": 200,
+          "resource": "stylesheet"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/app.js",
+          "status": 200,
+          "resource": "script"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/controller/controller.api.js",
+          "status": 200,
+          "resource": "script"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/navigation.js",
+          "status": 200,
+          "resource": "script"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/wisp/",
+          "status": 101,
+          "resource": "websocket"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/~/sj/543etstf/mkeho58r/https%3A%2F%2Fwww.iana.org%2Fdomains%2Freserved",
+          "status": 200,
+          "resource": "document"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/scram/scramjet.js",
+          "status": 200,
+          "resource": "script"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/scram/scramjet.wasm",
+          "status": 200,
+          "resource": "fetch"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/~/sj/543etstf/mkeho58r/scramjet.wasm.js",
+          "status": 200,
+          "resource": "script"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/controller/controller.inject.js",
+          "status": 200,
+          "resource": "script"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/~/sj/543etstf/mkeho58r/https%3A%2F%2Fwww.iana.org%2Fstatic%2Fcss%2Fiana_website.68dd615b61e5.css?%24io=https%3A%2F%2Fwww.iana.org",
+          "status": 200,
+          "resource": "stylesheet"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/~/sj/543etstf/mkeho58r/https%3A%2F%2Fwww.iana.org%2Fstatic%2Fimg%2Fiana-logo-header.426b3ac01d35.svg?%24io=https%3A%2F%2Fwww.iana.org",
+          "status": 200,
+          "resource": "image"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/~/sj/543etstf/mkeho58r/https%3A%2F%2Fwww.iana.org%2Fstatic%2Fjs%2Fdtable.46ee921d4414.js?%24io=https%3A%2F%2Fwww.iana.org",
+          "status": 200,
+          "resource": "script"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/~/sj/543etstf/mkeho58r/https%3A%2F%2Fwww.iana.org%2Fstatic%2Fjs%2Fjquery.a8e7cabd4d49.js?%24io=https%3A%2F%2Fwww.iana.org",
+          "status": 200,
+          "resource": "script"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/~/sj/543etstf/mkeho58r/https%3A%2F%2Fwww.iana.org%2Fstatic%2Fjs%2Frelative-time.afe302b05f0d.js?%24io=https%3A%2F%2Fwww.iana.org",
+          "status": 200,
+          "resource": "script"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/~/sj/543etstf/mkeho58r/https%3A%2F%2Fwww.iana.org%2Fstatic%2Ffonts%2FIBMPlexMono-Regular.560033d0c7f2.ttf?%24io=https%3A%2F%2Fwww.iana.org",
+          "status": 200,
+          "resource": "font"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/~/sj/543etstf/mkeho58r/https%3A%2F%2Fwww.iana.org%2Fstatic%2Ffonts%2FIBMPlexMono-Italic.3decba874151.ttf?%24io=https%3A%2F%2Fwww.iana.org",
+          "status": 200,
+          "resource": "font"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/~/sj/543etstf/mkeho58r/https%3A%2F%2Fwww.iana.org%2Fstatic%2Ffonts%2FNotoSans-Latin.b72e420edb95.ttf?%24io=https%3A%2F%2Fwww.iana.org",
+          "status": 200,
+          "resource": "font"
+        }
+      ],
+      "failures": [],
+      "websockets": [
+        {
+          "url": "wss://scramjet-v2-a21w.onrender.com/wisp/",
+          "created_ms": 984,
+          "frames_sent": 23,
+          "frames_received": 129,
+          "bytes_sent": 2399,
+          "bytes_received": 1325759,
+          "closed": false,
+          "last_frame_ms": 2766
+        }
+      ],
+      "console_errors": []
+    }
+  ]
+}

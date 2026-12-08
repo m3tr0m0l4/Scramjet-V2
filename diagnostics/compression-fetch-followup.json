@@ -1,0 +1,1702 @@
+{
+  "metadata": {
+    "plain": {
+      "encodedLength": 65753,
+      "encodedSha256": "cd8599776507e75a99a01682ecdee12d490d3e77c981f79a455ccb82ef52416b",
+      "decodedLength": 65753,
+      "decodedSha256": "cd8599776507e75a99a01682ecdee12d490d3e77c981f79a455ccb82ef52416b",
+      "fixtureTextLength": 65569,
+      "fixtureTextSha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5"
+    },
+    "gzip": {
+      "encodedLength": 336,
+      "encodedSha256": "d971c1adf61508002579feca0f44a0c497657d55abf98492357aa228e0e3fe9a",
+      "decodedLength": 65753,
+      "decodedSha256": "cd8599776507e75a99a01682ecdee12d490d3e77c981f79a455ccb82ef52416b",
+      "fixtureTextLength": 65569,
+      "fixtureTextSha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5"
+    },
+    "br": {
+      "encodedLength": 116,
+      "encodedSha256": "2bf26da77580b95e514469a89893ba0696f2513aea59514d77737576c2cf223e",
+      "decodedLength": 65753,
+      "decodedSha256": "cd8599776507e75a99a01682ecdee12d490d3e77c981f79a455ccb82ef52416b",
+      "fixtureTextLength": 65569,
+      "fixtureTextSha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5"
+    },
+    "resources": {
+      "data.json": {
+        "encodedLength": 4076,
+        "encodedSha256": "d7f82b4936bcb07de63d06f198f25fc10d8a3ef9675c1c19adda7e5a5a25dea1",
+        "decodedLength": 4076,
+        "decodedSha256": "d7f82b4936bcb07de63d06f198f25fc10d8a3ef9675c1c19adda7e5a5a25dea1"
+      },
+      "data.json.gzip": {
+        "encodedLength": 1930,
+        "encodedSha256": "958ef0d5a37f647e20cf9dbd5dabb57d11954145ddab356ea06a17e3a07f8909",
+        "decodedLength": 4076,
+        "decodedSha256": "d7f82b4936bcb07de63d06f198f25fc10d8a3ef9675c1c19adda7e5a5a25dea1"
+      },
+      "data.json.br": {
+        "encodedLength": 1451,
+        "encodedSha256": "88ca6bd24fc75de5f6c7ae4668f57f4078a7b5ddc518a9be0783fc1bdb2a75de",
+        "decodedLength": 4076,
+        "decodedSha256": "d7f82b4936bcb07de63d06f198f25fc10d8a3ef9675c1c19adda7e5a5a25dea1"
+      },
+      "data.bin": {
+        "encodedLength": 65536,
+        "encodedSha256": "7daca2095d0438260fa849183dfc67faa459fdf4936e1bc91eec6b281b27e4c2",
+        "decodedLength": 65536,
+        "decodedSha256": "7daca2095d0438260fa849183dfc67faa459fdf4936e1bc91eec6b281b27e4c2"
+      },
+      "data.bin.gzip": {
+        "encodedLength": 597,
+        "encodedSha256": "b6ca4e8c7034a9c5c8c7564ac1bc44193063e7930f80f6c25b658667a7239736",
+        "decodedLength": 65536,
+        "decodedSha256": "7daca2095d0438260fa849183dfc67faa459fdf4936e1bc91eec6b281b27e4c2"
+      },
+      "data.bin.br": {
+        "encodedLength": 217,
+        "encodedSha256": "189773353744039a18585c842b21fcfecb012d0274f77c1478d7fedf96b6aa9f",
+        "decodedLength": 65536,
+        "decodedSha256": "7daca2095d0438260fa849183dfc67faa459fdf4936e1bc91eec6b281b27e4c2"
+      }
+    }
+  },
+  "results": [
+    {
+      "browser": "chromium",
+      "deployment": "direct",
+      "encoding": "plain",
+      "target": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+      "status": "PASS",
+      "response_status": 200,
+      "decoded_length": 65753,
+      "decoded_sha256": "cd8599776507e75a99a01682ecdee12d490d3e77c981f79a455ccb82ef52416b",
+      "expected_decoded_length": 65753,
+      "expected_decoded_sha256": "cd8599776507e75a99a01682ecdee12d490d3e77c981f79a455ccb82ef52416b",
+      "navigation_complete": true
+    },
+    {
+      "browser": "chromium",
+      "deployment": "direct",
+      "encoding": "gzip",
+      "target": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/gzip",
+      "status": "PASS",
+      "response_status": 200,
+      "decoded_length": 65753,
+      "decoded_sha256": "cd8599776507e75a99a01682ecdee12d490d3e77c981f79a455ccb82ef52416b",
+      "expected_decoded_length": 65753,
+      "expected_decoded_sha256": "cd8599776507e75a99a01682ecdee12d490d3e77c981f79a455ccb82ef52416b",
+      "navigation_complete": true
+    },
+    {
+      "browser": "chromium",
+      "deployment": "direct",
+      "encoding": "br",
+      "target": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/br",
+      "status": "PASS",
+      "response_status": 200,
+      "decoded_length": 65753,
+      "decoded_sha256": "cd8599776507e75a99a01682ecdee12d490d3e77c981f79a455ccb82ef52416b",
+      "expected_decoded_length": 65753,
+      "expected_decoded_sha256": "cd8599776507e75a99a01682ecdee12d490d3e77c981f79a455ccb82ef52416b",
+      "navigation_complete": true
+    },
+    {
+      "browser": "chromium",
+      "deployment": "local",
+      "encoding": "plain",
+      "target": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+      "destination_body": {
+        "decoded_length": 65569,
+        "decoded_sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5"
+      },
+      "destination_fixture_text": {
+        "length": 65569,
+        "sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5"
+      },
+      "stream_probe": {
+        "status": "PASS",
+        "http_status": 200,
+        "input_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+        "stream_complete": true,
+        "error_body": null,
+        "headers": {
+          "cache-control": "no-store, no-transform",
+          "cf-cache-status": "DYNAMIC",
+          "cf-ray": "a66925583fd03a69-LAX",
+          "content-length": "65753",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Tue, 08 Dec 2026 04:49:51 GMT",
+          "server": "cloudflare",
+          "x-compression-fixture": "plain",
+          "x-robots-tag": "none"
+        },
+        "bytes": 65753,
+        "sha256": "cd8599776507e75a99a01682ecdee12d490d3e77c981f79a455ccb82ef52416b"
+      },
+      "status": "PASS",
+      "shell_status": 200,
+      "frame_text": "scramjet compression fixture v1\\n0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcde",
+      "destination_navigation": {
+        "url": "http://127.0.0.1:8080/~/sj/zb8v0ufc/q4gtj0fo/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fplain",
+        "readyState": "complete",
+        "body_length": 65569,
+        "navigation": {
+          "name": "http://127.0.0.1:8080/~/sj/zb8v0ufc/q4gtj0fo/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fplain",
+          "entryType": "navigation",
+          "startTime": 0,
+          "duration": 292.24000000208616,
+          "initiatorType": "navigation",
+          "deliveryType": "cache",
+          "nextHopProtocol": "",
+          "renderBlockingStatus": "non-blocking",
+          "contentEncoding": "",
+          "workerStart": 0.9450000002980232,
+          "workerRouterEvaluationStart": 0,
+          "workerCacheLookupStart": 0,
+          "workerMatchedSourceType": "",
+          "workerFinalSourceType": "",
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 1.2599999979138374,
+          "domainLookupStart": 1.2599999979138374,
+          "domainLookupEnd": 1.2599999979138374,
+          "connectStart": 1.2599999979138374,
+          "secureConnectionStart": 0,
+          "connectEnd": 1.2599999979138374,
+          "requestStart": 1.2599999979138374,
+          "responseStart": 165.10499999672174,
+          "firstInterimResponseStart": 165.10499999672174,
+          "finalResponseHeadersStart": 0,
+          "responseEnd": 166.20499999821186,
+          "transferSize": 0,
+          "encodedBodySize": 69845,
+          "decodedBodySize": 69845,
+          "responseStatus": 200,
+          "serverTiming": [],
+          "unloadEventStart": 0,
+          "unloadEventEnd": 0,
+          "domInteractive": 292.0600000023842,
+          "domContentLoadedEventStart": 292.0649999976158,
+          "domContentLoadedEventEnd": 292.0949999988079,
+          "domComplete": 292.11500000208616,
+          "loadEventStart": 292.24000000208616,
+          "loadEventEnd": 292.24000000208616,
+          "type": "navigate",
+          "redirectCount": 0,
+          "activationStart": 0,
+          "criticalCHRestart": 0,
+          "notRestoredReasons": null
+        }
+      },
+      "navigation_complete": true,
+      "stream_integrity": "PASS",
+      "destination_responses": [
+        {
+          "headers": {
+            "cache-control": "no-store, no-transform",
+            "cf-cache-status": "DYNAMIC",
+            "cf-ray": "a669255639703a69-LAX",
+            "content-length": "65753",
+            "content-type": "text/html; charset=utf-8",
+            "cross-origin-embedder-policy": "require-corp",
+            "cross-origin-opener-policy": "same-origin",
+            "date": "Tue, 08 Dec 2026 04:49:51 GMT",
+            "referrer-policy": "unsafe-url",
+            "server": "cloudflare",
+            "x-compression-fixture": "plain",
+            "x-robots-tag": "none"
+          },
+          "body_length": 69845,
+          "body_sha256": "868410df05508f83525fcdbe3bd114f16112a540e846f30ee56fe11ff3788aca"
+        }
+      ],
+      "raw_response_observation": {
+        "source": "response.body",
+        "received_decoded_length": 69845,
+        "received_decoded_sha256": "868410df05508f83525fcdbe3bd114f16112a540e846f30ee56fe11ff3788aca",
+        "expected_full_document_length": 65753,
+        "expected_full_document_sha256": "cd8599776507e75a99a01682ecdee12d490d3e77c981f79a455ccb82ef52416b",
+        "note": "Scramjet may rewrite the HTML document; this observation is not used as decoded destination integrity."
+      },
+      "body_integrity": {
+        "status": "PASS",
+        "source": "destination DOM fixture payload",
+        "received_decoded_length": 65569,
+        "expected_decoded_length": 65569,
+        "received_decoded_sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5",
+        "expected_decoded_sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5"
+      },
+      "header_observation": {
+        "status": "MATCH",
+        "observed_content_encoding": null,
+        "observed_content_length": "65753",
+        "expected_content_encoding": null,
+        "expected_encoded_length": 65753
+      }
+    },
+    {
+      "browser": "chromium",
+      "deployment": "local",
+      "encoding": "gzip",
+      "target": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/gzip",
+      "destination_body": {
+        "decoded_length": 65569,
+        "decoded_sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5"
+      },
+      "destination_fixture_text": {
+        "length": 65569,
+        "sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5"
+      },
+      "stream_probe": {
+        "status": "PASS",
+        "http_status": 200,
+        "input_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/gzip",
+        "stream_complete": true,
+        "error_body": null,
+        "headers": {
+          "cache-control": "no-store, no-transform",
+          "cf-cache-status": "DYNAMIC",
+          "cf-ray": "a669255cef323a69-LAX",
+          "content-encoding": "gzip",
+          "content-length": "336",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Tue, 08 Dec 2026 04:49:52 GMT",
+          "server": "cloudflare",
+          "vary": "accept-encoding",
+          "x-compression-fixture": "gzip",
+          "x-robots-tag": "none"
+        },
+        "bytes": 65753,
+        "sha256": "cd8599776507e75a99a01682ecdee12d490d3e77c981f79a455ccb82ef52416b"
+      },
+      "status": "PASS",
+      "shell_status": 200,
+      "frame_text": "scramjet compression fixture v1\\n0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcde",
+      "destination_navigation": {
+        "url": "http://127.0.0.1:8080/~/sj/14b4lhyk/k8c093pi/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fgzip",
+        "readyState": "complete",
+        "body_length": 65569,
+        "navigation": {
+          "name": "http://127.0.0.1:8080/~/sj/14b4lhyk/k8c093pi/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fgzip",
+          "entryType": "navigation",
+          "startTime": 0,
+          "duration": 307.9050000011921,
+          "initiatorType": "navigation",
+          "deliveryType": "cache",
+          "nextHopProtocol": "",
+          "renderBlockingStatus": "non-blocking",
+          "contentEncoding": "gzip",
+          "workerStart": 1.1700000017881393,
+          "workerRouterEvaluationStart": 0,
+          "workerCacheLookupStart": 0,
+          "workerMatchedSourceType": "",
+          "workerFinalSourceType": "",
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 1.4200000017881393,
+          "domainLookupStart": 1.4200000017881393,
+          "domainLookupEnd": 1.4200000017881393,
+          "connectStart": 1.4200000017881393,
+          "secureConnectionStart": 0,
+          "connectEnd": 1.4200000017881393,
+          "requestStart": 1.4200000017881393,
+          "responseStart": 183.3449999988079,
+          "firstInterimResponseStart": 183.3449999988079,
+          "finalResponseHeadersStart": 0,
+          "responseEnd": 184.71500000357628,
+          "transferSize": 0,
+          "encodedBodySize": 69913,
+          "decodedBodySize": 69913,
+          "responseStatus": 200,
+          "serverTiming": [],
+          "unloadEventStart": 0,
+          "unloadEventEnd": 0,
+          "domInteractive": 307.8400000035763,
+          "domContentLoadedEventStart": 307.8449999988079,
+          "domContentLoadedEventEnd": 307.8800000026822,
+          "domComplete": 307.8999999985099,
+          "loadEventStart": 307.9050000011921,
+          "loadEventEnd": 307.9050000011921,
+          "type": "navigate",
+          "redirectCount": 0,
+          "activationStart": 0,
+          "criticalCHRestart": 0,
+          "notRestoredReasons": null
+        }
+      },
+      "navigation_complete": true,
+      "stream_integrity": "PASS",
+      "destination_responses": [
+        {
+          "headers": {
+            "cache-control": "no-store, no-transform",
+            "cf-cache-status": "DYNAMIC",
+            "cf-ray": "a669255aafca3a69-LAX",
+            "content-encoding": "gzip",
+            "content-length": "336",
+            "content-type": "text/html; charset=utf-8",
+            "cross-origin-embedder-policy": "require-corp",
+            "cross-origin-opener-policy": "same-origin",
+            "date": "Tue, 08 Dec 2026 04:49:51 GMT",
+            "referrer-policy": "unsafe-url",
+            "server": "cloudflare",
+            "vary": "accept-encoding",
+            "x-compression-fixture": "gzip",
+            "x-robots-tag": "none"
+          },
+          "body_length": 69913,
+          "body_sha256": "9e13316e9e67a01c0c6e026c21e9d778e135bbedb3fc9d97649249307a9f930f"
+        }
+      ],
+      "raw_response_observation": {
+        "source": "response.body",
+        "received_decoded_length": 69913,
+        "received_decoded_sha256": "9e13316e9e67a01c0c6e026c21e9d778e135bbedb3fc9d97649249307a9f930f",
+        "expected_full_document_length": 65753,
+        "expected_full_document_sha256": "cd8599776507e75a99a01682ecdee12d490d3e77c981f79a455ccb82ef52416b",
+        "note": "Scramjet may rewrite the HTML document; this observation is not used as decoded destination integrity."
+      },
+      "body_integrity": {
+        "status": "PASS",
+        "source": "destination DOM fixture payload",
+        "received_decoded_length": 65569,
+        "expected_decoded_length": 65569,
+        "received_decoded_sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5",
+        "expected_decoded_sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5"
+      },
+      "header_observation": {
+        "status": "MATCH",
+        "observed_content_encoding": "gzip",
+        "observed_content_length": "336",
+        "expected_content_encoding": "gzip",
+        "expected_encoded_length": 336
+      }
+    },
+    {
+      "browser": "chromium",
+      "deployment": "local",
+      "encoding": "br",
+      "target": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/br",
+      "destination_body": {
+        "decoded_length": 65569,
+        "decoded_sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5"
+      },
+      "destination_fixture_text": {
+        "length": 65569,
+        "sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5"
+      },
+      "stream_probe": {
+        "status": "PASS",
+        "http_status": 200,
+        "input_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/br",
+        "stream_complete": true,
+        "error_body": null,
+        "headers": {
+          "cache-control": "no-store, no-transform",
+          "cf-cache-status": "DYNAMIC",
+          "cf-ray": "a6692561de553a69-LAX",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Tue, 08 Dec 2026 04:49:52 GMT",
+          "server": "cloudflare",
+          "vary": "accept-encoding",
+          "x-compression-fixture": "br",
+          "x-robots-tag": "none"
+        },
+        "bytes": 65753,
+        "sha256": "cd8599776507e75a99a01682ecdee12d490d3e77c981f79a455ccb82ef52416b"
+      },
+      "status": "PASS",
+      "shell_status": 200,
+      "frame_text": "scramjet compression fixture v1\\n0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcde",
+      "destination_navigation": {
+        "url": "http://127.0.0.1:8080/~/sj/nu0htx00/ciueth0c/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fbr",
+        "readyState": "complete",
+        "body_length": 65569,
+        "navigation": {
+          "name": "http://127.0.0.1:8080/~/sj/nu0htx00/ciueth0c/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fbr",
+          "entryType": "navigation",
+          "startTime": 0,
+          "duration": 266.77000000327826,
+          "initiatorType": "navigation",
+          "deliveryType": "cache",
+          "nextHopProtocol": "",
+          "renderBlockingStatus": "non-blocking",
+          "contentEncoding": "",
+          "workerStart": 0.6850000023841858,
+          "workerRouterEvaluationStart": 0,
+          "workerCacheLookupStart": 0,
+          "workerMatchedSourceType": "",
+          "workerFinalSourceType": "",
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 0.8200000002980232,
+          "domainLookupStart": 0.8200000002980232,
+          "domainLookupEnd": 0.8200000002980232,
+          "connectStart": 0.8200000002980232,
+          "secureConnectionStart": 0,
+          "connectEnd": 0.8200000002980232,
+          "requestStart": 0.8200000002980232,
+          "responseStart": 150.0350000038743,
+          "firstInterimResponseStart": 150.0350000038743,
+          "finalResponseHeadersStart": 0,
+          "responseEnd": 151.0600000023842,
+          "transferSize": 0,
+          "encodedBodySize": 69837,
+          "decodedBodySize": 69837,
+          "responseStatus": 200,
+          "serverTiming": [],
+          "unloadEventStart": 0,
+          "unloadEventEnd": 0,
+          "domInteractive": 266.30000000447035,
+          "domContentLoadedEventStart": 266.30000000447035,
+          "domContentLoadedEventEnd": 266.32999999821186,
+          "domComplete": 266.4699999988079,
+          "loadEventStart": 266.77000000327826,
+          "loadEventEnd": 266.77000000327826,
+          "type": "navigate",
+          "redirectCount": 0,
+          "activationStart": 0,
+          "criticalCHRestart": 0,
+          "notRestoredReasons": null
+        }
+      },
+      "navigation_complete": true,
+      "stream_integrity": "PASS",
+      "destination_responses": [
+        {
+          "headers": {
+            "cache-control": "no-store, no-transform",
+            "cf-cache-status": "DYNAMIC",
+            "cf-ray": "a669255f7ea73a69-LAX",
+            "content-type": "text/html; charset=utf-8",
+            "cross-origin-embedder-policy": "require-corp",
+            "cross-origin-opener-policy": "same-origin",
+            "date": "Tue, 08 Dec 2026 04:49:52 GMT",
+            "referrer-policy": "unsafe-url",
+            "server": "cloudflare",
+            "vary": "accept-encoding",
+            "x-compression-fixture": "br",
+            "x-robots-tag": "none"
+          },
+          "body_length": 69837,
+          "body_sha256": "960af18ab7cf26ba4886de0dd4eb53dbce61376f2963d6222667bcedca65069a"
+        }
+      ],
+      "raw_response_observation": {
+        "source": "response.body",
+        "received_decoded_length": 69837,
+        "received_decoded_sha256": "960af18ab7cf26ba4886de0dd4eb53dbce61376f2963d6222667bcedca65069a",
+        "expected_full_document_length": 65753,
+        "expected_full_document_sha256": "cd8599776507e75a99a01682ecdee12d490d3e77c981f79a455ccb82ef52416b",
+        "note": "Scramjet may rewrite the HTML document; this observation is not used as decoded destination integrity."
+      },
+      "body_integrity": {
+        "status": "PASS",
+        "source": "destination DOM fixture payload",
+        "received_decoded_length": 65569,
+        "expected_decoded_length": 65569,
+        "received_decoded_sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5",
+        "expected_decoded_sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5"
+      },
+      "header_observation": {
+        "status": "NORMALIZED_OR_DIFFERENT",
+        "observed_content_encoding": null,
+        "observed_content_length": null,
+        "expected_content_encoding": "br",
+        "expected_encoded_length": 116
+      }
+    },
+    {
+      "browser": "chromium",
+      "deployment": "production",
+      "encoding": "plain",
+      "target": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+      "destination_body": {
+        "decoded_length": 65569,
+        "decoded_sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5"
+      },
+      "destination_fixture_text": {
+        "length": 65569,
+        "sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5"
+      },
+      "stream_probe": {
+        "status": "PASS",
+        "http_status": 200,
+        "input_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+        "stream_complete": true,
+        "error_body": null,
+        "headers": {
+          "cache-control": "no-store, no-transform",
+          "cf-cache-status": "DYNAMIC",
+          "cf-ray": "a669256c3eab69da-PDX",
+          "content-length": "65753",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Tue, 08 Dec 2026 04:49:54 GMT",
+          "server": "cloudflare",
+          "x-compression-fixture": "plain",
+          "x-robots-tag": "none"
+        },
+        "bytes": 65753,
+        "sha256": "cd8599776507e75a99a01682ecdee12d490d3e77c981f79a455ccb82ef52416b"
+      },
+      "status": "PASS",
+      "shell_status": 200,
+      "frame_text": "scramjet compression fixture v1\\n0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcde",
+      "destination_navigation": {
+        "url": "https://scramjet-v2-a21w.onrender.com/~/sj/pi9rulsv/w0lbqguh/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fplain",
+        "readyState": "complete",
+        "body_length": 65569,
+        "navigation": {
+          "name": "https://scramjet-v2-a21w.onrender.com/~/sj/pi9rulsv/w0lbqguh/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fplain",
+          "entryType": "navigation",
+          "startTime": 0,
+          "duration": 841.9549999982119,
+          "initiatorType": "navigation",
+          "deliveryType": "cache",
+          "nextHopProtocol": "",
+          "renderBlockingStatus": "non-blocking",
+          "contentEncoding": "",
+          "workerStart": 1.119999997317791,
+          "workerRouterEvaluationStart": 0,
+          "workerCacheLookupStart": 0,
+          "workerMatchedSourceType": "",
+          "workerFinalSourceType": "",
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 1.339999996125698,
+          "domainLookupStart": 1.339999996125698,
+          "domainLookupEnd": 1.339999996125698,
+          "connectStart": 1.339999996125698,
+          "secureConnectionStart": 1.339999996125698,
+          "connectEnd": 1.339999996125698,
+          "requestStart": 1.339999996125698,
+          "responseStart": 647.7199999988079,
+          "firstInterimResponseStart": 647.7199999988079,
+          "finalResponseHeadersStart": 0,
+          "responseEnd": 650.2049999982119,
+          "transferSize": 0,
+          "encodedBodySize": 69897,
+          "decodedBodySize": 69897,
+          "responseStatus": 200,
+          "serverTiming": [],
+          "unloadEventStart": 0,
+          "unloadEventEnd": 0,
+          "domInteractive": 841.8949999958277,
+          "domContentLoadedEventStart": 841.8999999985099,
+          "domContentLoadedEventEnd": 841.929999999702,
+          "domComplete": 841.9549999982119,
+          "loadEventStart": 841.9549999982119,
+          "loadEventEnd": 841.9549999982119,
+          "type": "navigate",
+          "redirectCount": 0,
+          "activationStart": 0,
+          "criticalCHRestart": 0,
+          "notRestoredReasons": null
+        }
+      },
+      "navigation_complete": true,
+      "stream_integrity": "PASS",
+      "destination_responses": [
+        {
+          "headers": {
+            "cache-control": "no-store, no-transform",
+            "cf-cache-status": "DYNAMIC",
+            "cf-ray": "a6692567eab869da-PDX",
+            "content-length": "65753",
+            "content-type": "text/html; charset=utf-8",
+            "cross-origin-embedder-policy": "require-corp",
+            "cross-origin-opener-policy": "same-origin",
+            "date": "Tue, 08 Dec 2026 04:49:54 GMT",
+            "referrer-policy": "unsafe-url",
+            "server": "cloudflare",
+            "x-compression-fixture": "plain",
+            "x-robots-tag": "none"
+          },
+          "body_length": 69897,
+          "body_sha256": "eca91b97ab3645d7f9fece3022226549ff8db3dda661cb385e149916c8dc9df3"
+        }
+      ],
+      "raw_response_observation": {
+        "source": "response.body",
+        "received_decoded_length": 69897,
+        "received_decoded_sha256": "eca91b97ab3645d7f9fece3022226549ff8db3dda661cb385e149916c8dc9df3",
+        "expected_full_document_length": 65753,
+        "expected_full_document_sha256": "cd8599776507e75a99a01682ecdee12d490d3e77c981f79a455ccb82ef52416b",
+        "note": "Scramjet may rewrite the HTML document; this observation is not used as decoded destination integrity."
+      },
+      "body_integrity": {
+        "status": "PASS",
+        "source": "destination DOM fixture payload",
+        "received_decoded_length": 65569,
+        "expected_decoded_length": 65569,
+        "received_decoded_sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5",
+        "expected_decoded_sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5"
+      },
+      "header_observation": {
+        "status": "MATCH",
+        "observed_content_encoding": null,
+        "observed_content_length": "65753",
+        "expected_content_encoding": null,
+        "expected_encoded_length": 65753
+      }
+    },
+    {
+      "browser": "chromium",
+      "deployment": "production",
+      "encoding": "gzip",
+      "target": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/gzip",
+      "destination_body": {
+        "decoded_length": 65569,
+        "decoded_sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5"
+      },
+      "destination_fixture_text": {
+        "length": 65569,
+        "sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5"
+      },
+      "stream_probe": {
+        "status": "PASS",
+        "http_status": 200,
+        "input_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/gzip",
+        "stream_complete": true,
+        "error_body": null,
+        "headers": {
+          "cache-control": "no-store, no-transform",
+          "cf-cache-status": "DYNAMIC",
+          "cf-ray": "a6692576ff4f6e10-PDX",
+          "content-encoding": "gzip",
+          "content-length": "336",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Tue, 08 Dec 2026 04:49:56 GMT",
+          "server": "cloudflare",
+          "vary": "accept-encoding",
+          "x-compression-fixture": "gzip",
+          "x-robots-tag": "none"
+        },
+        "bytes": 65753,
+        "sha256": "cd8599776507e75a99a01682ecdee12d490d3e77c981f79a455ccb82ef52416b"
+      },
+      "status": "PASS",
+      "shell_status": 200,
+      "frame_text": "scramjet compression fixture v1\\n0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcde",
+      "destination_navigation": {
+        "url": "https://scramjet-v2-a21w.onrender.com/~/sj/9juy8b9z/qfccderd/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fgzip",
+        "readyState": "complete",
+        "body_length": 65569,
+        "navigation": {
+          "name": "https://scramjet-v2-a21w.onrender.com/~/sj/9juy8b9z/qfccderd/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fgzip",
+          "entryType": "navigation",
+          "startTime": 0,
+          "duration": 760.3999999985099,
+          "initiatorType": "navigation",
+          "deliveryType": "cache",
+          "nextHopProtocol": "",
+          "renderBlockingStatus": "non-blocking",
+          "contentEncoding": "gzip",
+          "workerStart": 1.1299999952316284,
+          "workerRouterEvaluationStart": 0,
+          "workerCacheLookupStart": 0,
+          "workerMatchedSourceType": "",
+          "workerFinalSourceType": "",
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 1.334999993443489,
+          "domainLookupStart": 1.334999993443489,
+          "domainLookupEnd": 1.334999993443489,
+          "connectStart": 1.334999993443489,
+          "secureConnectionStart": 1.334999993443489,
+          "connectEnd": 1.334999993443489,
+          "requestStart": 1.334999993443489,
+          "responseStart": 605.5899999961257,
+          "firstInterimResponseStart": 605.5899999961257,
+          "finalResponseHeadersStart": 0,
+          "responseEnd": 607.9199999943376,
+          "transferSize": 0,
+          "encodedBodySize": 69965,
+          "decodedBodySize": 69965,
+          "responseStatus": 200,
+          "serverTiming": [],
+          "unloadEventStart": 0,
+          "unloadEventEnd": 0,
+          "domInteractive": 760.2099999934435,
+          "domContentLoadedEventStart": 760.2149999961257,
+          "domContentLoadedEventEnd": 760.2449999973178,
+          "domComplete": 760.2749999985099,
+          "loadEventStart": 760.3999999985099,
+          "loadEventEnd": 760.3999999985099,
+          "type": "navigate",
+          "redirectCount": 0,
+          "activationStart": 0,
+          "criticalCHRestart": 0,
+          "notRestoredReasons": null
+        }
+      },
+      "navigation_complete": true,
+      "stream_integrity": "PASS",
+      "destination_responses": [
+        {
+          "headers": {
+            "cache-control": "no-store, no-transform",
+            "cf-cache-status": "DYNAMIC",
+            "cf-ray": "a669257409e96e10-PDX",
+            "content-encoding": "gzip",
+            "content-length": "336",
+            "content-type": "text/html; charset=utf-8",
+            "cross-origin-embedder-policy": "require-corp",
+            "cross-origin-opener-policy": "same-origin",
+            "date": "Tue, 08 Dec 2026 04:49:56 GMT",
+            "referrer-policy": "unsafe-url",
+            "server": "cloudflare",
+            "vary": "accept-encoding",
+            "x-compression-fixture": "gzip",
+            "x-robots-tag": "none"
+          },
+          "body_length": 69965,
+          "body_sha256": "466e91f61cfd7b17c6d2941b9b489306ae0b09aa54ea7b25a748c69c103cb7d2"
+        }
+      ],
+      "raw_response_observation": {
+        "source": "response.body",
+        "received_decoded_length": 69965,
+        "received_decoded_sha256": "466e91f61cfd7b17c6d2941b9b489306ae0b09aa54ea7b25a748c69c103cb7d2",
+        "expected_full_document_length": 65753,
+        "expected_full_document_sha256": "cd8599776507e75a99a01682ecdee12d490d3e77c981f79a455ccb82ef52416b",
+        "note": "Scramjet may rewrite the HTML document; this observation is not used as decoded destination integrity."
+      },
+      "body_integrity": {
+        "status": "PASS",
+        "source": "destination DOM fixture payload",
+        "received_decoded_length": 65569,
+        "expected_decoded_length": 65569,
+        "received_decoded_sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5",
+        "expected_decoded_sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5"
+      },
+      "header_observation": {
+        "status": "MATCH",
+        "observed_content_encoding": "gzip",
+        "observed_content_length": "336",
+        "expected_content_encoding": "gzip",
+        "expected_encoded_length": 336
+      }
+    },
+    {
+      "browser": "chromium",
+      "deployment": "production",
+      "encoding": "br",
+      "target": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/br",
+      "destination_body": {
+        "decoded_length": 65569,
+        "decoded_sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5"
+      },
+      "destination_fixture_text": {
+        "length": 65569,
+        "sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5"
+      },
+      "stream_probe": {
+        "status": "PASS",
+        "http_status": 200,
+        "input_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/br",
+        "stream_complete": true,
+        "error_body": null,
+        "headers": {
+          "cache-control": "no-store, no-transform",
+          "cf-cache-status": "DYNAMIC",
+          "cf-ray": "a6692580cfadff01-PDX",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Tue, 08 Dec 2026 04:49:57 GMT",
+          "server": "cloudflare",
+          "vary": "accept-encoding",
+          "x-compression-fixture": "br",
+          "x-robots-tag": "none"
+        },
+        "bytes": 65753,
+        "sha256": "cd8599776507e75a99a01682ecdee12d490d3e77c981f79a455ccb82ef52416b"
+      },
+      "status": "PASS",
+      "shell_status": 200,
+      "frame_text": "scramjet compression fixture v1\\n0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcde",
+      "destination_navigation": {
+        "url": "https://scramjet-v2-a21w.onrender.com/~/sj/bm0gszmk/tg8svlpt/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fbr",
+        "readyState": "complete",
+        "body_length": 65569,
+        "navigation": {
+          "name": "https://scramjet-v2-a21w.onrender.com/~/sj/bm0gszmk/tg8svlpt/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fbr",
+          "entryType": "navigation",
+          "startTime": 0,
+          "duration": 722.7199999988079,
+          "initiatorType": "navigation",
+          "deliveryType": "cache",
+          "nextHopProtocol": "",
+          "renderBlockingStatus": "non-blocking",
+          "contentEncoding": "",
+          "workerStart": 1.344999998807907,
+          "workerRouterEvaluationStart": 0,
+          "workerCacheLookupStart": 0,
+          "workerMatchedSourceType": "",
+          "workerFinalSourceType": "",
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 1.6750000044703484,
+          "domainLookupStart": 1.6750000044703484,
+          "domainLookupEnd": 1.6750000044703484,
+          "connectStart": 1.6750000044703484,
+          "secureConnectionStart": 1.6750000044703484,
+          "connectEnd": 1.6750000044703484,
+          "requestStart": 1.6750000044703484,
+          "responseStart": 551.4900000020862,
+          "firstInterimResponseStart": 551.4900000020862,
+          "finalResponseHeadersStart": 0,
+          "responseEnd": 553.8150000050664,
+          "transferSize": 0,
+          "encodedBodySize": 69889,
+          "decodedBodySize": 69889,
+          "responseStatus": 200,
+          "serverTiming": [],
+          "unloadEventStart": 0,
+          "unloadEventEnd": 0,
+          "domInteractive": 722.5399999991059,
+          "domContentLoadedEventStart": 722.5450000017881,
+          "domContentLoadedEventEnd": 722.5799999982119,
+          "domComplete": 722.6050000041723,
+          "loadEventStart": 722.7199999988079,
+          "loadEventEnd": 722.7199999988079,
+          "type": "navigate",
+          "redirectCount": 0,
+          "activationStart": 0,
+          "criticalCHRestart": 0,
+          "notRestoredReasons": null
+        }
+      },
+      "navigation_complete": true,
+      "stream_integrity": "PASS",
+      "destination_responses": [
+        {
+          "headers": {
+            "cache-control": "no-store, no-transform",
+            "cf-cache-status": "DYNAMIC",
+            "cf-ray": "a669257d49baff01-PDX",
+            "content-type": "text/html; charset=utf-8",
+            "cross-origin-embedder-policy": "require-corp",
+            "cross-origin-opener-policy": "same-origin",
+            "date": "Tue, 08 Dec 2026 04:49:57 GMT",
+            "referrer-policy": "unsafe-url",
+            "server": "cloudflare",
+            "vary": "accept-encoding",
+            "x-compression-fixture": "br",
+            "x-robots-tag": "none"
+          },
+          "body_length": 69889,
+          "body_sha256": "5c7e53e38d9017d0bbc620d090f8bf6518b14d9652db1e7877285bcbc7cb70d4"
+        }
+      ],
+      "raw_response_observation": {
+        "source": "response.body",
+        "received_decoded_length": 69889,
+        "received_decoded_sha256": "5c7e53e38d9017d0bbc620d090f8bf6518b14d9652db1e7877285bcbc7cb70d4",
+        "expected_full_document_length": 65753,
+        "expected_full_document_sha256": "cd8599776507e75a99a01682ecdee12d490d3e77c981f79a455ccb82ef52416b",
+        "note": "Scramjet may rewrite the HTML document; this observation is not used as decoded destination integrity."
+      },
+      "body_integrity": {
+        "status": "PASS",
+        "source": "destination DOM fixture payload",
+        "received_decoded_length": 65569,
+        "expected_decoded_length": 65569,
+        "received_decoded_sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5",
+        "expected_decoded_sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5"
+      },
+      "header_observation": {
+        "status": "NORMALIZED_OR_DIFFERENT",
+        "observed_content_encoding": null,
+        "observed_content_length": null,
+        "expected_content_encoding": "br",
+        "expected_encoded_length": 116
+      }
+    },
+    {
+      "browser": "firefox",
+      "deployment": "direct",
+      "encoding": "plain",
+      "target": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+      "status": "PASS",
+      "response_status": 200,
+      "decoded_length": 65753,
+      "decoded_sha256": "cd8599776507e75a99a01682ecdee12d490d3e77c981f79a455ccb82ef52416b",
+      "expected_decoded_length": 65753,
+      "expected_decoded_sha256": "cd8599776507e75a99a01682ecdee12d490d3e77c981f79a455ccb82ef52416b",
+      "navigation_complete": true
+    },
+    {
+      "browser": "firefox",
+      "deployment": "direct",
+      "encoding": "gzip",
+      "target": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/gzip",
+      "status": "PASS",
+      "response_status": 200,
+      "decoded_length": 65753,
+      "decoded_sha256": "cd8599776507e75a99a01682ecdee12d490d3e77c981f79a455ccb82ef52416b",
+      "expected_decoded_length": 65753,
+      "expected_decoded_sha256": "cd8599776507e75a99a01682ecdee12d490d3e77c981f79a455ccb82ef52416b",
+      "navigation_complete": true
+    },
+    {
+      "browser": "firefox",
+      "deployment": "direct",
+      "encoding": "br",
+      "target": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/br",
+      "status": "PASS",
+      "response_status": 200,
+      "decoded_length": 65753,
+      "decoded_sha256": "cd8599776507e75a99a01682ecdee12d490d3e77c981f79a455ccb82ef52416b",
+      "expected_decoded_length": 65753,
+      "expected_decoded_sha256": "cd8599776507e75a99a01682ecdee12d490d3e77c981f79a455ccb82ef52416b",
+      "navigation_complete": true
+    },
+    {
+      "browser": "firefox",
+      "deployment": "local",
+      "encoding": "plain",
+      "target": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+      "destination_body": {
+        "decoded_length": 65569,
+        "decoded_sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5"
+      },
+      "destination_fixture_text": {
+        "length": 65569,
+        "sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5"
+      },
+      "stream_probe": {
+        "status": "PASS",
+        "http_status": 200,
+        "input_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+        "stream_complete": true,
+        "error_body": null,
+        "headers": {
+          "cache-control": "no-store, no-transform",
+          "cf-cache-status": "DYNAMIC",
+          "cf-ray": "a66925adcd843a69-LAX",
+          "content-length": "65753",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Tue, 08 Dec 2026 04:50:05 GMT",
+          "server": "cloudflare",
+          "x-compression-fixture": "plain",
+          "x-robots-tag": "none"
+        },
+        "bytes": 65753,
+        "sha256": "cd8599776507e75a99a01682ecdee12d490d3e77c981f79a455ccb82ef52416b"
+      },
+      "status": "PASS",
+      "shell_status": 200,
+      "frame_text": "scramjet compression fixture v1\\n0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcde",
+      "destination_navigation": {
+        "url": "http://127.0.0.1:8080/~/sj/a8rghkxn/hu7djxle/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fplain",
+        "readyState": "complete",
+        "body_length": 65569,
+        "navigation": {
+          "name": "http://127.0.0.1:8080/~/sj/a8rghkxn/hu7djxle/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fplain",
+          "entryType": "navigation",
+          "startTime": 0,
+          "duration": 668.16,
+          "initiatorType": "navigation",
+          "nextHopProtocol": "",
+          "workerStart": 0,
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 452.22,
+          "domainLookupStart": 452.22,
+          "domainLookupEnd": 452.22,
+          "connectStart": 452.22,
+          "connectEnd": 452.22,
+          "secureConnectionStart": 0,
+          "requestStart": 452.22,
+          "responseStart": 452.22,
+          "responseEnd": 452.22,
+          "transferSize": 0,
+          "encodedBodySize": 0,
+          "decodedBodySize": 0,
+          "responseStatus": 200,
+          "contentType": "text/html",
+          "serverTiming": [],
+          "unloadEventStart": 0,
+          "unloadEventEnd": 0,
+          "domInteractive": 654.36,
+          "domContentLoadedEventStart": 667.14,
+          "domContentLoadedEventEnd": 667.44,
+          "domComplete": 667.52,
+          "loadEventStart": 667.54,
+          "loadEventEnd": 668.16,
+          "type": "navigate",
+          "redirectCount": 0
+        }
+      },
+      "navigation_complete": true,
+      "stream_integrity": "PASS",
+      "destination_responses": [
+        {
+          "headers": {
+            "date": "Tue, 08 Dec 2026 04:50:04 GMT",
+            "content-type": "text/html; charset=utf-8",
+            "content-length": "65753",
+            "cf-ray": "a66925aabad43a69-LAX",
+            "cf-cache-status": "DYNAMIC",
+            "cache-control": "no-store, no-transform",
+            "server": "cloudflare",
+            "x-robots-tag": "none",
+            "x-compression-fixture": "plain",
+            "cross-origin-embedder-policy": "require-corp",
+            "cross-origin-opener-policy": "same-origin",
+            "referrer-policy": "unsafe-url"
+          },
+          "body_length": 69845,
+          "body_sha256": "29b191e7220cee9734f4b638a93f86b073de44b3d31e77f4b2073b7855a80cd8"
+        }
+      ],
+      "raw_response_observation": {
+        "source": "response.body",
+        "received_decoded_length": 69845,
+        "received_decoded_sha256": "29b191e7220cee9734f4b638a93f86b073de44b3d31e77f4b2073b7855a80cd8",
+        "expected_full_document_length": 65753,
+        "expected_full_document_sha256": "cd8599776507e75a99a01682ecdee12d490d3e77c981f79a455ccb82ef52416b",
+        "note": "Scramjet may rewrite the HTML document; this observation is not used as decoded destination integrity."
+      },
+      "body_integrity": {
+        "status": "PASS",
+        "source": "destination DOM fixture payload",
+        "received_decoded_length": 65569,
+        "expected_decoded_length": 65569,
+        "received_decoded_sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5",
+        "expected_decoded_sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5"
+      },
+      "header_observation": {
+        "status": "MATCH",
+        "observed_content_encoding": null,
+        "observed_content_length": "65753",
+        "expected_content_encoding": null,
+        "expected_encoded_length": 65753
+      }
+    },
+    {
+      "browser": "firefox",
+      "deployment": "local",
+      "encoding": "gzip",
+      "target": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/gzip",
+      "destination_body": {
+        "decoded_length": 65569,
+        "decoded_sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5"
+      },
+      "destination_fixture_text": {
+        "length": 65569,
+        "sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5"
+      },
+      "stream_probe": {
+        "status": "PASS",
+        "http_status": 200,
+        "input_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/gzip",
+        "stream_complete": true,
+        "error_body": null,
+        "headers": {
+          "cache-control": "no-store, no-transform",
+          "cf-cache-status": "DYNAMIC",
+          "cf-ray": "a66925bdf9463a69-LAX",
+          "content-encoding": "gzip",
+          "content-length": "336",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Tue, 08 Dec 2026 04:50:07 GMT",
+          "server": "cloudflare",
+          "vary": "accept-encoding",
+          "x-compression-fixture": "gzip",
+          "x-robots-tag": "none"
+        },
+        "bytes": 65753,
+        "sha256": "cd8599776507e75a99a01682ecdee12d490d3e77c981f79a455ccb82ef52416b"
+      },
+      "status": "PASS",
+      "shell_status": 200,
+      "frame_text": "scramjet compression fixture v1\\n0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcde",
+      "destination_navigation": {
+        "url": "http://127.0.0.1:8080/~/sj/0u6ldl5u/uuqy28xu/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fgzip",
+        "readyState": "complete",
+        "body_length": 65569,
+        "navigation": {
+          "name": "http://127.0.0.1:8080/~/sj/0u6ldl5u/uuqy28xu/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fgzip",
+          "entryType": "navigation",
+          "startTime": 0,
+          "duration": 673.72,
+          "initiatorType": "navigation",
+          "nextHopProtocol": "",
+          "workerStart": 0,
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 429.64,
+          "domainLookupStart": 429.64,
+          "domainLookupEnd": 429.64,
+          "connectStart": 429.64,
+          "connectEnd": 429.64,
+          "secureConnectionStart": 0,
+          "requestStart": 429.64,
+          "responseStart": 429.64,
+          "responseEnd": 429.64,
+          "transferSize": 0,
+          "encodedBodySize": 0,
+          "decodedBodySize": 0,
+          "responseStatus": 200,
+          "contentType": "text/html",
+          "serverTiming": [],
+          "unloadEventStart": 0,
+          "unloadEventEnd": 0,
+          "domInteractive": 654.6,
+          "domContentLoadedEventStart": 672.6,
+          "domContentLoadedEventEnd": 672.94,
+          "domComplete": 673.06,
+          "loadEventStart": 673.06,
+          "loadEventEnd": 673.72,
+          "type": "navigate",
+          "redirectCount": 0
+        }
+      },
+      "navigation_complete": true,
+      "stream_integrity": "PASS",
+      "destination_responses": [
+        {
+          "headers": {
+            "date": "Tue, 08 Dec 2026 04:50:07 GMT",
+            "content-type": "text/html; charset=utf-8",
+            "content-length": "336",
+            "cf-ray": "a66925ba8e823a69-LAX",
+            "cf-cache-status": "DYNAMIC",
+            "cache-control": "no-store, no-transform",
+            "content-encoding": "gzip",
+            "server": "cloudflare",
+            "vary": "accept-encoding",
+            "x-robots-tag": "none",
+            "x-compression-fixture": "gzip",
+            "cross-origin-embedder-policy": "require-corp",
+            "cross-origin-opener-policy": "same-origin",
+            "referrer-policy": "unsafe-url"
+          },
+          "body_error": "Response.body: Protocol error (Network.getResponseBody): Component returned failure code: 0x804b001b (NS_ERROR_INVALID_CONTENT_ENCODING) [nsIStreamListener.onDataAvailable]"
+        }
+      ],
+      "raw_response_observation": {
+        "source": "stream_probe",
+        "received_decoded_length": 65753,
+        "received_decoded_sha256": "cd8599776507e75a99a01682ecdee12d490d3e77c981f79a455ccb82ef52416b",
+        "expected_full_document_length": 65753,
+        "expected_full_document_sha256": "cd8599776507e75a99a01682ecdee12d490d3e77c981f79a455ccb82ef52416b",
+        "note": "Scramjet may rewrite the HTML document; this observation is not used as decoded destination integrity."
+      },
+      "body_integrity": {
+        "status": "PASS",
+        "source": "destination DOM fixture payload",
+        "received_decoded_length": 65569,
+        "expected_decoded_length": 65569,
+        "received_decoded_sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5",
+        "expected_decoded_sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5"
+      },
+      "header_observation": {
+        "status": "MATCH",
+        "observed_content_encoding": "gzip",
+        "observed_content_length": "336",
+        "expected_content_encoding": "gzip",
+        "expected_encoded_length": 336
+      }
+    },
+    {
+      "browser": "firefox",
+      "deployment": "local",
+      "encoding": "br",
+      "target": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/br",
+      "destination_body": {
+        "decoded_length": 65569,
+        "decoded_sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5"
+      },
+      "destination_fixture_text": {
+        "length": 65569,
+        "sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5"
+      },
+      "stream_probe": {
+        "status": "PASS",
+        "http_status": 200,
+        "input_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/br",
+        "stream_complete": true,
+        "error_body": null,
+        "headers": {
+          "cache-control": "no-store, no-transform",
+          "cf-cache-status": "DYNAMIC",
+          "cf-ray": "a66925ce2b583a69-LAX",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Tue, 08 Dec 2026 04:50:10 GMT",
+          "server": "cloudflare",
+          "vary": "accept-encoding",
+          "x-compression-fixture": "br",
+          "x-robots-tag": "none"
+        },
+        "bytes": 65753,
+        "sha256": "cd8599776507e75a99a01682ecdee12d490d3e77c981f79a455ccb82ef52416b"
+      },
+      "status": "PASS",
+      "shell_status": 200,
+      "frame_text": "scramjet compression fixture v1\\n0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcde",
+      "destination_navigation": {
+        "url": "http://127.0.0.1:8080/~/sj/mzr7gr82/f0j3b02c/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fbr",
+        "readyState": "complete",
+        "body_length": 65569,
+        "navigation": {
+          "name": "http://127.0.0.1:8080/~/sj/mzr7gr82/f0j3b02c/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fbr",
+          "entryType": "navigation",
+          "startTime": 0,
+          "duration": 750.4,
+          "initiatorType": "navigation",
+          "nextHopProtocol": "",
+          "workerStart": 0,
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 520.98,
+          "domainLookupStart": 520.98,
+          "domainLookupEnd": 520.98,
+          "connectStart": 520.98,
+          "connectEnd": 520.98,
+          "secureConnectionStart": 0,
+          "requestStart": 520.98,
+          "responseStart": 520.98,
+          "responseEnd": 520.98,
+          "transferSize": 0,
+          "encodedBodySize": 0,
+          "decodedBodySize": 0,
+          "responseStatus": 200,
+          "contentType": "text/html",
+          "serverTiming": [],
+          "unloadEventStart": 0,
+          "unloadEventEnd": 0,
+          "domInteractive": 735.76,
+          "domContentLoadedEventStart": 749.56,
+          "domContentLoadedEventEnd": 749.8,
+          "domComplete": 749.9,
+          "loadEventStart": 749.9,
+          "loadEventEnd": 750.4,
+          "type": "navigate",
+          "redirectCount": 0
+        }
+      },
+      "navigation_complete": true,
+      "stream_integrity": "PASS",
+      "destination_responses": [
+        {
+          "headers": {
+            "date": "Tue, 08 Dec 2026 04:50:09 GMT",
+            "content-type": "text/html; charset=utf-8",
+            "cf-ray": "a66925ca3edb3a69-LAX",
+            "cf-cache-status": "DYNAMIC",
+            "cache-control": "no-store, no-transform",
+            "server": "cloudflare",
+            "vary": "accept-encoding",
+            "x-robots-tag": "none",
+            "x-compression-fixture": "br",
+            "cross-origin-embedder-policy": "require-corp",
+            "cross-origin-opener-policy": "same-origin",
+            "referrer-policy": "unsafe-url"
+          },
+          "body_length": 69837,
+          "body_sha256": "c8b5c6b098130806a343f1cb09b223eda643d5db0a2df9e695818af87fa31c24"
+        }
+      ],
+      "raw_response_observation": {
+        "source": "response.body",
+        "received_decoded_length": 69837,
+        "received_decoded_sha256": "c8b5c6b098130806a343f1cb09b223eda643d5db0a2df9e695818af87fa31c24",
+        "expected_full_document_length": 65753,
+        "expected_full_document_sha256": "cd8599776507e75a99a01682ecdee12d490d3e77c981f79a455ccb82ef52416b",
+        "note": "Scramjet may rewrite the HTML document; this observation is not used as decoded destination integrity."
+      },
+      "body_integrity": {
+        "status": "PASS",
+        "source": "destination DOM fixture payload",
+        "received_decoded_length": 65569,
+        "expected_decoded_length": 65569,
+        "received_decoded_sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5",
+        "expected_decoded_sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5"
+      },
+      "header_observation": {
+        "status": "NORMALIZED_OR_DIFFERENT",
+        "observed_content_encoding": null,
+        "observed_content_length": null,
+        "expected_content_encoding": "br",
+        "expected_encoded_length": 116
+      }
+    },
+    {
+      "browser": "firefox",
+      "deployment": "production",
+      "encoding": "plain",
+      "target": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+      "destination_body": {
+        "decoded_length": 65569,
+        "decoded_sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5"
+      },
+      "destination_fixture_text": {
+        "length": 65569,
+        "sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5"
+      },
+      "stream_probe": {
+        "status": "PASS",
+        "http_status": 200,
+        "input_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+        "stream_complete": true,
+        "error_body": null,
+        "headers": {
+          "cache-control": "no-store, no-transform",
+          "cf-cache-status": "DYNAMIC",
+          "cf-ray": "a66925e439da962a-PDX",
+          "content-length": "65753",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Tue, 08 Dec 2026 04:50:13 GMT",
+          "server": "cloudflare",
+          "x-compression-fixture": "plain",
+          "x-robots-tag": "none"
+        },
+        "bytes": 65753,
+        "sha256": "cd8599776507e75a99a01682ecdee12d490d3e77c981f79a455ccb82ef52416b"
+      },
+      "status": "PASS",
+      "shell_status": 200,
+      "frame_text": "scramjet compression fixture v1\\n0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcde",
+      "destination_navigation": {
+        "url": "https://scramjet-v2-a21w.onrender.com/~/sj/hgss2q7i/4ieopb5e/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fplain",
+        "readyState": "complete",
+        "body_length": 65569,
+        "navigation": {
+          "name": "https://scramjet-v2-a21w.onrender.com/~/sj/hgss2q7i/4ieopb5e/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fplain",
+          "entryType": "navigation",
+          "startTime": 0,
+          "duration": 1443.04,
+          "initiatorType": "navigation",
+          "nextHopProtocol": "",
+          "workerStart": 0,
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 1156.88,
+          "domainLookupStart": 1156.88,
+          "domainLookupEnd": 1156.88,
+          "connectStart": 1156.88,
+          "connectEnd": 1156.88,
+          "secureConnectionStart": 1156.88,
+          "requestStart": 1156.88,
+          "responseStart": 1156.88,
+          "responseEnd": 1156.88,
+          "transferSize": 0,
+          "encodedBodySize": 0,
+          "decodedBodySize": 0,
+          "responseStatus": 200,
+          "contentType": "text/html",
+          "serverTiming": [],
+          "unloadEventStart": 0,
+          "unloadEventEnd": 0,
+          "domInteractive": 1427.28,
+          "domContentLoadedEventStart": 1441.98,
+          "domContentLoadedEventEnd": 1442.34,
+          "domComplete": 1442.44,
+          "loadEventStart": 1442.46,
+          "loadEventEnd": 1443.04,
+          "type": "navigate",
+          "redirectCount": 0
+        }
+      },
+      "navigation_complete": true,
+      "stream_integrity": "PASS",
+      "destination_responses": [
+        {
+          "headers": {
+            "date": "Tue, 08 Dec 2026 04:50:13 GMT",
+            "content-type": "text/html; charset=utf-8",
+            "content-length": "65753",
+            "cf-ray": "a66925de2eb3962a-PDX",
+            "cf-cache-status": "DYNAMIC",
+            "cache-control": "no-store, no-transform",
+            "server": "cloudflare",
+            "x-robots-tag": "none",
+            "x-compression-fixture": "plain",
+            "cross-origin-embedder-policy": "require-corp",
+            "cross-origin-opener-policy": "same-origin",
+            "referrer-policy": "unsafe-url"
+          },
+          "body_length": 69897,
+          "body_sha256": "f8c11cd7cf3858ba0367f3e5fec4fb4eb5e5b6e72d4253d6d8dafc5af2fd4eca"
+        }
+      ],
+      "raw_response_observation": {
+        "source": "response.body",
+        "received_decoded_length": 69897,
+        "received_decoded_sha256": "f8c11cd7cf3858ba0367f3e5fec4fb4eb5e5b6e72d4253d6d8dafc5af2fd4eca",
+        "expected_full_document_length": 65753,
+        "expected_full_document_sha256": "cd8599776507e75a99a01682ecdee12d490d3e77c981f79a455ccb82ef52416b",
+        "note": "Scramjet may rewrite the HTML document; this observation is not used as decoded destination integrity."
+      },
+      "body_integrity": {
+        "status": "PASS",
+        "source": "destination DOM fixture payload",
+        "received_decoded_length": 65569,
+        "expected_decoded_length": 65569,
+        "received_decoded_sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5",
+        "expected_decoded_sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5"
+      },
+      "header_observation": {
+        "status": "MATCH",
+        "observed_content_encoding": null,
+        "observed_content_length": "65753",
+        "expected_content_encoding": null,
+        "expected_encoded_length": 65753
+      }
+    },
+    {
+      "browser": "firefox",
+      "deployment": "production",
+      "encoding": "gzip",
+      "target": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/gzip",
+      "destination_body": {
+        "decoded_length": 65569,
+        "decoded_sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5"
+      },
+      "destination_fixture_text": {
+        "length": 65569,
+        "sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5"
+      },
+      "stream_probe": {
+        "status": "PASS",
+        "http_status": 200,
+        "input_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/gzip",
+        "stream_complete": true,
+        "error_body": null,
+        "headers": {
+          "cache-control": "no-store, no-transform",
+          "cf-cache-status": "DYNAMIC",
+          "cf-ray": "a66925f33dff1bed-PDX",
+          "content-encoding": "gzip",
+          "content-length": "336",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Tue, 08 Dec 2026 04:50:16 GMT",
+          "server": "cloudflare",
+          "vary": "accept-encoding",
+          "x-compression-fixture": "gzip",
+          "x-robots-tag": "none"
+        },
+        "bytes": 65753,
+        "sha256": "cd8599776507e75a99a01682ecdee12d490d3e77c981f79a455ccb82ef52416b"
+      },
+      "status": "PASS",
+      "shell_status": 200,
+      "frame_text": "scramjet compression fixture v1\\n0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcde",
+      "destination_navigation": {
+        "url": "https://scramjet-v2-a21w.onrender.com/~/sj/b0vh7a7k/tt965qme/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fgzip",
+        "readyState": "complete",
+        "body_length": 65569,
+        "navigation": {
+          "name": "https://scramjet-v2-a21w.onrender.com/~/sj/b0vh7a7k/tt965qme/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fgzip",
+          "entryType": "navigation",
+          "startTime": 0,
+          "duration": 727.9,
+          "initiatorType": "navigation",
+          "nextHopProtocol": "",
+          "workerStart": 0,
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 560.4,
+          "domainLookupStart": 560.4,
+          "domainLookupEnd": 560.4,
+          "connectStart": 560.4,
+          "connectEnd": 560.4,
+          "secureConnectionStart": 560.4,
+          "requestStart": 560.4,
+          "responseStart": 560.4,
+          "responseEnd": 560.4,
+          "transferSize": 0,
+          "encodedBodySize": 0,
+          "decodedBodySize": 0,
+          "responseStatus": 200,
+          "contentType": "text/html",
+          "serverTiming": [],
+          "unloadEventStart": 0,
+          "unloadEventEnd": 0,
+          "domInteractive": 719.82,
+          "domContentLoadedEventStart": 727.22,
+          "domContentLoadedEventEnd": 727.44,
+          "domComplete": 727.52,
+          "loadEventStart": 727.52,
+          "loadEventEnd": 727.9,
+          "type": "navigate",
+          "redirectCount": 0
+        }
+      },
+      "navigation_complete": true,
+      "stream_integrity": "PASS",
+      "destination_responses": [
+        {
+          "headers": {
+            "date": "Tue, 08 Dec 2026 04:50:15 GMT",
+            "content-type": "text/html; charset=utf-8",
+            "content-length": "336",
+            "cf-ray": "a66925f0ddf61bed-PDX",
+            "cf-cache-status": "DYNAMIC",
+            "cache-control": "no-store, no-transform",
+            "content-encoding": "gzip",
+            "server": "cloudflare",
+            "vary": "accept-encoding",
+            "x-robots-tag": "none",
+            "x-compression-fixture": "gzip",
+            "cross-origin-embedder-policy": "require-corp",
+            "cross-origin-opener-policy": "same-origin",
+            "referrer-policy": "unsafe-url"
+          },
+          "body_error": "Response.body: Protocol error (Network.getResponseBody): Component returned failure code: 0x804b001b (NS_ERROR_INVALID_CONTENT_ENCODING) [nsIStreamListener.onDataAvailable]"
+        }
+      ],
+      "raw_response_observation": {
+        "source": "stream_probe",
+        "received_decoded_length": 65753,
+        "received_decoded_sha256": "cd8599776507e75a99a01682ecdee12d490d3e77c981f79a455ccb82ef52416b",
+        "expected_full_document_length": 65753,
+        "expected_full_document_sha256": "cd8599776507e75a99a01682ecdee12d490d3e77c981f79a455ccb82ef52416b",
+        "note": "Scramjet may rewrite the HTML document; this observation is not used as decoded destination integrity."
+      },
+      "body_integrity": {
+        "status": "PASS",
+        "source": "destination DOM fixture payload",
+        "received_decoded_length": 65569,
+        "expected_decoded_length": 65569,
+        "received_decoded_sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5",
+        "expected_decoded_sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5"
+      },
+      "header_observation": {
+        "status": "MATCH",
+        "observed_content_encoding": "gzip",
+        "observed_content_length": "336",
+        "expected_content_encoding": "gzip",
+        "expected_encoded_length": 336
+      }
+    },
+    {
+      "browser": "firefox",
+      "deployment": "production",
+      "encoding": "br",
+      "target": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/br",
+      "destination_body": {
+        "decoded_length": 65569,
+        "decoded_sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5"
+      },
+      "destination_fixture_text": {
+        "length": 65569,
+        "sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5"
+      },
+      "stream_probe": {
+        "status": "PASS",
+        "http_status": 200,
+        "input_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/br",
+        "stream_complete": true,
+        "error_body": null,
+        "headers": {
+          "cache-control": "no-store, no-transform",
+          "cf-cache-status": "DYNAMIC",
+          "cf-ray": "a66926040f5397a5-PDX",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Tue, 08 Dec 2026 04:50:18 GMT",
+          "server": "cloudflare",
+          "vary": "accept-encoding",
+          "x-compression-fixture": "br",
+          "x-robots-tag": "none"
+        },
+        "bytes": 65753,
+        "sha256": "cd8599776507e75a99a01682ecdee12d490d3e77c981f79a455ccb82ef52416b"
+      },
+      "status": "PASS",
+      "shell_status": 200,
+      "frame_text": "scramjet compression fixture v1\\n0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcde",
+      "destination_navigation": {
+        "url": "https://scramjet-v2-a21w.onrender.com/~/sj/swez7ru3/c1uyt1g6/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fbr",
+        "readyState": "complete",
+        "body_length": 65569,
+        "navigation": {
+          "name": "https://scramjet-v2-a21w.onrender.com/~/sj/swez7ru3/c1uyt1g6/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fbr",
+          "entryType": "navigation",
+          "startTime": 0,
+          "duration": 1021.36,
+          "initiatorType": "navigation",
+          "nextHopProtocol": "",
+          "workerStart": 0,
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 835.96,
+          "domainLookupStart": 835.96,
+          "domainLookupEnd": 835.96,
+          "connectStart": 835.96,
+          "connectEnd": 835.96,
+          "secureConnectionStart": 835.96,
+          "requestStart": 835.96,
+          "responseStart": 835.96,
+          "responseEnd": 835.96,
+          "transferSize": 0,
+          "encodedBodySize": 0,
+          "decodedBodySize": 0,
+          "responseStatus": 200,
+          "contentType": "text/html",
+          "serverTiming": [],
+          "unloadEventStart": 0,
+          "unloadEventEnd": 0,
+          "domInteractive": 1010.52,
+          "domContentLoadedEventStart": 1020.24,
+          "domContentLoadedEventEnd": 1020.54,
+          "domComplete": 1020.64,
+          "loadEventStart": 1020.64,
+          "loadEventEnd": 1021.36,
+          "type": "navigate",
+          "redirectCount": 0
+        }
+      },
+      "navigation_complete": true,
+      "stream_integrity": "PASS",
+      "destination_responses": [
+        {
+          "headers": {
+            "date": "Tue, 08 Dec 2026 04:50:18 GMT",
+            "content-type": "text/html; charset=utf-8",
+            "cf-ray": "a66926000d5697a5-PDX",
+            "cf-cache-status": "DYNAMIC",
+            "cache-control": "no-store, no-transform",
+            "server": "cloudflare",
+            "vary": "accept-encoding",
+            "x-robots-tag": "none",
+            "x-compression-fixture": "br",
+            "cross-origin-embedder-policy": "require-corp",
+            "cross-origin-opener-policy": "same-origin",
+            "referrer-policy": "unsafe-url"
+          },
+          "body_length": 69889,
+          "body_sha256": "fb005e921a90ff32c405d7dcab9ec5a231110532e83643254e9f4676e060a348"
+        }
+      ],
+      "raw_response_observation": {
+        "source": "response.body",
+        "received_decoded_length": 69889,
+        "received_decoded_sha256": "fb005e921a90ff32c405d7dcab9ec5a231110532e83643254e9f4676e060a348",
+        "expected_full_document_length": 65753,
+        "expected_full_document_sha256": "cd8599776507e75a99a01682ecdee12d490d3e77c981f79a455ccb82ef52416b",
+        "note": "Scramjet may rewrite the HTML document; this observation is not used as decoded destination integrity."
+      },
+      "body_integrity": {
+        "status": "PASS",
+        "source": "destination DOM fixture payload",
+        "received_decoded_length": 65569,
+        "expected_decoded_length": 65569,
+        "received_decoded_sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5",
+        "expected_decoded_sha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5"
+      },
+      "header_observation": {
+        "status": "NORMALIZED_OR_DIFFERENT",
+        "observed_content_encoding": null,
+        "observed_content_length": null,
+        "expected_content_encoding": "br",
+        "expected_encoded_length": 116
+      }
+    }
+  ]
+}
