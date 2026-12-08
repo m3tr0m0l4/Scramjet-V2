@@ -1,0 +1,858 @@
+[
+  {
+    "ms": 94,
+    "phase": "firefox-production-cold_launch-1",
+    "event": "request",
+    "url": "https://scramjet-v2-a21w.onrender.com/?url=https%3A%2F%2Fduckduckgo.com%2F%3Fq%3Daerospace%2520engineering",
+    "method": "GET",
+    "type": "document",
+    "redirected_from": null
+  },
+  {
+    "ms": 359,
+    "phase": "firefox-production-cold_launch-1",
+    "event": "response",
+    "url": "https://scramjet-v2-a21w.onrender.com/?url=https%3A%2F%2Fduckduckgo.com%2F%3Fq%3Daerospace%2520engineering",
+    "type": "document",
+    "status": 200,
+    "headers": {
+      "content-type": "text/html; charset=utf-8",
+      "content-length": "880",
+      "cache-control": "no-cache",
+      "content-encoding": "br",
+      "server": "cloudflare"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 625,
+    "phase": "firefox-production-cold_launch-1",
+    "event": "request_finished",
+    "url": "https://scramjet-v2-a21w.onrender.com/?url=https%3A%2F%2Fduckduckgo.com%2F%3Fq%3Daerospace%2520engineering",
+    "type": "document",
+    "failure": null,
+    "duration_ms": 531
+  },
+  {
+    "ms": 641,
+    "phase": "firefox-production-cold_launch-1",
+    "event": "frame_navigation",
+    "url": "https://scramjet-v2-a21w.onrender.com/?url=https%3A%2F%2Fduckduckgo.com%2F%3Fq%3Daerospace%2520engineering",
+    "main": true
+  },
+  {
+    "ms": 672,
+    "phase": "firefox-production-cold_launch-1",
+    "event": "console",
+    "level": "warning",
+    "text": "[JavaScript Warning: \"Feature Policy: Skipping unsupported feature name \u201cautoplay\u201d.\" {file: \"https://scramjet-v2-a21w.onrender.com/?url=https%3A%2F%2Fduckduckgo.com%2F%3Fq%3Daerospace%2520engineering\" line: 0}]"
+  },
+  {
+    "ms": 672,
+    "phase": "firefox-production-cold_launch-1",
+    "event": "console",
+    "level": "warning",
+    "text": "[JavaScript Warning: \"Feature Policy: Skipping unsupported feature name \u201ccross-origin-isolated\u201d.\" {file: \"https://scramjet-v2-a21w.onrender.com/?url=https%3A%2F%2Fduckduckgo.com%2F%3Fq%3Daerospace%2520engineering\" line: 0}]"
+  },
+  {
+    "ms": 672,
+    "phase": "firefox-production-cold_launch-1",
+    "event": "console",
+    "level": "warning",
+    "text": "[JavaScript Warning: \"Feature Policy: Skipping unsupported feature name \u201cautoplay\u201d.\" {file: \"https://scramjet-v2-a21w.onrender.com/?url=https%3A%2F%2Fduckduckgo.com%2F%3Fq%3Daerospace%2520engineering\" line: 0}]"
+  },
+  {
+    "ms": 672,
+    "phase": "firefox-production-cold_launch-1",
+    "event": "console",
+    "level": "warning",
+    "text": "[JavaScript Warning: \"Feature Policy: Skipping unsupported feature name \u201ccross-origin-isolated\u201d.\" {file: \"https://scramjet-v2-a21w.onrender.com/?url=https%3A%2F%2Fduckduckgo.com%2F%3Fq%3Daerospace%2520engineering\" line: 0}]"
+  },
+  {
+    "ms": 672,
+    "phase": "firefox-production-cold_launch-1",
+    "event": "frame_navigation",
+    "url": "about:blank",
+    "main": false
+  },
+  {
+    "ms": 672,
+    "phase": "firefox-production-cold_launch-1",
+    "event": "request",
+    "url": "https://scramjet-v2-a21w.onrender.com/style.css",
+    "method": "GET",
+    "type": "stylesheet",
+    "redirected_from": null
+  },
+  {
+    "ms": 687,
+    "phase": "firefox-production-cold_launch-1",
+    "event": "request",
+    "url": "https://scramjet-v2-a21w.onrender.com/scram/scramjet.js",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 687,
+    "phase": "firefox-production-cold_launch-1",
+    "event": "request",
+    "url": "https://scramjet-v2-a21w.onrender.com/controller/controller.api.js",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 687,
+    "phase": "firefox-production-cold_launch-1",
+    "event": "request",
+    "url": "https://scramjet-v2-a21w.onrender.com/scram/scramjet.wasm",
+    "method": "GET",
+    "type": "fetch",
+    "redirected_from": null
+  },
+  {
+    "ms": 687,
+    "phase": "firefox-production-cold_launch-1",
+    "event": "request",
+    "url": "https://scramjet-v2-a21w.onrender.com/libcurl/index.mjs",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 687,
+    "phase": "firefox-production-cold_launch-1",
+    "event": "request",
+    "url": "https://scramjet-v2-a21w.onrender.com/app.js",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 750,
+    "phase": "firefox-production-cold_launch-1",
+    "event": "response",
+    "url": "https://scramjet-v2-a21w.onrender.com/libcurl/index.mjs",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "content-type": "text/javascript; charset=utf-8",
+      "content-length": "811081",
+      "cache-control": "public, max-age=3600, must-revalidate",
+      "content-encoding": "br",
+      "server": "cloudflare"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 812,
+    "phase": "firefox-production-cold_launch-1",
+    "event": "response",
+    "url": "https://scramjet-v2-a21w.onrender.com/scram/scramjet.js",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "content-type": "text/javascript; charset=utf-8",
+      "content-length": "84383",
+      "cache-control": "public, max-age=3600, must-revalidate",
+      "content-encoding": "br",
+      "server": "cloudflare"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 812,
+    "phase": "firefox-production-cold_launch-1",
+    "event": "response",
+    "url": "https://scramjet-v2-a21w.onrender.com/controller/controller.api.js",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "content-type": "text/javascript; charset=utf-8",
+      "content-length": "8596",
+      "cache-control": "public, max-age=3600, must-revalidate",
+      "content-encoding": "br",
+      "server": "cloudflare"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 828,
+    "phase": "firefox-production-cold_launch-1",
+    "event": "response",
+    "url": "https://scramjet-v2-a21w.onrender.com/app.js",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "content-type": "text/javascript; charset=utf-8",
+      "content-length": "2942",
+      "cache-control": "no-cache",
+      "content-encoding": "br",
+      "server": "cloudflare"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 828,
+    "phase": "firefox-production-cold_launch-1",
+    "event": "request_finished",
+    "url": "https://scramjet-v2-a21w.onrender.com/app.js",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 141
+  },
+  {
+    "ms": 828,
+    "phase": "firefox-production-cold_launch-1",
+    "event": "response",
+    "url": "https://scramjet-v2-a21w.onrender.com/style.css",
+    "type": "stylesheet",
+    "status": 200,
+    "headers": {
+      "content-type": "text/css; charset=utf-8",
+      "content-length": "848",
+      "cache-control": "no-cache",
+      "content-encoding": "br",
+      "server": "cloudflare"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 844,
+    "phase": "firefox-production-cold_launch-1",
+    "event": "request_finished",
+    "url": "https://scramjet-v2-a21w.onrender.com/style.css",
+    "type": "stylesheet",
+    "failure": null,
+    "duration_ms": 172
+  },
+  {
+    "ms": 844,
+    "phase": "firefox-production-cold_launch-1",
+    "event": "request_finished",
+    "url": "https://scramjet-v2-a21w.onrender.com/controller/controller.api.js",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 157
+  },
+  {
+    "ms": 859,
+    "phase": "firefox-production-cold_launch-1",
+    "event": "response",
+    "url": "https://scramjet-v2-a21w.onrender.com/scram/scramjet.wasm",
+    "type": "fetch",
+    "status": 200,
+    "headers": {
+      "content-type": "application/wasm",
+      "content-length": "179187",
+      "cache-control": "public, max-age=3600, must-revalidate",
+      "content-encoding": "br",
+      "server": "cloudflare"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 859,
+    "phase": "firefox-production-cold_launch-1",
+    "event": "request",
+    "url": "https://scramjet-v2-a21w.onrender.com/navigation.js",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 875,
+    "phase": "firefox-production-cold_launch-1",
+    "event": "request_finished",
+    "url": "https://scramjet-v2-a21w.onrender.com/scram/scramjet.js",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 188
+  },
+  {
+    "ms": 969,
+    "phase": "firefox-production-cold_launch-1",
+    "event": "request_finished",
+    "url": "https://scramjet-v2-a21w.onrender.com/libcurl/index.mjs",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 282
+  },
+  {
+    "ms": 1312,
+    "phase": "firefox-production-cold_launch-1",
+    "event": "request_finished",
+    "url": "https://scramjet-v2-a21w.onrender.com/scram/scramjet.wasm",
+    "type": "fetch",
+    "failure": null,
+    "duration_ms": 625
+  },
+  {
+    "ms": 1312,
+    "phase": "firefox-production-cold_launch-1",
+    "event": "response",
+    "url": "https://scramjet-v2-a21w.onrender.com/navigation.js",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "content-type": "text/javascript; charset=utf-8",
+      "content-length": "768",
+      "cache-control": "no-cache",
+      "content-encoding": "br",
+      "server": "cloudflare"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 1328,
+    "phase": "firefox-production-cold_launch-1",
+    "event": "request_finished",
+    "url": "https://scramjet-v2-a21w.onrender.com/navigation.js",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 469
+  },
+  {
+    "ms": 1781,
+    "phase": "firefox-production-cold_launch-1",
+    "event": "console",
+    "level": "warning",
+    "text": "[JavaScript Warning: \"Feature Policy: Skipping unsupported feature name \u201cautoplay\u201d.\" {file: \"https://scramjet-v2-a21w.onrender.com/controller/controller.api.js\" line: 40}]"
+  },
+  {
+    "ms": 1781,
+    "phase": "firefox-production-cold_launch-1",
+    "event": "console",
+    "level": "warning",
+    "text": "[JavaScript Warning: \"Feature Policy: Skipping unsupported feature name \u201ccross-origin-isolated\u201d.\" {file: \"https://scramjet-v2-a21w.onrender.com/controller/controller.api.js\" line: 40}]"
+  },
+  {
+    "ms": 1781,
+    "phase": "firefox-production-cold_launch-1",
+    "event": "console",
+    "level": "log",
+    "text": "running libcurl.js v0.7.5"
+  },
+  {
+    "ms": 1797,
+    "phase": "firefox-production-cold_launch-1",
+    "event": "websocket_created",
+    "id": 1,
+    "url": "wss://scramjet-v2-a21w.onrender.com/wisp/",
+    "created_ms": 1797,
+    "frames_sent": 0,
+    "frames_received": 0,
+    "closed": false
+  },
+  {
+    "ms": 2094,
+    "phase": "firefox-production-cold_launch-1",
+    "event": "request",
+    "url": "https://scramjet-v2-a21w.onrender.com/wisp/",
+    "method": "GET",
+    "type": "websocket",
+    "redirected_from": null
+  },
+  {
+    "ms": 2094,
+    "phase": "firefox-production-cold_launch-1",
+    "event": "response",
+    "url": "https://scramjet-v2-a21w.onrender.com/wisp/",
+    "type": "websocket",
+    "status": 101,
+    "headers": {
+      "server": "cloudflare"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 2094,
+    "phase": "firefox-production-cold_launch-1",
+    "event": "request_finished",
+    "url": "https://scramjet-v2-a21w.onrender.com/wisp/",
+    "type": "websocket",
+    "failure": null,
+    "duration_ms": 0
+  },
+  {
+    "ms": 2094,
+    "phase": "firefox-production-cold_launch-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "CONTINUE",
+    "stream_id": 0,
+    "bytes": 9,
+    "remaining": 128
+  },
+  {
+    "ms": 2094,
+    "phase": "firefox-production-cold_launch-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "sent",
+    "type": "CONNECT",
+    "stream_id": 1,
+    "bytes": 22,
+    "stream_type": 1,
+    "port": 443,
+    "hostname": "duckduckgo.com"
+  },
+  {
+    "ms": 2203,
+    "phase": "firefox-production-cold_launch-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "sent",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 474
+  },
+  {
+    "ms": 52297,
+    "phase": "firefox-production-cold_launch-2",
+    "event": "request",
+    "url": "https://scramjet-v2-a21w.onrender.com/~/sj/ndtw0vh7/ms31msqf/https%3A%2F%2Fduckduckgo.com%2F%3Fq%3Daerospace%2520engineering",
+    "method": "GET",
+    "type": "document",
+    "redirected_from": null
+  },
+  {
+    "ms": 52297,
+    "phase": "firefox-production-cold_launch-2",
+    "event": "request_failed",
+    "url": "https://scramjet-v2-a21w.onrender.com/~/sj/ndtw0vh7/ms31msqf/https%3A%2F%2Fduckduckgo.com%2F%3Fq%3Daerospace%2520engineering",
+    "type": "document",
+    "failure": "NS_BINDING_ABORTED",
+    "duration_ms": 0
+  },
+  {
+    "ms": 52297,
+    "phase": "firefox-production-cold_launch-2",
+    "event": "console",
+    "level": "warning",
+    "text": "[JavaScript Warning: \"Feature Policy: Skipping unsupported feature name \u201cautoplay\u201d.\" {file: \"https://scramjet-v2-a21w.onrender.com/controller/controller.api.js\" line: 40}]"
+  },
+  {
+    "ms": 52312,
+    "phase": "firefox-production-cold_launch-2",
+    "event": "console",
+    "level": "warning",
+    "text": "[JavaScript Warning: \"Feature Policy: Skipping unsupported feature name \u201ccross-origin-isolated\u201d.\" {file: \"https://scramjet-v2-a21w.onrender.com/controller/controller.api.js\" line: 40}]"
+  },
+  {
+    "ms": 52328,
+    "phase": "firefox-production-cold_launch-2",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "sent",
+    "type": "CONNECT",
+    "stream_id": 2,
+    "bytes": 22,
+    "stream_type": 1,
+    "port": 443,
+    "hostname": "duckduckgo.com"
+  },
+  {
+    "ms": 52391,
+    "phase": "firefox-production-cold_launch-2",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "sent",
+    "type": "DATA",
+    "stream_id": 2,
+    "bytes": 474
+  },
+  {
+    "ms": 101094,
+    "phase": "firefox-production-cold_launch-3",
+    "event": "initialization_start",
+    "operation": "shell_reload"
+  },
+  {
+    "ms": 101109,
+    "phase": "firefox-production-cold_launch-3",
+    "event": "request",
+    "url": "https://scramjet-v2-a21w.onrender.com/~/sj/ndtw0vh7/ms31msqf/https%3A%2F%2Fduckduckgo.com%2F%3Fq%3Dorbital%2520mechanics",
+    "method": "GET",
+    "type": "document",
+    "redirected_from": null
+  },
+  {
+    "ms": 101109,
+    "phase": "firefox-production-cold_launch-3",
+    "event": "request_failed",
+    "url": "https://scramjet-v2-a21w.onrender.com/~/sj/ndtw0vh7/ms31msqf/https%3A%2F%2Fduckduckgo.com%2F%3Fq%3Dorbital%2520mechanics",
+    "type": "document",
+    "failure": "NS_BINDING_ABORTED",
+    "duration_ms": 0
+  },
+  {
+    "ms": 101125,
+    "phase": "firefox-production-cold_launch-3",
+    "event": "request",
+    "url": "https://scramjet-v2-a21w.onrender.com/",
+    "method": "GET",
+    "type": "document",
+    "redirected_from": null
+  },
+  {
+    "ms": 101156,
+    "phase": "firefox-production-cold_launch-3",
+    "event": "websocket_closed",
+    "socket": 1
+  },
+  {
+    "ms": 101172,
+    "phase": "firefox-production-cold_launch-3",
+    "event": "console",
+    "level": "error",
+    "text": "Request \"https://duckduckgo.com/?q=aerospace%20engineering\" failed with error code 35: SSL connect error"
+  },
+  {
+    "ms": 101172,
+    "phase": "firefox-production-cold_launch-3",
+    "event": "console",
+    "level": "error",
+    "text": "Error in controller request handler: Error"
+  },
+  {
+    "ms": 101172,
+    "phase": "firefox-production-cold_launch-3",
+    "event": "console",
+    "level": "error",
+    "text": "Error"
+  },
+  {
+    "ms": 101172,
+    "phase": "firefox-production-cold_launch-3",
+    "event": "console",
+    "level": "error",
+    "text": "Request \"https://duckduckgo.com/?q=orbital%20mechanics\" failed with error code 35: SSL connect error"
+  },
+  {
+    "ms": 101172,
+    "phase": "firefox-production-cold_launch-3",
+    "event": "console",
+    "level": "error",
+    "text": "Error in controller request handler: Error"
+  },
+  {
+    "ms": 101172,
+    "phase": "firefox-production-cold_launch-3",
+    "event": "console",
+    "level": "error",
+    "text": "Error"
+  },
+  {
+    "ms": 101219,
+    "phase": "firefox-production-cold_launch-3",
+    "event": "response",
+    "url": "https://scramjet-v2-a21w.onrender.com/",
+    "type": "document",
+    "status": 200,
+    "headers": {
+      "content-type": "text/html; charset=utf-8",
+      "content-length": "880",
+      "cache-control": "no-cache",
+      "content-encoding": "br",
+      "server": "cloudflare"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 101219,
+    "phase": "firefox-production-cold_launch-3",
+    "event": "request_finished",
+    "url": "https://scramjet-v2-a21w.onrender.com/",
+    "type": "document",
+    "failure": null,
+    "duration_ms": 94
+  },
+  {
+    "ms": 101266,
+    "phase": "firefox-production-cold_launch-3",
+    "event": "frame_navigation",
+    "url": "https://scramjet-v2-a21w.onrender.com/",
+    "main": true
+  },
+  {
+    "ms": 101266,
+    "phase": "firefox-production-cold_launch-3",
+    "event": "console",
+    "level": "warning",
+    "text": "[JavaScript Warning: \"Feature Policy: Skipping unsupported feature name \u201cautoplay\u201d.\" {file: \"https://scramjet-v2-a21w.onrender.com/\" line: 0}]"
+  },
+  {
+    "ms": 101266,
+    "phase": "firefox-production-cold_launch-3",
+    "event": "console",
+    "level": "warning",
+    "text": "[JavaScript Warning: \"Feature Policy: Skipping unsupported feature name \u201ccross-origin-isolated\u201d.\" {file: \"https://scramjet-v2-a21w.onrender.com/\" line: 0}]"
+  },
+  {
+    "ms": 101266,
+    "phase": "firefox-production-cold_launch-3",
+    "event": "console",
+    "level": "warning",
+    "text": "[JavaScript Warning: \"Feature Policy: Skipping unsupported feature name \u201cautoplay\u201d.\" {file: \"https://scramjet-v2-a21w.onrender.com/\" line: 0}]"
+  },
+  {
+    "ms": 101266,
+    "phase": "firefox-production-cold_launch-3",
+    "event": "console",
+    "level": "warning",
+    "text": "[JavaScript Warning: \"Feature Policy: Skipping unsupported feature name \u201ccross-origin-isolated\u201d.\" {file: \"https://scramjet-v2-a21w.onrender.com/\" line: 0}]"
+  },
+  {
+    "ms": 101281,
+    "phase": "firefox-production-cold_launch-3",
+    "event": "frame_navigation",
+    "url": "about:blank",
+    "main": false
+  },
+  {
+    "ms": 101281,
+    "phase": "firefox-production-cold_launch-3",
+    "event": "request",
+    "url": "https://scramjet-v2-a21w.onrender.com/style.css",
+    "method": "GET",
+    "type": "stylesheet",
+    "redirected_from": null
+  },
+  {
+    "ms": 101297,
+    "phase": "firefox-production-cold_launch-3",
+    "event": "request",
+    "url": "https://scramjet-v2-a21w.onrender.com/scram/scramjet.js",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 101297,
+    "phase": "firefox-production-cold_launch-3",
+    "event": "request",
+    "url": "https://scramjet-v2-a21w.onrender.com/controller/controller.api.js",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 101297,
+    "phase": "firefox-production-cold_launch-3",
+    "event": "response",
+    "url": "https://scramjet-v2-a21w.onrender.com/scram/scramjet.js",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "content-type": "text/javascript; charset=utf-8",
+      "content-length": "84383",
+      "cache-control": "public, max-age=3600, must-revalidate",
+      "content-encoding": "br",
+      "server": "cloudflare"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 101297,
+    "phase": "firefox-production-cold_launch-3",
+    "event": "request_finished",
+    "url": "https://scramjet-v2-a21w.onrender.com/scram/scramjet.js",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 0
+  },
+  {
+    "ms": 101297,
+    "phase": "firefox-production-cold_launch-3",
+    "event": "response",
+    "url": "https://scramjet-v2-a21w.onrender.com/controller/controller.api.js",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "content-type": "text/javascript; charset=utf-8",
+      "content-length": "8596",
+      "cache-control": "public, max-age=3600, must-revalidate",
+      "content-encoding": "br",
+      "server": "cloudflare"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 101297,
+    "phase": "firefox-production-cold_launch-3",
+    "event": "request_finished",
+    "url": "https://scramjet-v2-a21w.onrender.com/controller/controller.api.js",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 0
+  },
+  {
+    "ms": 101297,
+    "phase": "firefox-production-cold_launch-3",
+    "event": "request",
+    "url": "https://scramjet-v2-a21w.onrender.com/scram/scramjet.wasm",
+    "method": "GET",
+    "type": "fetch",
+    "redirected_from": null
+  },
+  {
+    "ms": 101344,
+    "phase": "firefox-production-cold_launch-3",
+    "event": "request",
+    "url": "https://scramjet-v2-a21w.onrender.com/libcurl/index.mjs",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 101344,
+    "phase": "firefox-production-cold_launch-3",
+    "event": "response",
+    "url": "https://scramjet-v2-a21w.onrender.com/scram/scramjet.wasm",
+    "type": "fetch",
+    "status": 200,
+    "headers": {
+      "content-type": "application/wasm",
+      "content-length": "179187",
+      "cache-control": "public, max-age=3600, must-revalidate",
+      "content-encoding": "br",
+      "server": "cloudflare"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 101344,
+    "phase": "firefox-production-cold_launch-3",
+    "event": "request_finished",
+    "url": "https://scramjet-v2-a21w.onrender.com/scram/scramjet.wasm",
+    "type": "fetch",
+    "failure": null,
+    "duration_ms": 47
+  },
+  {
+    "ms": 101344,
+    "phase": "firefox-production-cold_launch-3",
+    "event": "request",
+    "url": "https://scramjet-v2-a21w.onrender.com/app.js",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 101359,
+    "phase": "firefox-production-cold_launch-3",
+    "event": "response",
+    "url": "https://scramjet-v2-a21w.onrender.com/libcurl/index.mjs",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "content-type": "text/javascript; charset=utf-8",
+      "content-length": "811081",
+      "cache-control": "public, max-age=3600, must-revalidate",
+      "content-encoding": "br",
+      "server": "cloudflare"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 101359,
+    "phase": "firefox-production-cold_launch-3",
+    "event": "request_finished",
+    "url": "https://scramjet-v2-a21w.onrender.com/libcurl/index.mjs",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 15
+  },
+  {
+    "ms": 101828,
+    "phase": "firefox-production-cold_launch-3",
+    "event": "response",
+    "url": "https://scramjet-v2-a21w.onrender.com/style.css",
+    "type": "stylesheet",
+    "status": 304,
+    "headers": {
+      "cache-control": "no-cache",
+      "server": "cloudflare"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 101844,
+    "phase": "firefox-production-cold_launch-3",
+    "event": "response",
+    "url": "https://scramjet-v2-a21w.onrender.com/app.js",
+    "type": "script",
+    "status": 304,
+    "headers": {
+      "cache-control": "no-cache",
+      "server": "cloudflare"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 101844,
+    "phase": "firefox-production-cold_launch-3",
+    "event": "request_finished",
+    "url": "https://scramjet-v2-a21w.onrender.com/style.css",
+    "type": "stylesheet",
+    "failure": null,
+    "duration_ms": 563
+  },
+  {
+    "ms": 101844,
+    "phase": "firefox-production-cold_launch-3",
+    "event": "request_finished",
+    "url": "https://scramjet-v2-a21w.onrender.com/app.js",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 500
+  },
+  {
+    "ms": 101859,
+    "phase": "firefox-production-cold_launch-3",
+    "event": "request",
+    "url": "https://scramjet-v2-a21w.onrender.com/navigation.js",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 101922,
+    "phase": "firefox-production-cold_launch-3",
+    "event": "response",
+    "url": "https://scramjet-v2-a21w.onrender.com/navigation.js",
+    "type": "script",
+    "status": 304,
+    "headers": {
+      "cache-control": "no-cache",
+      "server": "cloudflare"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 101922,
+    "phase": "firefox-production-cold_launch-3",
+    "event": "request_finished",
+    "url": "https://scramjet-v2-a21w.onrender.com/navigation.js",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 63
+  },
+  {
+    "ms": 111250,
+    "phase": "firefox-production-cold_launch-3",
+    "event": "console",
+    "level": "warning",
+    "text": "[JavaScript Warning: \"The resource at \u201chttps://scramjet-v2-a21w.onrender.com/scram/scramjet.wasm\u201d preloaded with link preload was not used within a few seconds. Make sure all attributes of the preload tag are set correctly.\" {file: \"https://scramjet-v2-a21w.onrender.com/\" line: 0}]"
+  },
+  {
+    "ms": 131969,
+    "phase": "firefox-production-cold_launch-3",
+    "event": "console",
+    "level": "error",
+    "text": "Proxy initialization failed: Error"
+  }
+]

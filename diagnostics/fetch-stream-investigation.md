@@ -1,5 +1,7 @@
 # Secondary fetch investigation after 08d05e4
 
+Reliability follow-up: [duckduckgo-series-report.md](./duckduckgo-series-report.md) records a later 36-workflow series that reproduced production DuckDuckGo stalls and a Firefox reload defect. The successful compression findings below do not establish search reliability.
+
 Run: 2026-12-08 UTC (December 7 in America/Los_Angeles). Base commit: `08d05e4`, branch `investigate/duckduckgo-compatibility`.
 
 ## The 149-byte HTTP 500 is reproduced and explained

@@ -1,0 +1,2873 @@
+[
+  {
+    "ms": 16,
+    "phase": "chromium-direct-warm_ready-1",
+    "event": "cdp_worker_versions",
+    "versions": []
+  },
+  {
+    "ms": 32,
+    "phase": "chromium-direct-warm_ready-1",
+    "event": "request",
+    "url": "https://duckduckgo.com/?q=aerospace%20engineering",
+    "method": "GET",
+    "type": "document",
+    "redirected_from": null
+  },
+  {
+    "ms": 282,
+    "phase": "chromium-direct-warm_ready-1",
+    "event": "response",
+    "url": "https://duckduckgo.com/?q=aerospace%20engineering",
+    "type": "document",
+    "status": 302,
+    "headers": {
+      "cache-control": "max-age=31536000",
+      "content-length": "138",
+      "content-type": "text/html",
+      "location": "https://duckduckgo.com/static-pages/home-error/418.html?bno=84f2&is_tor=0&is_ar=0&is_netp=0",
+      "server": "nginx"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 282,
+    "phase": "chromium-direct-warm_ready-1",
+    "event": "request_finished",
+    "url": "https://duckduckgo.com/?q=aerospace%20engineering",
+    "type": "document",
+    "failure": null,
+    "duration_ms": 250
+  },
+  {
+    "ms": 282,
+    "phase": "chromium-direct-warm_ready-1",
+    "event": "request",
+    "url": "https://duckduckgo.com/static-pages/home-error/418.html?bno=84f2&is_tor=0&is_ar=0&is_netp=0",
+    "method": "GET",
+    "type": "document",
+    "redirected_from": "https://duckduckgo.com/?q=aerospace%20engineering"
+  },
+  {
+    "ms": 453,
+    "phase": "chromium-direct-warm_ready-1",
+    "event": "response",
+    "url": "https://duckduckgo.com/static-pages/home-error/418.html?bno=84f2&is_tor=0&is_ar=0&is_netp=0",
+    "type": "document",
+    "status": 200,
+    "headers": {
+      "cache-control": "no-cache",
+      "content-encoding": "br",
+      "content-length": "40919",
+      "content-type": "text/html; charset=UTF-8",
+      "server": "nginx"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 453,
+    "phase": "chromium-direct-warm_ready-1",
+    "event": "frame_navigation",
+    "url": "https://duckduckgo.com/static-pages/home-error/418.html?bno=84f2&is_tor=0&is_ar=0&is_netp=0",
+    "main": true
+  },
+  {
+    "ms": 453,
+    "phase": "chromium-direct-warm_ready-1",
+    "event": "request",
+    "url": "https://duckduckgo.com/static-assets/font/DuckSansProduct-Regular.woff2",
+    "method": "GET",
+    "type": "font",
+    "redirected_from": null
+  },
+  {
+    "ms": 453,
+    "phase": "chromium-direct-warm_ready-1",
+    "event": "request",
+    "url": "https://duckduckgo.com/static-assets/font/DuckSansProduct-Bold.woff2",
+    "method": "GET",
+    "type": "font",
+    "redirected_from": null
+  },
+  {
+    "ms": 453,
+    "phase": "chromium-direct-warm_ready-1",
+    "event": "request",
+    "url": "https://duckduckgo.com/static-assets/font/DuckSansDisplay-Regular.woff2",
+    "method": "GET",
+    "type": "font",
+    "redirected_from": null
+  },
+  {
+    "ms": 453,
+    "phase": "chromium-direct-warm_ready-1",
+    "event": "request",
+    "url": "https://duckduckgo.com/static-assets/font/DuckSansDisplay-Bold.woff2",
+    "method": "GET",
+    "type": "font",
+    "redirected_from": null
+  },
+  {
+    "ms": 453,
+    "phase": "chromium-direct-warm_ready-1",
+    "event": "request",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/0el6m4h1288us.js",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 469,
+    "phase": "chromium-direct-warm_ready-1",
+    "event": "request",
+    "url": "https://duckduckgo.com/country.json",
+    "method": "GET",
+    "type": "xhr",
+    "redirected_from": null
+  },
+  {
+    "ms": 469,
+    "phase": "chromium-direct-warm_ready-1",
+    "event": "request",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/1ozno-eluw_ye.js",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 469,
+    "phase": "chromium-direct-warm_ready-1",
+    "event": "request",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/01b9kk0hb6wp4.js",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 469,
+    "phase": "chromium-direct-warm_ready-1",
+    "event": "request",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/2ur1r3swv8mrx.js",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 469,
+    "phase": "chromium-direct-warm_ready-1",
+    "event": "request",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/turbopack-1bywgigy1_p3-.js",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 469,
+    "phase": "chromium-direct-warm_ready-1",
+    "event": "request",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/30i82jguqd95b.js",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 469,
+    "phase": "chromium-direct-warm_ready-1",
+    "event": "request",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/3hdlsz4cn6qtf.js",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 469,
+    "phase": "chromium-direct-warm_ready-1",
+    "event": "request",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/1br6qy0924s8g.js",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 469,
+    "phase": "chromium-direct-warm_ready-1",
+    "event": "request",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/turbopack-21uthtjcov2na.js",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 469,
+    "phase": "chromium-direct-warm_ready-1",
+    "event": "request",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/GrmLdrymVZLYHqEJCRk4v/_buildManifest.js",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 469,
+    "phase": "chromium-direct-warm_ready-1",
+    "event": "request",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/GrmLdrymVZLYHqEJCRk4v/_ssgManifest.js",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 469,
+    "phase": "chromium-direct-warm_ready-1",
+    "event": "request",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/GrmLdrymVZLYHqEJCRk4v/_clientMiddlewareManifest.js",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 500,
+    "phase": "chromium-direct-warm_ready-1",
+    "event": "request_finished",
+    "url": "https://duckduckgo.com/static-pages/home-error/418.html?bno=84f2&is_tor=0&is_ar=0&is_netp=0",
+    "type": "document",
+    "failure": null,
+    "duration_ms": 218
+  },
+  {
+    "ms": 578,
+    "phase": "chromium-direct-warm_ready-1",
+    "event": "request",
+    "url": "https://improving.duckduckgo.com/t/page_home_searchbox_ai_impression?l=en-US&origin=funnel_home_website&app=home-error&_=9805257",
+    "method": "POST",
+    "type": "ping",
+    "redirected_from": null
+  },
+  {
+    "ms": 594,
+    "phase": "chromium-direct-warm_ready-1",
+    "event": "response",
+    "url": "https://duckduckgo.com/static-assets/font/DuckSansProduct-Regular.woff2",
+    "type": "font",
+    "status": 200,
+    "headers": {
+      "content-encoding": "br",
+      "content-type": "font/woff2",
+      "cache-control": "max-age=31536000",
+      "server": "nginx"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 594,
+    "phase": "chromium-direct-warm_ready-1",
+    "event": "request_finished",
+    "url": "https://duckduckgo.com/static-assets/font/DuckSansProduct-Regular.woff2",
+    "type": "font",
+    "failure": null,
+    "duration_ms": 141
+  },
+  {
+    "ms": 594,
+    "phase": "chromium-direct-warm_ready-1",
+    "event": "response",
+    "url": "https://duckduckgo.com/country.json",
+    "type": "xhr",
+    "status": 200,
+    "headers": {
+      "content-encoding": "br",
+      "content-type": "application/json",
+      "cache-control": "max-age=86400",
+      "server": "nginx"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 625,
+    "phase": "chromium-direct-warm_ready-1",
+    "event": "response",
+    "url": "https://duckduckgo.com/static-assets/font/DuckSansDisplay-Bold.woff2",
+    "type": "font",
+    "status": 200,
+    "headers": {
+      "content-encoding": "br",
+      "content-type": "font/woff2",
+      "cache-control": "max-age=31536000",
+      "server": "nginx"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 625,
+    "phase": "chromium-direct-warm_ready-1",
+    "event": "request_finished",
+    "url": "https://duckduckgo.com/static-assets/font/DuckSansDisplay-Bold.woff2",
+    "type": "font",
+    "failure": null,
+    "duration_ms": 172
+  },
+  {
+    "ms": 641,
+    "phase": "chromium-direct-warm_ready-1",
+    "event": "request_finished",
+    "url": "https://duckduckgo.com/country.json",
+    "type": "xhr",
+    "failure": null,
+    "duration_ms": 172
+  },
+  {
+    "ms": 641,
+    "phase": "chromium-direct-warm_ready-1",
+    "event": "response",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/1ozno-eluw_ye.js",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "content-encoding": "br",
+      "content-type": "application/x-javascript",
+      "cache-control": "max-age=31536000",
+      "content-length": "14503",
+      "server": "nginx"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 641,
+    "phase": "chromium-direct-warm_ready-1",
+    "event": "request_finished",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/1ozno-eluw_ye.js",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 172
+  },
+  {
+    "ms": 641,
+    "phase": "chromium-direct-warm_ready-1",
+    "event": "response",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/0el6m4h1288us.js",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "content-encoding": "br",
+      "content-type": "application/x-javascript",
+      "cache-control": "max-age=31536000",
+      "content-length": "13872",
+      "server": "nginx"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 641,
+    "phase": "chromium-direct-warm_ready-1",
+    "event": "request_finished",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/0el6m4h1288us.js",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 188
+  },
+  {
+    "ms": 641,
+    "phase": "chromium-direct-warm_ready-1",
+    "event": "response",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/01b9kk0hb6wp4.js",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "content-encoding": "br",
+      "content-type": "application/x-javascript",
+      "cache-control": "max-age=31536000",
+      "content-length": "16437",
+      "server": "nginx"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 641,
+    "phase": "chromium-direct-warm_ready-1",
+    "event": "request_finished",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/01b9kk0hb6wp4.js",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 172
+  },
+  {
+    "ms": 641,
+    "phase": "chromium-direct-warm_ready-1",
+    "event": "response",
+    "url": "https://duckduckgo.com/static-assets/font/DuckSansProduct-Bold.woff2",
+    "type": "font",
+    "status": 200,
+    "headers": {
+      "content-encoding": "br",
+      "content-type": "font/woff2",
+      "cache-control": "max-age=31536000",
+      "server": "nginx"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 641,
+    "phase": "chromium-direct-warm_ready-1",
+    "event": "request_finished",
+    "url": "https://duckduckgo.com/static-assets/font/DuckSansProduct-Bold.woff2",
+    "type": "font",
+    "failure": null,
+    "duration_ms": 188
+  },
+  {
+    "ms": 641,
+    "phase": "chromium-direct-warm_ready-1",
+    "event": "response",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/30i82jguqd95b.js",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "content-encoding": "br",
+      "content-type": "application/x-javascript",
+      "cache-control": "max-age=31536000",
+      "content-length": "6081",
+      "server": "nginx"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 641,
+    "phase": "chromium-direct-warm_ready-1",
+    "event": "request_finished",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/30i82jguqd95b.js",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 172
+  },
+  {
+    "ms": 641,
+    "phase": "chromium-direct-warm_ready-1",
+    "event": "response",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/turbopack-1bywgigy1_p3-.js",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "content-encoding": "br",
+      "content-type": "application/x-javascript",
+      "cache-control": "max-age=31536000",
+      "content-length": "5461",
+      "server": "nginx"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 641,
+    "phase": "chromium-direct-warm_ready-1",
+    "event": "request_finished",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/turbopack-1bywgigy1_p3-.js",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 172
+  },
+  {
+    "ms": 641,
+    "phase": "chromium-direct-warm_ready-1",
+    "event": "response",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/3hdlsz4cn6qtf.js",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "content-encoding": "br",
+      "content-type": "application/x-javascript",
+      "cache-control": "max-age=31536000",
+      "content-length": "9518",
+      "server": "nginx"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 641,
+    "phase": "chromium-direct-warm_ready-1",
+    "event": "request_finished",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/3hdlsz4cn6qtf.js",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 172
+  },
+  {
+    "ms": 641,
+    "phase": "chromium-direct-warm_ready-1",
+    "event": "response",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/2ur1r3swv8mrx.js",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "content-encoding": "br",
+      "content-type": "application/x-javascript",
+      "cache-control": "max-age=31536000",
+      "content-length": "81515",
+      "server": "nginx"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 641,
+    "phase": "chromium-direct-warm_ready-1",
+    "event": "request_finished",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/2ur1r3swv8mrx.js",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 172
+  },
+  {
+    "ms": 657,
+    "phase": "chromium-direct-warm_ready-1",
+    "event": "response",
+    "url": "https://duckduckgo.com/static-assets/font/DuckSansDisplay-Regular.woff2",
+    "type": "font",
+    "status": 200,
+    "headers": {
+      "content-encoding": "br",
+      "content-type": "font/woff2",
+      "cache-control": "max-age=31536000",
+      "server": "nginx"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 657,
+    "phase": "chromium-direct-warm_ready-1",
+    "event": "request_finished",
+    "url": "https://duckduckgo.com/static-assets/font/DuckSansDisplay-Regular.woff2",
+    "type": "font",
+    "failure": null,
+    "duration_ms": 204
+  },
+  {
+    "ms": 672,
+    "phase": "chromium-direct-warm_ready-1",
+    "event": "response",
+    "url": "https://improving.duckduckgo.com/t/page_home_searchbox_ai_impression?l=en-US&origin=funnel_home_website&app=home-error&_=9805257",
+    "type": "ping",
+    "status": 200,
+    "headers": {
+      "content-type": "image/gif",
+      "cache-control": "no-cache",
+      "content-length": "43",
+      "server": "nginx"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 672,
+    "phase": "chromium-direct-warm_ready-1",
+    "event": "request_finished",
+    "url": "https://improving.duckduckgo.com/t/page_home_searchbox_ai_impression?l=en-US&origin=funnel_home_website&app=home-error&_=9805257",
+    "type": "ping",
+    "failure": null,
+    "duration_ms": 94
+  },
+  {
+    "ms": 672,
+    "phase": "chromium-direct-warm_ready-1",
+    "event": "response",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/GrmLdrymVZLYHqEJCRk4v/_buildManifest.js",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "content-encoding": "br",
+      "content-type": "application/x-javascript",
+      "cache-control": "max-age=31536000",
+      "content-length": "357",
+      "server": "nginx"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 672,
+    "phase": "chromium-direct-warm_ready-1",
+    "event": "request_finished",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/GrmLdrymVZLYHqEJCRk4v/_buildManifest.js",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 203
+  },
+  {
+    "ms": 672,
+    "phase": "chromium-direct-warm_ready-1",
+    "event": "response",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/GrmLdrymVZLYHqEJCRk4v/_ssgManifest.js",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "content-encoding": "br",
+      "content-type": "application/x-javascript",
+      "cache-control": "max-age=31536000",
+      "content-length": "92",
+      "server": "nginx"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 672,
+    "phase": "chromium-direct-warm_ready-1",
+    "event": "request_finished",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/GrmLdrymVZLYHqEJCRk4v/_ssgManifest.js",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 203
+  },
+  {
+    "ms": 672,
+    "phase": "chromium-direct-warm_ready-1",
+    "event": "response",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/GrmLdrymVZLYHqEJCRk4v/_clientMiddlewareManifest.js",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "content-encoding": "br",
+      "content-type": "application/x-javascript",
+      "cache-control": "max-age=31536000",
+      "content-length": "59",
+      "server": "nginx"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 672,
+    "phase": "chromium-direct-warm_ready-1",
+    "event": "request_finished",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/GrmLdrymVZLYHqEJCRk4v/_clientMiddlewareManifest.js",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 203
+  },
+  {
+    "ms": 672,
+    "phase": "chromium-direct-warm_ready-1",
+    "event": "response",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/turbopack-21uthtjcov2na.js",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "content-encoding": "br",
+      "content-type": "application/x-javascript",
+      "cache-control": "max-age=31536000",
+      "content-length": "5495",
+      "server": "nginx"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 672,
+    "phase": "chromium-direct-warm_ready-1",
+    "event": "request_finished",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/turbopack-21uthtjcov2na.js",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 203
+  },
+  {
+    "ms": 672,
+    "phase": "chromium-direct-warm_ready-1",
+    "event": "response",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/1br6qy0924s8g.js",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "content-encoding": "br",
+      "content-type": "application/x-javascript",
+      "cache-control": "max-age=31536000",
+      "content-length": "24030",
+      "server": "nginx"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 672,
+    "phase": "chromium-direct-warm_ready-1",
+    "event": "request_finished",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/1br6qy0924s8g.js",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 203
+  },
+  {
+    "ms": 672,
+    "phase": "chromium-direct-warm_ready-1",
+    "event": "frame_navigation",
+    "url": "https://duckduckgo.com/static-pages/home-error/418.html?bno=84f2&is_tor=0&is_ar=0&is_netp=0",
+    "main": true
+  },
+  {
+    "ms": 688,
+    "phase": "chromium-direct-warm_ready-1",
+    "event": "frame_navigation",
+    "url": "https://duckduckgo.com/static-pages/home-error/418.html?bno=84f2&is_tor=0&is_ar=0&is_netp=0",
+    "main": true
+  },
+  {
+    "ms": 703,
+    "phase": "chromium-direct-warm_ready-1",
+    "event": "request",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/018qs-lauzj50.js",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 703,
+    "phase": "chromium-direct-warm_ready-1",
+    "event": "request",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/1aqzlor70m8la.css",
+    "method": "GET",
+    "type": "stylesheet",
+    "redirected_from": null
+  },
+  {
+    "ms": 703,
+    "phase": "chromium-direct-warm_ready-1",
+    "event": "request",
+    "url": "https://improving.duckduckgo.com/t/staticerr_418_onload?l=en-US&origin=funnel_home_website&app=home-error&_=3859971",
+    "method": "POST",
+    "type": "ping",
+    "redirected_from": null
+  },
+  {
+    "ms": 766,
+    "phase": "chromium-direct-warm_ready-1",
+    "event": "response",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/1aqzlor70m8la.css",
+    "type": "stylesheet",
+    "status": 200,
+    "headers": {
+      "content-encoding": "br",
+      "content-type": "text/css",
+      "cache-control": "max-age=31536000",
+      "content-length": "4071",
+      "server": "nginx"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 766,
+    "phase": "chromium-direct-warm_ready-1",
+    "event": "request_finished",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/1aqzlor70m8la.css",
+    "type": "stylesheet",
+    "failure": null,
+    "duration_ms": 63
+  },
+  {
+    "ms": 766,
+    "phase": "chromium-direct-warm_ready-1",
+    "event": "response",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/018qs-lauzj50.js",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "content-encoding": "br",
+      "content-type": "application/x-javascript",
+      "cache-control": "max-age=31536000",
+      "content-length": "4642",
+      "server": "nginx"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 766,
+    "phase": "chromium-direct-warm_ready-1",
+    "event": "request_finished",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/018qs-lauzj50.js",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 63
+  },
+  {
+    "ms": 766,
+    "phase": "chromium-direct-warm_ready-1",
+    "event": "request",
+    "url": "https://improving.duckduckgo.com/t/atb_home_error_download_impression?l=en-US&origin=funnel_home_website&app=home-error&_=1995354",
+    "method": "POST",
+    "type": "ping",
+    "redirected_from": null
+  },
+  {
+    "ms": 797,
+    "phase": "chromium-direct-warm_ready-1",
+    "event": "response",
+    "url": "https://improving.duckduckgo.com/t/staticerr_418_onload?l=en-US&origin=funnel_home_website&app=home-error&_=3859971",
+    "type": "ping",
+    "status": 200,
+    "headers": {
+      "content-type": "image/gif",
+      "cache-control": "no-cache",
+      "content-length": "43",
+      "server": "nginx"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 797,
+    "phase": "chromium-direct-warm_ready-1",
+    "event": "request_finished",
+    "url": "https://improving.duckduckgo.com/t/staticerr_418_onload?l=en-US&origin=funnel_home_website&app=home-error&_=3859971",
+    "type": "ping",
+    "failure": null,
+    "duration_ms": 94
+  },
+  {
+    "ms": 844,
+    "phase": "chromium-direct-warm_ready-1",
+    "event": "response",
+    "url": "https://improving.duckduckgo.com/t/atb_home_error_download_impression?l=en-US&origin=funnel_home_website&app=home-error&_=1995354",
+    "type": "ping",
+    "status": 200,
+    "headers": {
+      "content-type": "image/gif",
+      "cache-control": "no-cache",
+      "content-length": "43",
+      "server": "nginx"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 844,
+    "phase": "chromium-direct-warm_ready-1",
+    "event": "request_finished",
+    "url": "https://improving.duckduckgo.com/t/atb_home_error_download_impression?l=en-US&origin=funnel_home_website&app=home-error&_=1995354",
+    "type": "ping",
+    "failure": null,
+    "duration_ms": 78
+  },
+  {
+    "ms": 1703,
+    "phase": "chromium-direct-warm_ready-1",
+    "event": "request",
+    "url": "https://improving.duckduckgo.com/t/staticerr_418_1sec?l=en-US&origin=funnel_home_website&app=home-error&_=1786462",
+    "method": "POST",
+    "type": "ping",
+    "redirected_from": null
+  },
+  {
+    "ms": 1766,
+    "phase": "chromium-direct-warm_ready-1",
+    "event": "response",
+    "url": "https://improving.duckduckgo.com/t/staticerr_418_1sec?l=en-US&origin=funnel_home_website&app=home-error&_=1786462",
+    "type": "ping",
+    "status": 200,
+    "headers": {
+      "content-type": "image/gif",
+      "cache-control": "no-cache",
+      "content-length": "43",
+      "server": "nginx"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 1766,
+    "phase": "chromium-direct-warm_ready-1",
+    "event": "request_finished",
+    "url": "https://improving.duckduckgo.com/t/staticerr_418_1sec?l=en-US&origin=funnel_home_website&app=home-error&_=1786462",
+    "type": "ping",
+    "failure": null,
+    "duration_ms": 63
+  },
+  {
+    "ms": 2703,
+    "phase": "chromium-direct-warm_ready-1",
+    "event": "request",
+    "url": "https://improving.duckduckgo.com/t/staticerr_418_2sec?l=en-US&origin=funnel_home_website&app=home-error&_=7889376",
+    "method": "POST",
+    "type": "ping",
+    "redirected_from": null
+  },
+  {
+    "ms": 2766,
+    "phase": "chromium-direct-warm_ready-1",
+    "event": "response",
+    "url": "https://improving.duckduckgo.com/t/staticerr_418_2sec?l=en-US&origin=funnel_home_website&app=home-error&_=7889376",
+    "type": "ping",
+    "status": 200,
+    "headers": {
+      "content-type": "image/gif",
+      "cache-control": "no-cache",
+      "content-length": "43",
+      "server": "nginx"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 2766,
+    "phase": "chromium-direct-warm_ready-1",
+    "event": "request_finished",
+    "url": "https://improving.duckduckgo.com/t/staticerr_418_2sec?l=en-US&origin=funnel_home_website&app=home-error&_=7889376",
+    "type": "ping",
+    "failure": null,
+    "duration_ms": 63
+  },
+  {
+    "ms": 42110,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "request",
+    "url": "https://duckduckgo.com/?q=orbital%20mechanics",
+    "method": "GET",
+    "type": "document",
+    "redirected_from": null
+  },
+  {
+    "ms": 42297,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "response",
+    "url": "https://duckduckgo.com/?q=orbital%20mechanics",
+    "type": "document",
+    "status": 302,
+    "headers": {
+      "cache-control": "max-age=31536000",
+      "content-length": "138",
+      "content-type": "text/html",
+      "location": "https://duckduckgo.com/static-pages/home-error/418.html?bno=84f2&is_tor=0&is_ar=0&is_netp=0",
+      "server": "nginx"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 42297,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "request_finished",
+    "url": "https://duckduckgo.com/?q=orbital%20mechanics",
+    "type": "document",
+    "failure": null,
+    "duration_ms": 187
+  },
+  {
+    "ms": 42297,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "request",
+    "url": "https://duckduckgo.com/static-pages/home-error/418.html?bno=84f2&is_tor=0&is_ar=0&is_netp=0",
+    "method": "GET",
+    "type": "document",
+    "redirected_from": "https://duckduckgo.com/?q=orbital%20mechanics"
+  },
+  {
+    "ms": 42407,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "response",
+    "url": "https://duckduckgo.com/static-pages/home-error/418.html?bno=84f2&is_tor=0&is_ar=0&is_netp=0",
+    "type": "document",
+    "status": 200,
+    "headers": {
+      "cache-control": "no-cache",
+      "content-encoding": "br",
+      "content-length": "40919",
+      "content-type": "text/html; charset=UTF-8",
+      "server": "nginx"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 42422,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "request",
+    "url": "https://improving.duckduckgo.com/e",
+    "method": "POST",
+    "type": "ping",
+    "redirected_from": null
+  },
+  {
+    "ms": 42422,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "request",
+    "url": "https://improving.duckduckgo.com/t/wide_event_homepage_webvitals?meta.type=web-homepage-webvitals&meta.version=1.0.2&global.platform=Windows&global.type=web&global.sample_rate=1&context.name=homepage&feature.name=webvitals&feature.status=SUCCESS&feature.data.ext.automated=true&feature.data.ext.started_hidden=false&feature.data.ext.nav_type=navigate&feature.data.ext.html_cached=false&feature.data.ext.ttfb_ms=416&feature.data.ext.fcp_ms=544&feature.data.ext.lcp_ms=676&feature.data.ext.cls=0.0129&feature.data.ext.hydrated_ms=649&app.name=static-pages%2Fhome-error&app.version=unknown&app.form_factor=desktop",
+    "method": "POST",
+    "type": "ping",
+    "redirected_from": null
+  },
+  {
+    "ms": 42422,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "request",
+    "url": "https://improving.duckduckgo.com/e",
+    "method": "POST",
+    "type": "ping",
+    "redirected_from": null
+  },
+  {
+    "ms": 42422,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "request",
+    "url": "https://improving.duckduckgo.com/t/wide_event_homepage_search-from-homepage?meta.type=web-homepage-search&meta.version=1.0.0&global.platform=Windows&global.type=web&global.sample_rate=1&context.name=homepage&feature.name=search-from-homepage&feature.status=UNKNOWN&feature.data.ext.duration=41723&feature.status_reason=onPageHide&app.name=static-pages%2Fhome-error&app.version=unknown&app.form_factor=desktop",
+    "method": "POST",
+    "type": "ping",
+    "redirected_from": null
+  },
+  {
+    "ms": 42422,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "request",
+    "url": "https://improving.duckduckgo.com/t/static_webvitals?l=en-US&origin=funnel_home_website&TTFB=416.2000&FCP=544.0000&LCP=676.0000&CLS=0.0129&pathname=%2Fstatic-pages%2Fhome-error%2F418.html&html_cached=false&hydrated=649&app=home-error&_=3674240",
+    "method": "POST",
+    "type": "ping",
+    "redirected_from": null
+  },
+  {
+    "ms": 42422,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "request_failed",
+    "url": "https://improving.duckduckgo.com/e",
+    "type": "ping",
+    "failure": "net::ERR_ABORTED",
+    "duration_ms": 0
+  },
+  {
+    "ms": 42422,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "request_failed",
+    "url": "https://improving.duckduckgo.com/t/wide_event_homepage_webvitals?meta.type=web-homepage-webvitals&meta.version=1.0.2&global.platform=Windows&global.type=web&global.sample_rate=1&context.name=homepage&feature.name=webvitals&feature.status=SUCCESS&feature.data.ext.automated=true&feature.data.ext.started_hidden=false&feature.data.ext.nav_type=navigate&feature.data.ext.html_cached=false&feature.data.ext.ttfb_ms=416&feature.data.ext.fcp_ms=544&feature.data.ext.lcp_ms=676&feature.data.ext.cls=0.0129&feature.data.ext.hydrated_ms=649&app.name=static-pages%2Fhome-error&app.version=unknown&app.form_factor=desktop",
+    "type": "ping",
+    "failure": "net::ERR_ABORTED",
+    "duration_ms": 0
+  },
+  {
+    "ms": 42422,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "request_failed",
+    "url": "https://improving.duckduckgo.com/t/wide_event_homepage_search-from-homepage?meta.type=web-homepage-search&meta.version=1.0.0&global.platform=Windows&global.type=web&global.sample_rate=1&context.name=homepage&feature.name=search-from-homepage&feature.status=UNKNOWN&feature.data.ext.duration=41723&feature.status_reason=onPageHide&app.name=static-pages%2Fhome-error&app.version=unknown&app.form_factor=desktop",
+    "type": "ping",
+    "failure": "net::ERR_ABORTED",
+    "duration_ms": 0
+  },
+  {
+    "ms": 42422,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "request_failed",
+    "url": "https://improving.duckduckgo.com/t/static_webvitals?l=en-US&origin=funnel_home_website&TTFB=416.2000&FCP=544.0000&LCP=676.0000&CLS=0.0129&pathname=%2Fstatic-pages%2Fhome-error%2F418.html&html_cached=false&hydrated=649&app=home-error&_=3674240",
+    "type": "ping",
+    "failure": "net::ERR_ABORTED",
+    "duration_ms": 0
+  },
+  {
+    "ms": 42422,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "request_failed",
+    "url": "https://improving.duckduckgo.com/e",
+    "type": "ping",
+    "failure": "net::ERR_ABORTED",
+    "duration_ms": 0
+  },
+  {
+    "ms": 42422,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "frame_navigation",
+    "url": "https://duckduckgo.com/static-pages/home-error/418.html?bno=84f2&is_tor=0&is_ar=0&is_netp=0",
+    "main": true
+  },
+  {
+    "ms": 42438,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "request",
+    "url": "https://duckduckgo.com/static-assets/font/DuckSansProduct-Regular.woff2",
+    "method": "GET",
+    "type": "font",
+    "redirected_from": null
+  },
+  {
+    "ms": 42438,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "response",
+    "url": "https://duckduckgo.com/static-assets/font/DuckSansProduct-Regular.woff2",
+    "type": "font",
+    "status": 200,
+    "headers": {
+      "content-encoding": "br",
+      "content-type": "font/woff2",
+      "cache-control": "max-age=31536000",
+      "server": "nginx"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 42438,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "request_finished",
+    "url": "https://duckduckgo.com/static-assets/font/DuckSansProduct-Regular.woff2",
+    "type": "font",
+    "failure": null,
+    "duration_ms": 0
+  },
+  {
+    "ms": 42438,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "request",
+    "url": "https://duckduckgo.com/static-assets/font/DuckSansProduct-Bold.woff2",
+    "method": "GET",
+    "type": "font",
+    "redirected_from": null
+  },
+  {
+    "ms": 42438,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "response",
+    "url": "https://duckduckgo.com/static-assets/font/DuckSansProduct-Bold.woff2",
+    "type": "font",
+    "status": 200,
+    "headers": {
+      "content-encoding": "br",
+      "content-type": "font/woff2",
+      "cache-control": "max-age=31536000",
+      "server": "nginx"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 42438,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "request_finished",
+    "url": "https://duckduckgo.com/static-assets/font/DuckSansProduct-Bold.woff2",
+    "type": "font",
+    "failure": null,
+    "duration_ms": 0
+  },
+  {
+    "ms": 42438,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "request",
+    "url": "https://duckduckgo.com/static-assets/font/DuckSansDisplay-Regular.woff2",
+    "method": "GET",
+    "type": "font",
+    "redirected_from": null
+  },
+  {
+    "ms": 42438,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "response",
+    "url": "https://duckduckgo.com/static-assets/font/DuckSansDisplay-Regular.woff2",
+    "type": "font",
+    "status": 200,
+    "headers": {
+      "content-encoding": "br",
+      "content-type": "font/woff2",
+      "cache-control": "max-age=31536000",
+      "server": "nginx"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 42438,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "request_finished",
+    "url": "https://duckduckgo.com/static-assets/font/DuckSansDisplay-Regular.woff2",
+    "type": "font",
+    "failure": null,
+    "duration_ms": 0
+  },
+  {
+    "ms": 42438,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "request",
+    "url": "https://duckduckgo.com/static-assets/font/DuckSansDisplay-Bold.woff2",
+    "method": "GET",
+    "type": "font",
+    "redirected_from": null
+  },
+  {
+    "ms": 42438,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "response",
+    "url": "https://duckduckgo.com/static-assets/font/DuckSansDisplay-Bold.woff2",
+    "type": "font",
+    "status": 200,
+    "headers": {
+      "content-encoding": "br",
+      "content-type": "font/woff2",
+      "cache-control": "max-age=31536000",
+      "server": "nginx"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 42438,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "request_finished",
+    "url": "https://duckduckgo.com/static-assets/font/DuckSansDisplay-Bold.woff2",
+    "type": "font",
+    "failure": null,
+    "duration_ms": 0
+  },
+  {
+    "ms": 42438,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "request",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/0el6m4h1288us.js",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 42438,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "response",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/0el6m4h1288us.js",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "content-encoding": "br",
+      "content-type": "application/x-javascript",
+      "cache-control": "max-age=31536000",
+      "content-length": "13872",
+      "server": "nginx"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 42438,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "request_finished",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/0el6m4h1288us.js",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 0
+  },
+  {
+    "ms": 42438,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "request",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/1ozno-eluw_ye.js",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 42438,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "response",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/1ozno-eluw_ye.js",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "content-encoding": "br",
+      "content-type": "application/x-javascript",
+      "cache-control": "max-age=31536000",
+      "content-length": "14503",
+      "server": "nginx"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 42438,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "request_finished",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/1ozno-eluw_ye.js",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 0
+  },
+  {
+    "ms": 42438,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "request",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/01b9kk0hb6wp4.js",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 42453,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "response",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/01b9kk0hb6wp4.js",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "content-encoding": "br",
+      "content-type": "application/x-javascript",
+      "cache-control": "max-age=31536000",
+      "content-length": "16437",
+      "server": "nginx"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 42453,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "request_finished",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/01b9kk0hb6wp4.js",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 15
+  },
+  {
+    "ms": 42453,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "request",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/2ur1r3swv8mrx.js",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 42453,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "response",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/2ur1r3swv8mrx.js",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "content-encoding": "br",
+      "content-type": "application/x-javascript",
+      "cache-control": "max-age=31536000",
+      "content-length": "81515",
+      "server": "nginx"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 42453,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "request_finished",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/2ur1r3swv8mrx.js",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 0
+  },
+  {
+    "ms": 42453,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "request",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/turbopack-1bywgigy1_p3-.js",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 42453,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "response",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/turbopack-1bywgigy1_p3-.js",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "content-encoding": "br",
+      "content-type": "application/x-javascript",
+      "cache-control": "max-age=31536000",
+      "content-length": "5461",
+      "server": "nginx"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 42453,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "request_finished",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/turbopack-1bywgigy1_p3-.js",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 0
+  },
+  {
+    "ms": 42453,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "request",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/30i82jguqd95b.js",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 42453,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "response",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/30i82jguqd95b.js",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "content-encoding": "br",
+      "content-type": "application/x-javascript",
+      "cache-control": "max-age=31536000",
+      "content-length": "6081",
+      "server": "nginx"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 42453,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "request_finished",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/30i82jguqd95b.js",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 0
+  },
+  {
+    "ms": 42453,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "request",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/3hdlsz4cn6qtf.js",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 42453,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "response",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/3hdlsz4cn6qtf.js",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "content-encoding": "br",
+      "content-type": "application/x-javascript",
+      "cache-control": "max-age=31536000",
+      "content-length": "9518",
+      "server": "nginx"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 42453,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "request_finished",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/3hdlsz4cn6qtf.js",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 0
+  },
+  {
+    "ms": 42453,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "request",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/1br6qy0924s8g.js",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 42453,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "response",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/1br6qy0924s8g.js",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "content-encoding": "br",
+      "content-type": "application/x-javascript",
+      "cache-control": "max-age=31536000",
+      "content-length": "24030",
+      "server": "nginx"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 42453,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "request_finished",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/1br6qy0924s8g.js",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 0
+  },
+  {
+    "ms": 42453,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "request",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/turbopack-21uthtjcov2na.js",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 42469,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "response",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/turbopack-21uthtjcov2na.js",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "content-encoding": "br",
+      "content-type": "application/x-javascript",
+      "cache-control": "max-age=31536000",
+      "content-length": "5495",
+      "server": "nginx"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 42469,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "request_finished",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/turbopack-21uthtjcov2na.js",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 16
+  },
+  {
+    "ms": 42469,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "request",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/GrmLdrymVZLYHqEJCRk4v/_buildManifest.js",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 42469,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "response",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/GrmLdrymVZLYHqEJCRk4v/_buildManifest.js",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "content-encoding": "br",
+      "content-type": "application/x-javascript",
+      "cache-control": "max-age=31536000",
+      "content-length": "357",
+      "server": "nginx"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 42469,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "request_finished",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/GrmLdrymVZLYHqEJCRk4v/_buildManifest.js",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 0
+  },
+  {
+    "ms": 42469,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "request",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/GrmLdrymVZLYHqEJCRk4v/_ssgManifest.js",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 42469,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "response",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/GrmLdrymVZLYHqEJCRk4v/_ssgManifest.js",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "content-encoding": "br",
+      "content-type": "application/x-javascript",
+      "cache-control": "max-age=31536000",
+      "content-length": "92",
+      "server": "nginx"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 42469,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "request_finished",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/GrmLdrymVZLYHqEJCRk4v/_ssgManifest.js",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 0
+  },
+  {
+    "ms": 42469,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "request",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/GrmLdrymVZLYHqEJCRk4v/_clientMiddlewareManifest.js",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 42469,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "response",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/GrmLdrymVZLYHqEJCRk4v/_clientMiddlewareManifest.js",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "content-encoding": "br",
+      "content-type": "application/x-javascript",
+      "cache-control": "max-age=31536000",
+      "content-length": "59",
+      "server": "nginx"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 42469,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "request_finished",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/GrmLdrymVZLYHqEJCRk4v/_clientMiddlewareManifest.js",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 0
+  },
+  {
+    "ms": 42469,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "request_finished",
+    "url": "https://duckduckgo.com/static-pages/home-error/418.html?bno=84f2&is_tor=0&is_ar=0&is_netp=0",
+    "type": "document",
+    "failure": null,
+    "duration_ms": 172
+  },
+  {
+    "ms": 42469,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "request",
+    "url": "https://duckduckgo.com/country.json",
+    "method": "GET",
+    "type": "xhr",
+    "redirected_from": null
+  },
+  {
+    "ms": 42469,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "response",
+    "url": "https://duckduckgo.com/country.json",
+    "type": "xhr",
+    "status": 200,
+    "headers": {
+      "content-encoding": "br",
+      "content-type": "application/json",
+      "cache-control": "max-age=86400",
+      "server": "nginx"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 42469,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "request_finished",
+    "url": "https://duckduckgo.com/country.json",
+    "type": "xhr",
+    "failure": null,
+    "duration_ms": 0
+  },
+  {
+    "ms": 42547,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "frame_navigation",
+    "url": "https://duckduckgo.com/static-pages/home-error/418.html?bno=84f2&is_tor=0&is_ar=0&is_netp=0",
+    "main": true
+  },
+  {
+    "ms": 42578,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "frame_navigation",
+    "url": "https://duckduckgo.com/static-pages/home-error/418.html?bno=84f2&is_tor=0&is_ar=0&is_netp=0",
+    "main": true
+  },
+  {
+    "ms": 42578,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "request",
+    "url": "https://improving.duckduckgo.com/t/page_home_searchbox_ai_impression?l=en-US&origin=funnel_home_website&app=home-error&_=3965845",
+    "method": "POST",
+    "type": "ping",
+    "redirected_from": null
+  },
+  {
+    "ms": 42594,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "request",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/018qs-lauzj50.js",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 42594,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "response",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/018qs-lauzj50.js",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "content-encoding": "br",
+      "content-type": "application/x-javascript",
+      "cache-control": "max-age=31536000",
+      "content-length": "4642",
+      "server": "nginx"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 42594,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "request_finished",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/018qs-lauzj50.js",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 0
+  },
+  {
+    "ms": 42610,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "request",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/1aqzlor70m8la.css",
+    "method": "GET",
+    "type": "stylesheet",
+    "redirected_from": null
+  },
+  {
+    "ms": 42610,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "response",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/1aqzlor70m8la.css",
+    "type": "stylesheet",
+    "status": 200,
+    "headers": {
+      "content-encoding": "br",
+      "content-type": "text/css",
+      "cache-control": "max-age=31536000",
+      "content-length": "4071",
+      "server": "nginx"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 42610,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "request_finished",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/1aqzlor70m8la.css",
+    "type": "stylesheet",
+    "failure": null,
+    "duration_ms": 0
+  },
+  {
+    "ms": 42610,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "request",
+    "url": "https://improving.duckduckgo.com/t/staticerr_418_onload?l=en-US&origin=funnel_home_website&app=home-error&_=5050895",
+    "method": "POST",
+    "type": "ping",
+    "redirected_from": null
+  },
+  {
+    "ms": 42610,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "request",
+    "url": "https://improving.duckduckgo.com/t/atb_home_error_download_impression?l=en-US&origin=funnel_home_website&app=home-error&_=5722580",
+    "method": "POST",
+    "type": "ping",
+    "redirected_from": null
+  },
+  {
+    "ms": 42625,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "response",
+    "url": "https://improving.duckduckgo.com/t/page_home_searchbox_ai_impression?l=en-US&origin=funnel_home_website&app=home-error&_=3965845",
+    "type": "ping",
+    "status": 200,
+    "headers": {
+      "content-type": "image/gif",
+      "cache-control": "no-cache",
+      "content-length": "43",
+      "server": "nginx"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 42625,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "request_finished",
+    "url": "https://improving.duckduckgo.com/t/page_home_searchbox_ai_impression?l=en-US&origin=funnel_home_website&app=home-error&_=3965845",
+    "type": "ping",
+    "failure": null,
+    "duration_ms": 47
+  },
+  {
+    "ms": 42672,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "response",
+    "url": "https://improving.duckduckgo.com/t/staticerr_418_onload?l=en-US&origin=funnel_home_website&app=home-error&_=5050895",
+    "type": "ping",
+    "status": 200,
+    "headers": {
+      "content-type": "image/gif",
+      "cache-control": "no-cache",
+      "content-length": "43",
+      "server": "nginx"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 42672,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "request_finished",
+    "url": "https://improving.duckduckgo.com/t/staticerr_418_onload?l=en-US&origin=funnel_home_website&app=home-error&_=5050895",
+    "type": "ping",
+    "failure": null,
+    "duration_ms": 62
+  },
+  {
+    "ms": 42719,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "response",
+    "url": "https://improving.duckduckgo.com/t/atb_home_error_download_impression?l=en-US&origin=funnel_home_website&app=home-error&_=5722580",
+    "type": "ping",
+    "status": 200,
+    "headers": {
+      "content-type": "image/gif",
+      "cache-control": "no-cache",
+      "content-length": "43",
+      "server": "nginx"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 42719,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "request_finished",
+    "url": "https://improving.duckduckgo.com/t/atb_home_error_download_impression?l=en-US&origin=funnel_home_website&app=home-error&_=5722580",
+    "type": "ping",
+    "failure": null,
+    "duration_ms": 109
+  },
+  {
+    "ms": 43594,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "request",
+    "url": "https://improving.duckduckgo.com/t/staticerr_418_1sec?l=en-US&origin=funnel_home_website&app=home-error&_=3762683",
+    "method": "POST",
+    "type": "ping",
+    "redirected_from": null
+  },
+  {
+    "ms": 43641,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "response",
+    "url": "https://improving.duckduckgo.com/t/staticerr_418_1sec?l=en-US&origin=funnel_home_website&app=home-error&_=3762683",
+    "type": "ping",
+    "status": 200,
+    "headers": {
+      "content-type": "image/gif",
+      "cache-control": "no-cache",
+      "content-length": "43",
+      "server": "nginx"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 43641,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "request_finished",
+    "url": "https://improving.duckduckgo.com/t/staticerr_418_1sec?l=en-US&origin=funnel_home_website&app=home-error&_=3762683",
+    "type": "ping",
+    "failure": null,
+    "duration_ms": 47
+  },
+  {
+    "ms": 44594,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "request",
+    "url": "https://improving.duckduckgo.com/t/staticerr_418_2sec?l=en-US&origin=funnel_home_website&app=home-error&_=8022059",
+    "method": "POST",
+    "type": "ping",
+    "redirected_from": null
+  },
+  {
+    "ms": 44641,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "response",
+    "url": "https://improving.duckduckgo.com/t/staticerr_418_2sec?l=en-US&origin=funnel_home_website&app=home-error&_=8022059",
+    "type": "ping",
+    "status": 200,
+    "headers": {
+      "content-type": "image/gif",
+      "cache-control": "no-cache",
+      "content-length": "43",
+      "server": "nginx"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 44641,
+    "phase": "chromium-direct-warm_ready-2",
+    "event": "request_finished",
+    "url": "https://improving.duckduckgo.com/t/staticerr_418_2sec?l=en-US&origin=funnel_home_website&app=home-error&_=8022059",
+    "type": "ping",
+    "failure": null,
+    "duration_ms": 47
+  },
+  {
+    "ms": 84094,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "request",
+    "url": "https://duckduckgo.com/?q=aerospace%20engineering",
+    "method": "GET",
+    "type": "document",
+    "redirected_from": null
+  },
+  {
+    "ms": 84094,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "response",
+    "url": "https://duckduckgo.com/?q=aerospace%20engineering",
+    "type": "document",
+    "status": 302,
+    "headers": {
+      "cache-control": "max-age=31536000",
+      "content-length": "138",
+      "content-type": "text/html",
+      "location": "https://duckduckgo.com/static-pages/home-error/418.html?bno=84f2&is_tor=0&is_ar=0&is_netp=0",
+      "server": "nginx"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 84094,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "request_finished",
+    "url": "https://duckduckgo.com/?q=aerospace%20engineering",
+    "type": "document",
+    "failure": null,
+    "duration_ms": 0
+  },
+  {
+    "ms": 84094,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "request",
+    "url": "https://duckduckgo.com/static-pages/home-error/418.html?bno=84f2&is_tor=0&is_ar=0&is_netp=0",
+    "method": "GET",
+    "type": "document",
+    "redirected_from": "https://duckduckgo.com/?q=aerospace%20engineering"
+  },
+  {
+    "ms": 84266,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "response",
+    "url": "https://duckduckgo.com/static-pages/home-error/418.html?bno=84f2&is_tor=0&is_ar=0&is_netp=0",
+    "type": "document",
+    "status": 200,
+    "headers": {
+      "cache-control": "no-cache",
+      "content-encoding": "br",
+      "content-length": "40919",
+      "content-type": "text/html; charset=UTF-8",
+      "server": "nginx"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 84282,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "request",
+    "url": "https://improving.duckduckgo.com/e",
+    "method": "POST",
+    "type": "ping",
+    "redirected_from": null
+  },
+  {
+    "ms": 84282,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "request",
+    "url": "https://improving.duckduckgo.com/t/wide_event_homepage_webvitals?meta.type=web-homepage-webvitals&meta.version=1.0.2&global.platform=Windows&global.type=web&global.sample_rate=1&context.name=homepage&feature.name=webvitals&feature.status=SUCCESS&feature.data.ext.automated=true&feature.data.ext.started_hidden=false&feature.data.ext.nav_type=navigate&feature.data.ext.html_cached=true&feature.data.ext.ttfb_ms=302&feature.data.ext.fcp_ms=384&feature.data.ext.lcp_ms=516&feature.data.ext.cls=0.0129&feature.data.ext.hydrated_ms=459&app.name=static-pages%2Fhome-error&app.version=unknown&app.form_factor=desktop",
+    "method": "POST",
+    "type": "ping",
+    "redirected_from": null
+  },
+  {
+    "ms": 84282,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "request",
+    "url": "https://improving.duckduckgo.com/e",
+    "method": "POST",
+    "type": "ping",
+    "redirected_from": null
+  },
+  {
+    "ms": 84282,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "request",
+    "url": "https://improving.duckduckgo.com/t/wide_event_homepage_search-from-homepage?meta.type=web-homepage-search&meta.version=1.0.0&global.platform=Windows&global.type=web&global.sample_rate=1&context.name=homepage&feature.name=search-from-homepage&feature.status=UNKNOWN&feature.data.ext.duration=41689&feature.status_reason=onPageHide&app.name=static-pages%2Fhome-error&app.version=unknown&app.form_factor=desktop",
+    "method": "POST",
+    "type": "ping",
+    "redirected_from": null
+  },
+  {
+    "ms": 84282,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "request",
+    "url": "https://improving.duckduckgo.com/t/static_webvitals?l=en-US&origin=funnel_home_website&TTFB=302.0000&FCP=384.0000&LCP=516.0000&CLS=0.0129&pathname=%2Fstatic-pages%2Fhome-error%2F418.html&html_cached=true&hydrated=459&app=home-error&_=4592449",
+    "method": "POST",
+    "type": "ping",
+    "redirected_from": null
+  },
+  {
+    "ms": 84282,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "request_failed",
+    "url": "https://improving.duckduckgo.com/t/wide_event_homepage_search-from-homepage?meta.type=web-homepage-search&meta.version=1.0.0&global.platform=Windows&global.type=web&global.sample_rate=1&context.name=homepage&feature.name=search-from-homepage&feature.status=UNKNOWN&feature.data.ext.duration=41689&feature.status_reason=onPageHide&app.name=static-pages%2Fhome-error&app.version=unknown&app.form_factor=desktop",
+    "type": "ping",
+    "failure": "net::ERR_ABORTED",
+    "duration_ms": 0
+  },
+  {
+    "ms": 84282,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "request_failed",
+    "url": "https://improving.duckduckgo.com/e",
+    "type": "ping",
+    "failure": "net::ERR_ABORTED",
+    "duration_ms": 0
+  },
+  {
+    "ms": 84282,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "request_failed",
+    "url": "https://improving.duckduckgo.com/t/wide_event_homepage_webvitals?meta.type=web-homepage-webvitals&meta.version=1.0.2&global.platform=Windows&global.type=web&global.sample_rate=1&context.name=homepage&feature.name=webvitals&feature.status=SUCCESS&feature.data.ext.automated=true&feature.data.ext.started_hidden=false&feature.data.ext.nav_type=navigate&feature.data.ext.html_cached=true&feature.data.ext.ttfb_ms=302&feature.data.ext.fcp_ms=384&feature.data.ext.lcp_ms=516&feature.data.ext.cls=0.0129&feature.data.ext.hydrated_ms=459&app.name=static-pages%2Fhome-error&app.version=unknown&app.form_factor=desktop",
+    "type": "ping",
+    "failure": "net::ERR_ABORTED",
+    "duration_ms": 0
+  },
+  {
+    "ms": 84282,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "request_failed",
+    "url": "https://improving.duckduckgo.com/e",
+    "type": "ping",
+    "failure": "net::ERR_ABORTED",
+    "duration_ms": 0
+  },
+  {
+    "ms": 84282,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "request_failed",
+    "url": "https://improving.duckduckgo.com/t/static_webvitals?l=en-US&origin=funnel_home_website&TTFB=302.0000&FCP=384.0000&LCP=516.0000&CLS=0.0129&pathname=%2Fstatic-pages%2Fhome-error%2F418.html&html_cached=true&hydrated=459&app=home-error&_=4592449",
+    "type": "ping",
+    "failure": "net::ERR_ABORTED",
+    "duration_ms": 0
+  },
+  {
+    "ms": 84282,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "frame_navigation",
+    "url": "https://duckduckgo.com/static-pages/home-error/418.html?bno=84f2&is_tor=0&is_ar=0&is_netp=0",
+    "main": true
+  },
+  {
+    "ms": 84282,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "request",
+    "url": "https://duckduckgo.com/static-assets/font/DuckSansProduct-Regular.woff2",
+    "method": "GET",
+    "type": "font",
+    "redirected_from": null
+  },
+  {
+    "ms": 84282,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "response",
+    "url": "https://duckduckgo.com/static-assets/font/DuckSansProduct-Regular.woff2",
+    "type": "font",
+    "status": 200,
+    "headers": {
+      "content-encoding": "br",
+      "content-type": "font/woff2",
+      "cache-control": "max-age=31536000",
+      "server": "nginx"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 84282,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "request_finished",
+    "url": "https://duckduckgo.com/static-assets/font/DuckSansProduct-Regular.woff2",
+    "type": "font",
+    "failure": null,
+    "duration_ms": 0
+  },
+  {
+    "ms": 84282,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "request",
+    "url": "https://duckduckgo.com/static-assets/font/DuckSansProduct-Bold.woff2",
+    "method": "GET",
+    "type": "font",
+    "redirected_from": null
+  },
+  {
+    "ms": 84282,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "response",
+    "url": "https://duckduckgo.com/static-assets/font/DuckSansProduct-Bold.woff2",
+    "type": "font",
+    "status": 200,
+    "headers": {
+      "content-encoding": "br",
+      "content-type": "font/woff2",
+      "cache-control": "max-age=31536000",
+      "server": "nginx"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 84282,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "request_finished",
+    "url": "https://duckduckgo.com/static-assets/font/DuckSansProduct-Bold.woff2",
+    "type": "font",
+    "failure": null,
+    "duration_ms": 0
+  },
+  {
+    "ms": 84297,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "request",
+    "url": "https://duckduckgo.com/static-assets/font/DuckSansDisplay-Regular.woff2",
+    "method": "GET",
+    "type": "font",
+    "redirected_from": null
+  },
+  {
+    "ms": 84297,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "response",
+    "url": "https://duckduckgo.com/static-assets/font/DuckSansDisplay-Regular.woff2",
+    "type": "font",
+    "status": 200,
+    "headers": {
+      "content-encoding": "br",
+      "content-type": "font/woff2",
+      "cache-control": "max-age=31536000",
+      "server": "nginx"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 84297,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "request_finished",
+    "url": "https://duckduckgo.com/static-assets/font/DuckSansDisplay-Regular.woff2",
+    "type": "font",
+    "failure": null,
+    "duration_ms": 0
+  },
+  {
+    "ms": 84297,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "request",
+    "url": "https://duckduckgo.com/static-assets/font/DuckSansDisplay-Bold.woff2",
+    "method": "GET",
+    "type": "font",
+    "redirected_from": null
+  },
+  {
+    "ms": 84297,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "response",
+    "url": "https://duckduckgo.com/static-assets/font/DuckSansDisplay-Bold.woff2",
+    "type": "font",
+    "status": 200,
+    "headers": {
+      "content-encoding": "br",
+      "content-type": "font/woff2",
+      "cache-control": "max-age=31536000",
+      "server": "nginx"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 84297,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "request_finished",
+    "url": "https://duckduckgo.com/static-assets/font/DuckSansDisplay-Bold.woff2",
+    "type": "font",
+    "failure": null,
+    "duration_ms": 0
+  },
+  {
+    "ms": 84297,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "request",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/0el6m4h1288us.js",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 84297,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "response",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/0el6m4h1288us.js",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "content-encoding": "br",
+      "content-type": "application/x-javascript",
+      "cache-control": "max-age=31536000",
+      "content-length": "13872",
+      "server": "nginx"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 84297,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "request_finished",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/0el6m4h1288us.js",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 0
+  },
+  {
+    "ms": 84297,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "request",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/1ozno-eluw_ye.js",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 84297,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "response",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/1ozno-eluw_ye.js",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "content-encoding": "br",
+      "content-type": "application/x-javascript",
+      "cache-control": "max-age=31536000",
+      "content-length": "14503",
+      "server": "nginx"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 84297,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "request_finished",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/1ozno-eluw_ye.js",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 0
+  },
+  {
+    "ms": 84297,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "request",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/01b9kk0hb6wp4.js",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 84297,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "response",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/01b9kk0hb6wp4.js",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "content-encoding": "br",
+      "content-type": "application/x-javascript",
+      "cache-control": "max-age=31536000",
+      "content-length": "16437",
+      "server": "nginx"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 84297,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "request_finished",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/01b9kk0hb6wp4.js",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 0
+  },
+  {
+    "ms": 84297,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "request",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/2ur1r3swv8mrx.js",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 84297,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "response",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/2ur1r3swv8mrx.js",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "content-encoding": "br",
+      "content-type": "application/x-javascript",
+      "cache-control": "max-age=31536000",
+      "content-length": "81515",
+      "server": "nginx"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 84297,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "request_finished",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/2ur1r3swv8mrx.js",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 0
+  },
+  {
+    "ms": 84297,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "request",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/turbopack-1bywgigy1_p3-.js",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 84297,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "response",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/turbopack-1bywgigy1_p3-.js",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "content-encoding": "br",
+      "content-type": "application/x-javascript",
+      "cache-control": "max-age=31536000",
+      "content-length": "5461",
+      "server": "nginx"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 84297,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "request_finished",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/turbopack-1bywgigy1_p3-.js",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 0
+  },
+  {
+    "ms": 84297,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "request",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/30i82jguqd95b.js",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 84297,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "response",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/30i82jguqd95b.js",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "content-encoding": "br",
+      "content-type": "application/x-javascript",
+      "cache-control": "max-age=31536000",
+      "content-length": "6081",
+      "server": "nginx"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 84297,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "request_finished",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/30i82jguqd95b.js",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 0
+  },
+  {
+    "ms": 84297,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "request",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/3hdlsz4cn6qtf.js",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 84297,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "response",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/3hdlsz4cn6qtf.js",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "content-encoding": "br",
+      "content-type": "application/x-javascript",
+      "cache-control": "max-age=31536000",
+      "content-length": "9518",
+      "server": "nginx"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 84297,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "request_finished",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/3hdlsz4cn6qtf.js",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 0
+  },
+  {
+    "ms": 84297,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "request",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/1br6qy0924s8g.js",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 84297,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "response",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/1br6qy0924s8g.js",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "content-encoding": "br",
+      "content-type": "application/x-javascript",
+      "cache-control": "max-age=31536000",
+      "content-length": "24030",
+      "server": "nginx"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 84297,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "request_finished",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/1br6qy0924s8g.js",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 0
+  },
+  {
+    "ms": 84297,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "request",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/turbopack-21uthtjcov2na.js",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 84297,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "response",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/turbopack-21uthtjcov2na.js",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "content-encoding": "br",
+      "content-type": "application/x-javascript",
+      "cache-control": "max-age=31536000",
+      "content-length": "5495",
+      "server": "nginx"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 84297,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "request_finished",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/turbopack-21uthtjcov2na.js",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 0
+  },
+  {
+    "ms": 84297,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "request",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/GrmLdrymVZLYHqEJCRk4v/_buildManifest.js",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 84297,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "response",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/GrmLdrymVZLYHqEJCRk4v/_buildManifest.js",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "content-encoding": "br",
+      "content-type": "application/x-javascript",
+      "cache-control": "max-age=31536000",
+      "content-length": "357",
+      "server": "nginx"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 84297,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "request_finished",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/GrmLdrymVZLYHqEJCRk4v/_buildManifest.js",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 0
+  },
+  {
+    "ms": 84297,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "request",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/GrmLdrymVZLYHqEJCRk4v/_ssgManifest.js",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 84297,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "response",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/GrmLdrymVZLYHqEJCRk4v/_ssgManifest.js",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "content-encoding": "br",
+      "content-type": "application/x-javascript",
+      "cache-control": "max-age=31536000",
+      "content-length": "92",
+      "server": "nginx"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 84297,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "request_finished",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/GrmLdrymVZLYHqEJCRk4v/_ssgManifest.js",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 0
+  },
+  {
+    "ms": 84297,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "request",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/GrmLdrymVZLYHqEJCRk4v/_clientMiddlewareManifest.js",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 84297,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "response",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/GrmLdrymVZLYHqEJCRk4v/_clientMiddlewareManifest.js",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "content-encoding": "br",
+      "content-type": "application/x-javascript",
+      "cache-control": "max-age=31536000",
+      "content-length": "59",
+      "server": "nginx"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 84297,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "request_finished",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/GrmLdrymVZLYHqEJCRk4v/_clientMiddlewareManifest.js",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 0
+  },
+  {
+    "ms": 84297,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "request_finished",
+    "url": "https://duckduckgo.com/static-pages/home-error/418.html?bno=84f2&is_tor=0&is_ar=0&is_netp=0",
+    "type": "document",
+    "failure": null,
+    "duration_ms": 203
+  },
+  {
+    "ms": 84297,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "request",
+    "url": "https://duckduckgo.com/country.json",
+    "method": "GET",
+    "type": "xhr",
+    "redirected_from": null
+  },
+  {
+    "ms": 84297,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "response",
+    "url": "https://duckduckgo.com/country.json",
+    "type": "xhr",
+    "status": 200,
+    "headers": {
+      "content-encoding": "br",
+      "content-type": "application/json",
+      "cache-control": "max-age=86400",
+      "server": "nginx"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 84313,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "request_finished",
+    "url": "https://duckduckgo.com/country.json",
+    "type": "xhr",
+    "failure": null,
+    "duration_ms": 16
+  },
+  {
+    "ms": 84360,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "frame_navigation",
+    "url": "https://duckduckgo.com/static-pages/home-error/418.html?bno=84f2&is_tor=0&is_ar=0&is_netp=0",
+    "main": true
+  },
+  {
+    "ms": 84375,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "frame_navigation",
+    "url": "https://duckduckgo.com/static-pages/home-error/418.html?bno=84f2&is_tor=0&is_ar=0&is_netp=0",
+    "main": true
+  },
+  {
+    "ms": 84407,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "request",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/018qs-lauzj50.js",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 84407,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "response",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/018qs-lauzj50.js",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "content-encoding": "br",
+      "content-type": "application/x-javascript",
+      "cache-control": "max-age=31536000",
+      "content-length": "4642",
+      "server": "nginx"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 84407,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "request_finished",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/018qs-lauzj50.js",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 0
+  },
+  {
+    "ms": 84407,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "request",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/1aqzlor70m8la.css",
+    "method": "GET",
+    "type": "stylesheet",
+    "redirected_from": null
+  },
+  {
+    "ms": 84407,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "response",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/1aqzlor70m8la.css",
+    "type": "stylesheet",
+    "status": 200,
+    "headers": {
+      "content-encoding": "br",
+      "content-type": "text/css",
+      "cache-control": "max-age=31536000",
+      "content-length": "4071",
+      "server": "nginx"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 84407,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "request_finished",
+    "url": "https://duckduckgo.com/static-pages/home-error/_next/static/chunks/1aqzlor70m8la.css",
+    "type": "stylesheet",
+    "failure": null,
+    "duration_ms": 0
+  },
+  {
+    "ms": 84407,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "request",
+    "url": "https://improving.duckduckgo.com/t/staticerr_418_onload?l=en-US&origin=funnel_home_website&app=home-error&_=841463",
+    "method": "POST",
+    "type": "ping",
+    "redirected_from": null
+  },
+  {
+    "ms": 84407,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "request",
+    "url": "https://improving.duckduckgo.com/t/atb_home_error_download_impression?l=en-US&origin=funnel_home_website&app=home-error&_=2754670",
+    "method": "POST",
+    "type": "ping",
+    "redirected_from": null
+  },
+  {
+    "ms": 84407,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "request",
+    "url": "https://improving.duckduckgo.com/t/page_home_searchbox_ai_impression?l=en-US&origin=funnel_home_website&app=home-error&_=7208617",
+    "method": "POST",
+    "type": "ping",
+    "redirected_from": null
+  },
+  {
+    "ms": 84453,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "response",
+    "url": "https://improving.duckduckgo.com/t/staticerr_418_onload?l=en-US&origin=funnel_home_website&app=home-error&_=841463",
+    "type": "ping",
+    "status": 200,
+    "headers": {
+      "content-type": "image/gif",
+      "cache-control": "no-cache",
+      "content-length": "43",
+      "server": "nginx"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 84453,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "request_finished",
+    "url": "https://improving.duckduckgo.com/t/staticerr_418_onload?l=en-US&origin=funnel_home_website&app=home-error&_=841463",
+    "type": "ping",
+    "failure": null,
+    "duration_ms": 46
+  },
+  {
+    "ms": 84516,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "response",
+    "url": "https://improving.duckduckgo.com/t/atb_home_error_download_impression?l=en-US&origin=funnel_home_website&app=home-error&_=2754670",
+    "type": "ping",
+    "status": 200,
+    "headers": {
+      "content-type": "image/gif",
+      "cache-control": "no-cache",
+      "content-length": "43",
+      "server": "nginx"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 84516,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "request_finished",
+    "url": "https://improving.duckduckgo.com/t/atb_home_error_download_impression?l=en-US&origin=funnel_home_website&app=home-error&_=2754670",
+    "type": "ping",
+    "failure": null,
+    "duration_ms": 109
+  },
+  {
+    "ms": 84516,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "response",
+    "url": "https://improving.duckduckgo.com/t/page_home_searchbox_ai_impression?l=en-US&origin=funnel_home_website&app=home-error&_=7208617",
+    "type": "ping",
+    "status": 200,
+    "headers": {
+      "content-type": "image/gif",
+      "cache-control": "no-cache",
+      "content-length": "43",
+      "server": "nginx"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 84516,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "request_finished",
+    "url": "https://improving.duckduckgo.com/t/page_home_searchbox_ai_impression?l=en-US&origin=funnel_home_website&app=home-error&_=7208617",
+    "type": "ping",
+    "failure": null,
+    "duration_ms": 109
+  },
+  {
+    "ms": 85407,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "request",
+    "url": "https://improving.duckduckgo.com/t/staticerr_418_1sec?l=en-US&origin=funnel_home_website&app=home-error&_=2606157",
+    "method": "POST",
+    "type": "ping",
+    "redirected_from": null
+  },
+  {
+    "ms": 85453,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "response",
+    "url": "https://improving.duckduckgo.com/t/staticerr_418_1sec?l=en-US&origin=funnel_home_website&app=home-error&_=2606157",
+    "type": "ping",
+    "status": 200,
+    "headers": {
+      "content-type": "image/gif",
+      "cache-control": "no-cache",
+      "content-length": "43",
+      "server": "nginx"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 85453,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "request_finished",
+    "url": "https://improving.duckduckgo.com/t/staticerr_418_1sec?l=en-US&origin=funnel_home_website&app=home-error&_=2606157",
+    "type": "ping",
+    "failure": null,
+    "duration_ms": 46
+  },
+  {
+    "ms": 86407,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "request",
+    "url": "https://improving.duckduckgo.com/t/staticerr_418_2sec?l=en-US&origin=funnel_home_website&app=home-error&_=7669688",
+    "method": "POST",
+    "type": "ping",
+    "redirected_from": null
+  },
+  {
+    "ms": 86453,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "response",
+    "url": "https://improving.duckduckgo.com/t/staticerr_418_2sec?l=en-US&origin=funnel_home_website&app=home-error&_=7669688",
+    "type": "ping",
+    "status": 200,
+    "headers": {
+      "content-type": "image/gif",
+      "cache-control": "no-cache",
+      "content-length": "43",
+      "server": "nginx"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 86453,
+    "phase": "chromium-direct-warm_ready-3",
+    "event": "request_finished",
+    "url": "https://improving.duckduckgo.com/t/staticerr_418_2sec?l=en-US&origin=funnel_home_website&app=home-error&_=7669688",
+    "type": "ping",
+    "failure": null,
+    "duration_ms": 46
+  }
+]

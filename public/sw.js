@@ -45,7 +45,15 @@ async function recoverRoute(event,key) {
 }
 self.addEventListener('fetch', event => {
   const url = new URL(event.request.url);
-  if (url.origin !== self.location.origin || !url.pathname.startsWith(prefix)) return;
+  if (url.origin !== self.location.origin) return;
+  // Firefox can lose the controller when an isolated shell navigation falls
+  // through a fetch listener without respondWith(). Keep the original network
+  // response (including COOP/COEP) while explicitly handling shell documents.
+  if (['/', '/index.html'].includes(url.pathname) && navigation(event.request)) {
+    event.respondWith(fetch(event.request));
+    return;
+  }
+  if (!url.pathname.startsWith(prefix)) return;
   event.respondWith((async () => {
     try {
       if (!$scramjetController.shouldRoute(event)) {

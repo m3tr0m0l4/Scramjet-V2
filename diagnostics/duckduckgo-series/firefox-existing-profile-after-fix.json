@@ -1,0 +1,94 @@
+[
+  {
+    "step": 0,
+    "context_type": "reused_temporary_persistent_profile",
+    "tracing": false,
+    "destination": {
+      "url": "http://127.0.0.1:8080/~/sj/nj5ktyzq/rg4qqk96/https%3A%2F%2Fexample.org%2F",
+      "readyState": "complete",
+      "body_length": 991,
+      "navigation": {
+        "name": "http://127.0.0.1:8080/~/sj/nj5ktyzq/rg4qqk96/https%3A%2F%2Fexample.org%2F",
+        "entryType": "navigation",
+        "startTime": 0,
+        "duration": 995.32,
+        "initiatorType": "navigation",
+        "nextHopProtocol": "",
+        "workerStart": 0,
+        "redirectStart": 0,
+        "redirectEnd": 0,
+        "fetchStart": 676.18,
+        "domainLookupStart": 676.18,
+        "domainLookupEnd": 676.18,
+        "connectStart": 676.18,
+        "connectEnd": 676.18,
+        "secureConnectionStart": 0,
+        "requestStart": 676.18,
+        "responseStart": 676.18,
+        "responseEnd": 676.18,
+        "transferSize": 0,
+        "encodedBodySize": 0,
+        "decodedBodySize": 0,
+        "responseStatus": 200,
+        "contentType": "text/html",
+        "serverTiming": [],
+        "unloadEventStart": 0,
+        "unloadEventEnd": 0,
+        "domInteractive": 974.86,
+        "domContentLoadedEventStart": 994,
+        "domContentLoadedEventEnd": 994.4,
+        "domComplete": 994.52,
+        "loadEventStart": 994.52,
+        "loadEventEnd": 995.32,
+        "type": "navigate",
+        "redirectCount": 0
+      }
+    },
+    "outcome": "READY",
+    "state": {
+      "isolated": true,
+      "controller": {
+        "url": "http://127.0.0.1:8080/sw.js",
+        "state": "activated"
+      },
+      "active_registration": "activated",
+      "status": "Frame load finished. If the website is blank or displays an error, check the console.",
+      "go_disabled": false
+    },
+    "elapsed_ms": 2578
+  },
+  {
+    "step": 1,
+    "context_type": "reused_temporary_persistent_profile",
+    "tracing": false,
+    "outcome": "READY",
+    "state": {
+      "isolated": true,
+      "controller": {
+        "url": "http://127.0.0.1:8080/sw.js",
+        "state": "activated"
+      },
+      "active_registration": "activated",
+      "status": "Ready",
+      "go_disabled": false
+    },
+    "elapsed_ms": 531
+  },
+  {
+    "step": 2,
+    "context_type": "reused_temporary_persistent_profile",
+    "tracing": false,
+    "outcome": "READY",
+    "state": {
+      "isolated": true,
+      "controller": {
+        "url": "http://127.0.0.1:8080/sw.js",
+        "state": "activated"
+      },
+      "active_registration": "activated",
+      "status": "Ready",
+      "go_disabled": false
+    },
+    "elapsed_ms": 266
+  }
+]

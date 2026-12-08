@@ -1,0 +1,75 @@
+[
+  {
+    "step": 0,
+    "context_type": "new_temporary_persistent_profile",
+    "tracing": false,
+    "destination": {
+      "url": "http://127.0.0.1:8080/~/sj/e96up3jp/1cpafz4q/https%3A%2F%2Fexample.org%2F",
+      "readyState": "complete",
+      "body_length": 991,
+      "navigation": {
+        "name": "http://127.0.0.1:8080/~/sj/e96up3jp/1cpafz4q/https%3A%2F%2Fexample.org%2F",
+        "entryType": "navigation",
+        "startTime": 0,
+        "duration": 487.08,
+        "initiatorType": "navigation",
+        "nextHopProtocol": "",
+        "workerStart": 0,
+        "redirectStart": 0,
+        "redirectEnd": 0,
+        "fetchStart": 362.86,
+        "domainLookupStart": 362.86,
+        "domainLookupEnd": 362.86,
+        "connectStart": 362.86,
+        "connectEnd": 362.86,
+        "secureConnectionStart": 0,
+        "requestStart": 362.86,
+        "responseStart": 362.86,
+        "responseEnd": 362.86,
+        "transferSize": 0,
+        "encodedBodySize": 0,
+        "decodedBodySize": 0,
+        "responseStatus": 200,
+        "contentType": "text/html",
+        "serverTiming": [],
+        "unloadEventStart": 0,
+        "unloadEventEnd": 0,
+        "domInteractive": 479.4,
+        "domContentLoadedEventStart": 479.46,
+        "domContentLoadedEventEnd": 479.7,
+        "domComplete": 486.6,
+        "loadEventStart": 486.6,
+        "loadEventEnd": 487.08,
+        "type": "navigate",
+        "redirectCount": 0
+      }
+    },
+    "outcome": "READY",
+    "state": {
+      "isolated": true,
+      "controller": {
+        "url": "http://127.0.0.1:8080/sw.js",
+        "state": "activated"
+      },
+      "active_registration": "activated",
+      "status": "Frame load finished. If the website is blank or displays an error, check the console.",
+      "go_disabled": false
+    },
+    "elapsed_ms": 1016
+  },
+  {
+    "step": 1,
+    "context_type": "new_temporary_persistent_profile",
+    "tracing": false,
+    "outcome": "INITIALIZATION_FAILURE",
+    "error": "Page.wait_for_function: Timeout 35000ms exceeded.",
+    "state": {
+      "isolated": true,
+      "controller": null,
+      "active_registration": "activated",
+      "status": "Proxy initialization failed: Service worker did not take control. Reload this page.",
+      "go_disabled": true
+    },
+    "elapsed_ms": 35109
+  }
+]

@@ -1,0 +1,110 @@
+[
+  {
+    "browser": "firefox",
+    "step": 0,
+    "outcome": "CONTROLLED",
+    "state": {
+      "isolated": true,
+      "controller": "activated",
+      "registrations": [
+        {
+          "scope": "http://127.0.0.1:62779/",
+          "active": "activated"
+        }
+      ]
+    },
+    "scramjet": false,
+    "worker_fetch_mode": "forward",
+    "external_requests": false
+  },
+  {
+    "browser": "firefox",
+    "step": 1,
+    "outcome": "CONTROLLED",
+    "state": {
+      "isolated": true,
+      "controller": "activated",
+      "registrations": [
+        {
+          "scope": "http://127.0.0.1:62779/",
+          "active": "activated"
+        }
+      ]
+    },
+    "scramjet": false,
+    "worker_fetch_mode": "forward",
+    "external_requests": false
+  },
+  {
+    "browser": "firefox",
+    "step": 2,
+    "outcome": "CONTROLLED",
+    "state": {
+      "isolated": true,
+      "controller": "activated",
+      "registrations": [
+        {
+          "scope": "http://127.0.0.1:62779/",
+          "active": "activated"
+        }
+      ]
+    },
+    "scramjet": false,
+    "worker_fetch_mode": "forward",
+    "external_requests": false
+  },
+  {
+    "browser": "chromium",
+    "step": 0,
+    "outcome": "CONTROLLED",
+    "state": {
+      "isolated": true,
+      "controller": "activated",
+      "registrations": [
+        {
+          "scope": "http://127.0.0.1:62779/",
+          "active": "activated"
+        }
+      ]
+    },
+    "scramjet": false,
+    "worker_fetch_mode": "forward",
+    "external_requests": false
+  },
+  {
+    "browser": "chromium",
+    "step": 1,
+    "outcome": "CONTROLLED",
+    "state": {
+      "isolated": true,
+      "controller": "activated",
+      "registrations": [
+        {
+          "scope": "http://127.0.0.1:62779/",
+          "active": "activated"
+        }
+      ]
+    },
+    "scramjet": false,
+    "worker_fetch_mode": "forward",
+    "external_requests": false
+  },
+  {
+    "browser": "chromium",
+    "step": 2,
+    "outcome": "CONTROLLED",
+    "state": {
+      "isolated": true,
+      "controller": "activated",
+      "registrations": [
+        {
+          "scope": "http://127.0.0.1:62779/",
+          "active": "activated"
+        }
+      ]
+    },
+    "scramjet": false,
+    "worker_fetch_mode": "forward",
+    "external_requests": false
+  }
+]

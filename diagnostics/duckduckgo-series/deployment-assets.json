@@ -1,0 +1,132 @@
+{
+  "utc": "2026-12-08T05:24:21.634Z",
+  "rows": [
+    {
+      "deployment": "local",
+      "path": "/healthz",
+      "status": 200,
+      "elapsed_ms": 59,
+      "bytes": 34,
+      "sha256": "76fd5163c958a9512ee23bf231c73cc04d889db36656c2b006667ba37c5f6022",
+      "normalized_text_sha256": "76fd5163c958a9512ee23bf231c73cc04d889db36656c2b006667ba37c5f6022",
+      "etag": null
+    },
+    {
+      "deployment": "local",
+      "path": "/app.js",
+      "status": 200,
+      "elapsed_ms": 5,
+      "bytes": 8701,
+      "sha256": "de83c4c97da082d4b5a12b71707bb8d3dbd9f12f651b2046afdea23aae7ae253",
+      "normalized_text_sha256": "cb3bfe06c31e6e4f5ca4b4a19df25041f6863c696338a52730afe0d2538fa61f",
+      "etag": "\"de83c4c97da082d4b5a12b71707bb8d3dbd9f12f651b2046afdea23aae7ae253\""
+    },
+    {
+      "deployment": "local",
+      "path": "/sw.js",
+      "status": 200,
+      "elapsed_ms": 3,
+      "bytes": 3365,
+      "sha256": "8f8cba08cf7153999062d533d3541565090ec6d4a1b2ad807892a8a7328a0485",
+      "normalized_text_sha256": "13e03f57627ef4c3a137ea9b90edf2e3ddbd453fa322ead9d284f7c68802d185",
+      "etag": "\"8f8cba08cf7153999062d533d3541565090ec6d4a1b2ad807892a8a7328a0485\""
+    },
+    {
+      "deployment": "local",
+      "path": "/scram/scramjet.js",
+      "status": 200,
+      "elapsed_ms": 15,
+      "bytes": 227507,
+      "sha256": "e21f60798abfec76db30317422d253a33acfd1fbf290a56f609f3dbdb5a5976c",
+      "normalized_text_sha256": "e21f60798abfec76db30317422d253a33acfd1fbf290a56f609f3dbdb5a5976c",
+      "etag": "\"6f57730b61fef7c974b1445c1a7bc77ee7324ac4ea364c961c8227b1adc65c74\""
+    },
+    {
+      "deployment": "local",
+      "path": "/controller/controller.api.js",
+      "status": 200,
+      "elapsed_ms": 4,
+      "bytes": 25802,
+      "sha256": "7b517399cd6df20ef6d8089adb4c72cb08e53894e34d6a39aead093563478ea4",
+      "normalized_text_sha256": "7b517399cd6df20ef6d8089adb4c72cb08e53894e34d6a39aead093563478ea4",
+      "etag": "\"98083a8304e1fdcb69415d8872687f11581a6d5219eff39fa53adc3601f17ad2\""
+    },
+    {
+      "deployment": "production",
+      "path": "/healthz",
+      "status": 200,
+      "elapsed_ms": 225,
+      "bytes": 34,
+      "sha256": "76fd5163c958a9512ee23bf231c73cc04d889db36656c2b006667ba37c5f6022",
+      "normalized_text_sha256": "76fd5163c958a9512ee23bf231c73cc04d889db36656c2b006667ba37c5f6022",
+      "etag": null
+    },
+    {
+      "deployment": "production",
+      "path": "/app.js",
+      "status": 200,
+      "elapsed_ms": 64,
+      "bytes": 8511,
+      "sha256": "cb3bfe06c31e6e4f5ca4b4a19df25041f6863c696338a52730afe0d2538fa61f",
+      "normalized_text_sha256": "cb3bfe06c31e6e4f5ca4b4a19df25041f6863c696338a52730afe0d2538fa61f",
+      "etag": "\"cb3bfe06c31e6e4f5ca4b4a19df25041f6863c696338a52730afe0d2538fa61f\""
+    },
+    {
+      "deployment": "production",
+      "path": "/sw.js",
+      "status": 200,
+      "elapsed_ms": 65,
+      "bytes": 3294,
+      "sha256": "13e03f57627ef4c3a137ea9b90edf2e3ddbd453fa322ead9d284f7c68802d185",
+      "normalized_text_sha256": "13e03f57627ef4c3a137ea9b90edf2e3ddbd453fa322ead9d284f7c68802d185",
+      "etag": "\"13e03f57627ef4c3a137ea9b90edf2e3ddbd453fa322ead9d284f7c68802d185\""
+    },
+    {
+      "deployment": "production",
+      "path": "/scram/scramjet.js",
+      "status": 200,
+      "elapsed_ms": 131,
+      "bytes": 227507,
+      "sha256": "e21f60798abfec76db30317422d253a33acfd1fbf290a56f609f3dbdb5a5976c",
+      "normalized_text_sha256": "e21f60798abfec76db30317422d253a33acfd1fbf290a56f609f3dbdb5a5976c",
+      "etag": "\"163792512a6b65976682d23870634dac5d5db0abc7015cd9cc7e65fa0f4cb072\""
+    },
+    {
+      "deployment": "production",
+      "path": "/controller/controller.api.js",
+      "status": 200,
+      "elapsed_ms": 72,
+      "bytes": 25802,
+      "sha256": "7b517399cd6df20ef6d8089adb4c72cb08e53894e34d6a39aead093563478ea4",
+      "normalized_text_sha256": "7b517399cd6df20ef6d8089adb4c72cb08e53894e34d6a39aead093563478ea4",
+      "etag": "\"7614d8ed01ac362f18f8d76c385bb51d4eee7c80637a325f0e2ba6c0c47415fa\""
+    }
+  ],
+  "comparisons": [
+    {
+      "path": "/healthz",
+      "identical": true,
+      "identical_after_line_ending_normalization": true
+    },
+    {
+      "path": "/app.js",
+      "identical": false,
+      "identical_after_line_ending_normalization": true
+    },
+    {
+      "path": "/sw.js",
+      "identical": false,
+      "identical_after_line_ending_normalization": true
+    },
+    {
+      "path": "/scram/scramjet.js",
+      "identical": true,
+      "identical_after_line_ending_normalization": true
+    },
+    {
+      "path": "/controller/controller.api.js",
+      "identical": true,
+      "identical_after_line_ending_normalization": true
+    }
+  ]
+}

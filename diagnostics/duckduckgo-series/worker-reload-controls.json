@@ -1,0 +1,468 @@
+[
+  {
+    "browser": "firefox",
+    "deployment": "local",
+    "step": 0,
+    "operation": "initial_known_good",
+    "tracing": false,
+    "http_status": 200,
+    "destination": {
+      "url": "http://127.0.0.1:8080/~/sj/dttrufmr/33596cyk/https%3A%2F%2Fexample.org%2F",
+      "readyState": "complete",
+      "body_length": 991,
+      "navigation": {
+        "name": "http://127.0.0.1:8080/~/sj/dttrufmr/33596cyk/https%3A%2F%2Fexample.org%2F",
+        "entryType": "navigation",
+        "startTime": 0,
+        "duration": 502.38,
+        "initiatorType": "navigation",
+        "nextHopProtocol": "",
+        "workerStart": 0,
+        "redirectStart": 0,
+        "redirectEnd": 0,
+        "fetchStart": 386.6,
+        "domainLookupStart": 386.6,
+        "domainLookupEnd": 386.6,
+        "connectStart": 386.6,
+        "connectEnd": 386.6,
+        "secureConnectionStart": 0,
+        "requestStart": 386.6,
+        "responseStart": 386.6,
+        "responseEnd": 386.6,
+        "transferSize": 0,
+        "encodedBodySize": 0,
+        "decodedBodySize": 0,
+        "responseStatus": 200,
+        "contentType": "text/html",
+        "serverTiming": [],
+        "unloadEventStart": 0,
+        "unloadEventEnd": 0,
+        "domInteractive": 496.02,
+        "domContentLoadedEventStart": 496.08,
+        "domContentLoadedEventEnd": 496.32,
+        "domComplete": 501.82,
+        "loadEventStart": 501.82,
+        "loadEventEnd": 502.38,
+        "type": "navigate",
+        "redirectCount": 0
+      }
+    },
+    "outcome": "READY",
+    "state": {
+      "isolated": true,
+      "controller": {
+        "url": "http://127.0.0.1:8080/sw.js",
+        "state": "activated"
+      },
+      "registrations": [
+        {
+          "scope": "http://127.0.0.1:8080/",
+          "active": "activated",
+          "waiting": null,
+          "installing": null
+        }
+      ],
+      "status": "Frame load finished. If the website is blank or displays an error, check the console.",
+      "go_disabled": false
+    },
+    "elapsed_ms": 1266,
+    "console_errors": []
+  },
+  {
+    "browser": "firefox",
+    "deployment": "local",
+    "step": 1,
+    "operation": "ordinary_shell_reload",
+    "tracing": false,
+    "http_status": 200,
+    "outcome": "INITIALIZATION_FAILURE",
+    "error": "Page.wait_for_function: Timeout 35000ms exceeded.",
+    "state": {
+      "isolated": true,
+      "controller": null,
+      "registrations": [
+        {
+          "scope": "http://127.0.0.1:8080/",
+          "active": "activated",
+          "waiting": null,
+          "installing": null
+        }
+      ],
+      "status": "Proxy initialization failed: Service worker did not take control. Reload this page.",
+      "go_disabled": true
+    },
+    "elapsed_ms": 35157,
+    "console_errors": [
+      "Proxy initialization failed: Error"
+    ]
+  },
+  {
+    "browser": "firefox",
+    "deployment": "production",
+    "step": 0,
+    "operation": "initial_known_good",
+    "tracing": false,
+    "http_status": 200,
+    "destination": {
+      "url": "https://scramjet-v2-a21w.onrender.com/~/sj/4yzacs0v/euuwgnr1/https%3A%2F%2Fexample.org%2F",
+      "readyState": "complete",
+      "body_length": 991,
+      "navigation": {
+        "name": "https://scramjet-v2-a21w.onrender.com/~/sj/4yzacs0v/euuwgnr1/https%3A%2F%2Fexample.org%2F",
+        "entryType": "navigation",
+        "startTime": 0,
+        "duration": 951.12,
+        "initiatorType": "navigation",
+        "nextHopProtocol": "",
+        "workerStart": 0,
+        "redirectStart": 0,
+        "redirectEnd": 0,
+        "fetchStart": 754.78,
+        "domainLookupStart": 754.78,
+        "domainLookupEnd": 754.78,
+        "connectStart": 754.78,
+        "connectEnd": 754.78,
+        "secureConnectionStart": 754.78,
+        "requestStart": 754.78,
+        "responseStart": 754.78,
+        "responseEnd": 754.78,
+        "transferSize": 0,
+        "encodedBodySize": 0,
+        "decodedBodySize": 0,
+        "responseStatus": 200,
+        "contentType": "text/html",
+        "serverTiming": [],
+        "unloadEventStart": 0,
+        "unloadEventEnd": 0,
+        "domInteractive": 943.48,
+        "domContentLoadedEventStart": 950.14,
+        "domContentLoadedEventEnd": 950.48,
+        "domComplete": 950.56,
+        "loadEventStart": 950.56,
+        "loadEventEnd": 951.12,
+        "type": "navigate",
+        "redirectCount": 0
+      }
+    },
+    "outcome": "READY",
+    "state": {
+      "isolated": true,
+      "controller": {
+        "url": "https://scramjet-v2-a21w.onrender.com/sw.js",
+        "state": "activated"
+      },
+      "registrations": [
+        {
+          "scope": "https://scramjet-v2-a21w.onrender.com/",
+          "active": "activated",
+          "waiting": null,
+          "installing": null
+        }
+      ],
+      "status": "Frame load finished. If the website is blank or displays an error, check the console.",
+      "go_disabled": false
+    },
+    "elapsed_ms": 2062,
+    "console_errors": []
+  },
+  {
+    "browser": "firefox",
+    "deployment": "production",
+    "step": 1,
+    "operation": "ordinary_shell_reload",
+    "tracing": false,
+    "http_status": 200,
+    "outcome": "INITIALIZATION_FAILURE",
+    "error": "Page.wait_for_function: Timeout 35000ms exceeded.",
+    "state": {
+      "isolated": true,
+      "controller": null,
+      "registrations": [
+        {
+          "scope": "https://scramjet-v2-a21w.onrender.com/",
+          "active": "activated",
+          "waiting": null,
+          "installing": null
+        }
+      ],
+      "status": "Proxy initialization failed: Service worker did not take control. Reload this page.",
+      "go_disabled": true
+    },
+    "elapsed_ms": 35390,
+    "console_errors": [
+      "Proxy initialization failed: Error"
+    ]
+  },
+  {
+    "browser": "chromium",
+    "deployment": "local",
+    "step": 0,
+    "operation": "initial_known_good",
+    "tracing": false,
+    "http_status": 200,
+    "destination": {
+      "url": "http://127.0.0.1:8080/~/sj/keijrjj1/f3xhyxkk/https%3A%2F%2Fexample.org%2F",
+      "readyState": "complete",
+      "body_length": 991,
+      "navigation": {
+        "name": "http://127.0.0.1:8080/~/sj/keijrjj1/f3xhyxkk/https%3A%2F%2Fexample.org%2F",
+        "entryType": "navigation",
+        "startTime": 0,
+        "duration": 314.5600000023842,
+        "initiatorType": "navigation",
+        "deliveryType": "cache",
+        "nextHopProtocol": "",
+        "renderBlockingStatus": "non-blocking",
+        "contentEncoding": "br",
+        "workerStart": 0.9350000023841858,
+        "workerRouterEvaluationStart": 0,
+        "workerCacheLookupStart": 0,
+        "workerMatchedSourceType": "",
+        "workerFinalSourceType": "",
+        "redirectStart": 0,
+        "redirectEnd": 0,
+        "fetchStart": 1.2049999982118607,
+        "domainLookupStart": 1.2049999982118607,
+        "domainLookupEnd": 1.2049999982118607,
+        "connectStart": 1.2049999982118607,
+        "secureConnectionStart": 0,
+        "connectEnd": 1.2049999982118607,
+        "requestStart": 1.2049999982118607,
+        "responseStart": 190.85500000417233,
+        "firstInterimResponseStart": 190.85500000417233,
+        "finalResponseHeadersStart": 0,
+        "responseEnd": 193.6550000011921,
+        "transferSize": 0,
+        "encodedBodySize": 4601,
+        "decodedBodySize": 4601,
+        "responseStatus": 200,
+        "serverTiming": [],
+        "unloadEventStart": 0,
+        "unloadEventEnd": 0,
+        "domInteractive": 313.83500000089407,
+        "domContentLoadedEventStart": 313.8400000035763,
+        "domContentLoadedEventEnd": 313.875,
+        "domComplete": 314.55000000447035,
+        "loadEventStart": 314.5600000023842,
+        "loadEventEnd": 314.5600000023842,
+        "type": "navigate",
+        "redirectCount": 0,
+        "activationStart": 0,
+        "criticalCHRestart": 0,
+        "notRestoredReasons": null
+      }
+    },
+    "outcome": "READY",
+    "state": {
+      "isolated": true,
+      "controller": {
+        "url": "http://127.0.0.1:8080/sw.js",
+        "state": "activated"
+      },
+      "registrations": [
+        {
+          "scope": "http://127.0.0.1:8080/",
+          "active": "activated",
+          "waiting": null,
+          "installing": null
+        }
+      ],
+      "status": "Frame load finished. If the website is blank or displays an error, check the console.",
+      "go_disabled": false
+    },
+    "elapsed_ms": 563,
+    "console_errors": []
+  },
+  {
+    "browser": "chromium",
+    "deployment": "local",
+    "step": 1,
+    "operation": "ordinary_shell_reload",
+    "tracing": false,
+    "http_status": 200,
+    "outcome": "READY",
+    "state": {
+      "isolated": true,
+      "controller": {
+        "url": "http://127.0.0.1:8080/sw.js",
+        "state": "activated"
+      },
+      "registrations": [
+        {
+          "scope": "http://127.0.0.1:8080/",
+          "active": "activated",
+          "waiting": null,
+          "installing": null
+        }
+      ],
+      "status": "Ready",
+      "go_disabled": false
+    },
+    "elapsed_ms": 125,
+    "console_errors": []
+  },
+  {
+    "browser": "chromium",
+    "deployment": "local",
+    "step": 2,
+    "operation": "ordinary_shell_reload",
+    "tracing": false,
+    "http_status": 200,
+    "outcome": "READY",
+    "state": {
+      "isolated": true,
+      "controller": {
+        "url": "http://127.0.0.1:8080/sw.js",
+        "state": "activated"
+      },
+      "registrations": [
+        {
+          "scope": "http://127.0.0.1:8080/",
+          "active": "activated",
+          "waiting": null,
+          "installing": null
+        }
+      ],
+      "status": "Ready",
+      "go_disabled": false
+    },
+    "elapsed_ms": 94,
+    "console_errors": []
+  },
+  {
+    "browser": "chromium",
+    "deployment": "production",
+    "step": 0,
+    "operation": "initial_known_good",
+    "tracing": false,
+    "http_status": 200,
+    "destination": {
+      "url": "https://scramjet-v2-a21w.onrender.com/~/sj/24a80qhb/fbu8fis8/https%3A%2F%2Fexample.org%2F",
+      "readyState": "complete",
+      "body_length": 991,
+      "navigation": {
+        "name": "https://scramjet-v2-a21w.onrender.com/~/sj/24a80qhb/fbu8fis8/https%3A%2F%2Fexample.org%2F",
+        "entryType": "navigation",
+        "startTime": 0,
+        "duration": 596.1450000032783,
+        "initiatorType": "navigation",
+        "deliveryType": "cache",
+        "nextHopProtocol": "",
+        "renderBlockingStatus": "non-blocking",
+        "contentEncoding": "br",
+        "workerStart": 1.530000001192093,
+        "workerRouterEvaluationStart": 0,
+        "workerCacheLookupStart": 0,
+        "workerMatchedSourceType": "",
+        "workerFinalSourceType": "",
+        "redirectStart": 0,
+        "redirectEnd": 0,
+        "fetchStart": 1.9500000029802322,
+        "domainLookupStart": 1.9500000029802322,
+        "domainLookupEnd": 1.9500000029802322,
+        "connectStart": 1.9500000029802322,
+        "secureConnectionStart": 1.9500000029802322,
+        "connectEnd": 1.9500000029802322,
+        "requestStart": 1.9500000029802322,
+        "responseStart": 430.195000000298,
+        "firstInterimResponseStart": 430.195000000298,
+        "finalResponseHeadersStart": 0,
+        "responseEnd": 432.9750000014901,
+        "transferSize": 0,
+        "encodedBodySize": 4677,
+        "decodedBodySize": 4677,
+        "responseStatus": 200,
+        "serverTiming": [],
+        "unloadEventStart": 0,
+        "unloadEventEnd": 0,
+        "domInteractive": 596.0900000035763,
+        "domContentLoadedEventStart": 596.0900000035763,
+        "domContentLoadedEventEnd": 596.125,
+        "domComplete": 596.1450000032783,
+        "loadEventStart": 596.1450000032783,
+        "loadEventEnd": 596.1450000032783,
+        "type": "navigate",
+        "redirectCount": 0,
+        "activationStart": 0,
+        "criticalCHRestart": 0,
+        "notRestoredReasons": null
+      }
+    },
+    "outcome": "READY",
+    "state": {
+      "isolated": true,
+      "controller": {
+        "url": "https://scramjet-v2-a21w.onrender.com/sw.js",
+        "state": "activated"
+      },
+      "registrations": [
+        {
+          "scope": "https://scramjet-v2-a21w.onrender.com/",
+          "active": "activated",
+          "waiting": null,
+          "installing": null
+        }
+      ],
+      "status": "Frame load finished. If the website is blank or displays an error, check the console.",
+      "go_disabled": false
+    },
+    "elapsed_ms": 1453,
+    "console_errors": []
+  },
+  {
+    "browser": "chromium",
+    "deployment": "production",
+    "step": 1,
+    "operation": "ordinary_shell_reload",
+    "tracing": false,
+    "http_status": 200,
+    "outcome": "READY",
+    "state": {
+      "isolated": true,
+      "controller": {
+        "url": "https://scramjet-v2-a21w.onrender.com/sw.js",
+        "state": "activated"
+      },
+      "registrations": [
+        {
+          "scope": "https://scramjet-v2-a21w.onrender.com/",
+          "active": "activated",
+          "waiting": null,
+          "installing": null
+        }
+      ],
+      "status": "Ready",
+      "go_disabled": false
+    },
+    "elapsed_ms": 313,
+    "console_errors": []
+  },
+  {
+    "browser": "chromium",
+    "deployment": "production",
+    "step": 2,
+    "operation": "ordinary_shell_reload",
+    "tracing": false,
+    "http_status": 200,
+    "outcome": "READY",
+    "state": {
+      "isolated": true,
+      "controller": {
+        "url": "https://scramjet-v2-a21w.onrender.com/sw.js",
+        "state": "activated"
+      },
+      "registrations": [
+        {
+          "scope": "https://scramjet-v2-a21w.onrender.com/",
+          "active": "activated",
+          "waiting": null,
+          "installing": null
+        }
+      ],
+      "status": "Ready",
+      "go_disabled": false
+    },
+    "elapsed_ms": 360,
+    "console_errors": []
+  }
+]

@@ -1,4 +1,5 @@
-// Real TLS and HTTP through Wisp v1. Also accepts a deployed HTTPS origin.
+// Real TLS and HTTP through Wisp v1. Optional args: origin, hostname,
+// --handshake-only. The default remains the IANA HTTPS regression test.
 import assert from 'node:assert/strict';
 import { once } from 'node:events';
 import { createRequire } from 'node:module';
@@ -9,7 +10,8 @@ import { loadRuntime } from '../src/runtime.mjs';
 
 const require = createRequire(import.meta.url);
 const WebSocket = createRequire(require.resolve('@mercuryworkshop/wisp-js/server'))('ws');
-const target = 'www.iana.org';
+const target = process.argv[3] ?? 'www.iana.org';
+const handshakeOnly = process.argv.includes('--handshake-only');
 let server, ws, tunnel, tls;
 const deadline = setTimeout(() => {
   console.error('Wisp TLS test timed out');
@@ -63,14 +65,18 @@ try {
   await once(tls, 'secureConnect');
   assert.ok(tls.authorized);
   console.log('Verified destination TLS: ' + tls.getProtocol());
-  const chunks = [];
-  tls.on('data', chunk => chunks.push(chunk));
-  tls.write('GET /domains/reserved HTTP/1.1\r\nHost: www.iana.org\r\nConnection: close\r\n\r\n');
-  await once(tls, 'end');
-  const response = Buffer.concat(chunks).toString('utf8');
-  assert.match(response, /^HTTP\/1\.[01] 200\b/);
-  assert.match(response, /IANA-managed Reserved Domains/i);
-  console.log('PASS: HTTPS IANA reserved domains via real Wisp tunnel');
+  if (handshakeOnly) {
+    console.log('PASS: verified TLS handshake via real Wisp tunnel to ' + target);
+  } else {
+    const chunks = [];
+    tls.on('data', chunk => chunks.push(chunk));
+    tls.write('GET /domains/reserved HTTP/1.1\r\nHost: www.iana.org\r\nConnection: close\r\n\r\n');
+    await once(tls, 'end');
+    const response = Buffer.concat(chunks).toString('utf8');
+    assert.match(response, /^HTTP\/1\.[01] 200\b/);
+    assert.match(response, /IANA-managed Reserved Domains/i);
+    console.log('PASS: HTTPS IANA reserved domains via real Wisp tunnel');
+  }
 } finally {
   clearTimeout(deadline);
   tls?.destroy();
