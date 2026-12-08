@@ -1,0 +1,19 @@
+# Provenance: exact selected lines from the user's Render application Logs view,
+# pasted into this investigation on December 7 Pacific / December 8 UTC, 2026.
+# This is the deployed baseline, BEFORE the managed TCP adapter in this change.
+2026-12-08T05:23:59.644843884Z [2026/12/08 - 05:23:59] info: (e100568c) opening new TCP stream to duckduckgo.com:443
+2026-12-08T05:25:20.840615804Z [wisp] socket closed; active=1
+2026-12-08T05:25:20.841260401Z [2026/12/08 - 05:25:20] info: (e100568c) wisp connection closed
+2026-12-08T05:26:15.022107484Z [2026/12/08 - 05:26:15] warn: tcp stream to duckduckgo.com ended with error - Error: connect ETIMEDOUT 52.250.42.157:443
+2026-12-08T05:26:15.022212839Z [2026/12/08 - 05:26:15] warn: (e100568c) creating a stream to duckduckgo.com:443 failed - undefined
+2026-12-08T05:43:14.512389236Z [2026/12/08 - 05:43:14] info: (8d4b6766) opening new TCP stream to duckduckgo.com:443
+2026-12-08T05:45:30.093677911Z [2026/12/08 - 05:45:30] warn: tcp stream to duckduckgo.com ended with error - Error: connect ETIMEDOUT 52.250.42.157:443
+2026-12-08T05:45:30.093759274Z [2026/12/08 - 05:45:30] warn: (8d4b6766) creating a stream to duckduckgo.com:443 failed - undefined
+2026-12-08T05:45:30.093765295Z [2026/12/08 - 05:45:30] info: (8d4b6766) closing stream to duckduckgo.com for reason 3
+2026-12-08T05:57:41.384436495Z [2026/12/08 - 05:57:41] info: (1bc11b3b) opening new TCP stream to www.iana.org:443
+2026-12-08T05:57:41.507525873Z [2026/12/08 - 05:57:41] info: (1bc11b3b) closing stream to www.iana.org for reason 2
+2026-12-08T05:57:41.961710215Z [2026/12/08 - 05:57:41] info: (215e055e) opening new TCP stream to duckduckgo.com:443
+2026-12-08T05:58:31.73546313Z [wisp] socket closed; active=0
+2026-12-08T05:58:31.736147808Z [2026/12/08 - 05:58:31] info: (215e055e) wisp connection closed
+2026-12-08T05:59:58.444681383Z [2026/12/08 - 05:59:58] warn: tcp stream to duckduckgo.com ended with error - Error: connect ETIMEDOUT 52.250.42.157:443
+2026-12-08T05:59:58.444789237Z [2026/12/08 - 05:59:58] warn: (215e055e) creating a stream to duckduckgo.com:443 failed - undefined

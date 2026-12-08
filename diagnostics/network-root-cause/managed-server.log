@@ -1,0 +1,912 @@
+{"component":"wisp-network","utc":"2026-12-08T06:12:05.881Z","event":"configuration","dns_timeout_ms":5000,"tcp_connect_timeout_ms":10000,"node":"v22.23.5"}
+Scramjet 2.1.0 listening on 8080
+[wisp] upgrade dispatched; active=1; rssMiB=53
+{"component":"wisp-network","utc":"2026-12-08T06:12:37.801Z","connection_id":"af740005-5ba2-44dd-a8bb-291c0427ba00","event":"wisp.upgrade"}
+[2026/12/08 - 06:12:37] info: new connection on /wisp/ from 127.0.0.1 (origin: http://127.0.0.1:8080)
+[2026/12/08 - 06:12:37] info: setting up new wisp v1 connection with id 930512c6
+[2026/12/08 - 06:12:37] info: (930512c6) opening new TCP stream to duckduckgo.com:443
+{"component":"wisp-network","utc":"2026-12-08T06:12:37.814Z","connection_id":"af740005-5ba2-44dd-a8bb-291c0427ba00","event":"stream.created","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":0}
+{"component":"wisp-network","utc":"2026-12-08T06:12:37.819Z","event":"dns.system.start","hostname":"duckduckgo.com"}
+{"component":"wisp-network","utc":"2026-12-08T06:12:37.834Z","event":"dns.system.complete","hostname":"duckduckgo.com","address":"52.250.42.157","family":4,"elapsed_ms":15}
+{"component":"wisp-network","utc":"2026-12-08T06:12:37.836Z","connection_id":"af740005-5ba2-44dd-a8bb-291c0427ba00","event":"dns.start","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":23}
+{"component":"wisp-network","utc":"2026-12-08T06:12:37.836Z","connection_id":"af740005-5ba2-44dd-a8bb-291c0427ba00","event":"dns.complete","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":23,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:12:37.837Z","connection_id":"af740005-5ba2-44dd-a8bb-291c0427ba00","event":"tcp.connecting","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":23,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:12:37.894Z","connection_id":"af740005-5ba2-44dd-a8bb-291c0427ba00","event":"tcp.connected","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":80,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:12:37.895Z","connection_id":"af740005-5ba2-44dd-a8bb-291c0427ba00","event":"tcp.first_send","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":81,"bytes":1591}
+{"component":"wisp-network","utc":"2026-12-08T06:12:37.946Z","connection_id":"af740005-5ba2-44dd-a8bb-291c0427ba00","event":"tcp.first_receive","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":132,"bytes":3155}
+[wisp] socket closed; active=0
+{"component":"wisp-network","utc":"2026-12-08T06:12:37.959Z","connection_id":"af740005-5ba2-44dd-a8bb-291c0427ba00","event":"wisp.closed","pending_sockets":1}
+{"component":"wisp-network","utc":"2026-12-08T06:12:37.959Z","connection_id":"af740005-5ba2-44dd-a8bb-291c0427ba00","event":"stream.cancel_or_close","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":145,"connected":true,"sent_bytes":1671,"received_bytes":5579}
+[2026/12/08 - 06:12:37] info: (930512c6) closing stream to duckduckgo.com for reason 2
+[2026/12/08 - 06:12:37] info: (930512c6) wisp connection closed
+{"component":"wisp-network","utc":"2026-12-08T06:12:37.961Z","connection_id":"af740005-5ba2-44dd-a8bb-291c0427ba00","event":"tcp.closed","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":148,"had_error":false,"sent_bytes":1671,"received_bytes":5579,"queued_chunks":0}
+[wisp] upgrade dispatched; active=1; rssMiB=54
+{"component":"wisp-network","utc":"2026-12-08T06:12:38.090Z","connection_id":"4c8dc8f9-9395-4600-a5d2-36c5db9bb0d5","event":"wisp.upgrade"}
+[2026/12/08 - 06:12:38] info: new connection on /wisp/ from 127.0.0.1 (origin: http://127.0.0.1:8080)
+[2026/12/08 - 06:12:38] info: setting up new wisp v1 connection with id 165625ae
+[2026/12/08 - 06:12:38] info: (165625ae) opening new TCP stream to www.iana.org:443
+{"component":"wisp-network","utc":"2026-12-08T06:12:38.095Z","connection_id":"4c8dc8f9-9395-4600-a5d2-36c5db9bb0d5","event":"stream.created","socket_id":1,"hostname":"www.iana.org","port":443,"elapsed_ms":0}
+{"component":"wisp-network","utc":"2026-12-08T06:12:38.096Z","event":"dns.system.start","hostname":"www.iana.org"}
+{"component":"wisp-network","utc":"2026-12-08T06:12:38.109Z","event":"dns.system.complete","hostname":"www.iana.org","address":"104.18.24.232","family":4,"elapsed_ms":13}
+{"component":"wisp-network","utc":"2026-12-08T06:12:38.110Z","connection_id":"4c8dc8f9-9395-4600-a5d2-36c5db9bb0d5","event":"dns.start","socket_id":1,"hostname":"www.iana.org","port":443,"elapsed_ms":14}
+{"component":"wisp-network","utc":"2026-12-08T06:12:38.110Z","connection_id":"4c8dc8f9-9395-4600-a5d2-36c5db9bb0d5","event":"dns.complete","socket_id":1,"hostname":"www.iana.org","port":443,"elapsed_ms":15,"address":"104.18.24.232","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:12:38.110Z","connection_id":"4c8dc8f9-9395-4600-a5d2-36c5db9bb0d5","event":"tcp.connecting","socket_id":1,"hostname":"www.iana.org","port":443,"elapsed_ms":15,"address":"104.18.24.232","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:12:38.119Z","connection_id":"4c8dc8f9-9395-4600-a5d2-36c5db9bb0d5","event":"tcp.connected","socket_id":1,"hostname":"www.iana.org","port":443,"elapsed_ms":24,"address":"104.18.24.232","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:12:38.120Z","connection_id":"4c8dc8f9-9395-4600-a5d2-36c5db9bb0d5","event":"tcp.first_send","socket_id":1,"hostname":"www.iana.org","port":443,"elapsed_ms":25,"bytes":1589}
+{"component":"wisp-network","utc":"2026-12-08T06:12:38.133Z","connection_id":"4c8dc8f9-9395-4600-a5d2-36c5db9bb0d5","event":"tcp.first_receive","socket_id":1,"hostname":"www.iana.org","port":443,"elapsed_ms":38,"bytes":3865}
+[2026/12/08 - 06:12:38] info: (165625ae) closing stream to www.iana.org for reason 2
+{"component":"wisp-network","utc":"2026-12-08T06:12:38.210Z","connection_id":"4c8dc8f9-9395-4600-a5d2-36c5db9bb0d5","event":"stream.cancel_or_close","socket_id":1,"hostname":"www.iana.org","port":443,"elapsed_ms":114,"connected":true,"sent_bytes":1764,"received_bytes":14141}
+{"component":"wisp-network","utc":"2026-12-08T06:12:38.210Z","connection_id":"4c8dc8f9-9395-4600-a5d2-36c5db9bb0d5","event":"tcp.closed","socket_id":1,"hostname":"www.iana.org","port":443,"elapsed_ms":115,"had_error":false,"sent_bytes":1764,"received_bytes":14141,"queued_chunks":0}
+[wisp] socket error: ECONNRESET
+[wisp] socket closed; active=0
+{"component":"wisp-network","utc":"2026-12-08T06:12:38.211Z","connection_id":"4c8dc8f9-9395-4600-a5d2-36c5db9bb0d5","event":"wisp.closed","pending_sockets":0}
+[2026/12/08 - 06:12:38] info: (165625ae) wisp connection closed
+[wisp] upgrade dispatched; active=1; rssMiB=54
+{"component":"wisp-network","utc":"2026-12-08T06:15:35.813Z","connection_id":"3d298463-b080-43bc-98f5-0c2704132812","event":"wisp.upgrade"}
+[2026/12/08 - 06:15:35] info: new connection on /wisp/ from 127.0.0.1 (origin: http://127.0.0.1:8080)
+[2026/12/08 - 06:15:35] info: setting up new wisp v1 connection with id 4cd479f9
+[2026/12/08 - 06:15:35] info: (4cd479f9) opening new TCP stream to duckduckgo.com:443
+{"component":"wisp-network","utc":"2026-12-08T06:15:35.817Z","connection_id":"3d298463-b080-43bc-98f5-0c2704132812","event":"stream.created","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":0}
+{"component":"wisp-network","utc":"2026-12-08T06:15:35.817Z","event":"dns.system.start","hostname":"duckduckgo.com"}
+{"component":"wisp-network","utc":"2026-12-08T06:15:35.826Z","event":"dns.system.complete","hostname":"duckduckgo.com","address":"52.250.42.157","family":4,"elapsed_ms":9}
+{"component":"wisp-network","utc":"2026-12-08T06:15:35.827Z","connection_id":"3d298463-b080-43bc-98f5-0c2704132812","event":"dns.start","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":9}
+{"component":"wisp-network","utc":"2026-12-08T06:15:35.827Z","connection_id":"3d298463-b080-43bc-98f5-0c2704132812","event":"dns.complete","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":9,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:15:35.827Z","connection_id":"3d298463-b080-43bc-98f5-0c2704132812","event":"tcp.connecting","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":10,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:15:35.883Z","connection_id":"3d298463-b080-43bc-98f5-0c2704132812","event":"tcp.connected","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":66,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:15:35.883Z","connection_id":"3d298463-b080-43bc-98f5-0c2704132812","event":"tcp.first_send","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":66,"bytes":1591}
+{"component":"wisp-network","utc":"2026-12-08T06:15:35.935Z","connection_id":"3d298463-b080-43bc-98f5-0c2704132812","event":"tcp.first_receive","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":117,"bytes":2048}
+[wisp] socket closed; active=0
+{"component":"wisp-network","utc":"2026-12-08T06:15:35.946Z","connection_id":"3d298463-b080-43bc-98f5-0c2704132812","event":"wisp.closed","pending_sockets":1}
+{"component":"wisp-network","utc":"2026-12-08T06:15:35.946Z","connection_id":"3d298463-b080-43bc-98f5-0c2704132812","event":"stream.cancel_or_close","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":128,"connected":true,"sent_bytes":1671,"received_bytes":5579}
+[2026/12/08 - 06:15:35] info: (4cd479f9) closing stream to duckduckgo.com for reason 2
+[2026/12/08 - 06:15:35] info: (4cd479f9) wisp connection closed
+{"component":"wisp-network","utc":"2026-12-08T06:15:35.946Z","connection_id":"3d298463-b080-43bc-98f5-0c2704132812","event":"tcp.closed","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":129,"had_error":false,"sent_bytes":1671,"received_bytes":5579,"queued_chunks":0}
+[wisp] upgrade dispatched; active=1; rssMiB=55
+{"component":"wisp-network","utc":"2026-12-08T06:15:36.064Z","connection_id":"09858838-6872-4e24-8477-c48c73df67f2","event":"wisp.upgrade"}
+[2026/12/08 - 06:15:36] info: new connection on /wisp/ from 127.0.0.1 (origin: http://127.0.0.1:8080)
+[2026/12/08 - 06:15:36] info: setting up new wisp v1 connection with id b7535b6f
+[2026/12/08 - 06:15:36] info: (b7535b6f) opening new TCP stream to www.iana.org:443
+{"component":"wisp-network","utc":"2026-12-08T06:15:36.068Z","connection_id":"09858838-6872-4e24-8477-c48c73df67f2","event":"stream.created","socket_id":1,"hostname":"www.iana.org","port":443,"elapsed_ms":0}
+{"component":"wisp-network","utc":"2026-12-08T06:15:36.068Z","event":"dns.system.start","hostname":"www.iana.org"}
+{"component":"wisp-network","utc":"2026-12-08T06:15:36.081Z","event":"dns.system.complete","hostname":"www.iana.org","address":"104.18.24.232","family":4,"elapsed_ms":13}
+{"component":"wisp-network","utc":"2026-12-08T06:15:36.081Z","connection_id":"09858838-6872-4e24-8477-c48c73df67f2","event":"dns.start","socket_id":1,"hostname":"www.iana.org","port":443,"elapsed_ms":13}
+{"component":"wisp-network","utc":"2026-12-08T06:15:36.081Z","connection_id":"09858838-6872-4e24-8477-c48c73df67f2","event":"dns.complete","socket_id":1,"hostname":"www.iana.org","port":443,"elapsed_ms":13,"address":"104.18.24.232","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:15:36.081Z","connection_id":"09858838-6872-4e24-8477-c48c73df67f2","event":"tcp.connecting","socket_id":1,"hostname":"www.iana.org","port":443,"elapsed_ms":13,"address":"104.18.24.232","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:15:36.090Z","connection_id":"09858838-6872-4e24-8477-c48c73df67f2","event":"tcp.connected","socket_id":1,"hostname":"www.iana.org","port":443,"elapsed_ms":22,"address":"104.18.24.232","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:15:36.091Z","connection_id":"09858838-6872-4e24-8477-c48c73df67f2","event":"tcp.first_send","socket_id":1,"hostname":"www.iana.org","port":443,"elapsed_ms":23,"bytes":1589}
+{"component":"wisp-network","utc":"2026-12-08T06:15:36.098Z","connection_id":"09858838-6872-4e24-8477-c48c73df67f2","event":"tcp.first_receive","socket_id":1,"hostname":"www.iana.org","port":443,"elapsed_ms":30,"bytes":2520}
+[2026/12/08 - 06:15:36] info: (b7535b6f) closing stream to www.iana.org for reason 2
+{"component":"wisp-network","utc":"2026-12-08T06:15:36.122Z","connection_id":"09858838-6872-4e24-8477-c48c73df67f2","event":"stream.cancel_or_close","socket_id":1,"hostname":"www.iana.org","port":443,"elapsed_ms":54,"connected":true,"sent_bytes":1764,"received_bytes":14141}
+{"component":"wisp-network","utc":"2026-12-08T06:15:36.123Z","connection_id":"09858838-6872-4e24-8477-c48c73df67f2","event":"tcp.closed","socket_id":1,"hostname":"www.iana.org","port":443,"elapsed_ms":55,"had_error":false,"sent_bytes":1764,"received_bytes":14141,"queued_chunks":0}
+[wisp] socket closed; active=0
+{"component":"wisp-network","utc":"2026-12-08T06:15:36.124Z","connection_id":"09858838-6872-4e24-8477-c48c73df67f2","event":"wisp.closed","pending_sockets":0}
+[2026/12/08 - 06:15:36] info: (b7535b6f) wisp connection closed
+[wisp] upgrade dispatched; active=1; rssMiB=55
+{"component":"wisp-network","utc":"2026-12-08T06:15:36.244Z","connection_id":"814ed182-c33d-456e-9891-2b8bf62546a6","event":"wisp.upgrade"}
+[2026/12/08 - 06:15:36] info: new connection on /wisp/ from 127.0.0.1 (origin: http://127.0.0.1:8080)
+[2026/12/08 - 06:15:36] info: setting up new wisp v1 connection with id 1f31c752
+[2026/12/08 - 06:15:36] info: (1f31c752) opening new TCP stream to duckduckgo.com:443
+{"component":"wisp-network","utc":"2026-12-08T06:15:36.247Z","connection_id":"814ed182-c33d-456e-9891-2b8bf62546a6","event":"stream.created","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":0}
+{"component":"wisp-network","utc":"2026-12-08T06:15:36.247Z","event":"dns.system.start","hostname":"duckduckgo.com"}
+{"component":"wisp-network","utc":"2026-12-08T06:15:36.248Z","event":"dns.system.complete","hostname":"duckduckgo.com","address":"52.250.42.157","family":4,"elapsed_ms":0}
+{"component":"wisp-network","utc":"2026-12-08T06:15:36.248Z","connection_id":"814ed182-c33d-456e-9891-2b8bf62546a6","event":"dns.start","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":1}
+{"component":"wisp-network","utc":"2026-12-08T06:15:36.248Z","connection_id":"814ed182-c33d-456e-9891-2b8bf62546a6","event":"dns.complete","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":1,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:15:36.248Z","connection_id":"814ed182-c33d-456e-9891-2b8bf62546a6","event":"tcp.connecting","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":1,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:15:36.307Z","connection_id":"814ed182-c33d-456e-9891-2b8bf62546a6","event":"tcp.connected","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":59,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:15:36.307Z","connection_id":"814ed182-c33d-456e-9891-2b8bf62546a6","event":"tcp.first_send","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":60,"bytes":1591}
+{"component":"wisp-network","utc":"2026-12-08T06:15:36.395Z","connection_id":"814ed182-c33d-456e-9891-2b8bf62546a6","event":"tcp.first_receive","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":148,"bytes":5579}
+[wisp] socket closed; active=0
+{"component":"wisp-network","utc":"2026-12-08T06:15:36.400Z","connection_id":"814ed182-c33d-456e-9891-2b8bf62546a6","event":"wisp.closed","pending_sockets":1}
+{"component":"wisp-network","utc":"2026-12-08T06:15:36.400Z","connection_id":"814ed182-c33d-456e-9891-2b8bf62546a6","event":"stream.cancel_or_close","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":152,"connected":true,"sent_bytes":1671,"received_bytes":5579}
+[2026/12/08 - 06:15:36] info: (1f31c752) closing stream to duckduckgo.com for reason 2
+[2026/12/08 - 06:15:36] info: (1f31c752) wisp connection closed
+{"component":"wisp-network","utc":"2026-12-08T06:15:36.400Z","connection_id":"814ed182-c33d-456e-9891-2b8bf62546a6","event":"tcp.closed","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":153,"had_error":false,"sent_bytes":1671,"received_bytes":5579,"queued_chunks":0}
+[wisp] upgrade dispatched; active=1; rssMiB=55
+{"component":"wisp-network","utc":"2026-12-08T06:15:36.530Z","connection_id":"f8d28351-3184-4b81-b2f9-298a7837f2e2","event":"wisp.upgrade"}
+[2026/12/08 - 06:15:36] info: new connection on /wisp/ from 127.0.0.1 (origin: http://127.0.0.1:8080)
+[2026/12/08 - 06:15:36] info: setting up new wisp v1 connection with id d1703c12
+[2026/12/08 - 06:15:36] info: (d1703c12) opening new TCP stream to www.iana.org:443
+{"component":"wisp-network","utc":"2026-12-08T06:15:36.534Z","connection_id":"f8d28351-3184-4b81-b2f9-298a7837f2e2","event":"stream.created","socket_id":1,"hostname":"www.iana.org","port":443,"elapsed_ms":0}
+{"component":"wisp-network","utc":"2026-12-08T06:15:36.534Z","event":"dns.system.start","hostname":"www.iana.org"}
+{"component":"wisp-network","utc":"2026-12-08T06:15:36.535Z","event":"dns.system.complete","hostname":"www.iana.org","address":"104.18.24.232","family":4,"elapsed_ms":1}
+{"component":"wisp-network","utc":"2026-12-08T06:15:36.535Z","connection_id":"f8d28351-3184-4b81-b2f9-298a7837f2e2","event":"dns.start","socket_id":1,"hostname":"www.iana.org","port":443,"elapsed_ms":1}
+{"component":"wisp-network","utc":"2026-12-08T06:15:36.535Z","connection_id":"f8d28351-3184-4b81-b2f9-298a7837f2e2","event":"dns.complete","socket_id":1,"hostname":"www.iana.org","port":443,"elapsed_ms":1,"address":"104.18.24.232","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:15:36.535Z","connection_id":"f8d28351-3184-4b81-b2f9-298a7837f2e2","event":"tcp.connecting","socket_id":1,"hostname":"www.iana.org","port":443,"elapsed_ms":1,"address":"104.18.24.232","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:15:36.543Z","connection_id":"f8d28351-3184-4b81-b2f9-298a7837f2e2","event":"tcp.connected","socket_id":1,"hostname":"www.iana.org","port":443,"elapsed_ms":8,"address":"104.18.24.232","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:15:36.543Z","connection_id":"f8d28351-3184-4b81-b2f9-298a7837f2e2","event":"tcp.first_send","socket_id":1,"hostname":"www.iana.org","port":443,"elapsed_ms":9,"bytes":1589}
+{"component":"wisp-network","utc":"2026-12-08T06:15:36.551Z","connection_id":"f8d28351-3184-4b81-b2f9-298a7837f2e2","event":"tcp.first_receive","socket_id":1,"hostname":"www.iana.org","port":443,"elapsed_ms":16,"bytes":2520}
+[2026/12/08 - 06:15:36] info: (d1703c12) closing stream to www.iana.org for reason 2
+{"component":"wisp-network","utc":"2026-12-08T06:15:36.570Z","connection_id":"f8d28351-3184-4b81-b2f9-298a7837f2e2","event":"stream.cancel_or_close","socket_id":1,"hostname":"www.iana.org","port":443,"elapsed_ms":36,"connected":true,"sent_bytes":1764,"received_bytes":14142}
+{"component":"wisp-network","utc":"2026-12-08T06:15:36.571Z","connection_id":"f8d28351-3184-4b81-b2f9-298a7837f2e2","event":"tcp.closed","socket_id":1,"hostname":"www.iana.org","port":443,"elapsed_ms":36,"had_error":false,"sent_bytes":1764,"received_bytes":14142,"queued_chunks":0}
+[wisp] socket error: ECONNRESET
+[wisp] socket closed; active=0
+{"component":"wisp-network","utc":"2026-12-08T06:15:36.572Z","connection_id":"f8d28351-3184-4b81-b2f9-298a7837f2e2","event":"wisp.closed","pending_sockets":0}
+[2026/12/08 - 06:15:36] info: (d1703c12) wisp connection closed
+[wisp] upgrade dispatched; active=1; rssMiB=56
+{"component":"wisp-network","utc":"2026-12-08T06:15:36.696Z","connection_id":"2689bb2a-4400-4988-a2e8-eecc97458ea6","event":"wisp.upgrade"}
+[2026/12/08 - 06:15:36] info: new connection on /wisp/ from 127.0.0.1 (origin: http://127.0.0.1:8080)
+[2026/12/08 - 06:15:36] info: setting up new wisp v1 connection with id 4fca93a3
+[2026/12/08 - 06:15:36] info: (4fca93a3) opening new TCP stream to duckduckgo.com:443
+{"component":"wisp-network","utc":"2026-12-08T06:15:36.700Z","connection_id":"2689bb2a-4400-4988-a2e8-eecc97458ea6","event":"stream.created","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":0}
+{"component":"wisp-network","utc":"2026-12-08T06:15:36.700Z","event":"dns.system.start","hostname":"duckduckgo.com"}
+{"component":"wisp-network","utc":"2026-12-08T06:15:36.701Z","event":"dns.system.complete","hostname":"duckduckgo.com","address":"52.250.42.157","family":4,"elapsed_ms":1}
+{"component":"wisp-network","utc":"2026-12-08T06:15:36.701Z","connection_id":"2689bb2a-4400-4988-a2e8-eecc97458ea6","event":"dns.start","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":1}
+{"component":"wisp-network","utc":"2026-12-08T06:15:36.701Z","connection_id":"2689bb2a-4400-4988-a2e8-eecc97458ea6","event":"dns.complete","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":1,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:15:36.701Z","connection_id":"2689bb2a-4400-4988-a2e8-eecc97458ea6","event":"tcp.connecting","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":1,"address":"52.250.42.157","family":4}
+[wisp] upgrade dispatched; active=2; rssMiB=56
+{"component":"wisp-network","utc":"2026-12-08T06:15:36.703Z","connection_id":"b844040e-4e12-4b71-8105-24f8e2b887e0","event":"wisp.upgrade"}
+[2026/12/08 - 06:15:36] info: new connection on /wisp/ from 127.0.0.1 (origin: http://127.0.0.1:8080)
+[2026/12/08 - 06:15:36] info: setting up new wisp v1 connection with id 6223a9d8
+[2026/12/08 - 06:15:36] info: (6223a9d8) opening new TCP stream to duckduckgo.com:443
+{"component":"wisp-network","utc":"2026-12-08T06:15:36.704Z","connection_id":"b844040e-4e12-4b71-8105-24f8e2b887e0","event":"stream.created","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":0}
+{"component":"wisp-network","utc":"2026-12-08T06:15:36.705Z","connection_id":"b844040e-4e12-4b71-8105-24f8e2b887e0","event":"dns.start","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":0}
+{"component":"wisp-network","utc":"2026-12-08T06:15:36.705Z","connection_id":"b844040e-4e12-4b71-8105-24f8e2b887e0","event":"dns.complete","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":0,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:15:36.705Z","connection_id":"b844040e-4e12-4b71-8105-24f8e2b887e0","event":"tcp.connecting","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":0,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:15:36.755Z","connection_id":"2689bb2a-4400-4988-a2e8-eecc97458ea6","event":"tcp.connected","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":55,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:15:36.755Z","connection_id":"2689bb2a-4400-4988-a2e8-eecc97458ea6","event":"tcp.first_send","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":55,"bytes":1591}
+{"component":"wisp-network","utc":"2026-12-08T06:15:36.757Z","connection_id":"b844040e-4e12-4b71-8105-24f8e2b887e0","event":"tcp.connected","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":52,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:15:36.757Z","connection_id":"b844040e-4e12-4b71-8105-24f8e2b887e0","event":"tcp.first_send","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":53,"bytes":469}
+{"component":"wisp-network","utc":"2026-12-08T06:15:36.808Z","connection_id":"b844040e-4e12-4b71-8105-24f8e2b887e0","event":"tcp.first_receive","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":104,"bytes":3780}
+{"component":"wisp-network","utc":"2026-12-08T06:15:36.845Z","connection_id":"2689bb2a-4400-4988-a2e8-eecc97458ea6","event":"tcp.first_receive","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":145,"bytes":2520}
+[wisp] socket closed; active=1
+{"component":"wisp-network","utc":"2026-12-08T06:15:36.849Z","connection_id":"2689bb2a-4400-4988-a2e8-eecc97458ea6","event":"wisp.closed","pending_sockets":1}
+{"component":"wisp-network","utc":"2026-12-08T06:15:36.849Z","connection_id":"2689bb2a-4400-4988-a2e8-eecc97458ea6","event":"stream.cancel_or_close","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":149,"connected":true,"sent_bytes":1671,"received_bytes":5579}
+[2026/12/08 - 06:15:36] info: (4fca93a3) closing stream to duckduckgo.com for reason 2
+[2026/12/08 - 06:15:36] info: (4fca93a3) wisp connection closed
+{"component":"wisp-network","utc":"2026-12-08T06:15:36.850Z","connection_id":"2689bb2a-4400-4988-a2e8-eecc97458ea6","event":"tcp.closed","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":150,"had_error":false,"sent_bytes":1671,"received_bytes":5579,"queued_chunks":0}
+[wisp] upgrade dispatched; active=2; rssMiB=56
+{"component":"wisp-network","utc":"2026-12-08T06:15:36.964Z","connection_id":"347641b9-061e-4565-8219-bae80282e78d","event":"wisp.upgrade"}
+[2026/12/08 - 06:15:36] info: new connection on /wisp/ from 127.0.0.1 (origin: http://127.0.0.1:8080)
+[2026/12/08 - 06:15:36] info: setting up new wisp v1 connection with id 6785c519
+[2026/12/08 - 06:15:36] info: (6785c519) opening new TCP stream to www.iana.org:443
+{"component":"wisp-network","utc":"2026-12-08T06:15:36.968Z","connection_id":"347641b9-061e-4565-8219-bae80282e78d","event":"stream.created","socket_id":1,"hostname":"www.iana.org","port":443,"elapsed_ms":0}
+{"component":"wisp-network","utc":"2026-12-08T06:15:36.968Z","event":"dns.system.start","hostname":"www.iana.org"}
+{"component":"wisp-network","utc":"2026-12-08T06:15:36.969Z","event":"dns.system.complete","hostname":"www.iana.org","address":"104.18.24.232","family":4,"elapsed_ms":0}
+{"component":"wisp-network","utc":"2026-12-08T06:15:36.969Z","connection_id":"347641b9-061e-4565-8219-bae80282e78d","event":"dns.start","socket_id":1,"hostname":"www.iana.org","port":443,"elapsed_ms":1}
+{"component":"wisp-network","utc":"2026-12-08T06:15:36.969Z","connection_id":"347641b9-061e-4565-8219-bae80282e78d","event":"dns.complete","socket_id":1,"hostname":"www.iana.org","port":443,"elapsed_ms":1,"address":"104.18.24.232","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:15:36.969Z","connection_id":"347641b9-061e-4565-8219-bae80282e78d","event":"tcp.connecting","socket_id":1,"hostname":"www.iana.org","port":443,"elapsed_ms":1,"address":"104.18.24.232","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:15:36.977Z","connection_id":"347641b9-061e-4565-8219-bae80282e78d","event":"tcp.connected","socket_id":1,"hostname":"www.iana.org","port":443,"elapsed_ms":9,"address":"104.18.24.232","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:15:36.977Z","connection_id":"347641b9-061e-4565-8219-bae80282e78d","event":"tcp.first_send","socket_id":1,"hostname":"www.iana.org","port":443,"elapsed_ms":9,"bytes":1589}
+{"component":"wisp-network","utc":"2026-12-08T06:15:36.987Z","connection_id":"347641b9-061e-4565-8219-bae80282e78d","event":"tcp.first_receive","socket_id":1,"hostname":"www.iana.org","port":443,"elapsed_ms":18,"bytes":2520}
+[2026/12/08 - 06:15:37] info: (6785c519) closing stream to www.iana.org for reason 2
+{"component":"wisp-network","utc":"2026-12-08T06:15:37.009Z","connection_id":"347641b9-061e-4565-8219-bae80282e78d","event":"stream.cancel_or_close","socket_id":1,"hostname":"www.iana.org","port":443,"elapsed_ms":41,"connected":true,"sent_bytes":1764,"received_bytes":14141}
+{"component":"wisp-network","utc":"2026-12-08T06:15:37.009Z","connection_id":"347641b9-061e-4565-8219-bae80282e78d","event":"tcp.closed","socket_id":1,"hostname":"www.iana.org","port":443,"elapsed_ms":41,"had_error":false,"sent_bytes":1764,"received_bytes":14141,"queued_chunks":0}
+[wisp] socket error: ECONNRESET
+[wisp] socket closed; active=1
+{"component":"wisp-network","utc":"2026-12-08T06:15:37.010Z","connection_id":"347641b9-061e-4565-8219-bae80282e78d","event":"wisp.closed","pending_sockets":0}
+[2026/12/08 - 06:15:37] info: (6785c519) wisp connection closed
+[2026/12/08 - 06:15:37] info: (6223a9d8) opening new TCP stream to improving.duckduckgo.com:443
+{"component":"wisp-network","utc":"2026-12-08T06:15:37.440Z","connection_id":"b844040e-4e12-4b71-8105-24f8e2b887e0","event":"stream.created","socket_id":2,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":0}
+{"component":"wisp-network","utc":"2026-12-08T06:15:37.440Z","event":"dns.system.start","hostname":"improving.duckduckgo.com"}
+{"component":"wisp-network","utc":"2026-12-08T06:15:37.451Z","event":"dns.system.complete","hostname":"improving.duckduckgo.com","address":"52.250.42.157","family":4,"elapsed_ms":11}
+{"component":"wisp-network","utc":"2026-12-08T06:15:37.451Z","connection_id":"b844040e-4e12-4b71-8105-24f8e2b887e0","event":"dns.start","socket_id":2,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":11}
+{"component":"wisp-network","utc":"2026-12-08T06:15:37.451Z","connection_id":"b844040e-4e12-4b71-8105-24f8e2b887e0","event":"dns.complete","socket_id":2,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":11,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:15:37.452Z","connection_id":"b844040e-4e12-4b71-8105-24f8e2b887e0","event":"tcp.connecting","socket_id":2,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":11,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:15:37.497Z","connection_id":"b844040e-4e12-4b71-8105-24f8e2b887e0","event":"tcp.connected","socket_id":2,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":57,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:15:37.498Z","connection_id":"b844040e-4e12-4b71-8105-24f8e2b887e0","event":"tcp.first_send","socket_id":2,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":58,"bytes":479}
+{"component":"wisp-network","utc":"2026-12-08T06:15:37.544Z","connection_id":"b844040e-4e12-4b71-8105-24f8e2b887e0","event":"tcp.first_receive","socket_id":2,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":104,"bytes":2520}
+[wisp] socket error: ECONNRESET
+[wisp] socket closed; active=0
+{"component":"wisp-network","utc":"2026-12-08T06:15:50.026Z","connection_id":"b844040e-4e12-4b71-8105-24f8e2b887e0","event":"wisp.closed","pending_sockets":2}
+{"component":"wisp-network","utc":"2026-12-08T06:15:50.026Z","connection_id":"b844040e-4e12-4b71-8105-24f8e2b887e0","event":"stream.cancel_or_close","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":13322,"connected":true,"sent_bytes":4465,"received_bytes":736522}
+{"component":"wisp-network","utc":"2026-12-08T06:15:50.026Z","connection_id":"b844040e-4e12-4b71-8105-24f8e2b887e0","event":"stream.cancel_or_close","socket_id":2,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":12586,"connected":true,"sent_bytes":2673,"received_bytes":9009}
+[2026/12/08 - 06:15:50] info: (6223a9d8) closing stream to duckduckgo.com for reason 2
+[2026/12/08 - 06:15:50] info: (6223a9d8) closing stream to improving.duckduckgo.com for reason 2
+[2026/12/08 - 06:15:50] info: (6223a9d8) wisp connection closed
+{"component":"wisp-network","utc":"2026-12-08T06:15:50.027Z","connection_id":"b844040e-4e12-4b71-8105-24f8e2b887e0","event":"tcp.closed","socket_id":2,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":12587,"had_error":false,"sent_bytes":2673,"received_bytes":9009,"queued_chunks":0}
+{"component":"wisp-network","utc":"2026-12-08T06:15:50.028Z","connection_id":"b844040e-4e12-4b71-8105-24f8e2b887e0","event":"tcp.closed","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":13323,"had_error":false,"sent_bytes":4465,"received_bytes":736522,"queued_chunks":0}
+[wisp] upgrade dispatched; active=1; rssMiB=57
+{"component":"wisp-network","utc":"2026-12-08T06:15:50.176Z","connection_id":"fee68659-3183-4e99-82bb-f1af090abe38","event":"wisp.upgrade"}
+[2026/12/08 - 06:15:50] info: new connection on /wisp/ from 127.0.0.1 (origin: http://127.0.0.1:8080)
+[2026/12/08 - 06:15:50] info: setting up new wisp v1 connection with id 298a2113
+[2026/12/08 - 06:15:50] info: (298a2113) opening new TCP stream to duckduckgo.com:443
+{"component":"wisp-network","utc":"2026-12-08T06:15:50.178Z","connection_id":"fee68659-3183-4e99-82bb-f1af090abe38","event":"stream.created","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":0}
+{"component":"wisp-network","utc":"2026-12-08T06:15:50.178Z","event":"dns.system.start","hostname":"duckduckgo.com"}
+{"component":"wisp-network","utc":"2026-12-08T06:15:50.191Z","event":"dns.system.complete","hostname":"duckduckgo.com","address":"52.250.42.157","family":4,"elapsed_ms":13}
+{"component":"wisp-network","utc":"2026-12-08T06:15:50.191Z","connection_id":"fee68659-3183-4e99-82bb-f1af090abe38","event":"dns.start","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":14}
+{"component":"wisp-network","utc":"2026-12-08T06:15:50.191Z","connection_id":"fee68659-3183-4e99-82bb-f1af090abe38","event":"dns.complete","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":14,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:15:50.191Z","connection_id":"fee68659-3183-4e99-82bb-f1af090abe38","event":"tcp.connecting","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":14,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:15:50.238Z","connection_id":"fee68659-3183-4e99-82bb-f1af090abe38","event":"tcp.connected","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":60,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:15:50.238Z","connection_id":"fee68659-3183-4e99-82bb-f1af090abe38","event":"tcp.first_send","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":60,"bytes":469}
+{"component":"wisp-network","utc":"2026-12-08T06:15:50.281Z","connection_id":"fee68659-3183-4e99-82bb-f1af090abe38","event":"tcp.first_receive","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":104,"bytes":4522}
+[2026/12/08 - 06:15:50] info: (298a2113) opening new TCP stream to improving.duckduckgo.com:443
+{"component":"wisp-network","utc":"2026-12-08T06:15:50.845Z","connection_id":"fee68659-3183-4e99-82bb-f1af090abe38","event":"stream.created","socket_id":2,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":0}
+{"component":"wisp-network","utc":"2026-12-08T06:15:50.845Z","event":"dns.system.start","hostname":"improving.duckduckgo.com"}
+{"component":"wisp-network","utc":"2026-12-08T06:15:50.855Z","event":"dns.system.complete","hostname":"improving.duckduckgo.com","address":"52.250.42.157","family":4,"elapsed_ms":10}
+{"component":"wisp-network","utc":"2026-12-08T06:15:50.855Z","connection_id":"fee68659-3183-4e99-82bb-f1af090abe38","event":"dns.start","socket_id":2,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":10}
+{"component":"wisp-network","utc":"2026-12-08T06:15:50.855Z","connection_id":"fee68659-3183-4e99-82bb-f1af090abe38","event":"dns.complete","socket_id":2,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":10,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:15:50.855Z","connection_id":"fee68659-3183-4e99-82bb-f1af090abe38","event":"tcp.connecting","socket_id":2,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":10,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:15:50.910Z","connection_id":"fee68659-3183-4e99-82bb-f1af090abe38","event":"tcp.connected","socket_id":2,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":65,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:15:50.910Z","connection_id":"fee68659-3183-4e99-82bb-f1af090abe38","event":"tcp.first_send","socket_id":2,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":65,"bytes":479}
+{"component":"wisp-network","utc":"2026-12-08T06:15:50.960Z","connection_id":"fee68659-3183-4e99-82bb-f1af090abe38","event":"tcp.first_receive","socket_id":2,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":115,"bytes":4522}
+[wisp] socket error: ECONNRESET
+[wisp] socket closed; active=0
+{"component":"wisp-network","utc":"2026-12-08T06:15:57.076Z","connection_id":"fee68659-3183-4e99-82bb-f1af090abe38","event":"wisp.closed","pending_sockets":2}
+{"component":"wisp-network","utc":"2026-12-08T06:15:57.076Z","connection_id":"fee68659-3183-4e99-82bb-f1af090abe38","event":"stream.cancel_or_close","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":6899,"connected":true,"sent_bytes":4067,"received_bytes":688526}
+{"component":"wisp-network","utc":"2026-12-08T06:15:57.077Z","connection_id":"fee68659-3183-4e99-82bb-f1af090abe38","event":"stream.cancel_or_close","socket_id":2,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":6232,"connected":true,"sent_bytes":1177,"received_bytes":5651}
+[2026/12/08 - 06:15:57] info: (298a2113) closing stream to duckduckgo.com for reason 2
+[2026/12/08 - 06:15:57] info: (298a2113) closing stream to improving.duckduckgo.com for reason 2
+[2026/12/08 - 06:15:57] info: (298a2113) wisp connection closed
+{"component":"wisp-network","utc":"2026-12-08T06:15:57.081Z","connection_id":"fee68659-3183-4e99-82bb-f1af090abe38","event":"tcp.closed","socket_id":2,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":6236,"had_error":false,"sent_bytes":1177,"received_bytes":5651,"queued_chunks":0}
+{"component":"wisp-network","utc":"2026-12-08T06:15:57.081Z","connection_id":"fee68659-3183-4e99-82bb-f1af090abe38","event":"tcp.closed","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":6904,"had_error":false,"sent_bytes":4067,"received_bytes":688526,"queued_chunks":0}
+[wisp] upgrade dispatched; active=1; rssMiB=58
+{"component":"wisp-network","utc":"2026-12-08T06:15:57.503Z","connection_id":"1345831d-59a9-456e-80c0-9e7d00d1d9a4","event":"wisp.upgrade"}
+[2026/12/08 - 06:15:57] info: new connection on /wisp/ from 127.0.0.1 (origin: http://127.0.0.1:8080)
+[2026/12/08 - 06:15:57] info: setting up new wisp v1 connection with id 8589a85e
+[2026/12/08 - 06:15:57] info: (8589a85e) opening new TCP stream to duckduckgo.com:443
+{"component":"wisp-network","utc":"2026-12-08T06:15:57.506Z","connection_id":"1345831d-59a9-456e-80c0-9e7d00d1d9a4","event":"stream.created","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":0}
+{"component":"wisp-network","utc":"2026-12-08T06:15:57.506Z","event":"dns.system.start","hostname":"duckduckgo.com"}
+{"component":"wisp-network","utc":"2026-12-08T06:15:57.507Z","event":"dns.system.complete","hostname":"duckduckgo.com","address":"52.250.42.157","family":4,"elapsed_ms":1}
+{"component":"wisp-network","utc":"2026-12-08T06:15:57.507Z","connection_id":"1345831d-59a9-456e-80c0-9e7d00d1d9a4","event":"dns.start","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":2}
+{"component":"wisp-network","utc":"2026-12-08T06:15:57.507Z","connection_id":"1345831d-59a9-456e-80c0-9e7d00d1d9a4","event":"dns.complete","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":2,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:15:57.508Z","connection_id":"1345831d-59a9-456e-80c0-9e7d00d1d9a4","event":"tcp.connecting","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":2,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:15:57.552Z","connection_id":"1345831d-59a9-456e-80c0-9e7d00d1d9a4","event":"tcp.connected","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":46,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:15:57.552Z","connection_id":"1345831d-59a9-456e-80c0-9e7d00d1d9a4","event":"tcp.first_send","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":46,"bytes":469}
+{"component":"wisp-network","utc":"2026-12-08T06:15:57.594Z","connection_id":"1345831d-59a9-456e-80c0-9e7d00d1d9a4","event":"tcp.first_receive","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":89,"bytes":4522}
+[2026/12/08 - 06:15:58] info: (8589a85e) opening new TCP stream to improving.duckduckgo.com:443
+{"component":"wisp-network","utc":"2026-12-08T06:15:58.206Z","connection_id":"1345831d-59a9-456e-80c0-9e7d00d1d9a4","event":"stream.created","socket_id":2,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":0}
+{"component":"wisp-network","utc":"2026-12-08T06:15:58.206Z","event":"dns.system.start","hostname":"improving.duckduckgo.com"}
+{"component":"wisp-network","utc":"2026-12-08T06:15:58.208Z","event":"dns.system.complete","hostname":"improving.duckduckgo.com","address":"52.250.42.157","family":4,"elapsed_ms":2}
+{"component":"wisp-network","utc":"2026-12-08T06:15:58.209Z","connection_id":"1345831d-59a9-456e-80c0-9e7d00d1d9a4","event":"dns.start","socket_id":2,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":2}
+{"component":"wisp-network","utc":"2026-12-08T06:15:58.209Z","connection_id":"1345831d-59a9-456e-80c0-9e7d00d1d9a4","event":"dns.complete","socket_id":2,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":2,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:15:58.209Z","connection_id":"1345831d-59a9-456e-80c0-9e7d00d1d9a4","event":"tcp.connecting","socket_id":2,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":2,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:15:58.267Z","connection_id":"1345831d-59a9-456e-80c0-9e7d00d1d9a4","event":"tcp.connected","socket_id":2,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":61,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:15:58.268Z","connection_id":"1345831d-59a9-456e-80c0-9e7d00d1d9a4","event":"tcp.first_send","socket_id":2,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":61,"bytes":479}
+{"component":"wisp-network","utc":"2026-12-08T06:15:58.316Z","connection_id":"1345831d-59a9-456e-80c0-9e7d00d1d9a4","event":"tcp.first_receive","socket_id":2,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":110,"bytes":4096}
+[wisp] socket error: ECONNRESET
+[wisp] socket closed; active=0
+{"component":"wisp-network","utc":"2026-12-08T06:16:17.198Z","connection_id":"1345831d-59a9-456e-80c0-9e7d00d1d9a4","event":"wisp.closed","pending_sockets":2}
+{"component":"wisp-network","utc":"2026-12-08T06:16:17.198Z","connection_id":"1345831d-59a9-456e-80c0-9e7d00d1d9a4","event":"stream.cancel_or_close","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":19692,"connected":true,"sent_bytes":4863,"received_bytes":784549}
+{"component":"wisp-network","utc":"2026-12-08T06:16:17.198Z","connection_id":"1345831d-59a9-456e-80c0-9e7d00d1d9a4","event":"stream.cancel_or_close","socket_id":2,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":18992,"connected":true,"sent_bytes":4153,"received_bytes":12367}
+[2026/12/08 - 06:16:17] info: (8589a85e) closing stream to duckduckgo.com for reason 2
+[2026/12/08 - 06:16:17] info: (8589a85e) closing stream to improving.duckduckgo.com for reason 2
+[2026/12/08 - 06:16:17] info: (8589a85e) wisp connection closed
+{"component":"wisp-network","utc":"2026-12-08T06:16:17.201Z","connection_id":"1345831d-59a9-456e-80c0-9e7d00d1d9a4","event":"tcp.closed","socket_id":2,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":18994,"had_error":false,"sent_bytes":4153,"received_bytes":12367,"queued_chunks":0}
+{"component":"wisp-network","utc":"2026-12-08T06:16:17.201Z","connection_id":"1345831d-59a9-456e-80c0-9e7d00d1d9a4","event":"tcp.closed","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":19695,"had_error":false,"sent_bytes":4863,"received_bytes":784549,"queued_chunks":0}
+[wisp] upgrade dispatched; active=1; rssMiB=57
+{"component":"wisp-network","utc":"2026-12-08T06:16:19.366Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"wisp.upgrade"}
+[2026/12/08 - 06:16:19] info: new connection on /wisp/ from 127.0.0.1 (origin: http://127.0.0.1:8080)
+[2026/12/08 - 06:16:19] info: setting up new wisp v1 connection with id c1ebfba4
+[2026/12/08 - 06:16:19] info: (c1ebfba4) opening new TCP stream to duckduckgo.com:443
+{"component":"wisp-network","utc":"2026-12-08T06:16:19.370Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"stream.created","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":0}
+{"component":"wisp-network","utc":"2026-12-08T06:16:19.370Z","event":"dns.system.start","hostname":"duckduckgo.com"}
+{"component":"wisp-network","utc":"2026-12-08T06:16:19.379Z","event":"dns.system.complete","hostname":"duckduckgo.com","address":"52.250.42.157","family":4,"elapsed_ms":10}
+{"component":"wisp-network","utc":"2026-12-08T06:16:19.380Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"dns.start","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":10}
+{"component":"wisp-network","utc":"2026-12-08T06:16:19.380Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"dns.complete","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":10,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:16:19.380Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"tcp.connecting","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":10,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:16:19.424Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"tcp.connected","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":55,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:16:19.426Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"tcp.first_send","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":57,"bytes":469}
+{"component":"wisp-network","utc":"2026-12-08T06:16:19.468Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"tcp.first_receive","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":98,"bytes":4522}
+[2026/12/08 - 06:16:19] info: (c1ebfba4) opening new TCP stream to links.duckduckgo.com:443
+{"component":"wisp-network","utc":"2026-12-08T06:16:19.790Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"stream.created","socket_id":2,"hostname":"links.duckduckgo.com","port":443,"elapsed_ms":0}
+{"component":"wisp-network","utc":"2026-12-08T06:16:19.790Z","event":"dns.system.start","hostname":"links.duckduckgo.com"}
+{"component":"wisp-network","utc":"2026-12-08T06:16:19.803Z","event":"dns.system.complete","hostname":"links.duckduckgo.com","address":"128.85.77.132","family":4,"elapsed_ms":12}
+{"component":"wisp-network","utc":"2026-12-08T06:16:19.803Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"dns.start","socket_id":2,"hostname":"links.duckduckgo.com","port":443,"elapsed_ms":13}
+{"component":"wisp-network","utc":"2026-12-08T06:16:19.803Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"dns.complete","socket_id":2,"hostname":"links.duckduckgo.com","port":443,"elapsed_ms":13,"address":"128.85.77.132","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:16:19.803Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"tcp.connecting","socket_id":2,"hostname":"links.duckduckgo.com","port":443,"elapsed_ms":13,"address":"128.85.77.132","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:16:19.847Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"tcp.connected","socket_id":2,"hostname":"links.duckduckgo.com","port":443,"elapsed_ms":57,"address":"128.85.77.132","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:16:19.860Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"tcp.first_send","socket_id":2,"hostname":"links.duckduckgo.com","port":443,"elapsed_ms":70,"bytes":475}
+{"component":"wisp-network","utc":"2026-12-08T06:16:19.902Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"tcp.first_receive","socket_id":2,"hostname":"links.duckduckgo.com","port":443,"elapsed_ms":112,"bytes":4096}
+[2026/12/08 - 06:16:22] info: (c1ebfba4) opening new TCP stream to improving.duckduckgo.com:443
+{"component":"wisp-network","utc":"2026-12-08T06:16:22.815Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"stream.created","socket_id":3,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":0}
+{"component":"wisp-network","utc":"2026-12-08T06:16:22.815Z","event":"dns.system.start","hostname":"improving.duckduckgo.com"}
+{"component":"wisp-network","utc":"2026-12-08T06:16:22.828Z","event":"dns.system.complete","hostname":"improving.duckduckgo.com","address":"52.250.42.157","family":4,"elapsed_ms":12}
+{"component":"wisp-network","utc":"2026-12-08T06:16:22.828Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"dns.start","socket_id":3,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":13}
+{"component":"wisp-network","utc":"2026-12-08T06:16:22.828Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"dns.complete","socket_id":3,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":13,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:16:22.828Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"tcp.connecting","socket_id":3,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":13,"address":"52.250.42.157","family":4}
+[2026/12/08 - 06:16:22] info: (c1ebfba4) opening new TCP stream to improving.duckduckgo.com:443
+{"component":"wisp-network","utc":"2026-12-08T06:16:22.873Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"stream.created","socket_id":4,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":0}
+{"component":"wisp-network","utc":"2026-12-08T06:16:22.874Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"dns.start","socket_id":4,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":0}
+{"component":"wisp-network","utc":"2026-12-08T06:16:22.874Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"dns.complete","socket_id":4,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":0,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:16:22.874Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"tcp.connecting","socket_id":4,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":1,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:16:22.886Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"tcp.connected","socket_id":3,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":71,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:16:22.886Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"tcp.first_send","socket_id":3,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":71,"bytes":479}
+{"component":"wisp-network","utc":"2026-12-08T06:16:22.921Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"tcp.connected","socket_id":4,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":47,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:16:22.937Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"tcp.first_send","socket_id":4,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":63,"bytes":479}
+{"component":"wisp-network","utc":"2026-12-08T06:16:22.940Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"tcp.first_receive","socket_id":3,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":125,"bytes":4522}
+[2026/12/08 - 06:16:22] info: (c1ebfba4) opening new TCP stream to improving.duckduckgo.com:443
+{"component":"wisp-network","utc":"2026-12-08T06:16:22.957Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"stream.created","socket_id":5,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":0}
+{"component":"wisp-network","utc":"2026-12-08T06:16:22.957Z","event":"dns.system.start","hostname":"improving.duckduckgo.com"}
+{"component":"wisp-network","utc":"2026-12-08T06:16:22.957Z","event":"dns.system.complete","hostname":"improving.duckduckgo.com","address":"52.250.42.157","family":4,"elapsed_ms":1}
+{"component":"wisp-network","utc":"2026-12-08T06:16:22.958Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"dns.start","socket_id":5,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":1}
+{"component":"wisp-network","utc":"2026-12-08T06:16:22.958Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"dns.complete","socket_id":5,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":1,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:16:22.958Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"tcp.connecting","socket_id":5,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":1,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:16:22.977Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"tcp.first_receive","socket_id":4,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":104,"bytes":4522}
+{"component":"wisp-network","utc":"2026-12-08T06:16:23.004Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"tcp.connected","socket_id":5,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":47,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:16:23.019Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"tcp.first_send","socket_id":5,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":62,"bytes":479}
+[2026/12/08 - 06:16:23] info: (c1ebfba4) opening new TCP stream to improving.duckduckgo.com:443
+{"component":"wisp-network","utc":"2026-12-08T06:16:23.021Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"stream.created","socket_id":6,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":0}
+{"component":"wisp-network","utc":"2026-12-08T06:16:23.021Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"dns.start","socket_id":6,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":0}
+{"component":"wisp-network","utc":"2026-12-08T06:16:23.021Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"dns.complete","socket_id":6,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":0,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:16:23.021Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"tcp.connecting","socket_id":6,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":0,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:16:23.059Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"tcp.first_receive","socket_id":5,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":102,"bytes":4522}
+{"component":"wisp-network","utc":"2026-12-08T06:16:23.073Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"tcp.connected","socket_id":6,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":53,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:16:23.108Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"tcp.first_send","socket_id":6,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":87,"bytes":479}
+{"component":"wisp-network","utc":"2026-12-08T06:16:23.157Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"tcp.first_receive","socket_id":6,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":136,"bytes":2048}
+[2026/12/08 - 06:16:23] info: (c1ebfba4) opening new TCP stream to external-content.duckduckgo.com:443
+{"component":"wisp-network","utc":"2026-12-08T06:16:23.360Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"stream.created","socket_id":7,"hostname":"external-content.duckduckgo.com","port":443,"elapsed_ms":0}
+{"component":"wisp-network","utc":"2026-12-08T06:16:23.360Z","event":"dns.system.start","hostname":"external-content.duckduckgo.com"}
+{"component":"wisp-network","utc":"2026-12-08T06:16:23.375Z","event":"dns.system.complete","hostname":"external-content.duckduckgo.com","address":"52.250.30.213","family":4,"elapsed_ms":15}
+{"component":"wisp-network","utc":"2026-12-08T06:16:23.375Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"dns.start","socket_id":7,"hostname":"external-content.duckduckgo.com","port":443,"elapsed_ms":16}
+{"component":"wisp-network","utc":"2026-12-08T06:16:23.376Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"dns.complete","socket_id":7,"hostname":"external-content.duckduckgo.com","port":443,"elapsed_ms":16,"address":"52.250.30.213","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:16:23.376Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"tcp.connecting","socket_id":7,"hostname":"external-content.duckduckgo.com","port":443,"elapsed_ms":16,"address":"52.250.30.213","family":4}
+[2026/12/08 - 06:16:23] info: (c1ebfba4) opening new TCP stream to external-content.duckduckgo.com:443
+{"component":"wisp-network","utc":"2026-12-08T06:16:23.422Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"stream.created","socket_id":8,"hostname":"external-content.duckduckgo.com","port":443,"elapsed_ms":0}
+{"component":"wisp-network","utc":"2026-12-08T06:16:23.423Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"dns.start","socket_id":8,"hostname":"external-content.duckduckgo.com","port":443,"elapsed_ms":0}
+{"component":"wisp-network","utc":"2026-12-08T06:16:23.423Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"dns.complete","socket_id":8,"hostname":"external-content.duckduckgo.com","port":443,"elapsed_ms":0,"address":"52.250.30.213","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:16:23.423Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"tcp.connecting","socket_id":8,"hostname":"external-content.duckduckgo.com","port":443,"elapsed_ms":0,"address":"52.250.30.213","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:16:23.429Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"tcp.connected","socket_id":7,"hostname":"external-content.duckduckgo.com","port":443,"elapsed_ms":69,"address":"52.250.30.213","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:16:23.429Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"tcp.first_send","socket_id":7,"hostname":"external-content.duckduckgo.com","port":443,"elapsed_ms":70,"bytes":486}
+{"component":"wisp-network","utc":"2026-12-08T06:16:23.468Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"tcp.connected","socket_id":8,"hostname":"external-content.duckduckgo.com","port":443,"elapsed_ms":46,"address":"52.250.30.213","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:16:23.479Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"tcp.first_send","socket_id":8,"hostname":"external-content.duckduckgo.com","port":443,"elapsed_ms":57,"bytes":486}
+{"component":"wisp-network","utc":"2026-12-08T06:16:23.480Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"tcp.first_receive","socket_id":7,"hostname":"external-content.duckduckgo.com","port":443,"elapsed_ms":120,"bytes":4096}
+{"component":"wisp-network","utc":"2026-12-08T06:16:23.520Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"tcp.first_receive","socket_id":8,"hostname":"external-content.duckduckgo.com","port":443,"elapsed_ms":97,"bytes":4096}
+[2026/12/08 - 06:16:31] info: (c1ebfba4) closing stream to duckduckgo.com for reason 2
+{"component":"wisp-network","utc":"2026-12-08T06:16:31.261Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"stream.cancel_or_close","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":11892,"connected":true,"sent_bytes":17685,"received_bytes":4187935}
+{"component":"wisp-network","utc":"2026-12-08T06:16:31.262Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"tcp.closed","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":11892,"had_error":false,"sent_bytes":17685,"received_bytes":4187935,"queued_chunks":0}
+[2026/12/08 - 06:16:31] info: (c1ebfba4) opening new TCP stream to duckduckgo.com:443
+{"component":"wisp-network","utc":"2026-12-08T06:16:31.266Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"stream.created","socket_id":9,"hostname":"duckduckgo.com","port":443,"elapsed_ms":0}
+{"component":"wisp-network","utc":"2026-12-08T06:16:31.266Z","event":"dns.system.start","hostname":"duckduckgo.com"}
+[2026/12/08 - 06:16:31] info: (c1ebfba4) opening new TCP stream to duckduckgo.com:443
+{"component":"wisp-network","utc":"2026-12-08T06:16:31.267Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"stream.created","socket_id":10,"hostname":"duckduckgo.com","port":443,"elapsed_ms":0}
+{"component":"wisp-network","utc":"2026-12-08T06:16:31.267Z","event":"dns.system.start","hostname":"duckduckgo.com"}
+[2026/12/08 - 06:16:31] info: (c1ebfba4) opening new TCP stream to duckduckgo.com:443
+{"component":"wisp-network","utc":"2026-12-08T06:16:31.269Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"stream.created","socket_id":11,"hostname":"duckduckgo.com","port":443,"elapsed_ms":0}
+{"component":"wisp-network","utc":"2026-12-08T06:16:31.269Z","event":"dns.system.start","hostname":"duckduckgo.com"}
+[2026/12/08 - 06:16:31] info: (c1ebfba4) opening new TCP stream to duckduckgo.com:443
+{"component":"wisp-network","utc":"2026-12-08T06:16:31.270Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"stream.created","socket_id":12,"hostname":"duckduckgo.com","port":443,"elapsed_ms":0}
+{"component":"wisp-network","utc":"2026-12-08T06:16:31.270Z","event":"dns.system.start","hostname":"duckduckgo.com"}
+{"component":"wisp-network","utc":"2026-12-08T06:16:31.280Z","event":"dns.system.complete","hostname":"duckduckgo.com","address":"52.250.42.157","family":4,"elapsed_ms":14}
+{"component":"wisp-network","utc":"2026-12-08T06:16:31.280Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"dns.start","socket_id":9,"hostname":"duckduckgo.com","port":443,"elapsed_ms":14}
+{"component":"wisp-network","utc":"2026-12-08T06:16:31.280Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"dns.complete","socket_id":9,"hostname":"duckduckgo.com","port":443,"elapsed_ms":14,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:16:31.281Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"tcp.connecting","socket_id":9,"hostname":"duckduckgo.com","port":443,"elapsed_ms":14,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:16:31.281Z","event":"dns.system.complete","hostname":"duckduckgo.com","address":"52.250.42.157","family":4,"elapsed_ms":13}
+{"component":"wisp-network","utc":"2026-12-08T06:16:31.281Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"dns.start","socket_id":10,"hostname":"duckduckgo.com","port":443,"elapsed_ms":14}
+{"component":"wisp-network","utc":"2026-12-08T06:16:31.281Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"dns.complete","socket_id":10,"hostname":"duckduckgo.com","port":443,"elapsed_ms":14,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:16:31.281Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"tcp.connecting","socket_id":10,"hostname":"duckduckgo.com","port":443,"elapsed_ms":14,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:16:31.281Z","event":"dns.system.complete","hostname":"duckduckgo.com","address":"52.250.42.157","family":4,"elapsed_ms":11}
+{"component":"wisp-network","utc":"2026-12-08T06:16:31.281Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"dns.start","socket_id":12,"hostname":"duckduckgo.com","port":443,"elapsed_ms":11}
+{"component":"wisp-network","utc":"2026-12-08T06:16:31.281Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"dns.complete","socket_id":12,"hostname":"duckduckgo.com","port":443,"elapsed_ms":11,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:16:31.281Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"tcp.connecting","socket_id":12,"hostname":"duckduckgo.com","port":443,"elapsed_ms":11,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:16:31.281Z","event":"dns.system.complete","hostname":"duckduckgo.com","address":"52.250.42.157","family":4,"elapsed_ms":13}
+{"component":"wisp-network","utc":"2026-12-08T06:16:31.282Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"dns.start","socket_id":11,"hostname":"duckduckgo.com","port":443,"elapsed_ms":13}
+{"component":"wisp-network","utc":"2026-12-08T06:16:31.282Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"dns.complete","socket_id":11,"hostname":"duckduckgo.com","port":443,"elapsed_ms":13,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:16:31.282Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"tcp.connecting","socket_id":11,"hostname":"duckduckgo.com","port":443,"elapsed_ms":13,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:16:31.324Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"tcp.connected","socket_id":11,"hostname":"duckduckgo.com","port":443,"elapsed_ms":55,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:16:31.325Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"tcp.connected","socket_id":10,"hostname":"duckduckgo.com","port":443,"elapsed_ms":58,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:16:31.332Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"tcp.connected","socket_id":9,"hostname":"duckduckgo.com","port":443,"elapsed_ms":66,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:16:31.335Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"tcp.connected","socket_id":12,"hostname":"duckduckgo.com","port":443,"elapsed_ms":65,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:16:31.341Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"tcp.first_send","socket_id":9,"hostname":"duckduckgo.com","port":443,"elapsed_ms":74,"bytes":544}
+{"component":"wisp-network","utc":"2026-12-08T06:16:31.389Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"tcp.first_receive","socket_id":9,"hostname":"duckduckgo.com","port":443,"elapsed_ms":123,"bytes":4262}
+{"component":"wisp-network","utc":"2026-12-08T06:16:31.397Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"tcp.first_send","socket_id":10,"hostname":"duckduckgo.com","port":443,"elapsed_ms":129,"bytes":544}
+{"component":"wisp-network","utc":"2026-12-08T06:16:31.437Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"tcp.first_receive","socket_id":10,"hostname":"duckduckgo.com","port":443,"elapsed_ms":170,"bytes":4096}
+{"component":"wisp-network","utc":"2026-12-08T06:16:31.453Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"tcp.first_send","socket_id":11,"hostname":"duckduckgo.com","port":443,"elapsed_ms":184,"bytes":469}
+{"component":"wisp-network","utc":"2026-12-08T06:16:31.493Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"tcp.first_receive","socket_id":11,"hostname":"duckduckgo.com","port":443,"elapsed_ms":225,"bytes":4522}
+{"component":"wisp-network","utc":"2026-12-08T06:16:31.508Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"tcp.first_send","socket_id":12,"hostname":"duckduckgo.com","port":443,"elapsed_ms":238,"bytes":469}
+{"component":"wisp-network","utc":"2026-12-08T06:16:31.557Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"tcp.first_receive","socket_id":12,"hostname":"duckduckgo.com","port":443,"elapsed_ms":287,"bytes":4096}
+[wisp] socket closed; active=0
+{"component":"wisp-network","utc":"2026-12-08T06:16:37.136Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"wisp.closed","pending_sockets":11}
+{"component":"wisp-network","utc":"2026-12-08T06:16:37.136Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"stream.cancel_or_close","socket_id":2,"hostname":"links.duckduckgo.com","port":443,"elapsed_ms":17343,"connected":true,"sent_bytes":2175,"received_bytes":35415}
+{"component":"wisp-network","utc":"2026-12-08T06:16:37.136Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"stream.cancel_or_close","socket_id":3,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":14318,"connected":true,"sent_bytes":26558,"received_bytes":27566}
+{"component":"wisp-network","utc":"2026-12-08T06:16:37.136Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"stream.cancel_or_close","socket_id":4,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":14260,"connected":true,"sent_bytes":1001,"received_bytes":5624}
+{"component":"wisp-network","utc":"2026-12-08T06:16:37.136Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"stream.cancel_or_close","socket_id":5,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":14177,"connected":true,"sent_bytes":1241,"received_bytes":5651}
+{"component":"wisp-network","utc":"2026-12-08T06:16:37.136Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"stream.cancel_or_close","socket_id":6,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":14113,"connected":true,"sent_bytes":1209,"received_bytes":5673}
+{"component":"wisp-network","utc":"2026-12-08T06:16:37.136Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"stream.cancel_or_close","socket_id":7,"hostname":"external-content.duckduckgo.com","port":443,"elapsed_ms":13774,"connected":true,"sent_bytes":1316,"received_bytes":10531}
+{"component":"wisp-network","utc":"2026-12-08T06:16:37.136Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"stream.cancel_or_close","socket_id":8,"hostname":"external-content.duckduckgo.com","port":443,"elapsed_ms":13711,"connected":true,"sent_bytes":1056,"received_bytes":6567}
+{"component":"wisp-network","utc":"2026-12-08T06:16:37.136Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"stream.cancel_or_close","socket_id":9,"hostname":"duckduckgo.com","port":443,"elapsed_ms":5868,"connected":true,"sent_bytes":2032,"received_bytes":148872}
+{"component":"wisp-network","utc":"2026-12-08T06:16:37.136Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"stream.cancel_or_close","socket_id":10,"hostname":"duckduckgo.com","port":443,"elapsed_ms":5867,"connected":true,"sent_bytes":1066,"received_bytes":148848}
+{"component":"wisp-network","utc":"2026-12-08T06:16:37.136Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"stream.cancel_or_close","socket_id":11,"hostname":"duckduckgo.com","port":443,"elapsed_ms":5865,"connected":true,"sent_bytes":991,"received_bytes":13502}
+{"component":"wisp-network","utc":"2026-12-08T06:16:37.136Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"stream.cancel_or_close","socket_id":12,"hostname":"duckduckgo.com","port":443,"elapsed_ms":5864,"connected":true,"sent_bytes":991,"received_bytes":8842}
+[2026/12/08 - 06:16:37] info: (c1ebfba4) closing stream to links.duckduckgo.com for reason 2
+[2026/12/08 - 06:16:37] info: (c1ebfba4) closing stream to improving.duckduckgo.com for reason 2
+[2026/12/08 - 06:16:37] info: (c1ebfba4) closing stream to improving.duckduckgo.com for reason 2
+[2026/12/08 - 06:16:37] info: (c1ebfba4) closing stream to improving.duckduckgo.com for reason 2
+[2026/12/08 - 06:16:37] info: (c1ebfba4) closing stream to improving.duckduckgo.com for reason 2
+[2026/12/08 - 06:16:37] info: (c1ebfba4) closing stream to external-content.duckduckgo.com for reason 2
+[2026/12/08 - 06:16:37] info: (c1ebfba4) closing stream to external-content.duckduckgo.com for reason 2
+[2026/12/08 - 06:16:37] info: (c1ebfba4) closing stream to duckduckgo.com for reason 2
+[2026/12/08 - 06:16:37] info: (c1ebfba4) closing stream to duckduckgo.com for reason 2
+[2026/12/08 - 06:16:37] info: (c1ebfba4) closing stream to duckduckgo.com for reason 2
+[2026/12/08 - 06:16:37] info: (c1ebfba4) closing stream to duckduckgo.com for reason 2
+[2026/12/08 - 06:16:37] info: (c1ebfba4) wisp connection closed
+{"component":"wisp-network","utc":"2026-12-08T06:16:37.137Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"tcp.closed","socket_id":12,"hostname":"duckduckgo.com","port":443,"elapsed_ms":5865,"had_error":false,"sent_bytes":991,"received_bytes":8842,"queued_chunks":0}
+{"component":"wisp-network","utc":"2026-12-08T06:16:37.137Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"tcp.closed","socket_id":11,"hostname":"duckduckgo.com","port":443,"elapsed_ms":5866,"had_error":false,"sent_bytes":991,"received_bytes":13502,"queued_chunks":0}
+{"component":"wisp-network","utc":"2026-12-08T06:16:37.137Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"tcp.closed","socket_id":10,"hostname":"duckduckgo.com","port":443,"elapsed_ms":5867,"had_error":false,"sent_bytes":1066,"received_bytes":148848,"queued_chunks":0}
+{"component":"wisp-network","utc":"2026-12-08T06:16:37.137Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"tcp.closed","socket_id":9,"hostname":"duckduckgo.com","port":443,"elapsed_ms":5869,"had_error":false,"sent_bytes":2032,"received_bytes":148872,"queued_chunks":0}
+{"component":"wisp-network","utc":"2026-12-08T06:16:37.137Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"tcp.closed","socket_id":8,"hostname":"external-content.duckduckgo.com","port":443,"elapsed_ms":13712,"had_error":false,"sent_bytes":1056,"received_bytes":6567,"queued_chunks":0}
+{"component":"wisp-network","utc":"2026-12-08T06:16:37.137Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"tcp.closed","socket_id":7,"hostname":"external-content.duckduckgo.com","port":443,"elapsed_ms":13775,"had_error":false,"sent_bytes":1316,"received_bytes":10531,"queued_chunks":0}
+{"component":"wisp-network","utc":"2026-12-08T06:16:37.137Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"tcp.closed","socket_id":6,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":14114,"had_error":false,"sent_bytes":1209,"received_bytes":5673,"queued_chunks":0}
+{"component":"wisp-network","utc":"2026-12-08T06:16:37.137Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"tcp.closed","socket_id":5,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":14178,"had_error":false,"sent_bytes":1241,"received_bytes":5651,"queued_chunks":0}
+{"component":"wisp-network","utc":"2026-12-08T06:16:37.137Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"tcp.closed","socket_id":4,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":14262,"had_error":false,"sent_bytes":1001,"received_bytes":5624,"queued_chunks":0}
+{"component":"wisp-network","utc":"2026-12-08T06:16:37.137Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"tcp.closed","socket_id":3,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":14320,"had_error":false,"sent_bytes":26558,"received_bytes":27566,"queued_chunks":0}
+{"component":"wisp-network","utc":"2026-12-08T06:16:37.138Z","connection_id":"ae69e0db-805d-4677-89e3-b2df254b03c2","event":"tcp.closed","socket_id":2,"hostname":"links.duckduckgo.com","port":443,"elapsed_ms":17345,"had_error":false,"sent_bytes":2175,"received_bytes":35415,"queued_chunks":0}
+[wisp] upgrade dispatched; active=1; rssMiB=59
+{"component":"wisp-network","utc":"2026-12-08T06:16:37.634Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"wisp.upgrade"}
+[2026/12/08 - 06:16:37] info: new connection on /wisp/ from 127.0.0.1 (origin: http://127.0.0.1:8080)
+[2026/12/08 - 06:16:37] info: setting up new wisp v1 connection with id 870e4456
+[2026/12/08 - 06:16:37] info: (870e4456) opening new TCP stream to duckduckgo.com:443
+{"component":"wisp-network","utc":"2026-12-08T06:16:37.637Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"stream.created","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":0}
+{"component":"wisp-network","utc":"2026-12-08T06:16:37.637Z","event":"dns.system.start","hostname":"duckduckgo.com"}
+{"component":"wisp-network","utc":"2026-12-08T06:16:37.638Z","event":"dns.system.complete","hostname":"duckduckgo.com","address":"52.250.42.157","family":4,"elapsed_ms":1}
+{"component":"wisp-network","utc":"2026-12-08T06:16:37.638Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"dns.start","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":2}
+{"component":"wisp-network","utc":"2026-12-08T06:16:37.638Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"dns.complete","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":2,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:16:37.638Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"tcp.connecting","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":2,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:16:37.683Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"tcp.connected","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":46,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:16:37.698Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"tcp.first_send","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":62,"bytes":469}
+{"component":"wisp-network","utc":"2026-12-08T06:16:37.739Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"tcp.first_receive","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":103,"bytes":4522}
+[2026/12/08 - 06:16:38] info: (870e4456) opening new TCP stream to links.duckduckgo.com:443
+{"component":"wisp-network","utc":"2026-12-08T06:16:38.057Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"stream.created","socket_id":2,"hostname":"links.duckduckgo.com","port":443,"elapsed_ms":0}
+{"component":"wisp-network","utc":"2026-12-08T06:16:38.057Z","event":"dns.system.start","hostname":"links.duckduckgo.com"}
+{"component":"wisp-network","utc":"2026-12-08T06:16:38.066Z","event":"dns.system.complete","hostname":"links.duckduckgo.com","address":"128.85.77.132","family":4,"elapsed_ms":9}
+{"component":"wisp-network","utc":"2026-12-08T06:16:38.066Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"dns.start","socket_id":2,"hostname":"links.duckduckgo.com","port":443,"elapsed_ms":10}
+{"component":"wisp-network","utc":"2026-12-08T06:16:38.066Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"dns.complete","socket_id":2,"hostname":"links.duckduckgo.com","port":443,"elapsed_ms":10,"address":"128.85.77.132","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:16:38.066Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"tcp.connecting","socket_id":2,"hostname":"links.duckduckgo.com","port":443,"elapsed_ms":10,"address":"128.85.77.132","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:16:38.118Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"tcp.connected","socket_id":2,"hostname":"links.duckduckgo.com","port":443,"elapsed_ms":62,"address":"128.85.77.132","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:16:38.119Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"tcp.first_send","socket_id":2,"hostname":"links.duckduckgo.com","port":443,"elapsed_ms":62,"bytes":475}
+{"component":"wisp-network","utc":"2026-12-08T06:16:38.172Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"tcp.first_receive","socket_id":2,"hostname":"links.duckduckgo.com","port":443,"elapsed_ms":115,"bytes":4096}
+[2026/12/08 - 06:16:41] info: (870e4456) opening new TCP stream to external-content.duckduckgo.com:443
+{"component":"wisp-network","utc":"2026-12-08T06:16:41.011Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"stream.created","socket_id":3,"hostname":"external-content.duckduckgo.com","port":443,"elapsed_ms":0}
+{"component":"wisp-network","utc":"2026-12-08T06:16:41.011Z","event":"dns.system.start","hostname":"external-content.duckduckgo.com"}
+{"component":"wisp-network","utc":"2026-12-08T06:16:41.020Z","event":"dns.system.complete","hostname":"external-content.duckduckgo.com","address":"52.250.30.213","family":4,"elapsed_ms":9}
+{"component":"wisp-network","utc":"2026-12-08T06:16:41.020Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"dns.start","socket_id":3,"hostname":"external-content.duckduckgo.com","port":443,"elapsed_ms":9}
+{"component":"wisp-network","utc":"2026-12-08T06:16:41.020Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"dns.complete","socket_id":3,"hostname":"external-content.duckduckgo.com","port":443,"elapsed_ms":9,"address":"52.250.30.213","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:16:41.020Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"tcp.connecting","socket_id":3,"hostname":"external-content.duckduckgo.com","port":443,"elapsed_ms":9,"address":"52.250.30.213","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:16:41.070Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"tcp.connected","socket_id":3,"hostname":"external-content.duckduckgo.com","port":443,"elapsed_ms":60,"address":"52.250.30.213","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:16:41.070Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"tcp.first_send","socket_id":3,"hostname":"external-content.duckduckgo.com","port":443,"elapsed_ms":60,"bytes":486}
+[2026/12/08 - 06:16:41] info: (870e4456) opening new TCP stream to external-content.duckduckgo.com:443
+{"component":"wisp-network","utc":"2026-12-08T06:16:41.076Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"stream.created","socket_id":4,"hostname":"external-content.duckduckgo.com","port":443,"elapsed_ms":0}
+{"component":"wisp-network","utc":"2026-12-08T06:16:41.077Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"dns.start","socket_id":4,"hostname":"external-content.duckduckgo.com","port":443,"elapsed_ms":0}
+{"component":"wisp-network","utc":"2026-12-08T06:16:41.077Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"dns.complete","socket_id":4,"hostname":"external-content.duckduckgo.com","port":443,"elapsed_ms":0,"address":"52.250.30.213","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:16:41.077Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"tcp.connecting","socket_id":4,"hostname":"external-content.duckduckgo.com","port":443,"elapsed_ms":0,"address":"52.250.30.213","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:16:41.118Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"tcp.first_receive","socket_id":3,"hostname":"external-content.duckduckgo.com","port":443,"elapsed_ms":108,"bytes":4096}
+{"component":"wisp-network","utc":"2026-12-08T06:16:41.119Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"tcp.connected","socket_id":4,"hostname":"external-content.duckduckgo.com","port":443,"elapsed_ms":42,"address":"52.250.30.213","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:16:41.133Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"tcp.first_send","socket_id":4,"hostname":"external-content.duckduckgo.com","port":443,"elapsed_ms":56,"bytes":486}
+{"component":"wisp-network","utc":"2026-12-08T06:16:41.175Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"tcp.first_receive","socket_id":4,"hostname":"external-content.duckduckgo.com","port":443,"elapsed_ms":98,"bytes":2048}
+[2026/12/08 - 06:16:41] info: (870e4456) opening new TCP stream to improving.duckduckgo.com:443
+{"component":"wisp-network","utc":"2026-12-08T06:16:41.361Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"stream.created","socket_id":5,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":0}
+{"component":"wisp-network","utc":"2026-12-08T06:16:41.361Z","event":"dns.system.start","hostname":"improving.duckduckgo.com"}
+{"component":"wisp-network","utc":"2026-12-08T06:16:41.378Z","event":"dns.system.complete","hostname":"improving.duckduckgo.com","address":"52.250.42.157","family":4,"elapsed_ms":17}
+{"component":"wisp-network","utc":"2026-12-08T06:16:41.379Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"dns.start","socket_id":5,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":17}
+{"component":"wisp-network","utc":"2026-12-08T06:16:41.379Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"dns.complete","socket_id":5,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":17,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:16:41.379Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"tcp.connecting","socket_id":5,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":17,"address":"52.250.42.157","family":4}
+[2026/12/08 - 06:16:41] info: (870e4456) opening new TCP stream to improving.duckduckgo.com:443
+{"component":"wisp-network","utc":"2026-12-08T06:16:41.419Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"stream.created","socket_id":6,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":0}
+{"component":"wisp-network","utc":"2026-12-08T06:16:41.419Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"dns.start","socket_id":6,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":0}
+{"component":"wisp-network","utc":"2026-12-08T06:16:41.419Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"dns.complete","socket_id":6,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":0,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:16:41.419Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"tcp.connecting","socket_id":6,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":0,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:16:41.431Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"tcp.connected","socket_id":5,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":69,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:16:41.431Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"tcp.first_send","socket_id":5,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":70,"bytes":479}
+{"component":"wisp-network","utc":"2026-12-08T06:16:41.461Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"tcp.connected","socket_id":6,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":42,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:16:41.476Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"tcp.first_send","socket_id":6,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":58,"bytes":479}
+[2026/12/08 - 06:16:41] info: (870e4456) opening new TCP stream to improving.duckduckgo.com:443
+{"component":"wisp-network","utc":"2026-12-08T06:16:41.479Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"stream.created","socket_id":7,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":0}
+{"component":"wisp-network","utc":"2026-12-08T06:16:41.479Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"dns.start","socket_id":7,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":0}
+{"component":"wisp-network","utc":"2026-12-08T06:16:41.479Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"dns.complete","socket_id":7,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":0,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:16:41.479Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"tcp.connecting","socket_id":7,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":0,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:16:41.481Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"tcp.first_receive","socket_id":5,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":119,"bytes":4262}
+{"component":"wisp-network","utc":"2026-12-08T06:16:41.516Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"tcp.first_receive","socket_id":6,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":97,"bytes":4428}
+{"component":"wisp-network","utc":"2026-12-08T06:16:41.527Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"tcp.connected","socket_id":7,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":48,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:16:41.535Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"tcp.first_send","socket_id":7,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":57,"bytes":479}
+[2026/12/08 - 06:16:41] info: (870e4456) opening new TCP stream to improving.duckduckgo.com:443
+{"component":"wisp-network","utc":"2026-12-08T06:16:41.537Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"stream.created","socket_id":8,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":0}
+{"component":"wisp-network","utc":"2026-12-08T06:16:41.538Z","event":"dns.system.start","hostname":"improving.duckduckgo.com"}
+{"component":"wisp-network","utc":"2026-12-08T06:16:41.538Z","event":"dns.system.complete","hostname":"improving.duckduckgo.com","address":"52.250.42.157","family":4,"elapsed_ms":0}
+{"component":"wisp-network","utc":"2026-12-08T06:16:41.538Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"dns.start","socket_id":8,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":1}
+{"component":"wisp-network","utc":"2026-12-08T06:16:41.538Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"dns.complete","socket_id":8,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":1,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:16:41.538Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"tcp.connecting","socket_id":8,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":1,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:16:41.575Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"tcp.first_receive","socket_id":7,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":96,"bytes":3416}
+{"component":"wisp-network","utc":"2026-12-08T06:16:41.593Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"tcp.connected","socket_id":8,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":56,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:16:41.594Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"tcp.first_send","socket_id":8,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":56,"bytes":479}
+[2026/12/08 - 06:16:41] info: (870e4456) opening new TCP stream to improving.duckduckgo.com:443
+{"component":"wisp-network","utc":"2026-12-08T06:16:41.595Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"stream.created","socket_id":9,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":0}
+{"component":"wisp-network","utc":"2026-12-08T06:16:41.596Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"dns.start","socket_id":9,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":0}
+{"component":"wisp-network","utc":"2026-12-08T06:16:41.596Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"dns.complete","socket_id":9,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":0,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:16:41.596Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"tcp.connecting","socket_id":9,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":0,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:16:41.639Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"tcp.connected","socket_id":9,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":43,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:16:41.644Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"tcp.first_receive","socket_id":8,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":107,"bytes":4522}
+{"component":"wisp-network","utc":"2026-12-08T06:16:41.734Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"tcp.first_send","socket_id":9,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":139,"bytes":479}
+{"component":"wisp-network","utc":"2026-12-08T06:16:41.775Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"tcp.first_receive","socket_id":9,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":179,"bytes":3416}
+[wisp] socket closed; active=0
+{"component":"wisp-network","utc":"2026-12-08T06:16:48.743Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"wisp.closed","pending_sockets":9}
+{"component":"wisp-network","utc":"2026-12-08T06:16:48.743Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"stream.cancel_or_close","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":11107,"connected":true,"sent_bytes":10479,"received_bytes":2438796}
+{"component":"wisp-network","utc":"2026-12-08T06:16:48.743Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"stream.cancel_or_close","socket_id":2,"hostname":"links.duckduckgo.com","port":443,"elapsed_ms":10687,"connected":true,"sent_bytes":1525,"received_bytes":19426}
+{"component":"wisp-network","utc":"2026-12-08T06:16:48.743Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"stream.cancel_or_close","socket_id":3,"hostname":"external-content.duckduckgo.com","port":443,"elapsed_ms":7733,"connected":true,"sent_bytes":1072,"received_bytes":6914}
+{"component":"wisp-network","utc":"2026-12-08T06:16:48.743Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"stream.cancel_or_close","socket_id":4,"hostname":"external-content.duckduckgo.com","port":443,"elapsed_ms":7667,"connected":true,"sent_bytes":1056,"received_bytes":6567}
+{"component":"wisp-network","utc":"2026-12-08T06:16:48.743Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"stream.cancel_or_close","socket_id":5,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":7382,"connected":true,"sent_bytes":11650,"received_bytes":14185}
+{"component":"wisp-network","utc":"2026-12-08T06:16:48.744Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"stream.cancel_or_close","socket_id":6,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":7325,"connected":true,"sent_bytes":1001,"received_bytes":5602}
+{"component":"wisp-network","utc":"2026-12-08T06:16:48.744Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"stream.cancel_or_close","socket_id":7,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":7265,"connected":true,"sent_bytes":1209,"received_bytes":5651}
+{"component":"wisp-network","utc":"2026-12-08T06:16:48.744Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"stream.cancel_or_close","socket_id":8,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":7206,"connected":true,"sent_bytes":1321,"received_bytes":5602}
+{"component":"wisp-network","utc":"2026-12-08T06:16:48.744Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"stream.cancel_or_close","socket_id":9,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":7148,"connected":true,"sent_bytes":1369,"received_bytes":5673}
+[2026/12/08 - 06:16:48] info: (870e4456) closing stream to duckduckgo.com for reason 2
+[2026/12/08 - 06:16:48] info: (870e4456) closing stream to links.duckduckgo.com for reason 2
+[2026/12/08 - 06:16:48] info: (870e4456) closing stream to external-content.duckduckgo.com for reason 2
+[2026/12/08 - 06:16:48] info: (870e4456) closing stream to external-content.duckduckgo.com for reason 2
+[2026/12/08 - 06:16:48] info: (870e4456) closing stream to improving.duckduckgo.com for reason 2
+[2026/12/08 - 06:16:48] info: (870e4456) closing stream to improving.duckduckgo.com for reason 2
+[2026/12/08 - 06:16:48] info: (870e4456) closing stream to improving.duckduckgo.com for reason 2
+[2026/12/08 - 06:16:48] info: (870e4456) closing stream to improving.duckduckgo.com for reason 2
+[2026/12/08 - 06:16:48] info: (870e4456) closing stream to improving.duckduckgo.com for reason 2
+[2026/12/08 - 06:16:48] info: (870e4456) wisp connection closed
+{"component":"wisp-network","utc":"2026-12-08T06:16:48.744Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"tcp.closed","socket_id":9,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":7149,"had_error":false,"sent_bytes":1369,"received_bytes":5673,"queued_chunks":0}
+{"component":"wisp-network","utc":"2026-12-08T06:16:48.744Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"tcp.closed","socket_id":8,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":7207,"had_error":false,"sent_bytes":1321,"received_bytes":5602,"queued_chunks":0}
+{"component":"wisp-network","utc":"2026-12-08T06:16:48.744Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"tcp.closed","socket_id":7,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":7266,"had_error":false,"sent_bytes":1209,"received_bytes":5651,"queued_chunks":0}
+{"component":"wisp-network","utc":"2026-12-08T06:16:48.744Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"tcp.closed","socket_id":6,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":7326,"had_error":false,"sent_bytes":1001,"received_bytes":5602,"queued_chunks":0}
+{"component":"wisp-network","utc":"2026-12-08T06:16:48.744Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"tcp.closed","socket_id":5,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":7383,"had_error":false,"sent_bytes":11650,"received_bytes":14185,"queued_chunks":0}
+{"component":"wisp-network","utc":"2026-12-08T06:16:48.744Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"tcp.closed","socket_id":4,"hostname":"external-content.duckduckgo.com","port":443,"elapsed_ms":7668,"had_error":false,"sent_bytes":1056,"received_bytes":6567,"queued_chunks":0}
+{"component":"wisp-network","utc":"2026-12-08T06:16:48.744Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"tcp.closed","socket_id":3,"hostname":"external-content.duckduckgo.com","port":443,"elapsed_ms":7734,"had_error":false,"sent_bytes":1072,"received_bytes":6914,"queued_chunks":0}
+{"component":"wisp-network","utc":"2026-12-08T06:16:48.744Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"tcp.closed","socket_id":2,"hostname":"links.duckduckgo.com","port":443,"elapsed_ms":10688,"had_error":false,"sent_bytes":1525,"received_bytes":19426,"queued_chunks":0}
+{"component":"wisp-network","utc":"2026-12-08T06:16:48.744Z","connection_id":"a64b0742-8298-4a82-b8c9-e0283e60dc83","event":"tcp.closed","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":11108,"had_error":false,"sent_bytes":10479,"received_bytes":2438796,"queued_chunks":0}
+[wisp] upgrade dispatched; active=1; rssMiB=58
+{"component":"wisp-network","utc":"2026-12-08T06:16:49.898Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"wisp.upgrade"}
+[2026/12/08 - 06:16:49] info: new connection on /wisp/ from 127.0.0.1 (origin: http://127.0.0.1:8080)
+[2026/12/08 - 06:16:49] info: setting up new wisp v1 connection with id 60bcec2d
+[2026/12/08 - 06:16:49] info: (60bcec2d) opening new TCP stream to duckduckgo.com:443
+{"component":"wisp-network","utc":"2026-12-08T06:16:49.902Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"stream.created","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":0}
+{"component":"wisp-network","utc":"2026-12-08T06:16:49.902Z","event":"dns.system.start","hostname":"duckduckgo.com"}
+{"component":"wisp-network","utc":"2026-12-08T06:16:49.912Z","event":"dns.system.complete","hostname":"duckduckgo.com","address":"52.250.42.157","family":4,"elapsed_ms":10}
+{"component":"wisp-network","utc":"2026-12-08T06:16:49.912Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"dns.start","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":10}
+{"component":"wisp-network","utc":"2026-12-08T06:16:49.912Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"dns.complete","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":10,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:16:49.912Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"tcp.connecting","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":10,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:16:49.957Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"tcp.connected","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":55,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:16:49.961Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"tcp.first_send","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":59,"bytes":469}
+{"component":"wisp-network","utc":"2026-12-08T06:16:50.001Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"tcp.first_receive","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":99,"bytes":4096}
+[2026/12/08 - 06:16:50] info: (60bcec2d) opening new TCP stream to links.duckduckgo.com:443
+{"component":"wisp-network","utc":"2026-12-08T06:16:50.345Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"stream.created","socket_id":2,"hostname":"links.duckduckgo.com","port":443,"elapsed_ms":0}
+{"component":"wisp-network","utc":"2026-12-08T06:16:50.345Z","event":"dns.system.start","hostname":"links.duckduckgo.com"}
+{"component":"wisp-network","utc":"2026-12-08T06:16:50.355Z","event":"dns.system.complete","hostname":"links.duckduckgo.com","address":"128.85.77.132","family":4,"elapsed_ms":10}
+{"component":"wisp-network","utc":"2026-12-08T06:16:50.355Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"dns.start","socket_id":2,"hostname":"links.duckduckgo.com","port":443,"elapsed_ms":10}
+{"component":"wisp-network","utc":"2026-12-08T06:16:50.355Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"dns.complete","socket_id":2,"hostname":"links.duckduckgo.com","port":443,"elapsed_ms":10,"address":"128.85.77.132","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:16:50.355Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"tcp.connecting","socket_id":2,"hostname":"links.duckduckgo.com","port":443,"elapsed_ms":10,"address":"128.85.77.132","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:16:50.398Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"tcp.connected","socket_id":2,"hostname":"links.duckduckgo.com","port":443,"elapsed_ms":54,"address":"128.85.77.132","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:16:50.411Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"tcp.first_send","socket_id":2,"hostname":"links.duckduckgo.com","port":443,"elapsed_ms":66,"bytes":475}
+{"component":"wisp-network","utc":"2026-12-08T06:16:50.453Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"tcp.first_receive","socket_id":2,"hostname":"links.duckduckgo.com","port":443,"elapsed_ms":108,"bytes":4096}
+[2026/12/08 - 06:16:53] info: (60bcec2d) opening new TCP stream to improving.duckduckgo.com:443
+{"component":"wisp-network","utc":"2026-12-08T06:16:53.271Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"stream.created","socket_id":3,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":0}
+{"component":"wisp-network","utc":"2026-12-08T06:16:53.272Z","event":"dns.system.start","hostname":"improving.duckduckgo.com"}
+{"component":"wisp-network","utc":"2026-12-08T06:16:53.290Z","event":"dns.system.complete","hostname":"improving.duckduckgo.com","address":"52.250.42.157","family":4,"elapsed_ms":18}
+{"component":"wisp-network","utc":"2026-12-08T06:16:53.290Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"dns.start","socket_id":3,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":19}
+{"component":"wisp-network","utc":"2026-12-08T06:16:53.290Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"dns.complete","socket_id":3,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":19,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:16:53.290Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"tcp.connecting","socket_id":3,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":19,"address":"52.250.42.157","family":4}
+[2026/12/08 - 06:16:53] info: (60bcec2d) opening new TCP stream to improving.duckduckgo.com:443
+{"component":"wisp-network","utc":"2026-12-08T06:16:53.329Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"stream.created","socket_id":4,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":0}
+{"component":"wisp-network","utc":"2026-12-08T06:16:53.329Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"dns.start","socket_id":4,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":0}
+{"component":"wisp-network","utc":"2026-12-08T06:16:53.329Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"dns.complete","socket_id":4,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":0,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:16:53.329Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"tcp.connecting","socket_id":4,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":0,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:16:53.338Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"tcp.connected","socket_id":3,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":67,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:16:53.338Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"tcp.first_send","socket_id":3,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":67,"bytes":479}
+{"component":"wisp-network","utc":"2026-12-08T06:16:53.379Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"tcp.first_receive","socket_id":3,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":108,"bytes":3416}
+{"component":"wisp-network","utc":"2026-12-08T06:16:53.384Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"tcp.connected","socket_id":4,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":55,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:16:53.392Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"tcp.first_send","socket_id":4,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":63,"bytes":479}
+[2026/12/08 - 06:16:53] info: (60bcec2d) opening new TCP stream to improving.duckduckgo.com:443
+{"component":"wisp-network","utc":"2026-12-08T06:16:53.396Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"stream.created","socket_id":5,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":0}
+{"component":"wisp-network","utc":"2026-12-08T06:16:53.396Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"dns.start","socket_id":5,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":0}
+{"component":"wisp-network","utc":"2026-12-08T06:16:53.396Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"dns.complete","socket_id":5,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":0,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:16:53.396Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"tcp.connecting","socket_id":5,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":0,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:16:53.442Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"tcp.first_receive","socket_id":4,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":113,"bytes":4262}
+{"component":"wisp-network","utc":"2026-12-08T06:16:53.448Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"tcp.connected","socket_id":5,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":53,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:16:53.481Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"tcp.first_send","socket_id":5,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":85,"bytes":479}
+{"component":"wisp-network","utc":"2026-12-08T06:16:53.528Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"tcp.first_receive","socket_id":5,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":133,"bytes":1107}
+[2026/12/08 - 06:16:53] info: (60bcec2d) opening new TCP stream to external-content.duckduckgo.com:443
+{"component":"wisp-network","utc":"2026-12-08T06:16:53.713Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"stream.created","socket_id":6,"hostname":"external-content.duckduckgo.com","port":443,"elapsed_ms":0}
+{"component":"wisp-network","utc":"2026-12-08T06:16:53.713Z","event":"dns.system.start","hostname":"external-content.duckduckgo.com"}
+{"component":"wisp-network","utc":"2026-12-08T06:16:53.722Z","event":"dns.system.complete","hostname":"external-content.duckduckgo.com","address":"52.250.30.213","family":4,"elapsed_ms":9}
+{"component":"wisp-network","utc":"2026-12-08T06:16:53.723Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"dns.start","socket_id":6,"hostname":"external-content.duckduckgo.com","port":443,"elapsed_ms":9}
+{"component":"wisp-network","utc":"2026-12-08T06:16:53.723Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"dns.complete","socket_id":6,"hostname":"external-content.duckduckgo.com","port":443,"elapsed_ms":9,"address":"52.250.30.213","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:16:53.723Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"tcp.connecting","socket_id":6,"hostname":"external-content.duckduckgo.com","port":443,"elapsed_ms":9,"address":"52.250.30.213","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:16:53.765Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"tcp.connected","socket_id":6,"hostname":"external-content.duckduckgo.com","port":443,"elapsed_ms":52,"address":"52.250.30.213","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:16:53.773Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"tcp.first_send","socket_id":6,"hostname":"external-content.duckduckgo.com","port":443,"elapsed_ms":60,"bytes":486}
+[2026/12/08 - 06:16:53] info: (60bcec2d) opening new TCP stream to external-content.duckduckgo.com:443
+{"component":"wisp-network","utc":"2026-12-08T06:16:53.774Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"stream.created","socket_id":7,"hostname":"external-content.duckduckgo.com","port":443,"elapsed_ms":0}
+{"component":"wisp-network","utc":"2026-12-08T06:16:53.774Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"dns.start","socket_id":7,"hostname":"external-content.duckduckgo.com","port":443,"elapsed_ms":0}
+{"component":"wisp-network","utc":"2026-12-08T06:16:53.774Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"dns.complete","socket_id":7,"hostname":"external-content.duckduckgo.com","port":443,"elapsed_ms":0,"address":"52.250.30.213","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:16:53.774Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"tcp.connecting","socket_id":7,"hostname":"external-content.duckduckgo.com","port":443,"elapsed_ms":0,"address":"52.250.30.213","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:16:53.813Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"tcp.first_receive","socket_id":6,"hostname":"external-content.duckduckgo.com","port":443,"elapsed_ms":100,"bytes":4262}
+{"component":"wisp-network","utc":"2026-12-08T06:16:53.827Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"tcp.connected","socket_id":7,"hostname":"external-content.duckduckgo.com","port":443,"elapsed_ms":53,"address":"52.250.30.213","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:16:53.834Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"tcp.first_send","socket_id":7,"hostname":"external-content.duckduckgo.com","port":443,"elapsed_ms":60,"bytes":486}
+{"component":"wisp-network","utc":"2026-12-08T06:16:53.884Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"tcp.first_receive","socket_id":7,"hostname":"external-content.duckduckgo.com","port":443,"elapsed_ms":110,"bytes":4096}
+[2026/12/08 - 06:17:03] info: (60bcec2d) closing stream to duckduckgo.com for reason 2
+{"component":"wisp-network","utc":"2026-12-08T06:17:03.543Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"stream.cancel_or_close","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":13641,"connected":true,"sent_bytes":17717,"received_bytes":4188512}
+{"component":"wisp-network","utc":"2026-12-08T06:17:03.544Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"tcp.closed","socket_id":1,"hostname":"duckduckgo.com","port":443,"elapsed_ms":13642,"had_error":false,"sent_bytes":17717,"received_bytes":4188512,"queued_chunks":0}
+[2026/12/08 - 06:17:03] info: (60bcec2d) opening new TCP stream to duckduckgo.com:443
+{"component":"wisp-network","utc":"2026-12-08T06:17:03.561Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"stream.created","socket_id":8,"hostname":"duckduckgo.com","port":443,"elapsed_ms":0}
+{"component":"wisp-network","utc":"2026-12-08T06:17:03.561Z","event":"dns.system.start","hostname":"duckduckgo.com"}
+[2026/12/08 - 06:17:03] info: (60bcec2d) opening new TCP stream to duckduckgo.com:443
+{"component":"wisp-network","utc":"2026-12-08T06:17:03.562Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"stream.created","socket_id":9,"hostname":"duckduckgo.com","port":443,"elapsed_ms":0}
+{"component":"wisp-network","utc":"2026-12-08T06:17:03.562Z","event":"dns.system.start","hostname":"duckduckgo.com"}
+[2026/12/08 - 06:17:03] info: (60bcec2d) opening new TCP stream to duckduckgo.com:443
+{"component":"wisp-network","utc":"2026-12-08T06:17:03.563Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"stream.created","socket_id":10,"hostname":"duckduckgo.com","port":443,"elapsed_ms":0}
+{"component":"wisp-network","utc":"2026-12-08T06:17:03.563Z","event":"dns.system.start","hostname":"duckduckgo.com"}
+[2026/12/08 - 06:17:03] info: (60bcec2d) opening new TCP stream to duckduckgo.com:443
+{"component":"wisp-network","utc":"2026-12-08T06:17:03.565Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"stream.created","socket_id":11,"hostname":"duckduckgo.com","port":443,"elapsed_ms":0}
+{"component":"wisp-network","utc":"2026-12-08T06:17:03.565Z","event":"dns.system.start","hostname":"duckduckgo.com"}
+{"component":"wisp-network","utc":"2026-12-08T06:17:03.570Z","event":"dns.system.complete","hostname":"duckduckgo.com","address":"52.250.42.157","family":4,"elapsed_ms":9}
+{"component":"wisp-network","utc":"2026-12-08T06:17:03.570Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"dns.start","socket_id":8,"hostname":"duckduckgo.com","port":443,"elapsed_ms":9}
+{"component":"wisp-network","utc":"2026-12-08T06:17:03.570Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"dns.complete","socket_id":8,"hostname":"duckduckgo.com","port":443,"elapsed_ms":9,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:17:03.570Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"tcp.connecting","socket_id":8,"hostname":"duckduckgo.com","port":443,"elapsed_ms":9,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:17:03.570Z","event":"dns.system.complete","hostname":"duckduckgo.com","address":"52.250.42.157","family":4,"elapsed_ms":8}
+{"component":"wisp-network","utc":"2026-12-08T06:17:03.570Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"dns.start","socket_id":9,"hostname":"duckduckgo.com","port":443,"elapsed_ms":9}
+{"component":"wisp-network","utc":"2026-12-08T06:17:03.570Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"dns.complete","socket_id":9,"hostname":"duckduckgo.com","port":443,"elapsed_ms":9,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:17:03.570Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"tcp.connecting","socket_id":9,"hostname":"duckduckgo.com","port":443,"elapsed_ms":9,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:17:03.571Z","event":"dns.system.complete","hostname":"duckduckgo.com","address":"52.250.42.157","family":4,"elapsed_ms":8}
+{"component":"wisp-network","utc":"2026-12-08T06:17:03.571Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"dns.start","socket_id":10,"hostname":"duckduckgo.com","port":443,"elapsed_ms":8}
+{"component":"wisp-network","utc":"2026-12-08T06:17:03.571Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"dns.complete","socket_id":10,"hostname":"duckduckgo.com","port":443,"elapsed_ms":8,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:17:03.571Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"tcp.connecting","socket_id":10,"hostname":"duckduckgo.com","port":443,"elapsed_ms":8,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:17:03.571Z","event":"dns.system.complete","hostname":"duckduckgo.com","address":"52.250.42.157","family":4,"elapsed_ms":6}
+{"component":"wisp-network","utc":"2026-12-08T06:17:03.571Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"dns.start","socket_id":11,"hostname":"duckduckgo.com","port":443,"elapsed_ms":6}
+{"component":"wisp-network","utc":"2026-12-08T06:17:03.571Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"dns.complete","socket_id":11,"hostname":"duckduckgo.com","port":443,"elapsed_ms":6,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:17:03.571Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"tcp.connecting","socket_id":11,"hostname":"duckduckgo.com","port":443,"elapsed_ms":6,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:17:03.616Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"tcp.connected","socket_id":10,"hostname":"duckduckgo.com","port":443,"elapsed_ms":53,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:17:03.616Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"tcp.connected","socket_id":11,"hostname":"duckduckgo.com","port":443,"elapsed_ms":51,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:17:03.617Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"tcp.connected","socket_id":8,"hostname":"duckduckgo.com","port":443,"elapsed_ms":57,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:17:03.618Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"tcp.connected","socket_id":9,"hostname":"duckduckgo.com","port":443,"elapsed_ms":57,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:17:03.626Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"tcp.first_send","socket_id":8,"hostname":"duckduckgo.com","port":443,"elapsed_ms":65,"bytes":544}
+{"component":"wisp-network","utc":"2026-12-08T06:17:03.665Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"tcp.first_receive","socket_id":8,"hostname":"duckduckgo.com","port":443,"elapsed_ms":104,"bytes":4096}
+{"component":"wisp-network","utc":"2026-12-08T06:17:03.681Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"tcp.first_send","socket_id":9,"hostname":"duckduckgo.com","port":443,"elapsed_ms":120,"bytes":544}
+{"component":"wisp-network","utc":"2026-12-08T06:17:03.722Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"tcp.first_receive","socket_id":9,"hostname":"duckduckgo.com","port":443,"elapsed_ms":161,"bytes":1368}
+{"component":"wisp-network","utc":"2026-12-08T06:17:03.738Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"tcp.first_send","socket_id":10,"hostname":"duckduckgo.com","port":443,"elapsed_ms":175,"bytes":469}
+{"component":"wisp-network","utc":"2026-12-08T06:17:03.779Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"tcp.first_receive","socket_id":10,"hostname":"duckduckgo.com","port":443,"elapsed_ms":216,"bytes":4522}
+{"component":"wisp-network","utc":"2026-12-08T06:17:03.793Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"tcp.first_send","socket_id":11,"hostname":"duckduckgo.com","port":443,"elapsed_ms":227,"bytes":469}
+[2026/12/08 - 06:17:03] info: (60bcec2d) opening new TCP stream to duckduckgo.com:443
+{"component":"wisp-network","utc":"2026-12-08T06:17:03.804Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"stream.created","socket_id":12,"hostname":"duckduckgo.com","port":443,"elapsed_ms":0}
+{"component":"wisp-network","utc":"2026-12-08T06:17:03.804Z","event":"dns.system.start","hostname":"duckduckgo.com"}
+{"component":"wisp-network","utc":"2026-12-08T06:17:03.804Z","event":"dns.system.complete","hostname":"duckduckgo.com","address":"52.250.42.157","family":4,"elapsed_ms":1}
+{"component":"wisp-network","utc":"2026-12-08T06:17:03.805Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"dns.start","socket_id":12,"hostname":"duckduckgo.com","port":443,"elapsed_ms":1}
+{"component":"wisp-network","utc":"2026-12-08T06:17:03.805Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"dns.complete","socket_id":12,"hostname":"duckduckgo.com","port":443,"elapsed_ms":1,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:17:03.805Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"tcp.connecting","socket_id":12,"hostname":"duckduckgo.com","port":443,"elapsed_ms":1,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:17:03.838Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"tcp.first_receive","socket_id":11,"hostname":"duckduckgo.com","port":443,"elapsed_ms":272,"bytes":3321}
+{"component":"wisp-network","utc":"2026-12-08T06:17:03.850Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"tcp.connected","socket_id":12,"hostname":"duckduckgo.com","port":443,"elapsed_ms":46,"address":"52.250.42.157","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:17:03.956Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"tcp.first_send","socket_id":12,"hostname":"duckduckgo.com","port":443,"elapsed_ms":152,"bytes":469}
+{"component":"wisp-network","utc":"2026-12-08T06:17:03.999Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"tcp.first_receive","socket_id":12,"hostname":"duckduckgo.com","port":443,"elapsed_ms":196,"bytes":3155}
+[2026/12/08 - 06:17:13] info: (60bcec2d) closing stream to improving.duckduckgo.com for reason 2
+{"component":"wisp-network","utc":"2026-12-08T06:17:13.610Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"stream.cancel_or_close","socket_id":4,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":20281,"connected":true,"sent_bytes":1001,"received_bytes":5687}
+{"component":"wisp-network","utc":"2026-12-08T06:17:13.610Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"tcp.closed","socket_id":4,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":20281,"had_error":false,"sent_bytes":1001,"received_bytes":5687,"queued_chunks":0}
+[2026/12/08 - 06:17:13] info: (60bcec2d) closing stream to improving.duckduckgo.com for reason 2
+{"component":"wisp-network","utc":"2026-12-08T06:17:13.690Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"stream.cancel_or_close","socket_id":5,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":20295,"connected":true,"sent_bytes":1241,"received_bytes":5736}
+{"component":"wisp-network","utc":"2026-12-08T06:17:13.691Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"tcp.closed","socket_id":5,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":20295,"had_error":false,"sent_bytes":1241,"received_bytes":5736,"queued_chunks":0}
+[wisp] socket closed; active=0
+{"component":"wisp-network","utc":"2026-12-08T06:17:19.783Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"wisp.closed","pending_sockets":9}
+{"component":"wisp-network","utc":"2026-12-08T06:17:19.783Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"stream.cancel_or_close","socket_id":2,"hostname":"links.duckduckgo.com","port":443,"elapsed_ms":29439,"connected":true,"sent_bytes":2825,"received_bytes":49735}
+{"component":"wisp-network","utc":"2026-12-08T06:17:19.784Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"stream.cancel_or_close","socket_id":3,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":26512,"connected":true,"sent_bytes":40300,"received_bytes":41182}
+{"component":"wisp-network","utc":"2026-12-08T06:17:19.784Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"stream.cancel_or_close","socket_id":6,"hostname":"external-content.duckduckgo.com","port":443,"elapsed_ms":26070,"connected":true,"sent_bytes":1576,"received_bytes":13614}
+{"component":"wisp-network","utc":"2026-12-08T06:17:19.784Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"stream.cancel_or_close","socket_id":7,"hostname":"external-content.duckduckgo.com","port":443,"elapsed_ms":26010,"connected":true,"sent_bytes":1056,"received_bytes":6567}
+{"component":"wisp-network","utc":"2026-12-08T06:17:19.784Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"stream.cancel_or_close","socket_id":8,"hostname":"duckduckgo.com","port":443,"elapsed_ms":16224,"connected":true,"sent_bytes":11244,"received_bytes":2369759}
+{"component":"wisp-network","utc":"2026-12-08T06:17:19.784Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"stream.cancel_or_close","socket_id":9,"hostname":"duckduckgo.com","port":443,"elapsed_ms":16223,"connected":true,"sent_bytes":1066,"received_bytes":148848}
+{"component":"wisp-network","utc":"2026-12-08T06:17:19.784Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"stream.cancel_or_close","socket_id":10,"hostname":"duckduckgo.com","port":443,"elapsed_ms":16222,"connected":true,"sent_bytes":991,"received_bytes":13502}
+{"component":"wisp-network","utc":"2026-12-08T06:17:19.784Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"stream.cancel_or_close","socket_id":11,"hostname":"duckduckgo.com","port":443,"elapsed_ms":16219,"connected":true,"sent_bytes":991,"received_bytes":8864}
+{"component":"wisp-network","utc":"2026-12-08T06:17:19.784Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"stream.cancel_or_close","socket_id":12,"hostname":"duckduckgo.com","port":443,"elapsed_ms":15981,"connected":true,"sent_bytes":991,"received_bytes":11516}
+[2026/12/08 - 06:17:19] info: (60bcec2d) closing stream to links.duckduckgo.com for reason 2
+[2026/12/08 - 06:17:19] info: (60bcec2d) closing stream to improving.duckduckgo.com for reason 2
+[2026/12/08 - 06:17:19] info: (60bcec2d) closing stream to external-content.duckduckgo.com for reason 2
+[2026/12/08 - 06:17:19] info: (60bcec2d) closing stream to external-content.duckduckgo.com for reason 2
+[2026/12/08 - 06:17:19] info: (60bcec2d) closing stream to duckduckgo.com for reason 2
+[2026/12/08 - 06:17:19] info: (60bcec2d) closing stream to duckduckgo.com for reason 2
+[2026/12/08 - 06:17:19] info: (60bcec2d) closing stream to duckduckgo.com for reason 2
+[2026/12/08 - 06:17:19] info: (60bcec2d) closing stream to duckduckgo.com for reason 2
+[2026/12/08 - 06:17:19] info: (60bcec2d) closing stream to duckduckgo.com for reason 2
+[2026/12/08 - 06:17:19] info: (60bcec2d) wisp connection closed
+{"component":"wisp-network","utc":"2026-12-08T06:17:19.785Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"tcp.closed","socket_id":12,"hostname":"duckduckgo.com","port":443,"elapsed_ms":15982,"had_error":false,"sent_bytes":991,"received_bytes":11516,"queued_chunks":0}
+{"component":"wisp-network","utc":"2026-12-08T06:17:19.786Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"tcp.closed","socket_id":11,"hostname":"duckduckgo.com","port":443,"elapsed_ms":16220,"had_error":false,"sent_bytes":991,"received_bytes":8864,"queued_chunks":0}
+{"component":"wisp-network","utc":"2026-12-08T06:17:19.786Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"tcp.closed","socket_id":10,"hostname":"duckduckgo.com","port":443,"elapsed_ms":16223,"had_error":false,"sent_bytes":991,"received_bytes":13502,"queued_chunks":0}
+{"component":"wisp-network","utc":"2026-12-08T06:17:19.786Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"tcp.closed","socket_id":9,"hostname":"duckduckgo.com","port":443,"elapsed_ms":16224,"had_error":false,"sent_bytes":1066,"received_bytes":148848,"queued_chunks":0}
+{"component":"wisp-network","utc":"2026-12-08T06:17:19.786Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"tcp.closed","socket_id":8,"hostname":"duckduckgo.com","port":443,"elapsed_ms":16225,"had_error":false,"sent_bytes":11244,"received_bytes":2369759,"queued_chunks":0}
+{"component":"wisp-network","utc":"2026-12-08T06:17:19.786Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"tcp.closed","socket_id":7,"hostname":"external-content.duckduckgo.com","port":443,"elapsed_ms":26012,"had_error":false,"sent_bytes":1056,"received_bytes":6567,"queued_chunks":0}
+{"component":"wisp-network","utc":"2026-12-08T06:17:19.786Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"tcp.closed","socket_id":6,"hostname":"external-content.duckduckgo.com","port":443,"elapsed_ms":26072,"had_error":false,"sent_bytes":1576,"received_bytes":13614,"queued_chunks":0}
+{"component":"wisp-network","utc":"2026-12-08T06:17:19.786Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"tcp.closed","socket_id":3,"hostname":"improving.duckduckgo.com","port":443,"elapsed_ms":26514,"had_error":false,"sent_bytes":40300,"received_bytes":41182,"queued_chunks":0}
+{"component":"wisp-network","utc":"2026-12-08T06:17:19.786Z","connection_id":"6d0abb94-1686-4e30-8d74-cb4c4ffb3b09","event":"tcp.closed","socket_id":2,"hostname":"links.duckduckgo.com","port":443,"elapsed_ms":29441,"had_error":false,"sent_bytes":2825,"received_bytes":49735,"queued_chunks":0}
+[wisp] upgrade dispatched; active=1; rssMiB=59
+{"component":"wisp-network","utc":"2026-12-08T06:19:29.818Z","connection_id":"78391471-38d0-45e7-9dbe-b603598134d5","event":"wisp.upgrade"}
+[2026/12/08 - 06:19:29] info: new connection on /wisp/ from 127.0.0.1 (origin: http://127.0.0.1:8080)
+[2026/12/08 - 06:19:29] info: setting up new wisp v1 connection with id 0d139395
+[2026/12/08 - 06:19:29] info: (0d139395) opening new TCP stream to example.org:443
+{"component":"wisp-network","utc":"2026-12-08T06:19:29.819Z","connection_id":"78391471-38d0-45e7-9dbe-b603598134d5","event":"stream.created","socket_id":1,"hostname":"example.org","port":443,"elapsed_ms":0}
+{"component":"wisp-network","utc":"2026-12-08T06:19:29.820Z","event":"dns.system.start","hostname":"example.org"}
+{"component":"wisp-network","utc":"2026-12-08T06:19:29.829Z","event":"dns.system.complete","hostname":"example.org","address":"104.20.26.136","family":4,"elapsed_ms":10}
+{"component":"wisp-network","utc":"2026-12-08T06:19:29.829Z","connection_id":"78391471-38d0-45e7-9dbe-b603598134d5","event":"dns.start","socket_id":1,"hostname":"example.org","port":443,"elapsed_ms":10}
+{"component":"wisp-network","utc":"2026-12-08T06:19:29.829Z","connection_id":"78391471-38d0-45e7-9dbe-b603598134d5","event":"dns.complete","socket_id":1,"hostname":"example.org","port":443,"elapsed_ms":10,"address":"104.20.26.136","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:19:29.829Z","connection_id":"78391471-38d0-45e7-9dbe-b603598134d5","event":"tcp.connecting","socket_id":1,"hostname":"example.org","port":443,"elapsed_ms":10,"address":"104.20.26.136","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:19:29.838Z","connection_id":"78391471-38d0-45e7-9dbe-b603598134d5","event":"tcp.connected","socket_id":1,"hostname":"example.org","port":443,"elapsed_ms":18,"address":"104.20.26.136","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:19:29.840Z","connection_id":"78391471-38d0-45e7-9dbe-b603598134d5","event":"tcp.first_send","socket_id":1,"hostname":"example.org","port":443,"elapsed_ms":21,"bytes":466}
+{"component":"wisp-network","utc":"2026-12-08T06:19:29.852Z","connection_id":"78391471-38d0-45e7-9dbe-b603598134d5","event":"tcp.first_receive","socket_id":1,"hostname":"example.org","port":443,"elapsed_ms":33,"bytes":3321}
+[wisp] socket error: ECONNRESET
+[wisp] socket closed; active=0
+{"component":"wisp-network","utc":"2026-12-08T06:19:30.720Z","connection_id":"78391471-38d0-45e7-9dbe-b603598134d5","event":"wisp.closed","pending_sockets":1}
+{"component":"wisp-network","utc":"2026-12-08T06:19:30.720Z","connection_id":"78391471-38d0-45e7-9dbe-b603598134d5","event":"stream.cancel_or_close","socket_id":1,"hostname":"example.org","port":443,"elapsed_ms":901,"connected":true,"sent_bytes":1318,"received_bytes":6684}
+[2026/12/08 - 06:19:30] info: (0d139395) closing stream to example.org for reason 2
+[2026/12/08 - 06:19:30] info: (0d139395) wisp connection closed
+{"component":"wisp-network","utc":"2026-12-08T06:19:30.721Z","connection_id":"78391471-38d0-45e7-9dbe-b603598134d5","event":"tcp.closed","socket_id":1,"hostname":"example.org","port":443,"elapsed_ms":902,"had_error":false,"sent_bytes":1318,"received_bytes":6684,"queued_chunks":0}
+[wisp] upgrade dispatched; active=1; rssMiB=59
+{"component":"wisp-network","utc":"2026-12-08T06:19:33.575Z","connection_id":"17a1a0e5-db48-463a-b636-7cb5570b38eb","event":"wisp.upgrade"}
+[2026/12/08 - 06:19:33] info: new connection on /wisp/ from 127.0.0.1 (origin: http://127.0.0.1:8080)
+[2026/12/08 - 06:19:33] info: setting up new wisp v1 connection with id 7762e2c8
+[2026/12/08 - 06:19:33] info: (7762e2c8) opening new TCP stream to example.org:443
+{"component":"wisp-network","utc":"2026-12-08T06:19:33.578Z","connection_id":"17a1a0e5-db48-463a-b636-7cb5570b38eb","event":"stream.created","socket_id":1,"hostname":"example.org","port":443,"elapsed_ms":0}
+{"component":"wisp-network","utc":"2026-12-08T06:19:33.578Z","event":"dns.system.start","hostname":"example.org"}
+{"component":"wisp-network","utc":"2026-12-08T06:19:33.579Z","event":"dns.system.complete","hostname":"example.org","address":"104.20.26.136","family":4,"elapsed_ms":1}
+{"component":"wisp-network","utc":"2026-12-08T06:19:33.579Z","connection_id":"17a1a0e5-db48-463a-b636-7cb5570b38eb","event":"dns.start","socket_id":1,"hostname":"example.org","port":443,"elapsed_ms":1}
+{"component":"wisp-network","utc":"2026-12-08T06:19:33.579Z","connection_id":"17a1a0e5-db48-463a-b636-7cb5570b38eb","event":"dns.complete","socket_id":1,"hostname":"example.org","port":443,"elapsed_ms":1,"address":"104.20.26.136","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:19:33.579Z","connection_id":"17a1a0e5-db48-463a-b636-7cb5570b38eb","event":"tcp.connecting","socket_id":1,"hostname":"example.org","port":443,"elapsed_ms":1,"address":"104.20.26.136","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:19:33.588Z","connection_id":"17a1a0e5-db48-463a-b636-7cb5570b38eb","event":"tcp.connected","socket_id":1,"hostname":"example.org","port":443,"elapsed_ms":10,"address":"104.20.26.136","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:19:33.644Z","connection_id":"17a1a0e5-db48-463a-b636-7cb5570b38eb","event":"tcp.first_send","socket_id":1,"hostname":"example.org","port":443,"elapsed_ms":66,"bytes":466}
+{"component":"wisp-network","utc":"2026-12-08T06:19:33.658Z","connection_id":"17a1a0e5-db48-463a-b636-7cb5570b38eb","event":"tcp.first_receive","socket_id":1,"hostname":"example.org","port":443,"elapsed_ms":80,"bytes":3978}
+[wisp] socket closed; active=0
+{"component":"wisp-network","utc":"2026-12-08T06:19:35.000Z","connection_id":"17a1a0e5-db48-463a-b636-7cb5570b38eb","event":"wisp.closed","pending_sockets":1}
+{"component":"wisp-network","utc":"2026-12-08T06:19:35.000Z","connection_id":"17a1a0e5-db48-463a-b636-7cb5570b38eb","event":"stream.cancel_or_close","socket_id":1,"hostname":"example.org","port":443,"elapsed_ms":1422,"connected":true,"sent_bytes":1126,"received_bytes":6663}
+[2026/12/08 - 06:19:35] info: (7762e2c8) closing stream to example.org for reason 2
+[2026/12/08 - 06:19:35] info: (7762e2c8) wisp connection closed
+{"component":"wisp-network","utc":"2026-12-08T06:19:35.000Z","connection_id":"17a1a0e5-db48-463a-b636-7cb5570b38eb","event":"tcp.closed","socket_id":1,"hostname":"example.org","port":443,"elapsed_ms":1422,"had_error":false,"sent_bytes":1126,"received_bytes":6663,"queued_chunks":0}
+[wisp] upgrade dispatched; active=1; rssMiB=59
+{"component":"wisp-network","utc":"2026-12-08T06:19:36.745Z","connection_id":"88f9e0e8-d6f7-4a53-9988-2abfb3a8167e","event":"wisp.upgrade"}
+[2026/12/08 - 06:19:36] info: new connection on /wisp/ from 127.0.0.1 (origin: http://127.0.0.1:8080)
+[2026/12/08 - 06:19:36] info: setting up new wisp v1 connection with id b5f3957d
+[2026/12/08 - 06:19:36] info: (b5f3957d) opening new TCP stream to example.org:443
+{"component":"wisp-network","utc":"2026-12-08T06:19:36.748Z","connection_id":"88f9e0e8-d6f7-4a53-9988-2abfb3a8167e","event":"stream.created","socket_id":1,"hostname":"example.org","port":443,"elapsed_ms":0}
+{"component":"wisp-network","utc":"2026-12-08T06:19:36.748Z","event":"dns.system.start","hostname":"example.org"}
+{"component":"wisp-network","utc":"2026-12-08T06:19:36.749Z","event":"dns.system.complete","hostname":"example.org","address":"104.20.26.136","family":4,"elapsed_ms":1}
+{"component":"wisp-network","utc":"2026-12-08T06:19:36.749Z","connection_id":"88f9e0e8-d6f7-4a53-9988-2abfb3a8167e","event":"dns.start","socket_id":1,"hostname":"example.org","port":443,"elapsed_ms":1}
+{"component":"wisp-network","utc":"2026-12-08T06:19:36.749Z","connection_id":"88f9e0e8-d6f7-4a53-9988-2abfb3a8167e","event":"dns.complete","socket_id":1,"hostname":"example.org","port":443,"elapsed_ms":1,"address":"104.20.26.136","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:19:36.749Z","connection_id":"88f9e0e8-d6f7-4a53-9988-2abfb3a8167e","event":"tcp.connecting","socket_id":1,"hostname":"example.org","port":443,"elapsed_ms":1,"address":"104.20.26.136","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:19:36.757Z","connection_id":"88f9e0e8-d6f7-4a53-9988-2abfb3a8167e","event":"tcp.connected","socket_id":1,"hostname":"example.org","port":443,"elapsed_ms":10,"address":"104.20.26.136","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:19:36.767Z","connection_id":"88f9e0e8-d6f7-4a53-9988-2abfb3a8167e","event":"tcp.first_send","socket_id":1,"hostname":"example.org","port":443,"elapsed_ms":19,"bytes":466}
+{"component":"wisp-network","utc":"2026-12-08T06:19:36.776Z","connection_id":"88f9e0e8-d6f7-4a53-9988-2abfb3a8167e","event":"tcp.first_receive","socket_id":1,"hostname":"example.org","port":443,"elapsed_ms":28,"bytes":3977}
+[wisp] socket error: ECONNRESET
+[wisp] socket closed; active=0
+{"component":"wisp-network","utc":"2026-12-08T06:19:37.043Z","connection_id":"88f9e0e8-d6f7-4a53-9988-2abfb3a8167e","event":"wisp.closed","pending_sockets":1}
+{"component":"wisp-network","utc":"2026-12-08T06:19:37.043Z","connection_id":"88f9e0e8-d6f7-4a53-9988-2abfb3a8167e","event":"stream.cancel_or_close","socket_id":1,"hostname":"example.org","port":443,"elapsed_ms":296,"connected":true,"sent_bytes":1318,"received_bytes":6662}
+[2026/12/08 - 06:19:37] info: (b5f3957d) closing stream to example.org for reason 2
+[2026/12/08 - 06:19:37] info: (b5f3957d) wisp connection closed
+{"component":"wisp-network","utc":"2026-12-08T06:19:37.044Z","connection_id":"88f9e0e8-d6f7-4a53-9988-2abfb3a8167e","event":"tcp.closed","socket_id":1,"hostname":"example.org","port":443,"elapsed_ms":296,"had_error":false,"sent_bytes":1318,"received_bytes":6662,"queued_chunks":0}
+[wisp] upgrade dispatched; active=1; rssMiB=59
+{"component":"wisp-network","utc":"2026-12-08T06:19:37.303Z","connection_id":"10bbc477-4398-4014-8bd6-00545062230b","event":"wisp.upgrade"}
+[2026/12/08 - 06:19:37] info: new connection on /wisp/ from 127.0.0.1 (origin: http://127.0.0.1:8080)
+[2026/12/08 - 06:19:37] info: setting up new wisp v1 connection with id dd0be8c1
+[2026/12/08 - 06:19:37] info: (dd0be8c1) opening new TCP stream to www.iana.org:443
+{"component":"wisp-network","utc":"2026-12-08T06:19:37.311Z","connection_id":"10bbc477-4398-4014-8bd6-00545062230b","event":"stream.created","socket_id":1,"hostname":"www.iana.org","port":443,"elapsed_ms":0}
+{"component":"wisp-network","utc":"2026-12-08T06:19:37.311Z","event":"dns.system.start","hostname":"www.iana.org"}
+{"component":"wisp-network","utc":"2026-12-08T06:19:37.323Z","event":"dns.system.complete","hostname":"www.iana.org","address":"104.18.25.232","family":4,"elapsed_ms":12}
+{"component":"wisp-network","utc":"2026-12-08T06:19:37.323Z","connection_id":"10bbc477-4398-4014-8bd6-00545062230b","event":"dns.start","socket_id":1,"hostname":"www.iana.org","port":443,"elapsed_ms":12}
+{"component":"wisp-network","utc":"2026-12-08T06:19:37.323Z","connection_id":"10bbc477-4398-4014-8bd6-00545062230b","event":"dns.complete","socket_id":1,"hostname":"www.iana.org","port":443,"elapsed_ms":12,"address":"104.18.25.232","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:19:37.323Z","connection_id":"10bbc477-4398-4014-8bd6-00545062230b","event":"tcp.connecting","socket_id":1,"hostname":"www.iana.org","port":443,"elapsed_ms":13,"address":"104.18.25.232","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:19:37.330Z","connection_id":"10bbc477-4398-4014-8bd6-00545062230b","event":"tcp.connected","socket_id":1,"hostname":"www.iana.org","port":443,"elapsed_ms":20,"address":"104.18.25.232","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:19:37.330Z","connection_id":"10bbc477-4398-4014-8bd6-00545062230b","event":"tcp.first_send","socket_id":1,"hostname":"www.iana.org","port":443,"elapsed_ms":20,"bytes":467}
+{"component":"wisp-network","utc":"2026-12-08T06:19:37.339Z","connection_id":"10bbc477-4398-4014-8bd6-00545062230b","event":"tcp.first_receive","socket_id":1,"hostname":"www.iana.org","port":443,"elapsed_ms":28,"bytes":2771}
+[2026/12/08 - 06:19:37] info: (dd0be8c1) opening new TCP stream to www.iana.org:80
+{"component":"wisp-network","utc":"2026-12-08T06:19:37.396Z","connection_id":"10bbc477-4398-4014-8bd6-00545062230b","event":"stream.created","socket_id":2,"hostname":"www.iana.org","port":80,"elapsed_ms":0}
+{"component":"wisp-network","utc":"2026-12-08T06:19:37.396Z","connection_id":"10bbc477-4398-4014-8bd6-00545062230b","event":"dns.start","socket_id":2,"hostname":"www.iana.org","port":80,"elapsed_ms":0}
+{"component":"wisp-network","utc":"2026-12-08T06:19:37.396Z","connection_id":"10bbc477-4398-4014-8bd6-00545062230b","event":"dns.complete","socket_id":2,"hostname":"www.iana.org","port":80,"elapsed_ms":0,"address":"104.18.25.232","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:19:37.396Z","connection_id":"10bbc477-4398-4014-8bd6-00545062230b","event":"tcp.connecting","socket_id":2,"hostname":"www.iana.org","port":80,"elapsed_ms":0,"address":"104.18.25.232","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:19:37.405Z","connection_id":"10bbc477-4398-4014-8bd6-00545062230b","event":"tcp.connected","socket_id":2,"hostname":"www.iana.org","port":80,"elapsed_ms":9,"address":"104.18.25.232","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:19:37.405Z","connection_id":"10bbc477-4398-4014-8bd6-00545062230b","event":"tcp.first_send","socket_id":2,"hostname":"www.iana.org","port":80,"elapsed_ms":9,"bytes":630}
+{"component":"wisp-network","utc":"2026-12-08T06:19:37.436Z","connection_id":"10bbc477-4398-4014-8bd6-00545062230b","event":"tcp.first_receive","socket_id":2,"hostname":"www.iana.org","port":80,"elapsed_ms":40,"bytes":2214}
+[2026/12/08 - 06:19:37] info: (dd0be8c1) opening new TCP stream to www.iana.org:80
+{"component":"wisp-network","utc":"2026-12-08T06:19:37.480Z","connection_id":"10bbc477-4398-4014-8bd6-00545062230b","event":"stream.created","socket_id":3,"hostname":"www.iana.org","port":80,"elapsed_ms":0}
+{"component":"wisp-network","utc":"2026-12-08T06:19:37.480Z","event":"dns.system.start","hostname":"www.iana.org"}
+[2026/12/08 - 06:19:37] info: (dd0be8c1) opening new TCP stream to www.iana.org:80
+{"component":"wisp-network","utc":"2026-12-08T06:19:37.481Z","connection_id":"10bbc477-4398-4014-8bd6-00545062230b","event":"stream.created","socket_id":4,"hostname":"www.iana.org","port":80,"elapsed_ms":0}
+{"component":"wisp-network","utc":"2026-12-08T06:19:37.481Z","event":"dns.system.start","hostname":"www.iana.org"}
+{"component":"wisp-network","utc":"2026-12-08T06:19:37.481Z","event":"dns.system.complete","hostname":"www.iana.org","address":"104.18.25.232","family":4,"elapsed_ms":1}
+{"component":"wisp-network","utc":"2026-12-08T06:19:37.481Z","connection_id":"10bbc477-4398-4014-8bd6-00545062230b","event":"dns.start","socket_id":3,"hostname":"www.iana.org","port":80,"elapsed_ms":2}
+{"component":"wisp-network","utc":"2026-12-08T06:19:37.482Z","connection_id":"10bbc477-4398-4014-8bd6-00545062230b","event":"dns.complete","socket_id":3,"hostname":"www.iana.org","port":80,"elapsed_ms":2,"address":"104.18.25.232","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:19:37.482Z","connection_id":"10bbc477-4398-4014-8bd6-00545062230b","event":"tcp.connecting","socket_id":3,"hostname":"www.iana.org","port":80,"elapsed_ms":2,"address":"104.18.25.232","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:19:37.482Z","event":"dns.system.complete","hostname":"www.iana.org","address":"104.18.25.232","family":4,"elapsed_ms":1}
+{"component":"wisp-network","utc":"2026-12-08T06:19:37.482Z","connection_id":"10bbc477-4398-4014-8bd6-00545062230b","event":"dns.start","socket_id":4,"hostname":"www.iana.org","port":80,"elapsed_ms":2}
+{"component":"wisp-network","utc":"2026-12-08T06:19:37.482Z","connection_id":"10bbc477-4398-4014-8bd6-00545062230b","event":"dns.complete","socket_id":4,"hostname":"www.iana.org","port":80,"elapsed_ms":2,"address":"104.18.25.232","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:19:37.482Z","connection_id":"10bbc477-4398-4014-8bd6-00545062230b","event":"tcp.connecting","socket_id":4,"hostname":"www.iana.org","port":80,"elapsed_ms":2,"address":"104.18.25.232","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:19:37.490Z","connection_id":"10bbc477-4398-4014-8bd6-00545062230b","event":"tcp.connected","socket_id":4,"hostname":"www.iana.org","port":80,"elapsed_ms":9,"address":"104.18.25.232","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:19:37.490Z","connection_id":"10bbc477-4398-4014-8bd6-00545062230b","event":"tcp.first_send","socket_id":4,"hostname":"www.iana.org","port":80,"elapsed_ms":9,"bytes":633}
+{"component":"wisp-network","utc":"2026-12-08T06:19:37.491Z","connection_id":"10bbc477-4398-4014-8bd6-00545062230b","event":"tcp.connected","socket_id":3,"hostname":"www.iana.org","port":80,"elapsed_ms":12,"address":"104.18.25.232","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:19:37.492Z","connection_id":"10bbc477-4398-4014-8bd6-00545062230b","event":"tcp.first_send","socket_id":3,"hostname":"www.iana.org","port":80,"elapsed_ms":12,"bytes":560}
+{"component":"wisp-network","utc":"2026-12-08T06:19:37.507Z","connection_id":"10bbc477-4398-4014-8bd6-00545062230b","event":"tcp.first_receive","socket_id":4,"hostname":"www.iana.org","port":80,"elapsed_ms":26,"bytes":8275}
+{"component":"wisp-network","utc":"2026-12-08T06:19:37.513Z","connection_id":"10bbc477-4398-4014-8bd6-00545062230b","event":"tcp.first_receive","socket_id":3,"hostname":"www.iana.org","port":80,"elapsed_ms":33,"bytes":10489}
+[wisp] socket error: ECONNRESET
+[wisp] socket closed; active=0
+{"component":"wisp-network","utc":"2026-12-08T06:19:37.820Z","connection_id":"10bbc477-4398-4014-8bd6-00545062230b","event":"wisp.closed","pending_sockets":4}
+{"component":"wisp-network","utc":"2026-12-08T06:19:37.820Z","connection_id":"10bbc477-4398-4014-8bd6-00545062230b","event":"stream.cancel_or_close","socket_id":1,"hostname":"www.iana.org","port":443,"elapsed_ms":509,"connected":true,"sent_bytes":1165,"received_bytes":4352}
+{"component":"wisp-network","utc":"2026-12-08T06:19:37.820Z","connection_id":"10bbc477-4398-4014-8bd6-00545062230b","event":"stream.cancel_or_close","socket_id":2,"hostname":"www.iana.org","port":80,"elapsed_ms":424,"connected":true,"sent_bytes":2340,"received_bytes":30368}
+{"component":"wisp-network","utc":"2026-12-08T06:19:37.820Z","connection_id":"10bbc477-4398-4014-8bd6-00545062230b","event":"stream.cancel_or_close","socket_id":3,"hostname":"www.iana.org","port":80,"elapsed_ms":340,"connected":true,"sent_bytes":1132,"received_bytes":1174553}
+{"component":"wisp-network","utc":"2026-12-08T06:19:37.820Z","connection_id":"10bbc477-4398-4014-8bd6-00545062230b","event":"stream.cancel_or_close","socket_id":4,"hostname":"www.iana.org","port":80,"elapsed_ms":339,"connected":true,"sent_bytes":1210,"received_bytes":66376}
+[2026/12/08 - 06:19:37] info: (dd0be8c1) closing stream to www.iana.org for reason 2
+[2026/12/08 - 06:19:37] info: (dd0be8c1) closing stream to www.iana.org for reason 2
+[2026/12/08 - 06:19:37] info: (dd0be8c1) closing stream to www.iana.org for reason 2
+[2026/12/08 - 06:19:37] info: (dd0be8c1) closing stream to www.iana.org for reason 2
+[2026/12/08 - 06:19:37] info: (dd0be8c1) wisp connection closed
+{"component":"wisp-network","utc":"2026-12-08T06:19:37.821Z","connection_id":"10bbc477-4398-4014-8bd6-00545062230b","event":"tcp.closed","socket_id":4,"hostname":"www.iana.org","port":80,"elapsed_ms":341,"had_error":false,"sent_bytes":1210,"received_bytes":66376,"queued_chunks":0}
+{"component":"wisp-network","utc":"2026-12-08T06:19:37.821Z","connection_id":"10bbc477-4398-4014-8bd6-00545062230b","event":"tcp.closed","socket_id":3,"hostname":"www.iana.org","port":80,"elapsed_ms":342,"had_error":false,"sent_bytes":1132,"received_bytes":1174553,"queued_chunks":0}
+{"component":"wisp-network","utc":"2026-12-08T06:19:37.821Z","connection_id":"10bbc477-4398-4014-8bd6-00545062230b","event":"tcp.closed","socket_id":2,"hostname":"www.iana.org","port":80,"elapsed_ms":426,"had_error":false,"sent_bytes":2340,"received_bytes":30368,"queued_chunks":0}
+{"component":"wisp-network","utc":"2026-12-08T06:19:37.821Z","connection_id":"10bbc477-4398-4014-8bd6-00545062230b","event":"tcp.closed","socket_id":1,"hostname":"www.iana.org","port":443,"elapsed_ms":511,"had_error":false,"sent_bytes":1165,"received_bytes":4352,"queued_chunks":0}
+[wisp] upgrade dispatched; active=1; rssMiB=59
+{"component":"wisp-network","utc":"2026-12-08T06:19:45.501Z","connection_id":"a8025d4f-29ea-41ab-be5c-d33ff105e846","event":"wisp.upgrade"}
+[2026/12/08 - 06:19:45] info: new connection on /wisp/ from 127.0.0.1 (origin: http://127.0.0.1:8080)
+[2026/12/08 - 06:19:45] info: setting up new wisp v1 connection with id 5c16f400
+[2026/12/08 - 06:19:45] info: (5c16f400) opening new TCP stream to example.org:443
+{"component":"wisp-network","utc":"2026-12-08T06:19:45.505Z","connection_id":"a8025d4f-29ea-41ab-be5c-d33ff105e846","event":"stream.created","socket_id":1,"hostname":"example.org","port":443,"elapsed_ms":0}
+{"component":"wisp-network","utc":"2026-12-08T06:19:45.505Z","event":"dns.system.start","hostname":"example.org"}
+{"component":"wisp-network","utc":"2026-12-08T06:19:45.505Z","event":"dns.system.complete","hostname":"example.org","address":"104.20.26.136","family":4,"elapsed_ms":1}
+{"component":"wisp-network","utc":"2026-12-08T06:19:45.506Z","connection_id":"a8025d4f-29ea-41ab-be5c-d33ff105e846","event":"dns.start","socket_id":1,"hostname":"example.org","port":443,"elapsed_ms":1}
+{"component":"wisp-network","utc":"2026-12-08T06:19:45.506Z","connection_id":"a8025d4f-29ea-41ab-be5c-d33ff105e846","event":"dns.complete","socket_id":1,"hostname":"example.org","port":443,"elapsed_ms":1,"address":"104.20.26.136","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:19:45.506Z","connection_id":"a8025d4f-29ea-41ab-be5c-d33ff105e846","event":"tcp.connecting","socket_id":1,"hostname":"example.org","port":443,"elapsed_ms":1,"address":"104.20.26.136","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:19:45.516Z","connection_id":"a8025d4f-29ea-41ab-be5c-d33ff105e846","event":"tcp.connected","socket_id":1,"hostname":"example.org","port":443,"elapsed_ms":11,"address":"104.20.26.136","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:19:45.567Z","connection_id":"a8025d4f-29ea-41ab-be5c-d33ff105e846","event":"tcp.first_send","socket_id":1,"hostname":"example.org","port":443,"elapsed_ms":62,"bytes":466}
+{"component":"wisp-network","utc":"2026-12-08T06:19:45.578Z","connection_id":"a8025d4f-29ea-41ab-be5c-d33ff105e846","event":"tcp.first_receive","socket_id":1,"hostname":"example.org","port":443,"elapsed_ms":74,"bytes":2214}
+[wisp] socket closed; active=0
+{"component":"wisp-network","utc":"2026-12-08T06:19:46.052Z","connection_id":"a8025d4f-29ea-41ab-be5c-d33ff105e846","event":"wisp.closed","pending_sockets":1}
+{"component":"wisp-network","utc":"2026-12-08T06:19:46.052Z","connection_id":"a8025d4f-29ea-41ab-be5c-d33ff105e846","event":"stream.cancel_or_close","socket_id":1,"hostname":"example.org","port":443,"elapsed_ms":547,"connected":true,"sent_bytes":1126,"received_bytes":6684}
+[2026/12/08 - 06:19:46] info: (5c16f400) closing stream to example.org for reason 2
+[2026/12/08 - 06:19:46] info: (5c16f400) wisp connection closed
+{"component":"wisp-network","utc":"2026-12-08T06:19:46.052Z","connection_id":"a8025d4f-29ea-41ab-be5c-d33ff105e846","event":"tcp.closed","socket_id":1,"hostname":"example.org","port":443,"elapsed_ms":547,"had_error":false,"sent_bytes":1126,"received_bytes":6684,"queued_chunks":0}
+[wisp] upgrade dispatched; active=1; rssMiB=59
+{"component":"wisp-network","utc":"2026-12-08T06:19:46.740Z","connection_id":"12ea5532-b059-421c-850a-90988909faa7","event":"wisp.upgrade"}
+[2026/12/08 - 06:19:46] info: new connection on /wisp/ from 127.0.0.1 (origin: http://127.0.0.1:8080)
+[2026/12/08 - 06:19:46] info: setting up new wisp v1 connection with id 00fe1dce
+[2026/12/08 - 06:19:46] info: (00fe1dce) opening new TCP stream to www.iana.org:443
+{"component":"wisp-network","utc":"2026-12-08T06:19:46.742Z","connection_id":"12ea5532-b059-421c-850a-90988909faa7","event":"stream.created","socket_id":1,"hostname":"www.iana.org","port":443,"elapsed_ms":0}
+{"component":"wisp-network","utc":"2026-12-08T06:19:46.742Z","event":"dns.system.start","hostname":"www.iana.org"}
+{"component":"wisp-network","utc":"2026-12-08T06:19:46.743Z","event":"dns.system.complete","hostname":"www.iana.org","address":"104.18.25.232","family":4,"elapsed_ms":1}
+{"component":"wisp-network","utc":"2026-12-08T06:19:46.743Z","connection_id":"12ea5532-b059-421c-850a-90988909faa7","event":"dns.start","socket_id":1,"hostname":"www.iana.org","port":443,"elapsed_ms":1}
+{"component":"wisp-network","utc":"2026-12-08T06:19:46.743Z","connection_id":"12ea5532-b059-421c-850a-90988909faa7","event":"dns.complete","socket_id":1,"hostname":"www.iana.org","port":443,"elapsed_ms":1,"address":"104.18.25.232","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:19:46.743Z","connection_id":"12ea5532-b059-421c-850a-90988909faa7","event":"tcp.connecting","socket_id":1,"hostname":"www.iana.org","port":443,"elapsed_ms":1,"address":"104.18.25.232","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:19:46.751Z","connection_id":"12ea5532-b059-421c-850a-90988909faa7","event":"tcp.connected","socket_id":1,"hostname":"www.iana.org","port":443,"elapsed_ms":9,"address":"104.18.25.232","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:19:46.805Z","connection_id":"12ea5532-b059-421c-850a-90988909faa7","event":"tcp.first_send","socket_id":1,"hostname":"www.iana.org","port":443,"elapsed_ms":63,"bytes":467}
+{"component":"wisp-network","utc":"2026-12-08T06:19:46.814Z","connection_id":"12ea5532-b059-421c-850a-90988909faa7","event":"tcp.first_receive","socket_id":1,"hostname":"www.iana.org","port":443,"elapsed_ms":72,"bytes":2772}
+[2026/12/08 - 06:19:47] info: (00fe1dce) opening new TCP stream to www.iana.org:80
+{"component":"wisp-network","utc":"2026-12-08T06:19:47.029Z","connection_id":"12ea5532-b059-421c-850a-90988909faa7","event":"stream.created","socket_id":2,"hostname":"www.iana.org","port":80,"elapsed_ms":0}
+{"component":"wisp-network","utc":"2026-12-08T06:19:47.030Z","event":"dns.system.start","hostname":"www.iana.org"}
+{"component":"wisp-network","utc":"2026-12-08T06:19:47.031Z","event":"dns.system.complete","hostname":"www.iana.org","address":"104.18.25.232","family":4,"elapsed_ms":1}
+{"component":"wisp-network","utc":"2026-12-08T06:19:47.031Z","connection_id":"12ea5532-b059-421c-850a-90988909faa7","event":"dns.start","socket_id":2,"hostname":"www.iana.org","port":80,"elapsed_ms":2}
+{"component":"wisp-network","utc":"2026-12-08T06:19:47.031Z","connection_id":"12ea5532-b059-421c-850a-90988909faa7","event":"dns.complete","socket_id":2,"hostname":"www.iana.org","port":80,"elapsed_ms":2,"address":"104.18.25.232","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:19:47.031Z","connection_id":"12ea5532-b059-421c-850a-90988909faa7","event":"tcp.connecting","socket_id":2,"hostname":"www.iana.org","port":80,"elapsed_ms":2,"address":"104.18.25.232","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:19:47.041Z","connection_id":"12ea5532-b059-421c-850a-90988909faa7","event":"tcp.connected","socket_id":2,"hostname":"www.iana.org","port":80,"elapsed_ms":11,"address":"104.18.25.232","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:19:47.041Z","connection_id":"12ea5532-b059-421c-850a-90988909faa7","event":"tcp.first_send","socket_id":2,"hostname":"www.iana.org","port":80,"elapsed_ms":12,"bytes":417}
+{"component":"wisp-network","utc":"2026-12-08T06:19:47.056Z","connection_id":"12ea5532-b059-421c-850a-90988909faa7","event":"tcp.first_receive","socket_id":2,"hostname":"www.iana.org","port":80,"elapsed_ms":26,"bytes":2214}
+[2026/12/08 - 06:19:47] info: (00fe1dce) opening new TCP stream to www.iana.org:80
+{"component":"wisp-network","utc":"2026-12-08T06:19:47.116Z","connection_id":"12ea5532-b059-421c-850a-90988909faa7","event":"stream.created","socket_id":3,"hostname":"www.iana.org","port":80,"elapsed_ms":0}
+{"component":"wisp-network","utc":"2026-12-08T06:19:47.117Z","connection_id":"12ea5532-b059-421c-850a-90988909faa7","event":"dns.start","socket_id":3,"hostname":"www.iana.org","port":80,"elapsed_ms":0}
+{"component":"wisp-network","utc":"2026-12-08T06:19:47.117Z","connection_id":"12ea5532-b059-421c-850a-90988909faa7","event":"dns.complete","socket_id":3,"hostname":"www.iana.org","port":80,"elapsed_ms":0,"address":"104.18.25.232","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:19:47.117Z","connection_id":"12ea5532-b059-421c-850a-90988909faa7","event":"tcp.connecting","socket_id":3,"hostname":"www.iana.org","port":80,"elapsed_ms":0,"address":"104.18.25.232","family":4}
+[2026/12/08 - 06:19:47] info: (00fe1dce) opening new TCP stream to www.iana.org:80
+{"component":"wisp-network","utc":"2026-12-08T06:19:47.119Z","connection_id":"12ea5532-b059-421c-850a-90988909faa7","event":"stream.created","socket_id":4,"hostname":"www.iana.org","port":80,"elapsed_ms":0}
+{"component":"wisp-network","utc":"2026-12-08T06:19:47.120Z","connection_id":"12ea5532-b059-421c-850a-90988909faa7","event":"dns.start","socket_id":4,"hostname":"www.iana.org","port":80,"elapsed_ms":0}
+{"component":"wisp-network","utc":"2026-12-08T06:19:47.120Z","connection_id":"12ea5532-b059-421c-850a-90988909faa7","event":"dns.complete","socket_id":4,"hostname":"www.iana.org","port":80,"elapsed_ms":0,"address":"104.18.25.232","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:19:47.120Z","connection_id":"12ea5532-b059-421c-850a-90988909faa7","event":"tcp.connecting","socket_id":4,"hostname":"www.iana.org","port":80,"elapsed_ms":0,"address":"104.18.25.232","family":4}
+[2026/12/08 - 06:19:47] info: (00fe1dce) opening new TCP stream to www.iana.org:80
+{"component":"wisp-network","utc":"2026-12-08T06:19:47.122Z","connection_id":"12ea5532-b059-421c-850a-90988909faa7","event":"stream.created","socket_id":5,"hostname":"www.iana.org","port":80,"elapsed_ms":0}
+{"component":"wisp-network","utc":"2026-12-08T06:19:47.123Z","connection_id":"12ea5532-b059-421c-850a-90988909faa7","event":"dns.start","socket_id":5,"hostname":"www.iana.org","port":80,"elapsed_ms":0}
+{"component":"wisp-network","utc":"2026-12-08T06:19:47.123Z","connection_id":"12ea5532-b059-421c-850a-90988909faa7","event":"dns.complete","socket_id":5,"hostname":"www.iana.org","port":80,"elapsed_ms":0,"address":"104.18.25.232","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:19:47.123Z","connection_id":"12ea5532-b059-421c-850a-90988909faa7","event":"tcp.connecting","socket_id":5,"hostname":"www.iana.org","port":80,"elapsed_ms":0,"address":"104.18.25.232","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:19:47.125Z","connection_id":"12ea5532-b059-421c-850a-90988909faa7","event":"tcp.connected","socket_id":3,"hostname":"www.iana.org","port":80,"elapsed_ms":8,"address":"104.18.25.232","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:19:47.125Z","connection_id":"12ea5532-b059-421c-850a-90988909faa7","event":"tcp.first_send","socket_id":3,"hostname":"www.iana.org","port":80,"elapsed_ms":8,"bytes":419}
+[2026/12/08 - 06:19:47] info: (00fe1dce) opening new TCP stream to www.iana.org:80
+{"component":"wisp-network","utc":"2026-12-08T06:19:47.125Z","connection_id":"12ea5532-b059-421c-850a-90988909faa7","event":"stream.created","socket_id":6,"hostname":"www.iana.org","port":80,"elapsed_ms":0}
+{"component":"wisp-network","utc":"2026-12-08T06:19:47.125Z","connection_id":"12ea5532-b059-421c-850a-90988909faa7","event":"dns.start","socket_id":6,"hostname":"www.iana.org","port":80,"elapsed_ms":0}
+{"component":"wisp-network","utc":"2026-12-08T06:19:47.126Z","connection_id":"12ea5532-b059-421c-850a-90988909faa7","event":"dns.complete","socket_id":6,"hostname":"www.iana.org","port":80,"elapsed_ms":0,"address":"104.18.25.232","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:19:47.126Z","connection_id":"12ea5532-b059-421c-850a-90988909faa7","event":"tcp.connecting","socket_id":6,"hostname":"www.iana.org","port":80,"elapsed_ms":0,"address":"104.18.25.232","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:19:47.127Z","connection_id":"12ea5532-b059-421c-850a-90988909faa7","event":"tcp.connected","socket_id":4,"hostname":"www.iana.org","port":80,"elapsed_ms":7,"address":"104.18.25.232","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:19:47.127Z","connection_id":"12ea5532-b059-421c-850a-90988909faa7","event":"tcp.first_send","socket_id":4,"hostname":"www.iana.org","port":80,"elapsed_ms":8,"bytes":419}
+{"component":"wisp-network","utc":"2026-12-08T06:19:47.131Z","connection_id":"12ea5532-b059-421c-850a-90988909faa7","event":"tcp.connected","socket_id":5,"hostname":"www.iana.org","port":80,"elapsed_ms":9,"address":"104.18.25.232","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:19:47.131Z","connection_id":"12ea5532-b059-421c-850a-90988909faa7","event":"tcp.first_send","socket_id":5,"hostname":"www.iana.org","port":80,"elapsed_ms":9,"bytes":426}
+{"component":"wisp-network","utc":"2026-12-08T06:19:47.133Z","connection_id":"12ea5532-b059-421c-850a-90988909faa7","event":"tcp.connected","socket_id":6,"hostname":"www.iana.org","port":80,"elapsed_ms":8,"address":"104.18.25.232","family":4}
+{"component":"wisp-network","utc":"2026-12-08T06:19:47.133Z","connection_id":"12ea5532-b059-421c-850a-90988909faa7","event":"tcp.first_send","socket_id":6,"hostname":"www.iana.org","port":80,"elapsed_ms":8,"bytes":497}
+{"component":"wisp-network","utc":"2026-12-08T06:19:47.142Z","connection_id":"12ea5532-b059-421c-850a-90988909faa7","event":"tcp.first_receive","socket_id":3,"hostname":"www.iana.org","port":80,"elapsed_ms":26,"bytes":3321}
+{"component":"wisp-network","utc":"2026-12-08T06:19:47.145Z","connection_id":"12ea5532-b059-421c-850a-90988909faa7","event":"tcp.first_receive","socket_id":4,"hostname":"www.iana.org","port":80,"elapsed_ms":25,"bytes":2275}
+{"component":"wisp-network","utc":"2026-12-08T06:19:47.145Z","connection_id":"12ea5532-b059-421c-850a-90988909faa7","event":"tcp.first_receive","socket_id":5,"hostname":"www.iana.org","port":80,"elapsed_ms":23,"bytes":2214}
+{"component":"wisp-network","utc":"2026-12-08T06:19:47.152Z","connection_id":"12ea5532-b059-421c-850a-90988909faa7","event":"tcp.first_receive","socket_id":6,"hostname":"www.iana.org","port":80,"elapsed_ms":27,"bytes":2214}
+[wisp] socket closed; active=0
+{"component":"wisp-network","utc":"2026-12-08T06:19:47.636Z","connection_id":"12ea5532-b059-421c-850a-90988909faa7","event":"wisp.closed","pending_sockets":6}
+{"component":"wisp-network","utc":"2026-12-08T06:19:47.636Z","connection_id":"12ea5532-b059-421c-850a-90988909faa7","event":"stream.cancel_or_close","socket_id":1,"hostname":"www.iana.org","port":443,"elapsed_ms":894,"connected":true,"sent_bytes":973,"received_bytes":4353}
+{"component":"wisp-network","utc":"2026-12-08T06:19:47.636Z","connection_id":"12ea5532-b059-421c-850a-90988909faa7","event":"stream.cancel_or_close","socket_id":2,"hostname":"www.iana.org","port":80,"elapsed_ms":607,"connected":true,"sent_bytes":1353,"received_bytes":1171579}
+{"component":"wisp-network","utc":"2026-12-08T06:19:47.636Z","connection_id":"12ea5532-b059-421c-850a-90988909faa7","event":"stream.cancel_or_close","socket_id":3,"hostname":"www.iana.org","port":80,"elapsed_ms":520,"connected":true,"sent_bytes":918,"received_bytes":84561}
+{"component":"wisp-network","utc":"2026-12-08T06:19:47.636Z","connection_id":"12ea5532-b059-421c-850a-90988909faa7","event":"stream.cancel_or_close","socket_id":4,"hostname":"www.iana.org","port":80,"elapsed_ms":517,"connected":true,"sent_bytes":419,"received_bytes":2275}
+{"component":"wisp-network","utc":"2026-12-08T06:19:47.637Z","connection_id":"12ea5532-b059-421c-850a-90988909faa7","event":"stream.cancel_or_close","socket_id":5,"hostname":"www.iana.org","port":80,"elapsed_ms":514,"connected":true,"sent_bytes":426,"received_bytes":2484}
+{"component":"wisp-network","utc":"2026-12-08T06:19:47.637Z","connection_id":"12ea5532-b059-421c-850a-90988909faa7","event":"stream.cancel_or_close","socket_id":6,"hostname":"www.iana.org","port":80,"elapsed_ms":511,"connected":true,"sent_bytes":497,"received_bytes":10392}
+[2026/12/08 - 06:19:47] info: (00fe1dce) closing stream to www.iana.org for reason 2
+[2026/12/08 - 06:19:47] info: (00fe1dce) closing stream to www.iana.org for reason 2
+[2026/12/08 - 06:19:47] info: (00fe1dce) closing stream to www.iana.org for reason 2
+[2026/12/08 - 06:19:47] info: (00fe1dce) closing stream to www.iana.org for reason 2
+[2026/12/08 - 06:19:47] info: (00fe1dce) closing stream to www.iana.org for reason 2
+[2026/12/08 - 06:19:47] info: (00fe1dce) closing stream to www.iana.org for reason 2
+[2026/12/08 - 06:19:47] info: (00fe1dce) wisp connection closed
+{"component":"wisp-network","utc":"2026-12-08T06:19:47.637Z","connection_id":"12ea5532-b059-421c-850a-90988909faa7","event":"tcp.closed","socket_id":6,"hostname":"www.iana.org","port":80,"elapsed_ms":512,"had_error":false,"sent_bytes":497,"received_bytes":10392,"queued_chunks":0}
+{"component":"wisp-network","utc":"2026-12-08T06:19:47.637Z","connection_id":"12ea5532-b059-421c-850a-90988909faa7","event":"tcp.closed","socket_id":5,"hostname":"www.iana.org","port":80,"elapsed_ms":515,"had_error":false,"sent_bytes":426,"received_bytes":2484,"queued_chunks":0}
+{"component":"wisp-network","utc":"2026-12-08T06:19:47.637Z","connection_id":"12ea5532-b059-421c-850a-90988909faa7","event":"tcp.closed","socket_id":4,"hostname":"www.iana.org","port":80,"elapsed_ms":517,"had_error":false,"sent_bytes":419,"received_bytes":2275,"queued_chunks":0}
+{"component":"wisp-network","utc":"2026-12-08T06:19:47.637Z","connection_id":"12ea5532-b059-421c-850a-90988909faa7","event":"tcp.closed","socket_id":3,"hostname":"www.iana.org","port":80,"elapsed_ms":521,"had_error":false,"sent_bytes":918,"received_bytes":84561,"queued_chunks":0}
+{"component":"wisp-network","utc":"2026-12-08T06:19:47.637Z","connection_id":"12ea5532-b059-421c-850a-90988909faa7","event":"tcp.closed","socket_id":2,"hostname":"www.iana.org","port":80,"elapsed_ms":608,"had_error":false,"sent_bytes":1353,"received_bytes":1171579,"queued_chunks":0}
+{"component":"wisp-network","utc":"2026-12-08T06:19:47.637Z","connection_id":"12ea5532-b059-421c-850a-90988909faa7","event":"tcp.closed","socket_id":1,"hostname":"www.iana.org","port":443,"elapsed_ms":895,"had_error":false,"sent_bytes":973,"received_bytes":4353,"queued_chunks":0}

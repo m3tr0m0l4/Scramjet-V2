@@ -1,0 +1,25 @@
+{
+  "no_network_connections": true,
+  "observations": [
+    {
+      "case": "silent_connect",
+      "after_ms": 25,
+      "state": "pending"
+    },
+    {
+      "case": "cancel_pending_connect",
+      "after_ms": 25,
+      "state": "pending"
+    },
+    {
+      "case": "cancel_during_dns",
+      "connect_called_after_cancel": true
+    },
+    {
+      "case": "peer_close_with_queued_data",
+      "expected_bytes": 13,
+      "received_bytes": 0,
+      "read_state": "pending"
+    }
+  ]
+}

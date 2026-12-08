@@ -1,0 +1,41 @@
+{
+  "utc": "2026-12-08T05:58:11.694Z",
+  "rows": [
+    {
+      "base": "http://127.0.0.1:8080",
+      "host": "www.iana.org",
+      "mode": "HTTPS known-good control",
+      "exit_code": 0,
+      "elapsed_ms": 219,
+      "stdout": "Wisp greeting received\nVerified destination TLS: TLSv1.3\nPASS: HTTPS IANA reserved domains via real Wisp tunnel\n",
+      "stderr": ""
+    },
+    {
+      "base": "http://127.0.0.1:8080",
+      "host": "duckduckgo.com",
+      "mode": "TLS handshake only; no search or HTTP request",
+      "exit_code": 0,
+      "elapsed_ms": 284,
+      "stdout": "Wisp greeting received\nVerified destination TLS: TLSv1.3\nPASS: verified TLS handshake via real Wisp tunnel to duckduckgo.com\n",
+      "stderr": ""
+    },
+    {
+      "base": "https://scramjet-v2-a21w.onrender.com",
+      "host": "www.iana.org",
+      "mode": "HTTPS known-good control",
+      "exit_code": 0,
+      "elapsed_ms": 567,
+      "stdout": "Wisp greeting received\nVerified destination TLS: TLSv1.3\nPASS: HTTPS IANA reserved domains via real Wisp tunnel\n",
+      "stderr": ""
+    },
+    {
+      "base": "https://scramjet-v2-a21w.onrender.com",
+      "host": "duckduckgo.com",
+      "mode": "TLS handshake only; no search or HTTP request",
+      "exit_code": 1,
+      "elapsed_ms": 30164,
+      "stdout": "Wisp greeting received\n",
+      "stderr": "Wisp TLS test timed out\n"
+    }
+  ]
+}

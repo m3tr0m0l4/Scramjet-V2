@@ -1,0 +1,11 @@
+import { readFile, writeFile, mkdir } from 'node:fs/promises';
+import { spawnSync } from 'node:child_process';
+await mkdir('artifacts',{recursive:true});
+await mkdir('diagnostics/network-root-cause',{recursive:true});
+const source=await readFile('scripts/server-network-probe.mjs','utf8');
+await writeFile('artifacts/render-network-probe-command.txt',"node --input-type=module <<'SCRAMJET_NETWORK_PROBE'\n"+source+'\nSCRAMJET_NETWORK_PROBE\n');
+const run=spawnSync(process.execPath,['scripts/server-network-probe.mjs'],{encoding:'utf8',timeout:90000,windowsHide:true});
+if(run.status!==0) throw new Error(run.stderr || run.error?.message || 'probe failed');
+const result=JSON.parse(run.stdout);
+await writeFile('diagnostics/network-root-cause/local-server-probe.json',JSON.stringify(result,null,2));
+console.log('Prepared artifacts/render-network-probe-command.txt; local DNS/TCP/TLS evidence saved.');

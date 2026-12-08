@@ -1,0 +1,53 @@
+{
+  "utc": "2026-12-08T06:15:37.022Z",
+  "rows": [
+    {
+      "repeat": 1,
+      "host": "duckduckgo.com",
+      "elapsed_ms": 256,
+      "exit_code": 0,
+      "stdout": "Wisp greeting received\nVerified destination TLS: TLSv1.3\nPASS: verified TLS handshake via real Wisp tunnel to duckduckgo.com\n",
+      "stderr": ""
+    },
+    {
+      "repeat": 1,
+      "host": "www.iana.org",
+      "elapsed_ms": 176,
+      "exit_code": 0,
+      "stdout": "Wisp greeting received\nVerified destination TLS: TLSv1.3\nWisp stream closed, reason 0x2\nPASS: HTTPS IANA reserved domains via real Wisp tunnel\n",
+      "stderr": ""
+    },
+    {
+      "repeat": 2,
+      "host": "duckduckgo.com",
+      "elapsed_ms": 277,
+      "exit_code": 0,
+      "stdout": "Wisp greeting received\nVerified destination TLS: TLSv1.3\nPASS: verified TLS handshake via real Wisp tunnel to duckduckgo.com\n",
+      "stderr": ""
+    },
+    {
+      "repeat": 2,
+      "host": "www.iana.org",
+      "elapsed_ms": 173,
+      "exit_code": 0,
+      "stdout": "Wisp greeting received\nVerified destination TLS: TLSv1.3\nPASS: HTTPS IANA reserved domains via real Wisp tunnel\n",
+      "stderr": ""
+    },
+    {
+      "repeat": 3,
+      "host": "duckduckgo.com",
+      "elapsed_ms": 276,
+      "exit_code": 0,
+      "stdout": "Wisp greeting received\nVerified destination TLS: TLSv1.3\nPASS: verified TLS handshake via real Wisp tunnel to duckduckgo.com\n",
+      "stderr": ""
+    },
+    {
+      "repeat": 3,
+      "host": "www.iana.org",
+      "elapsed_ms": 162,
+      "exit_code": 0,
+      "stdout": "Wisp greeting received\nVerified destination TLS: TLSv1.3\nPASS: HTTPS IANA reserved domains via real Wisp tunnel\n",
+      "stderr": ""
+    }
+  ]
+}

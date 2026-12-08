@@ -12,6 +12,8 @@ const require = createRequire(import.meta.url);
 const WebSocket = createRequire(require.resolve('@mercuryworkshop/wisp-js/server'))('ws');
 const target = process.argv[3] ?? 'www.iana.org';
 const handshakeOnly = process.argv.includes('--handshake-only');
+const probeDeadline=Number(process.env.SCRAMJET_TLS_PROBE_DEADLINE_MS ?? 30000);
+if(!Number.isInteger(probeDeadline) || probeDeadline<1000 || probeDeadline>180000) throw new Error('Invalid probe deadline');
 let server, ws, tunnel, tls;
 const deadline = setTimeout(() => {
   console.error('Wisp TLS test timed out');
@@ -19,7 +21,7 @@ const deadline = setTimeout(() => {
   tls?.destroy();
   server?.closeTunnels();
   process.exit(1);
-}, 30000);
+}, probeDeadline);
 function packet(type, id, payload = Buffer.alloc(0)) {
   const header = Buffer.alloc(5);
   header[0] = type;

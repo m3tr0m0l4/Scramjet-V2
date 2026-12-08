@@ -1,0 +1,179 @@
+{
+  "utc": "2026-12-08T06:01:10.468Z",
+  "node": "v22.23.5",
+  "platform": "win32",
+  "results": [
+    {
+      "host": "duckduckgo.com",
+      "repeat": 1,
+      "addresses": [
+        {
+          "address": "52.250.42.157",
+          "family": 4
+        }
+      ],
+      "dns_ms": 16,
+      "attempts": [
+        {
+          "host": "duckduckgo.com",
+          "mode": "wisp_first_address",
+          "selected": {
+            "address": "52.250.42.157",
+            "family": 4
+          },
+          "tcp_connected_ms": 55,
+          "authorized": true,
+          "remote_address": "52.250.42.157",
+          "tls": "TLSv1.3",
+          "status": "PASS",
+          "elapsed_ms": 126
+        },
+        {
+          "host": "duckduckgo.com",
+          "mode": "native_address_selection",
+          "tcp_connected_ms": 58,
+          "authorized": true,
+          "remote_address": "52.250.42.157",
+          "tls": "TLSv1.3",
+          "status": "PASS",
+          "elapsed_ms": 202
+        }
+      ]
+    },
+    {
+      "host": "duckduckgo.com",
+      "repeat": 2,
+      "addresses": [
+        {
+          "address": "52.250.42.157",
+          "family": 4
+        }
+      ],
+      "dns_ms": 1,
+      "attempts": [
+        {
+          "host": "duckduckgo.com",
+          "mode": "wisp_first_address",
+          "selected": {
+            "address": "52.250.42.157",
+            "family": 4
+          },
+          "tcp_connected_ms": 62,
+          "authorized": true,
+          "remote_address": "52.250.42.157",
+          "tls": "TLSv1.3",
+          "status": "PASS",
+          "elapsed_ms": 122
+        },
+        {
+          "host": "duckduckgo.com",
+          "mode": "native_address_selection",
+          "tcp_connected_ms": 56,
+          "authorized": true,
+          "remote_address": "52.250.42.157",
+          "tls": "TLSv1.3",
+          "status": "PASS",
+          "elapsed_ms": 114
+        }
+      ]
+    },
+    {
+      "host": "www.iana.org",
+      "repeat": 1,
+      "addresses": [
+        {
+          "address": "104.18.24.232",
+          "family": 4
+        },
+        {
+          "address": "104.18.25.232",
+          "family": 4
+        },
+        {
+          "address": "2606:4700::6812:18e8",
+          "family": 6
+        },
+        {
+          "address": "2606:4700::6812:19e8",
+          "family": 6
+        }
+      ],
+      "dns_ms": 2,
+      "attempts": [
+        {
+          "host": "www.iana.org",
+          "mode": "wisp_first_address",
+          "selected": {
+            "address": "104.18.24.232",
+            "family": 4
+          },
+          "tcp_connected_ms": 10,
+          "authorized": true,
+          "remote_address": "104.18.24.232",
+          "tls": "TLSv1.3",
+          "status": "PASS",
+          "elapsed_ms": 30
+        },
+        {
+          "host": "www.iana.org",
+          "mode": "native_address_selection",
+          "tcp_connected_ms": 11,
+          "authorized": true,
+          "remote_address": "104.18.24.232",
+          "tls": "TLSv1.3",
+          "status": "PASS",
+          "elapsed_ms": 26
+        }
+      ]
+    },
+    {
+      "host": "www.iana.org",
+      "repeat": 2,
+      "addresses": [
+        {
+          "address": "104.18.24.232",
+          "family": 4
+        },
+        {
+          "address": "104.18.25.232",
+          "family": 4
+        },
+        {
+          "address": "2606:4700::6812:18e8",
+          "family": 6
+        },
+        {
+          "address": "2606:4700::6812:19e8",
+          "family": 6
+        }
+      ],
+      "dns_ms": 1,
+      "attempts": [
+        {
+          "host": "www.iana.org",
+          "mode": "wisp_first_address",
+          "selected": {
+            "address": "104.18.24.232",
+            "family": 4
+          },
+          "tcp_connected_ms": 8,
+          "authorized": true,
+          "remote_address": "104.18.24.232",
+          "tls": "TLSv1.3",
+          "status": "PASS",
+          "elapsed_ms": 25
+        },
+        {
+          "host": "www.iana.org",
+          "mode": "native_address_selection",
+          "tcp_connected_ms": 9,
+          "authorized": true,
+          "remote_address": "104.18.24.232",
+          "tls": "TLSv1.3",
+          "status": "PASS",
+          "elapsed_ms": 22
+        }
+      ]
+    }
+  ]
+}

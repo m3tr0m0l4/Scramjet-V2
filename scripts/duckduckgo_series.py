@@ -4,6 +4,7 @@ import hashlib
 import json
 import os
 import shutil
+import subprocess
 import struct
 import sys
 import time
@@ -224,7 +225,9 @@ def main():
     out.mkdir(parents=True, exist_ok=True)
     trace_dir.mkdir(parents=True, exist_ok=True)
     (out/'traces').mkdir(exist_ok=True)
-    report={'utc':datetime.now(timezone.utc).isoformat(), 'base_commit':'92d0945', 'configuration':vars(args),
+    revision=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip()
+    dirty=subprocess.run(['git','diff','--quiet'],capture_output=True).returncode != 0
+    report={'utc':datetime.now(timezone.utc).isoformat(), 'base_commit':revision, 'tracked_worktree_changes':dirty, 'configuration':vars(args),
             'firefox_content_workaround':os.getenv('SCRAMJET_DIAGNOSTIC_FIREFOX_CONTENT_WORKAROUND') == '1',
             'records':[], 'context_logs':[], 'planned_searches':len(args.browsers.split(','))*len(args.paths.split(','))*6}
     selected=set()

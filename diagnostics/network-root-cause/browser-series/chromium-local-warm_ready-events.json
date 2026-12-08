@@ -1,0 +1,4913 @@
+[
+  {
+    "ms": 0,
+    "phase": "initialization",
+    "event": "cdp_worker_versions",
+    "versions": []
+  },
+  {
+    "ms": 15,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "initialization_start",
+    "operation": "fresh_shell"
+  },
+  {
+    "ms": 31,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/",
+    "method": "GET",
+    "type": "document",
+    "redirected_from": null
+  },
+  {
+    "ms": 31,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "response",
+    "url": "http://127.0.0.1:8080/",
+    "type": "document",
+    "status": 200,
+    "headers": {
+      "cache-control": "no-cache",
+      "content-length": "2157",
+      "content-type": "text/html; charset=utf-8"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 78,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "frame_navigation",
+    "url": "http://127.0.0.1:8080/",
+    "main": true
+  },
+  {
+    "ms": 78,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/style.css",
+    "method": "GET",
+    "type": "stylesheet",
+    "redirected_from": null
+  },
+  {
+    "ms": 78,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/scram/scramjet.js",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 78,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/controller/controller.api.js",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 78,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/scram/scramjet.wasm",
+    "method": "GET",
+    "type": "other",
+    "redirected_from": null
+  },
+  {
+    "ms": 78,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/libcurl/index.mjs",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 78,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/app.js",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 78,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "frame_navigation",
+    "url": "about:blank",
+    "main": false
+  },
+  {
+    "ms": 78,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "response",
+    "url": "http://127.0.0.1:8080/style.css",
+    "type": "stylesheet",
+    "status": 200,
+    "headers": {
+      "cache-control": "no-cache",
+      "content-length": "1978",
+      "content-type": "text/css; charset=utf-8"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 78,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "request_finished",
+    "url": "http://127.0.0.1:8080/style.css",
+    "type": "stylesheet",
+    "failure": null,
+    "duration_ms": 0
+  },
+  {
+    "ms": 78,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "request_finished",
+    "url": "http://127.0.0.1:8080/",
+    "type": "document",
+    "failure": null,
+    "duration_ms": 47
+  },
+  {
+    "ms": 93,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "response",
+    "url": "http://127.0.0.1:8080/scram/scramjet.wasm",
+    "type": "other",
+    "status": 200,
+    "headers": {
+      "cache-control": "public, max-age=3600, must-revalidate",
+      "content-encoding": "br",
+      "content-length": "179187",
+      "content-type": "application/wasm"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 109,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "response",
+    "url": "http://127.0.0.1:8080/controller/controller.api.js",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "cache-control": "public, max-age=3600, must-revalidate",
+      "content-encoding": "br",
+      "content-length": "8596",
+      "content-type": "text/javascript; charset=utf-8"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 109,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "request_finished",
+    "url": "http://127.0.0.1:8080/controller/controller.api.js",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 31
+  },
+  {
+    "ms": 109,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "response",
+    "url": "http://127.0.0.1:8080/scram/scramjet.js",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "cache-control": "public, max-age=3600, must-revalidate",
+      "content-encoding": "br",
+      "content-length": "84383",
+      "content-type": "text/javascript; charset=utf-8"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 109,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "request_finished",
+    "url": "http://127.0.0.1:8080/scram/scramjet.js",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 31
+  },
+  {
+    "ms": 109,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "response",
+    "url": "http://127.0.0.1:8080/app.js",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "cache-control": "no-cache",
+      "content-length": "8701",
+      "content-type": "text/javascript; charset=utf-8"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 109,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "request_finished",
+    "url": "http://127.0.0.1:8080/app.js",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 31
+  },
+  {
+    "ms": 109,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "request_finished",
+    "url": "http://127.0.0.1:8080/scram/scramjet.wasm",
+    "type": "other",
+    "failure": null,
+    "duration_ms": 31
+  },
+  {
+    "ms": 109,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/navigation.js",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 109,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "response",
+    "url": "http://127.0.0.1:8080/navigation.js",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "cache-control": "no-cache",
+      "content-length": "1761",
+      "content-type": "text/javascript; charset=utf-8"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 109,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "request_finished",
+    "url": "http://127.0.0.1:8080/navigation.js",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 0
+  },
+  {
+    "ms": 109,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "service_worker_created",
+    "url": "http://127.0.0.1:8080/sw.js"
+  },
+  {
+    "ms": 109,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "cdp_worker_versions",
+    "versions": [
+      {
+        "versionId": "0",
+        "registrationId": "0",
+        "scriptURL": "http://127.0.0.1:8080/sw.js",
+        "runningStatus": "stopped",
+        "status": "new",
+        "controlledClients": []
+      }
+    ]
+  },
+  {
+    "ms": 109,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "cdp_worker_versions",
+    "versions": [
+      {
+        "versionId": "0",
+        "registrationId": "0",
+        "scriptURL": "http://127.0.0.1:8080/sw.js",
+        "runningStatus": "stopped",
+        "status": "new",
+        "controlledClients": []
+      }
+    ]
+  },
+  {
+    "ms": 109,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "cdp_worker_versions",
+    "versions": [
+      {
+        "versionId": "0",
+        "registrationId": "0",
+        "scriptURL": "http://127.0.0.1:8080/sw.js",
+        "runningStatus": "starting",
+        "status": "new",
+        "controlledClients": []
+      }
+    ]
+  },
+  {
+    "ms": 109,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "cdp_worker_versions",
+    "versions": [
+      {
+        "versionId": "0",
+        "registrationId": "0",
+        "scriptURL": "http://127.0.0.1:8080/sw.js",
+        "runningStatus": "starting",
+        "status": "new",
+        "controlledClients": []
+      }
+    ]
+  },
+  {
+    "ms": 125,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "cdp_worker_versions",
+    "versions": [
+      {
+        "versionId": "0",
+        "registrationId": "0",
+        "scriptURL": "http://127.0.0.1:8080/sw.js",
+        "runningStatus": "starting",
+        "status": "installing",
+        "controlledClients": []
+      }
+    ]
+  },
+  {
+    "ms": 125,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "cdp_worker_versions",
+    "versions": [
+      {
+        "versionId": "0",
+        "registrationId": "0",
+        "scriptURL": "http://127.0.0.1:8080/sw.js",
+        "runningStatus": "running",
+        "status": "installing",
+        "controlledClients": []
+      }
+    ]
+  },
+  {
+    "ms": 125,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "cdp_worker_versions",
+    "versions": [
+      {
+        "versionId": "0",
+        "registrationId": "0",
+        "scriptURL": "http://127.0.0.1:8080/sw.js",
+        "runningStatus": "running",
+        "status": "installed",
+        "controlledClients": []
+      }
+    ]
+  },
+  {
+    "ms": 125,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "cdp_worker_versions",
+    "versions": [
+      {
+        "versionId": "0",
+        "registrationId": "0",
+        "scriptURL": "http://127.0.0.1:8080/sw.js",
+        "runningStatus": "running",
+        "status": "activating",
+        "controlledClients": []
+      }
+    ]
+  },
+  {
+    "ms": 125,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "cdp_worker_versions",
+    "versions": [
+      {
+        "versionId": "0",
+        "registrationId": "0",
+        "scriptURL": "http://127.0.0.1:8080/sw.js",
+        "runningStatus": "running",
+        "status": "activating",
+        "controlledClients": [
+          "9C6227803808F565B71F8DE2BAF8172C"
+        ]
+      }
+    ]
+  },
+  {
+    "ms": 125,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "cdp_worker_versions",
+    "versions": [
+      {
+        "versionId": "0",
+        "registrationId": "0",
+        "scriptURL": "http://127.0.0.1:8080/sw.js",
+        "runningStatus": "running",
+        "status": "activated",
+        "controlledClients": [
+          "9C6227803808F565B71F8DE2BAF8172C"
+        ]
+      }
+    ]
+  },
+  {
+    "ms": 140,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "response",
+    "url": "http://127.0.0.1:8080/libcurl/index.mjs",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "cache-control": "public, max-age=3600, must-revalidate",
+      "content-encoding": "br",
+      "content-length": "811081",
+      "content-type": "text/javascript; charset=utf-8"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 140,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "request_finished",
+    "url": "http://127.0.0.1:8080/libcurl/index.mjs",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 62
+  },
+  {
+    "ms": 297,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2F%3Fq%3Daerospace%2520engineering",
+    "method": "GET",
+    "type": "document",
+    "redirected_from": null
+  },
+  {
+    "ms": 297,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "cdp_worker_versions",
+    "versions": [
+      {
+        "versionId": "0",
+        "registrationId": "0",
+        "scriptURL": "http://127.0.0.1:8080/sw.js",
+        "runningStatus": "running",
+        "status": "activated",
+        "controlledClients": [
+          "9C6227803808F565B71F8DE2BAF8172C"
+        ]
+      }
+    ]
+  },
+  {
+    "ms": 297,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "console",
+    "level": "log",
+    "text": "running libcurl.js v0.7.5"
+  },
+  {
+    "ms": 312,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "websocket_created",
+    "id": 1,
+    "url": "ws://127.0.0.1:8080/wisp/",
+    "created_ms": 312,
+    "frames_sent": 0,
+    "frames_received": 0,
+    "closed": false
+  },
+  {
+    "ms": 312,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "CONTINUE",
+    "stream_id": 0,
+    "bytes": 9,
+    "remaining": 128
+  },
+  {
+    "ms": 312,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "sent",
+    "type": "CONNECT",
+    "stream_id": 1,
+    "bytes": 22,
+    "stream_type": 1,
+    "port": 443,
+    "hostname": "duckduckgo.com"
+  },
+  {
+    "ms": 343,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "sent",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 474
+  },
+  {
+    "ms": 406,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 4527
+  },
+  {
+    "ms": 422,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "sent",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 11
+  },
+  {
+    "ms": 422,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "sent",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 90
+  },
+  {
+    "ms": 422,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "sent",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 538
+  },
+  {
+    "ms": 422,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "sent",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 58
+  },
+  {
+    "ms": 468,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 641
+  },
+  {
+    "ms": 484,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "sent",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 42
+  },
+  {
+    "ms": 500,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 36
+  },
+  {
+    "ms": 562,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 2453
+  },
+  {
+    "ms": 578,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "response",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2F%3Fq%3Daerospace%2520engineering",
+    "type": "document",
+    "status": 302,
+    "headers": {
+      "cache-control": "max-age=31536000",
+      "content-length": "138",
+      "content-type": "text/html",
+      "location": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F418.html%3Fbno%3D84f2%26is_tor%3D0%26is_ar%3D0%26is_netp%3D0?%24io=https%3A%2F%2Fduckduckgo.com&%24rfs=",
+      "server": "nginx"
+    },
+    "from_service_worker": true
+  },
+  {
+    "ms": 578,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "request_finished",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2F%3Fq%3Daerospace%2520engineering",
+    "type": "document",
+    "failure": null,
+    "duration_ms": 281
+  },
+  {
+    "ms": 578,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F418.html%3Fbno%3D84f2%26is_tor%3D0%26is_ar%3D0%26is_netp%3D0?%24io=https%3A%2F%2Fduckduckgo.com&%24rfs=",
+    "method": "GET",
+    "type": "document",
+    "redirected_from": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2F%3Fq%3Daerospace%2520engineering"
+  },
+  {
+    "ms": 578,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "cdp_worker_versions",
+    "versions": [
+      {
+        "versionId": "0",
+        "registrationId": "0",
+        "scriptURL": "http://127.0.0.1:8080/sw.js",
+        "runningStatus": "running",
+        "status": "activated",
+        "controlledClients": [
+          "9C6227803808F565B71F8DE2BAF8172C"
+        ]
+      }
+    ]
+  },
+  {
+    "ms": 578,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "cdp_worker_versions",
+    "versions": [
+      {
+        "versionId": "0",
+        "registrationId": "0",
+        "scriptURL": "http://127.0.0.1:8080/sw.js",
+        "runningStatus": "running",
+        "status": "activated",
+        "controlledClients": [
+          "9C6227803808F565B71F8DE2BAF8172C"
+        ]
+      }
+    ]
+  },
+  {
+    "ms": 578,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "sent",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 122
+  },
+  {
+    "ms": 578,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "sent",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 58
+  },
+  {
+    "ms": 625,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 5045
+  },
+  {
+    "ms": 625,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 4653
+  },
+  {
+    "ms": 625,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 2525
+  },
+  {
+    "ms": 625,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 1265
+  },
+  {
+    "ms": 625,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 217
+  },
+  {
+    "ms": 656,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 10085
+  },
+  {
+    "ms": 656,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 5045
+  },
+  {
+    "ms": 656,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 3785
+  },
+  {
+    "ms": 656,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 1265
+  },
+  {
+    "ms": 656,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 7205
+  },
+  {
+    "ms": 687,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 2258
+  },
+  {
+    "ms": 718,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "response",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F418.html%3Fbno%3D84f2%26is_tor%3D0%26is_ar%3D0%26is_netp%3D0?%24io=https%3A%2F%2Fduckduckgo.com&%24rfs=",
+    "type": "document",
+    "status": 200,
+    "headers": {
+      "cache-control": "no-cache",
+      "content-encoding": "br",
+      "content-length": "40919",
+      "content-type": "text/html; charset=utf-8",
+      "server": "nginx"
+    },
+    "from_service_worker": true
+  },
+  {
+    "ms": 734,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "frame_navigation",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F418.html%3Fbno%3D84f2%26is_tor%3D0%26is_ar%3D0%26is_netp%3D0?%24io=https%3A%2F%2Fduckduckgo.com&%24rfs=",
+    "main": false
+  },
+  {
+    "ms": 734,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/scram/scramjet.js",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 734,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/scramjet.wasm.js",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 734,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/controller/controller.inject.js",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 734,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-assets%2Ffont%2FDuckSansProduct-Regular.woff2?%24io=https%3A%2F%2Fduckduckgo.com",
+    "method": "GET",
+    "type": "font",
+    "redirected_from": null
+  },
+  {
+    "ms": 734,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-assets%2Ffont%2FDuckSansProduct-Bold.woff2?%24io=https%3A%2F%2Fduckduckgo.com",
+    "method": "GET",
+    "type": "font",
+    "redirected_from": null
+  },
+  {
+    "ms": 734,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-assets%2Ffont%2FDuckSansDisplay-Regular.woff2?%24io=https%3A%2F%2Fduckduckgo.com",
+    "method": "GET",
+    "type": "font",
+    "redirected_from": null
+  },
+  {
+    "ms": 734,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-assets%2Ffont%2FDuckSansDisplay-Bold.woff2?%24io=https%3A%2F%2Fduckduckgo.com",
+    "method": "GET",
+    "type": "font",
+    "redirected_from": null
+  },
+  {
+    "ms": 734,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F0el6m4h1288us.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 734,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F1ozno-eluw_ye.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 734,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F01b9kk0hb6wp4.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 734,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F2ur1r3swv8mrx.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 734,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2Fturbopack-1bywgigy1_p3-.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 734,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F30i82jguqd95b.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 734,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F3hdlsz4cn6qtf.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 734,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F1br6qy0924s8g.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 734,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2Fturbopack-21uthtjcov2na.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 734,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2FGrmLdrymVZLYHqEJCRk4v%2F_buildManifest.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 734,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2FGrmLdrymVZLYHqEJCRk4v%2F_ssgManifest.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 734,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2FGrmLdrymVZLYHqEJCRk4v%2F_clientMiddlewareManifest.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 734,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "request_finished",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F418.html%3Fbno%3D84f2%26is_tor%3D0%26is_ar%3D0%26is_netp%3D0?%24io=https%3A%2F%2Fduckduckgo.com&%24rfs=",
+    "type": "document",
+    "failure": null,
+    "duration_ms": 156
+  },
+  {
+    "ms": 734,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/scram/scramjet.wasm",
+    "method": "GET",
+    "type": "fetch",
+    "redirected_from": null
+  },
+  {
+    "ms": 734,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "sent",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 202
+  },
+  {
+    "ms": 734,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "sent",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 58
+  },
+  {
+    "ms": 734,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "sent",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 90
+  },
+  {
+    "ms": 734,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "sent",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 58
+  },
+  {
+    "ms": 734,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "sent",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 90
+  },
+  {
+    "ms": 734,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "sent",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 58
+  },
+  {
+    "ms": 734,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "sent",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 90
+  },
+  {
+    "ms": 750,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "sent",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 58
+  },
+  {
+    "ms": 750,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "response",
+    "url": "http://127.0.0.1:8080/controller/controller.inject.js",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "cache-control": "public, max-age=3600, must-revalidate",
+      "content-encoding": "br",
+      "content-length": "2618",
+      "content-type": "text/javascript; charset=utf-8"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 750,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "request_finished",
+    "url": "http://127.0.0.1:8080/controller/controller.inject.js",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 16
+  },
+  {
+    "ms": 750,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "response",
+    "url": "http://127.0.0.1:8080/scram/scramjet.wasm",
+    "type": "fetch",
+    "status": 200,
+    "headers": {
+      "cache-control": "public, max-age=3600, must-revalidate",
+      "content-encoding": "br",
+      "content-length": "179187",
+      "content-type": "application/wasm"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 750,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "response",
+    "url": "http://127.0.0.1:8080/scram/scramjet.js",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "cache-control": "public, max-age=3600, must-revalidate",
+      "content-encoding": "br",
+      "content-length": "84383",
+      "content-type": "text/javascript; charset=utf-8"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 750,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "request_finished",
+    "url": "http://127.0.0.1:8080/scram/scramjet.js",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 16
+  },
+  {
+    "ms": 750,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "request_finished",
+    "url": "http://127.0.0.1:8080/scram/scramjet.wasm",
+    "type": "fetch",
+    "failure": null,
+    "duration_ms": 16
+  },
+  {
+    "ms": 781,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 9041
+  },
+  {
+    "ms": 781,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 6305
+  },
+  {
+    "ms": 781,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 3785
+  },
+  {
+    "ms": 781,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 8825
+  },
+  {
+    "ms": 781,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 1265
+  },
+  {
+    "ms": 781,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 5045
+  },
+  {
+    "ms": 781,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 927
+  },
+  {
+    "ms": 797,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "response",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/scramjet.wasm.js",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "content-type": "application/javascript"
+    },
+    "from_service_worker": true
+  },
+  {
+    "ms": 797,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "request_finished",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/scramjet.wasm.js",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 63
+  },
+  {
+    "ms": 843,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fcountry.json?%24rfp=origin&%24io=https%3A%2F%2Fduckduckgo.com",
+    "method": "GET",
+    "type": "xhr",
+    "redirected_from": null
+  },
+  {
+    "ms": 906,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 15125
+  },
+  {
+    "ms": 906,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 2525
+  },
+  {
+    "ms": 906,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 22685
+  },
+  {
+    "ms": 906,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 3785
+  },
+  {
+    "ms": 906,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 17645
+  },
+  {
+    "ms": 906,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 8585
+  },
+  {
+    "ms": 906,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 781
+  },
+  {
+    "ms": 906,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 3785
+  },
+  {
+    "ms": 906,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 30281
+  },
+  {
+    "ms": 906,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 20165
+  },
+  {
+    "ms": 906,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 5045
+  },
+  {
+    "ms": 906,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 17645
+  },
+  {
+    "ms": 906,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "sent",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 90
+  },
+  {
+    "ms": 906,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "sent",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 58
+  },
+  {
+    "ms": 906,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "sent",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 122
+  },
+  {
+    "ms": 906,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "sent",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 58
+  },
+  {
+    "ms": 906,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "sent",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 106
+  },
+  {
+    "ms": 906,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "sent",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 58
+  },
+  {
+    "ms": 906,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "sent",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 106
+  },
+  {
+    "ms": 906,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "sent",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 58
+  },
+  {
+    "ms": 906,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "sent",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 106
+  },
+  {
+    "ms": 922,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "sent",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 58
+  },
+  {
+    "ms": 922,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "sent",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 106
+  },
+  {
+    "ms": 922,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "sent",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 58
+  },
+  {
+    "ms": 922,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "sent",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 106
+  },
+  {
+    "ms": 922,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "sent",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 58
+  },
+  {
+    "ms": 922,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "sent",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 106
+  },
+  {
+    "ms": 922,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "sent",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 58
+  },
+  {
+    "ms": 922,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "sent",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 106
+  },
+  {
+    "ms": 922,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "sent",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 58
+  },
+  {
+    "ms": 922,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "sent",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 106
+  },
+  {
+    "ms": 922,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "sent",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 58
+  },
+  {
+    "ms": 922,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "sent",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 122
+  },
+  {
+    "ms": 922,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "sent",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 58
+  },
+  {
+    "ms": 922,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "sent",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 122
+  },
+  {
+    "ms": 922,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "sent",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 58
+  },
+  {
+    "ms": 922,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "sent",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 122
+  },
+  {
+    "ms": 937,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "sent",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 58
+  },
+  {
+    "ms": 937,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 15125
+  },
+  {
+    "ms": 937,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 13865
+  },
+  {
+    "ms": 937,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 2525
+  },
+  {
+    "ms": 937,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 6305
+  },
+  {
+    "ms": 937,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 2525
+  },
+  {
+    "ms": 937,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 15485
+  },
+  {
+    "ms": 937,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 10085
+  },
+  {
+    "ms": 937,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 22685
+  },
+  {
+    "ms": 937,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 6305
+  },
+  {
+    "ms": 937,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 34025
+  },
+  {
+    "ms": 937,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 25205
+  },
+  {
+    "ms": 953,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 13865
+  },
+  {
+    "ms": 953,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 46625
+  },
+  {
+    "ms": 953,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 8825
+  },
+  {
+    "ms": 953,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 21425
+  },
+  {
+    "ms": 953,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 1757
+  },
+  {
+    "ms": 953,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "response",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-assets%2Ffont%2FDuckSansProduct-Regular.woff2?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "font",
+    "status": 200,
+    "headers": {
+      "cache-control": "max-age=31536000",
+      "content-encoding": "br",
+      "content-type": "font/woff2",
+      "server": "nginx"
+    },
+    "from_service_worker": true
+  },
+  {
+    "ms": 953,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "request_finished",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-assets%2Ffont%2FDuckSansProduct-Regular.woff2?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "font",
+    "failure": null,
+    "duration_ms": 219
+  },
+  {
+    "ms": 968,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 2525
+  },
+  {
+    "ms": 968,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "response",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-assets%2Ffont%2FDuckSansDisplay-Regular.woff2?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "font",
+    "status": 200,
+    "headers": {
+      "cache-control": "max-age=31536000",
+      "content-encoding": "br",
+      "content-type": "font/woff2",
+      "server": "nginx"
+    },
+    "from_service_worker": true
+  },
+  {
+    "ms": 968,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "request_finished",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-assets%2Ffont%2FDuckSansDisplay-Regular.woff2?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "font",
+    "failure": null,
+    "duration_ms": 234
+  },
+  {
+    "ms": 968,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 32824
+  },
+  {
+    "ms": 968,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "response",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-assets%2Ffont%2FDuckSansProduct-Bold.woff2?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "font",
+    "status": 200,
+    "headers": {
+      "cache-control": "max-age=31536000",
+      "content-encoding": "br",
+      "content-type": "font/woff2",
+      "server": "nginx"
+    },
+    "from_service_worker": true
+  },
+  {
+    "ms": 968,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "request_finished",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-assets%2Ffont%2FDuckSansProduct-Bold.woff2?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "font",
+    "failure": null,
+    "duration_ms": 234
+  },
+  {
+    "ms": 968,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "response",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-assets%2Ffont%2FDuckSansDisplay-Bold.woff2?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "font",
+    "status": 200,
+    "headers": {
+      "cache-control": "max-age=31536000",
+      "content-encoding": "br",
+      "content-type": "font/woff2",
+      "server": "nginx"
+    },
+    "from_service_worker": true
+  },
+  {
+    "ms": 968,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "request_finished",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-assets%2Ffont%2FDuckSansDisplay-Bold.woff2?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "font",
+    "failure": null,
+    "duration_ms": 234
+  },
+  {
+    "ms": 968,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "response",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fcountry.json?%24rfp=origin&%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "xhr",
+    "status": 200,
+    "headers": {
+      "cache-control": "max-age=86400",
+      "content-encoding": "br",
+      "content-type": "application/json",
+      "server": "nginx"
+    },
+    "from_service_worker": true
+  },
+  {
+    "ms": 984,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fimproving.duckduckgo.com%2Ft%2Fpage_home_searchbox_ai_impression%3Fl%3Den-US%26origin%3Dfunnel_home_searchresults%26app%3Dhome-error%26_%3D5315801?%24rfp=origin&%24io=https%3A%2F%2Fduckduckgo.com",
+    "method": "POST",
+    "type": "ping",
+    "redirected_from": null
+  },
+  {
+    "ms": 984,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 7565
+  },
+  {
+    "ms": 984,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "request_finished",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fcountry.json?%24rfp=origin&%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "xhr",
+    "failure": null,
+    "duration_ms": 141
+  },
+  {
+    "ms": 984,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 37805
+  },
+  {
+    "ms": 984,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 2525
+  },
+  {
+    "ms": 984,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 16385
+  },
+  {
+    "ms": 984,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 5045
+  },
+  {
+    "ms": 984,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 55445
+  },
+  {
+    "ms": 984,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 7565
+  },
+  {
+    "ms": 1000,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 23945
+  },
+  {
+    "ms": 1000,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 13915
+  },
+  {
+    "ms": 1000,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "response",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F0el6m4h1288us.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "cache-control": "max-age=31536000",
+      "content-encoding": "br",
+      "content-length": "13872",
+      "content-type": "application/x-javascript",
+      "server": "nginx"
+    },
+    "from_service_worker": true
+  },
+  {
+    "ms": 1000,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "request_finished",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F0el6m4h1288us.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 266
+  },
+  {
+    "ms": 1000,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "response",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F1ozno-eluw_ye.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "cache-control": "max-age=31536000",
+      "content-encoding": "br",
+      "content-length": "14503",
+      "content-type": "application/x-javascript",
+      "server": "nginx"
+    },
+    "from_service_worker": true
+  },
+  {
+    "ms": 1000,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "request_finished",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F1ozno-eluw_ye.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 266
+  },
+  {
+    "ms": 1015,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "sent",
+    "type": "CONNECT",
+    "stream_id": 2,
+    "bytes": 32,
+    "stream_type": 1,
+    "port": 443,
+    "hostname": "improving.duckduckgo.com"
+  },
+  {
+    "ms": 1015,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 1265
+  },
+  {
+    "ms": 1015,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 1119
+  },
+  {
+    "ms": 1031,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "response",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F01b9kk0hb6wp4.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "cache-control": "max-age=31536000",
+      "content-encoding": "br",
+      "content-length": "16437",
+      "content-type": "application/x-javascript",
+      "server": "nginx"
+    },
+    "from_service_worker": true
+  },
+  {
+    "ms": 1031,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "request_finished",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F01b9kk0hb6wp4.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 297
+  },
+  {
+    "ms": 1047,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "sent",
+    "type": "DATA",
+    "stream_id": 2,
+    "bytes": 484
+  },
+  {
+    "ms": 1047,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "response",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F2ur1r3swv8mrx.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "cache-control": "max-age=31536000",
+      "content-encoding": "br",
+      "content-length": "81515",
+      "content-type": "application/x-javascript",
+      "server": "nginx"
+    },
+    "from_service_worker": true
+  },
+  {
+    "ms": 1047,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "request_finished",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F2ur1r3swv8mrx.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 313
+  },
+  {
+    "ms": 1047,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "response",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2Fturbopack-1bywgigy1_p3-.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "cache-control": "max-age=31536000",
+      "content-encoding": "br",
+      "content-length": "5461",
+      "content-type": "application/x-javascript",
+      "server": "nginx"
+    },
+    "from_service_worker": true
+  },
+  {
+    "ms": 1047,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "request_finished",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2Fturbopack-1bywgigy1_p3-.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 313
+  },
+  {
+    "ms": 1062,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "console",
+    "level": "error",
+    "text": "Error was not caught SyntaxError: \"undefined\" is not valid JSON\n    at JSON.parse (<anonymous>)\n    at http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F2ur1r3swv8mrx.js?%24io=https%3A%2F%2Fduckduckgo.com:2:17889\n    at Object.<anonymous> (http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F0el6m4h1288us.js?%24io=https%3A%2F%2Fduckduckgo.com:2:8505)\n    at n (http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F0el6m4h1288us.js?%24io=https%3A%2F%2Fduckduckgo.com:2:865)\n    at u (http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F0el6m4h1288us.js?%24io=https%3A%2F%2Fduckduckgo.com:2:1182)\n    at http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F0el6m4h1288us.js?%24io=https%3A%2F%2Fduckduckgo.com:2:1270\n    at new Promise (<anonymous>)\n    at http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F0el6m4h1288us.js?%24io=https%3A%2F%2Fduckduckgo.com:2:1063\n    at et (http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F2ur1r3swv8mrx.js?%24io=https%3A%2F%2Fduckduckgo.com:2:18683)\n    at module evaluation (http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F2ur1r3swv8mrx.js?%24io=https%3A%2F%2Fduckduckgo.com:2:27360)\n    at ee (http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2Fturbopack-1bywgigy1_p3-.js?%24io=https%3A%2F%2Fduckduckgo.com:2:21360)\n    at http://127.0.0.1:8080/~/sj/8"
+  },
+  {
+    "ms": 1062,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "response",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F30i82jguqd95b.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "cache-control": "max-age=31536000",
+      "content-encoding": "br",
+      "content-length": "6081",
+      "content-type": "application/x-javascript",
+      "server": "nginx"
+    },
+    "from_service_worker": true
+  },
+  {
+    "ms": 1062,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "request_finished",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F30i82jguqd95b.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 328
+  },
+  {
+    "ms": 1062,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "response",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F3hdlsz4cn6qtf.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "cache-control": "max-age=31536000",
+      "content-encoding": "br",
+      "content-length": "9518",
+      "content-type": "application/x-javascript",
+      "server": "nginx"
+    },
+    "from_service_worker": true
+  },
+  {
+    "ms": 1062,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "request_finished",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F3hdlsz4cn6qtf.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 328
+  },
+  {
+    "ms": 1078,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "response",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F1br6qy0924s8g.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "cache-control": "max-age=31536000",
+      "content-encoding": "br",
+      "content-length": "24030",
+      "content-type": "application/x-javascript",
+      "server": "nginx"
+    },
+    "from_service_worker": true
+  },
+  {
+    "ms": 1078,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "request_finished",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F1br6qy0924s8g.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 344
+  },
+  {
+    "ms": 1078,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "response",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2Fturbopack-21uthtjcov2na.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "cache-control": "max-age=31536000",
+      "content-encoding": "br",
+      "content-length": "5495",
+      "content-type": "application/x-javascript",
+      "server": "nginx"
+    },
+    "from_service_worker": true
+  },
+  {
+    "ms": 1078,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "request_finished",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2Fturbopack-21uthtjcov2na.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 344
+  },
+  {
+    "ms": 1078,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "response",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2FGrmLdrymVZLYHqEJCRk4v%2F_buildManifest.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "cache-control": "max-age=31536000",
+      "content-encoding": "br",
+      "content-length": "357",
+      "content-type": "application/x-javascript",
+      "server": "nginx"
+    },
+    "from_service_worker": true
+  },
+  {
+    "ms": 1078,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "request_finished",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2FGrmLdrymVZLYHqEJCRk4v%2F_buildManifest.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 344
+  },
+  {
+    "ms": 1078,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "response",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2FGrmLdrymVZLYHqEJCRk4v%2F_ssgManifest.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "cache-control": "max-age=31536000",
+      "content-encoding": "br",
+      "content-length": "92",
+      "content-type": "application/x-javascript",
+      "server": "nginx"
+    },
+    "from_service_worker": true
+  },
+  {
+    "ms": 1078,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "request_finished",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2FGrmLdrymVZLYHqEJCRk4v%2F_ssgManifest.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 344
+  },
+  {
+    "ms": 1078,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "response",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2FGrmLdrymVZLYHqEJCRk4v%2F_clientMiddlewareManifest.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "cache-control": "max-age=31536000",
+      "content-encoding": "br",
+      "content-length": "59",
+      "content-type": "application/x-javascript",
+      "server": "nginx"
+    },
+    "from_service_worker": true
+  },
+  {
+    "ms": 1078,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "request_finished",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2FGrmLdrymVZLYHqEJCRk4v%2F_clientMiddlewareManifest.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 344
+  },
+  {
+    "ms": 1125,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 2,
+    "bytes": 4101
+  },
+  {
+    "ms": 1140,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 2,
+    "bytes": 431
+  },
+  {
+    "ms": 1140,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "sent",
+    "type": "DATA",
+    "stream_id": 2,
+    "bytes": 11
+  },
+  {
+    "ms": 1140,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "sent",
+    "type": "DATA",
+    "stream_id": 2,
+    "bytes": 90
+  },
+  {
+    "ms": 1140,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "sent",
+    "type": "DATA",
+    "stream_id": 2,
+    "bytes": 522
+  },
+  {
+    "ms": 1140,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "sent",
+    "type": "DATA",
+    "stream_id": 2,
+    "bytes": 58
+  },
+  {
+    "ms": 1203,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 2,
+    "bytes": 1060
+  },
+  {
+    "ms": 1203,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "sent",
+    "type": "DATA",
+    "stream_id": 2,
+    "bytes": 42
+  },
+  {
+    "ms": 1218,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 2,
+    "bytes": 79
+  },
+  {
+    "ms": 1218,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "response",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fimproving.duckduckgo.com%2Ft%2Fpage_home_searchbox_ai_impression%3Fl%3Den-US%26origin%3Dfunnel_home_searchresults%26app%3Dhome-error%26_%3D5315801?%24rfp=origin&%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "ping",
+    "status": 200,
+    "headers": {
+      "cache-control": "no-cache",
+      "content-length": "43",
+      "content-type": "image/gif",
+      "server": "nginx"
+    },
+    "from_service_worker": true
+  },
+  {
+    "ms": 1218,
+    "phase": "chromium-local-warm_ready-1",
+    "event": "request_finished",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fimproving.duckduckgo.com%2Ft%2Fpage_home_searchbox_ai_impression%3Fl%3Den-US%26origin%3Dfunnel_home_searchresults%26app%3Dhome-error%26_%3D5315801?%24rfp=origin&%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "ping",
+    "failure": null,
+    "duration_ms": 234
+  },
+  {
+    "ms": 7359,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2F%3Fq%3Dorbital%2520mechanics",
+    "method": "GET",
+    "type": "document",
+    "redirected_from": null
+  },
+  {
+    "ms": 7359,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "cdp_worker_versions",
+    "versions": [
+      {
+        "versionId": "0",
+        "registrationId": "0",
+        "scriptURL": "http://127.0.0.1:8080/sw.js",
+        "runningStatus": "running",
+        "status": "activated",
+        "controlledClients": [
+          "9C6227803808F565B71F8DE2BAF8172C"
+        ]
+      }
+    ]
+  },
+  {
+    "ms": 7359,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "sent",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 74
+  },
+  {
+    "ms": 7359,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "sent",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 58
+  },
+  {
+    "ms": 7468,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 2453
+  },
+  {
+    "ms": 7468,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "response",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2F%3Fq%3Dorbital%2520mechanics",
+    "type": "document",
+    "status": 302,
+    "headers": {
+      "cache-control": "max-age=31536000",
+      "content-length": "138",
+      "content-type": "text/html",
+      "location": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F418.html%3Fbno%3D84f2%26is_tor%3D0%26is_ar%3D0%26is_netp%3D0?%24io=https%3A%2F%2Fduckduckgo.com&%24rfs=https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F418.html%3Fbno%3D84f2%26is_tor%3D0%26is_ar%3D0%26is_netp%3D0",
+      "server": "nginx"
+    },
+    "from_service_worker": true
+  },
+  {
+    "ms": 7468,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "request_finished",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2F%3Fq%3Dorbital%2520mechanics",
+    "type": "document",
+    "failure": null,
+    "duration_ms": 109
+  },
+  {
+    "ms": 7468,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F418.html%3Fbno%3D84f2%26is_tor%3D0%26is_ar%3D0%26is_netp%3D0?%24io=https%3A%2F%2Fduckduckgo.com&%24rfs=https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F418.html%3Fbno%3D84f2%26is_tor%3D0%26is_ar%3D0%26is_netp%3D0",
+    "method": "GET",
+    "type": "document",
+    "redirected_from": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2F%3Fq%3Dorbital%2520mechanics"
+  },
+  {
+    "ms": 7468,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "cdp_worker_versions",
+    "versions": [
+      {
+        "versionId": "0",
+        "registrationId": "0",
+        "scriptURL": "http://127.0.0.1:8080/sw.js",
+        "runningStatus": "running",
+        "status": "activated",
+        "controlledClients": [
+          "9C6227803808F565B71F8DE2BAF8172C"
+        ]
+      }
+    ]
+  },
+  {
+    "ms": 7468,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "cdp_worker_versions",
+    "versions": [
+      {
+        "versionId": "0",
+        "registrationId": "0",
+        "scriptURL": "http://127.0.0.1:8080/sw.js",
+        "runningStatus": "running",
+        "status": "activated",
+        "controlledClients": [
+          "9C6227803808F565B71F8DE2BAF8172C"
+        ]
+      }
+    ]
+  },
+  {
+    "ms": 7468,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "sent",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 106
+  },
+  {
+    "ms": 7468,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "sent",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 58
+  },
+  {
+    "ms": 7515,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 13037
+  },
+  {
+    "ms": 7515,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 653
+  },
+  {
+    "ms": 7547,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 6305
+  },
+  {
+    "ms": 7547,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 1913
+  },
+  {
+    "ms": 7547,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 12605
+  },
+  {
+    "ms": 7547,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 6305
+  },
+  {
+    "ms": 7562,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 257
+  },
+  {
+    "ms": 7578,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 1265
+  },
+  {
+    "ms": 7578,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 998
+  },
+  {
+    "ms": 7609,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "response",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F418.html%3Fbno%3D84f2%26is_tor%3D0%26is_ar%3D0%26is_netp%3D0?%24io=https%3A%2F%2Fduckduckgo.com&%24rfs=https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F418.html%3Fbno%3D84f2%26is_tor%3D0%26is_ar%3D0%26is_netp%3D0",
+    "type": "document",
+    "status": 200,
+    "headers": {
+      "cache-control": "no-cache",
+      "content-encoding": "br",
+      "content-length": "40919",
+      "content-type": "text/html; charset=utf-8",
+      "server": "nginx"
+    },
+    "from_service_worker": true
+  },
+  {
+    "ms": 7609,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fimproving.duckduckgo.com%2Fe?%24rfp=origin&%24io=https%3A%2F%2Fduckduckgo.com",
+    "method": "POST",
+    "type": "ping",
+    "redirected_from": null
+  },
+  {
+    "ms": 7609,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fimproving.duckduckgo.com%2Ft%2Fwide_event_homepage_webvitals%3Fmeta.type%3Dweb-homepage-webvitals%26meta.version%3D1.0.2%26global.platform%3DWindows%26global.type%3Dweb%26global.sample_rate%3D1%26context.name%3Dhomepage%26feature.name%3Dwebvitals%26feature.status%3DSUCCESS%26feature.data.ext.automated%3Dtrue%26feature.data.ext.started_hidden%3Dfalse%26feature.data.ext.nav_type%3Dnavigate%26feature.data.ext.html_cached%3Dtrue%26feature.data.ext.ttfb_ms%3D431%26feature.data.ext.fcp_ms%3D678%26feature.data.ext.lcp_ms%3D678%26feature.data.ext.cls%3D0%26app.name%3Dstatic-pages%252Fhome-error%26app.version%3Dunknown%26app.form_factor%3Ddesktop?%24rfp=origin&%24io=https%3A%2F%2Fduckduckgo.com",
+    "method": "POST",
+    "type": "ping",
+    "redirected_from": null
+  },
+  {
+    "ms": 7609,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fimproving.duckduckgo.com%2Ft%2Fstatic_webvitals%3Fl%3Den-US%26origin%3Dfunnel_home_searchresults%26TTFB%3D430.7450%26FCP%3D678.2350%26LCP%3D678.2350%26CLS%3D0.0000%26pathname%3D%252Fstatic-pages%252Fhome-error%252F418.html%26html_cached%3Dtrue%26app%3Dhome-error%26_%3D8294082?%24rfp=origin&%24io=https%3A%2F%2Fduckduckgo.com",
+    "method": "POST",
+    "type": "ping",
+    "redirected_from": null
+  },
+  {
+    "ms": 7609,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "request_failed",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fimproving.duckduckgo.com%2Fe?%24rfp=origin&%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "ping",
+    "failure": "net::ERR_ABORTED",
+    "duration_ms": 0
+  },
+  {
+    "ms": 7609,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "request_failed",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fimproving.duckduckgo.com%2Ft%2Fstatic_webvitals%3Fl%3Den-US%26origin%3Dfunnel_home_searchresults%26TTFB%3D430.7450%26FCP%3D678.2350%26LCP%3D678.2350%26CLS%3D0.0000%26pathname%3D%252Fstatic-pages%252Fhome-error%252F418.html%26html_cached%3Dtrue%26app%3Dhome-error%26_%3D8294082?%24rfp=origin&%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "ping",
+    "failure": "net::ERR_ABORTED",
+    "duration_ms": 0
+  },
+  {
+    "ms": 7609,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "request_failed",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fimproving.duckduckgo.com%2Ft%2Fwide_event_homepage_webvitals%3Fmeta.type%3Dweb-homepage-webvitals%26meta.version%3D1.0.2%26global.platform%3DWindows%26global.type%3Dweb%26global.sample_rate%3D1%26context.name%3Dhomepage%26feature.name%3Dwebvitals%26feature.status%3DSUCCESS%26feature.data.ext.automated%3Dtrue%26feature.data.ext.started_hidden%3Dfalse%26feature.data.ext.nav_type%3Dnavigate%26feature.data.ext.html_cached%3Dtrue%26feature.data.ext.ttfb_ms%3D431%26feature.data.ext.fcp_ms%3D678%26feature.data.ext.lcp_ms%3D678%26feature.data.ext.cls%3D0%26app.name%3Dstatic-pages%252Fhome-error%26app.version%3Dunknown%26app.form_factor%3Ddesktop?%24rfp=origin&%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "ping",
+    "failure": "net::ERR_ABORTED",
+    "duration_ms": 0
+  },
+  {
+    "ms": 7609,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "cdp_worker_versions",
+    "versions": [
+      {
+        "versionId": "0",
+        "registrationId": "0",
+        "scriptURL": "http://127.0.0.1:8080/sw.js",
+        "runningStatus": "running",
+        "status": "activated",
+        "controlledClients": [
+          "9C6227803808F565B71F8DE2BAF8172C"
+        ]
+      }
+    ]
+  },
+  {
+    "ms": 7609,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "frame_navigation",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F418.html%3Fbno%3D84f2%26is_tor%3D0%26is_ar%3D0%26is_netp%3D0?%24io=https%3A%2F%2Fduckduckgo.com&%24rfs=https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F418.html%3Fbno%3D84f2%26is_tor%3D0%26is_ar%3D0%26is_netp%3D0",
+    "main": false
+  },
+  {
+    "ms": 7625,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/scram/scramjet.js",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 7625,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "response",
+    "url": "http://127.0.0.1:8080/scram/scramjet.js",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "cache-control": "public, max-age=3600, must-revalidate",
+      "content-encoding": "br",
+      "content-length": "84383",
+      "content-type": "text/javascript; charset=utf-8"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 7625,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "request_finished",
+    "url": "http://127.0.0.1:8080/scram/scramjet.js",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 0
+  },
+  {
+    "ms": 7625,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/scramjet.wasm.js",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 7625,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/controller/controller.inject.js",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 7625,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "response",
+    "url": "http://127.0.0.1:8080/controller/controller.inject.js",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "cache-control": "public, max-age=3600, must-revalidate",
+      "content-encoding": "br",
+      "content-length": "2618",
+      "content-type": "text/javascript; charset=utf-8"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 7625,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "request_finished",
+    "url": "http://127.0.0.1:8080/controller/controller.inject.js",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 0
+  },
+  {
+    "ms": 7625,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-assets%2Ffont%2FDuckSansProduct-Regular.woff2?%24io=https%3A%2F%2Fduckduckgo.com",
+    "method": "GET",
+    "type": "font",
+    "redirected_from": null
+  },
+  {
+    "ms": 7625,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "response",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-assets%2Ffont%2FDuckSansProduct-Regular.woff2?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "font",
+    "status": 200,
+    "headers": {
+      "cache-control": "max-age=31536000",
+      "content-encoding": "br",
+      "content-type": "font/woff2",
+      "server": "nginx"
+    },
+    "from_service_worker": true
+  },
+  {
+    "ms": 7625,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "request_finished",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-assets%2Ffont%2FDuckSansProduct-Regular.woff2?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "font",
+    "failure": null,
+    "duration_ms": 0
+  },
+  {
+    "ms": 7625,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-assets%2Ffont%2FDuckSansProduct-Bold.woff2?%24io=https%3A%2F%2Fduckduckgo.com",
+    "method": "GET",
+    "type": "font",
+    "redirected_from": null
+  },
+  {
+    "ms": 7625,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "response",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-assets%2Ffont%2FDuckSansProduct-Bold.woff2?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "font",
+    "status": 200,
+    "headers": {
+      "cache-control": "max-age=31536000",
+      "content-encoding": "br",
+      "content-type": "font/woff2",
+      "server": "nginx"
+    },
+    "from_service_worker": true
+  },
+  {
+    "ms": 7625,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "request_finished",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-assets%2Ffont%2FDuckSansProduct-Bold.woff2?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "font",
+    "failure": null,
+    "duration_ms": 0
+  },
+  {
+    "ms": 7625,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-assets%2Ffont%2FDuckSansDisplay-Regular.woff2?%24io=https%3A%2F%2Fduckduckgo.com",
+    "method": "GET",
+    "type": "font",
+    "redirected_from": null
+  },
+  {
+    "ms": 7625,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "response",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-assets%2Ffont%2FDuckSansDisplay-Regular.woff2?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "font",
+    "status": 200,
+    "headers": {
+      "cache-control": "max-age=31536000",
+      "content-encoding": "br",
+      "content-type": "font/woff2",
+      "server": "nginx"
+    },
+    "from_service_worker": true
+  },
+  {
+    "ms": 7625,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "request_finished",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-assets%2Ffont%2FDuckSansDisplay-Regular.woff2?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "font",
+    "failure": null,
+    "duration_ms": 0
+  },
+  {
+    "ms": 7625,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-assets%2Ffont%2FDuckSansDisplay-Bold.woff2?%24io=https%3A%2F%2Fduckduckgo.com",
+    "method": "GET",
+    "type": "font",
+    "redirected_from": null
+  },
+  {
+    "ms": 7625,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "response",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-assets%2Ffont%2FDuckSansDisplay-Bold.woff2?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "font",
+    "status": 200,
+    "headers": {
+      "cache-control": "max-age=31536000",
+      "content-encoding": "br",
+      "content-type": "font/woff2",
+      "server": "nginx"
+    },
+    "from_service_worker": true
+  },
+  {
+    "ms": 7625,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "request_finished",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-assets%2Ffont%2FDuckSansDisplay-Bold.woff2?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "font",
+    "failure": null,
+    "duration_ms": 0
+  },
+  {
+    "ms": 7625,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F0el6m4h1288us.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 7625,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "response",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F0el6m4h1288us.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "cache-control": "max-age=31536000",
+      "content-encoding": "br",
+      "content-length": "13872",
+      "content-type": "application/x-javascript",
+      "server": "nginx"
+    },
+    "from_service_worker": true
+  },
+  {
+    "ms": 7625,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "request_finished",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F0el6m4h1288us.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 0
+  },
+  {
+    "ms": 7625,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F1ozno-eluw_ye.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 7625,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "response",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F1ozno-eluw_ye.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "cache-control": "max-age=31536000",
+      "content-encoding": "br",
+      "content-length": "14503",
+      "content-type": "application/x-javascript",
+      "server": "nginx"
+    },
+    "from_service_worker": true
+  },
+  {
+    "ms": 7625,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "request_finished",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F1ozno-eluw_ye.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 0
+  },
+  {
+    "ms": 7625,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F01b9kk0hb6wp4.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 7625,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "response",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F01b9kk0hb6wp4.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "cache-control": "max-age=31536000",
+      "content-encoding": "br",
+      "content-length": "16437",
+      "content-type": "application/x-javascript",
+      "server": "nginx"
+    },
+    "from_service_worker": true
+  },
+  {
+    "ms": 7625,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "request_finished",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F01b9kk0hb6wp4.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 0
+  },
+  {
+    "ms": 7625,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F2ur1r3swv8mrx.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 7625,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "response",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F2ur1r3swv8mrx.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "cache-control": "max-age=31536000",
+      "content-encoding": "br",
+      "content-length": "81515",
+      "content-type": "application/x-javascript",
+      "server": "nginx"
+    },
+    "from_service_worker": true
+  },
+  {
+    "ms": 7625,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "request_finished",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F2ur1r3swv8mrx.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 0
+  },
+  {
+    "ms": 7625,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2Fturbopack-1bywgigy1_p3-.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 7625,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "response",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2Fturbopack-1bywgigy1_p3-.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "cache-control": "max-age=31536000",
+      "content-encoding": "br",
+      "content-length": "5461",
+      "content-type": "application/x-javascript",
+      "server": "nginx"
+    },
+    "from_service_worker": true
+  },
+  {
+    "ms": 7625,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "request_finished",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2Fturbopack-1bywgigy1_p3-.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 0
+  },
+  {
+    "ms": 7625,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F30i82jguqd95b.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 7625,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "response",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F30i82jguqd95b.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "cache-control": "max-age=31536000",
+      "content-encoding": "br",
+      "content-length": "6081",
+      "content-type": "application/x-javascript",
+      "server": "nginx"
+    },
+    "from_service_worker": true
+  },
+  {
+    "ms": 7625,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "request_finished",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F30i82jguqd95b.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 0
+  },
+  {
+    "ms": 7625,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F3hdlsz4cn6qtf.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 7625,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "response",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F3hdlsz4cn6qtf.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "cache-control": "max-age=31536000",
+      "content-encoding": "br",
+      "content-length": "9518",
+      "content-type": "application/x-javascript",
+      "server": "nginx"
+    },
+    "from_service_worker": true
+  },
+  {
+    "ms": 7625,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "request_finished",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F3hdlsz4cn6qtf.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 0
+  },
+  {
+    "ms": 7625,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F1br6qy0924s8g.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 7625,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "response",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F1br6qy0924s8g.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "cache-control": "max-age=31536000",
+      "content-encoding": "br",
+      "content-length": "24030",
+      "content-type": "application/x-javascript",
+      "server": "nginx"
+    },
+    "from_service_worker": true
+  },
+  {
+    "ms": 7625,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "request_finished",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F1br6qy0924s8g.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 0
+  },
+  {
+    "ms": 7625,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2Fturbopack-21uthtjcov2na.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 7625,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "response",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2Fturbopack-21uthtjcov2na.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "cache-control": "max-age=31536000",
+      "content-encoding": "br",
+      "content-length": "5495",
+      "content-type": "application/x-javascript",
+      "server": "nginx"
+    },
+    "from_service_worker": true
+  },
+  {
+    "ms": 7625,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "request_finished",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2Fturbopack-21uthtjcov2na.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 0
+  },
+  {
+    "ms": 7625,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2FGrmLdrymVZLYHqEJCRk4v%2F_buildManifest.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 7625,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "response",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2FGrmLdrymVZLYHqEJCRk4v%2F_buildManifest.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "cache-control": "max-age=31536000",
+      "content-encoding": "br",
+      "content-length": "357",
+      "content-type": "application/x-javascript",
+      "server": "nginx"
+    },
+    "from_service_worker": true
+  },
+  {
+    "ms": 7625,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "request_finished",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2FGrmLdrymVZLYHqEJCRk4v%2F_buildManifest.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 0
+  },
+  {
+    "ms": 7625,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2FGrmLdrymVZLYHqEJCRk4v%2F_ssgManifest.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 7625,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "response",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2FGrmLdrymVZLYHqEJCRk4v%2F_ssgManifest.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "cache-control": "max-age=31536000",
+      "content-encoding": "br",
+      "content-length": "92",
+      "content-type": "application/x-javascript",
+      "server": "nginx"
+    },
+    "from_service_worker": true
+  },
+  {
+    "ms": 7625,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "request_finished",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2FGrmLdrymVZLYHqEJCRk4v%2F_ssgManifest.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 0
+  },
+  {
+    "ms": 7625,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2FGrmLdrymVZLYHqEJCRk4v%2F_clientMiddlewareManifest.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 7625,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "response",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2FGrmLdrymVZLYHqEJCRk4v%2F_clientMiddlewareManifest.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "cache-control": "max-age=31536000",
+      "content-encoding": "br",
+      "content-length": "59",
+      "content-type": "application/x-javascript",
+      "server": "nginx"
+    },
+    "from_service_worker": true
+  },
+  {
+    "ms": 7625,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "request_finished",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2FGrmLdrymVZLYHqEJCRk4v%2F_clientMiddlewareManifest.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 0
+  },
+  {
+    "ms": 7625,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "request_finished",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F418.html%3Fbno%3D84f2%26is_tor%3D0%26is_ar%3D0%26is_netp%3D0?%24io=https%3A%2F%2Fduckduckgo.com&%24rfs=https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F418.html%3Fbno%3D84f2%26is_tor%3D0%26is_ar%3D0%26is_netp%3D0",
+    "type": "document",
+    "failure": null,
+    "duration_ms": 157
+  },
+  {
+    "ms": 7656,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "response",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/scramjet.wasm.js",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "content-type": "application/javascript"
+    },
+    "from_service_worker": true
+  },
+  {
+    "ms": 7656,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "request_finished",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/scramjet.wasm.js",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 31
+  },
+  {
+    "ms": 7656,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "sent",
+    "type": "DATA",
+    "stream_id": 2,
+    "bytes": 442
+  },
+  {
+    "ms": 7656,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "sent",
+    "type": "DATA",
+    "stream_id": 2,
+    "bytes": 58
+  },
+  {
+    "ms": 7656,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "sent",
+    "type": "DATA",
+    "stream_id": 2,
+    "bytes": 202
+  },
+  {
+    "ms": 7656,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "sent",
+    "type": "DATA",
+    "stream_id": 2,
+    "bytes": 58
+  },
+  {
+    "ms": 7656,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "sent",
+    "type": "DATA",
+    "stream_id": 2,
+    "bytes": 522
+  },
+  {
+    "ms": 7703,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fcountry.json?%24rfp=origin&%24io=https%3A%2F%2Fduckduckgo.com",
+    "method": "GET",
+    "type": "xhr",
+    "redirected_from": null
+  },
+  {
+    "ms": 7703,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "sent",
+    "type": "DATA",
+    "stream_id": 2,
+    "bytes": 58
+  },
+  {
+    "ms": 7703,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 2,
+    "bytes": 457
+  },
+  {
+    "ms": 7718,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "sent",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 74
+  },
+  {
+    "ms": 7718,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "sent",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 58
+  },
+  {
+    "ms": 7718,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "console",
+    "level": "error",
+    "text": "Error was not caught SyntaxError: \"undefined\" is not valid JSON\n    at JSON.parse (<anonymous>)\n    at http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F2ur1r3swv8mrx.js?%24io=https%3A%2F%2Fduckduckgo.com:2:17889\n    at Object.<anonymous> (http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F0el6m4h1288us.js?%24io=https%3A%2F%2Fduckduckgo.com:2:8505)\n    at n (http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F0el6m4h1288us.js?%24io=https%3A%2F%2Fduckduckgo.com:2:865)\n    at u (http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F0el6m4h1288us.js?%24io=https%3A%2F%2Fduckduckgo.com:2:1182)\n    at http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F0el6m4h1288us.js?%24io=https%3A%2F%2Fduckduckgo.com:2:1270\n    at new Promise (<anonymous>)\n    at http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F0el6m4h1288us.js?%24io=https%3A%2F%2Fduckduckgo.com:2:1063\n    at et (http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F2ur1r3swv8mrx.js?%24io=https%3A%2F%2Fduckduckgo.com:2:18683)\n    at module evaluation (http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F2ur1r3swv8mrx.js?%24io=https%3A%2F%2Fduckduckgo.com:2:27360)\n    at ee (http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2Fturbopack-1bywgigy1_p3-.js?%24io=https%3A%2F%2Fduckduckgo.com:2:21360)\n    at http://127.0.0.1:8080/~/sj/8"
+  },
+  {
+    "ms": 7718,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fimproving.duckduckgo.com%2Ft%2Fpage_home_searchbox_ai_impression%3Fl%3Den-US%26origin%3Dfunnel_home_searchresults%26app%3Dhome-error%26_%3D6340807?%24rfp=origin&%24io=https%3A%2F%2Fduckduckgo.com",
+    "method": "POST",
+    "type": "ping",
+    "redirected_from": null
+  },
+  {
+    "ms": 7734,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "sent",
+    "type": "DATA",
+    "stream_id": 2,
+    "bytes": 138
+  },
+  {
+    "ms": 7734,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "sent",
+    "type": "DATA",
+    "stream_id": 2,
+    "bytes": 58
+  },
+  {
+    "ms": 7734,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 2,
+    "bytes": 457
+  },
+  {
+    "ms": 7734,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 2,
+    "bytes": 1265
+  },
+  {
+    "ms": 7734,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 2,
+    "bytes": 747
+  },
+  {
+    "ms": 7750,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 2291
+  },
+  {
+    "ms": 7765,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "response",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fcountry.json?%24rfp=origin&%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "xhr",
+    "status": 200,
+    "headers": {
+      "cache-control": "max-age=86400",
+      "content-encoding": "br",
+      "content-type": "application/json",
+      "server": "nginx"
+    },
+    "from_service_worker": true
+  },
+  {
+    "ms": 7765,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "request_finished",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fcountry.json?%24rfp=origin&%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "xhr",
+    "failure": null,
+    "duration_ms": 62
+  },
+  {
+    "ms": 7859,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 2,
+    "bytes": 457
+  },
+  {
+    "ms": 7875,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "response",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fimproving.duckduckgo.com%2Ft%2Fpage_home_searchbox_ai_impression%3Fl%3Den-US%26origin%3Dfunnel_home_searchresults%26app%3Dhome-error%26_%3D6340807?%24rfp=origin&%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "ping",
+    "status": 200,
+    "headers": {
+      "cache-control": "no-cache",
+      "content-length": "43",
+      "content-type": "image/gif",
+      "server": "nginx"
+    },
+    "from_service_worker": true
+  },
+  {
+    "ms": 7875,
+    "phase": "chromium-local-warm_ready-2",
+    "event": "request_finished",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fimproving.duckduckgo.com%2Ft%2Fpage_home_searchbox_ai_impression%3Fl%3Den-US%26origin%3Dfunnel_home_searchresults%26app%3Dhome-error%26_%3D6340807?%24rfp=origin&%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "ping",
+    "failure": null,
+    "duration_ms": 157
+  },
+  {
+    "ms": 13703,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2F%3Fq%3Daerospace%2520engineering",
+    "method": "GET",
+    "type": "document",
+    "redirected_from": null
+  },
+  {
+    "ms": 13703,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "cdp_worker_versions",
+    "versions": [
+      {
+        "versionId": "0",
+        "registrationId": "0",
+        "scriptURL": "http://127.0.0.1:8080/sw.js",
+        "runningStatus": "running",
+        "status": "activated",
+        "controlledClients": [
+          "9C6227803808F565B71F8DE2BAF8172C"
+        ]
+      }
+    ]
+  },
+  {
+    "ms": 13718,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "sent",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 74
+  },
+  {
+    "ms": 13718,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "sent",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 58
+  },
+  {
+    "ms": 13812,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 2453
+  },
+  {
+    "ms": 13828,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "response",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2F%3Fq%3Daerospace%2520engineering",
+    "type": "document",
+    "status": 302,
+    "headers": {
+      "cache-control": "max-age=31536000",
+      "content-length": "138",
+      "content-type": "text/html",
+      "location": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F418.html%3Fbno%3D84f2%26is_tor%3D0%26is_ar%3D0%26is_netp%3D0?%24io=https%3A%2F%2Fduckduckgo.com&%24rfs=https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F418.html%3Fbno%3D84f2%26is_tor%3D0%26is_ar%3D0%26is_netp%3D0",
+      "server": "nginx"
+    },
+    "from_service_worker": true
+  },
+  {
+    "ms": 13828,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "request_finished",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2F%3Fq%3Daerospace%2520engineering",
+    "type": "document",
+    "failure": null,
+    "duration_ms": 125
+  },
+  {
+    "ms": 13828,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F418.html%3Fbno%3D84f2%26is_tor%3D0%26is_ar%3D0%26is_netp%3D0?%24io=https%3A%2F%2Fduckduckgo.com&%24rfs=https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F418.html%3Fbno%3D84f2%26is_tor%3D0%26is_ar%3D0%26is_netp%3D0",
+    "method": "GET",
+    "type": "document",
+    "redirected_from": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2F%3Fq%3Daerospace%2520engineering"
+  },
+  {
+    "ms": 13828,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "cdp_worker_versions",
+    "versions": [
+      {
+        "versionId": "0",
+        "registrationId": "0",
+        "scriptURL": "http://127.0.0.1:8080/sw.js",
+        "runningStatus": "running",
+        "status": "activated",
+        "controlledClients": [
+          "9C6227803808F565B71F8DE2BAF8172C"
+        ]
+      }
+    ]
+  },
+  {
+    "ms": 13828,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "cdp_worker_versions",
+    "versions": [
+      {
+        "versionId": "0",
+        "registrationId": "0",
+        "scriptURL": "http://127.0.0.1:8080/sw.js",
+        "runningStatus": "running",
+        "status": "activated",
+        "controlledClients": [
+          "9C6227803808F565B71F8DE2BAF8172C"
+        ]
+      }
+    ]
+  },
+  {
+    "ms": 13828,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "sent",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 106
+  },
+  {
+    "ms": 13828,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "sent",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 58
+  },
+  {
+    "ms": 13875,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 7754
+  },
+  {
+    "ms": 13875,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 5936
+  },
+  {
+    "ms": 13906,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 7754
+  },
+  {
+    "ms": 13906,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 2219
+  },
+  {
+    "ms": 13906,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 16610
+  },
+  {
+    "ms": 13906,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 797
+  },
+  {
+    "ms": 13937,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 1112
+  },
+  {
+    "ms": 13937,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 1151
+  },
+  {
+    "ms": 13953,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "response",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F418.html%3Fbno%3D84f2%26is_tor%3D0%26is_ar%3D0%26is_netp%3D0?%24io=https%3A%2F%2Fduckduckgo.com&%24rfs=https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F418.html%3Fbno%3D84f2%26is_tor%3D0%26is_ar%3D0%26is_netp%3D0",
+    "type": "document",
+    "status": 200,
+    "headers": {
+      "cache-control": "no-cache",
+      "content-encoding": "br",
+      "content-length": "40919",
+      "content-type": "text/html; charset=utf-8",
+      "server": "nginx"
+    },
+    "from_service_worker": true
+  },
+  {
+    "ms": 13968,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fimproving.duckduckgo.com%2Fe?%24rfp=origin&%24io=https%3A%2F%2Fduckduckgo.com",
+    "method": "POST",
+    "type": "ping",
+    "redirected_from": null
+  },
+  {
+    "ms": 13968,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fimproving.duckduckgo.com%2Ft%2Fwide_event_homepage_webvitals%3Fmeta.type%3Dweb-homepage-webvitals%26meta.version%3D1.0.2%26global.platform%3DWindows%26global.type%3Dweb%26global.sample_rate%3D1%26context.name%3Dhomepage%26feature.name%3Dwebvitals%26feature.status%3DSUCCESS%26feature.data.ext.automated%3Dtrue%26feature.data.ext.started_hidden%3Dfalse%26feature.data.ext.nav_type%3Dnavigate%26feature.data.ext.html_cached%3Dtrue%26feature.data.ext.ttfb_ms%3D254%26feature.data.ext.fcp_ms%3D368%26feature.data.ext.lcp_ms%3D368%26feature.data.ext.cls%3D0%26app.name%3Dstatic-pages%252Fhome-error%26app.version%3Dunknown%26app.form_factor%3Ddesktop?%24rfp=origin&%24io=https%3A%2F%2Fduckduckgo.com",
+    "method": "POST",
+    "type": "ping",
+    "redirected_from": null
+  },
+  {
+    "ms": 13968,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fimproving.duckduckgo.com%2Ft%2Fstatic_webvitals%3Fl%3Den-US%26origin%3Dfunnel_home_searchresults%26TTFB%3D253.6500%26FCP%3D367.9800%26LCP%3D367.9800%26CLS%3D0.0000%26pathname%3D%252Fstatic-pages%252Fhome-error%252F418.html%26html_cached%3Dtrue%26app%3Dhome-error%26_%3D8778183?%24rfp=origin&%24io=https%3A%2F%2Fduckduckgo.com",
+    "method": "POST",
+    "type": "ping",
+    "redirected_from": null
+  },
+  {
+    "ms": 13968,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "request_failed",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fimproving.duckduckgo.com%2Fe?%24rfp=origin&%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "ping",
+    "failure": "net::ERR_ABORTED",
+    "duration_ms": 0
+  },
+  {
+    "ms": 13968,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "request_failed",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fimproving.duckduckgo.com%2Ft%2Fstatic_webvitals%3Fl%3Den-US%26origin%3Dfunnel_home_searchresults%26TTFB%3D253.6500%26FCP%3D367.9800%26LCP%3D367.9800%26CLS%3D0.0000%26pathname%3D%252Fstatic-pages%252Fhome-error%252F418.html%26html_cached%3Dtrue%26app%3Dhome-error%26_%3D8778183?%24rfp=origin&%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "ping",
+    "failure": "net::ERR_ABORTED",
+    "duration_ms": 0
+  },
+  {
+    "ms": 13968,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "request_failed",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fimproving.duckduckgo.com%2Ft%2Fwide_event_homepage_webvitals%3Fmeta.type%3Dweb-homepage-webvitals%26meta.version%3D1.0.2%26global.platform%3DWindows%26global.type%3Dweb%26global.sample_rate%3D1%26context.name%3Dhomepage%26feature.name%3Dwebvitals%26feature.status%3DSUCCESS%26feature.data.ext.automated%3Dtrue%26feature.data.ext.started_hidden%3Dfalse%26feature.data.ext.nav_type%3Dnavigate%26feature.data.ext.html_cached%3Dtrue%26feature.data.ext.ttfb_ms%3D254%26feature.data.ext.fcp_ms%3D368%26feature.data.ext.lcp_ms%3D368%26feature.data.ext.cls%3D0%26app.name%3Dstatic-pages%252Fhome-error%26app.version%3Dunknown%26app.form_factor%3Ddesktop?%24rfp=origin&%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "ping",
+    "failure": "net::ERR_ABORTED",
+    "duration_ms": 0
+  },
+  {
+    "ms": 13968,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "cdp_worker_versions",
+    "versions": [
+      {
+        "versionId": "0",
+        "registrationId": "0",
+        "scriptURL": "http://127.0.0.1:8080/sw.js",
+        "runningStatus": "running",
+        "status": "activated",
+        "controlledClients": [
+          "9C6227803808F565B71F8DE2BAF8172C"
+        ]
+      }
+    ]
+  },
+  {
+    "ms": 13968,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "frame_navigation",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F418.html%3Fbno%3D84f2%26is_tor%3D0%26is_ar%3D0%26is_netp%3D0?%24io=https%3A%2F%2Fduckduckgo.com&%24rfs=https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F418.html%3Fbno%3D84f2%26is_tor%3D0%26is_ar%3D0%26is_netp%3D0",
+    "main": false
+  },
+  {
+    "ms": 13968,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/scram/scramjet.js",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 13968,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "response",
+    "url": "http://127.0.0.1:8080/scram/scramjet.js",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "cache-control": "public, max-age=3600, must-revalidate",
+      "content-encoding": "br",
+      "content-length": "84383",
+      "content-type": "text/javascript; charset=utf-8"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 13968,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "request_finished",
+    "url": "http://127.0.0.1:8080/scram/scramjet.js",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 0
+  },
+  {
+    "ms": 13968,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/scramjet.wasm.js",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 13968,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/controller/controller.inject.js",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 13968,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "response",
+    "url": "http://127.0.0.1:8080/controller/controller.inject.js",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "cache-control": "public, max-age=3600, must-revalidate",
+      "content-encoding": "br",
+      "content-length": "2618",
+      "content-type": "text/javascript; charset=utf-8"
+    },
+    "from_service_worker": false
+  },
+  {
+    "ms": 13968,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "request_finished",
+    "url": "http://127.0.0.1:8080/controller/controller.inject.js",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 0
+  },
+  {
+    "ms": 13968,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-assets%2Ffont%2FDuckSansProduct-Regular.woff2?%24io=https%3A%2F%2Fduckduckgo.com",
+    "method": "GET",
+    "type": "font",
+    "redirected_from": null
+  },
+  {
+    "ms": 13968,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "response",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-assets%2Ffont%2FDuckSansProduct-Regular.woff2?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "font",
+    "status": 200,
+    "headers": {
+      "cache-control": "max-age=31536000",
+      "content-encoding": "br",
+      "content-type": "font/woff2",
+      "server": "nginx"
+    },
+    "from_service_worker": true
+  },
+  {
+    "ms": 13968,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "request_finished",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-assets%2Ffont%2FDuckSansProduct-Regular.woff2?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "font",
+    "failure": null,
+    "duration_ms": 0
+  },
+  {
+    "ms": 13968,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-assets%2Ffont%2FDuckSansProduct-Bold.woff2?%24io=https%3A%2F%2Fduckduckgo.com",
+    "method": "GET",
+    "type": "font",
+    "redirected_from": null
+  },
+  {
+    "ms": 13968,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "response",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-assets%2Ffont%2FDuckSansProduct-Bold.woff2?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "font",
+    "status": 200,
+    "headers": {
+      "cache-control": "max-age=31536000",
+      "content-encoding": "br",
+      "content-type": "font/woff2",
+      "server": "nginx"
+    },
+    "from_service_worker": true
+  },
+  {
+    "ms": 13968,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "request_finished",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-assets%2Ffont%2FDuckSansProduct-Bold.woff2?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "font",
+    "failure": null,
+    "duration_ms": 0
+  },
+  {
+    "ms": 13968,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-assets%2Ffont%2FDuckSansDisplay-Regular.woff2?%24io=https%3A%2F%2Fduckduckgo.com",
+    "method": "GET",
+    "type": "font",
+    "redirected_from": null
+  },
+  {
+    "ms": 13968,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "response",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-assets%2Ffont%2FDuckSansDisplay-Regular.woff2?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "font",
+    "status": 200,
+    "headers": {
+      "cache-control": "max-age=31536000",
+      "content-encoding": "br",
+      "content-type": "font/woff2",
+      "server": "nginx"
+    },
+    "from_service_worker": true
+  },
+  {
+    "ms": 13968,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "request_finished",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-assets%2Ffont%2FDuckSansDisplay-Regular.woff2?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "font",
+    "failure": null,
+    "duration_ms": 0
+  },
+  {
+    "ms": 13968,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-assets%2Ffont%2FDuckSansDisplay-Bold.woff2?%24io=https%3A%2F%2Fduckduckgo.com",
+    "method": "GET",
+    "type": "font",
+    "redirected_from": null
+  },
+  {
+    "ms": 13968,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "response",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-assets%2Ffont%2FDuckSansDisplay-Bold.woff2?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "font",
+    "status": 200,
+    "headers": {
+      "cache-control": "max-age=31536000",
+      "content-encoding": "br",
+      "content-type": "font/woff2",
+      "server": "nginx"
+    },
+    "from_service_worker": true
+  },
+  {
+    "ms": 13968,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "request_finished",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-assets%2Ffont%2FDuckSansDisplay-Bold.woff2?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "font",
+    "failure": null,
+    "duration_ms": 0
+  },
+  {
+    "ms": 13968,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F0el6m4h1288us.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 13968,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "response",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F0el6m4h1288us.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "cache-control": "max-age=31536000",
+      "content-encoding": "br",
+      "content-length": "13872",
+      "content-type": "application/x-javascript",
+      "server": "nginx"
+    },
+    "from_service_worker": true
+  },
+  {
+    "ms": 13968,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "request_finished",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F0el6m4h1288us.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 0
+  },
+  {
+    "ms": 13968,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F1ozno-eluw_ye.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 13968,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "response",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F1ozno-eluw_ye.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "cache-control": "max-age=31536000",
+      "content-encoding": "br",
+      "content-length": "14503",
+      "content-type": "application/x-javascript",
+      "server": "nginx"
+    },
+    "from_service_worker": true
+  },
+  {
+    "ms": 13968,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "request_finished",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F1ozno-eluw_ye.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 0
+  },
+  {
+    "ms": 13968,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F01b9kk0hb6wp4.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 13968,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "response",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F01b9kk0hb6wp4.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "cache-control": "max-age=31536000",
+      "content-encoding": "br",
+      "content-length": "16437",
+      "content-type": "application/x-javascript",
+      "server": "nginx"
+    },
+    "from_service_worker": true
+  },
+  {
+    "ms": 13968,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "request_finished",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F01b9kk0hb6wp4.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 0
+  },
+  {
+    "ms": 13968,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F2ur1r3swv8mrx.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 13968,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "response",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F2ur1r3swv8mrx.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "cache-control": "max-age=31536000",
+      "content-encoding": "br",
+      "content-length": "81515",
+      "content-type": "application/x-javascript",
+      "server": "nginx"
+    },
+    "from_service_worker": true
+  },
+  {
+    "ms": 13968,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "request_finished",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F2ur1r3swv8mrx.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 0
+  },
+  {
+    "ms": 13968,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2Fturbopack-1bywgigy1_p3-.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 13968,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "response",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2Fturbopack-1bywgigy1_p3-.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "cache-control": "max-age=31536000",
+      "content-encoding": "br",
+      "content-length": "5461",
+      "content-type": "application/x-javascript",
+      "server": "nginx"
+    },
+    "from_service_worker": true
+  },
+  {
+    "ms": 13968,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "request_finished",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2Fturbopack-1bywgigy1_p3-.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 0
+  },
+  {
+    "ms": 13968,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F30i82jguqd95b.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 13968,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "response",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F30i82jguqd95b.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "cache-control": "max-age=31536000",
+      "content-encoding": "br",
+      "content-length": "6081",
+      "content-type": "application/x-javascript",
+      "server": "nginx"
+    },
+    "from_service_worker": true
+  },
+  {
+    "ms": 13968,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "request_finished",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F30i82jguqd95b.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 0
+  },
+  {
+    "ms": 13968,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F3hdlsz4cn6qtf.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 13968,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "response",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F3hdlsz4cn6qtf.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "cache-control": "max-age=31536000",
+      "content-encoding": "br",
+      "content-length": "9518",
+      "content-type": "application/x-javascript",
+      "server": "nginx"
+    },
+    "from_service_worker": true
+  },
+  {
+    "ms": 13968,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "request_finished",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F3hdlsz4cn6qtf.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 0
+  },
+  {
+    "ms": 13968,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F1br6qy0924s8g.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 13968,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "response",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F1br6qy0924s8g.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "cache-control": "max-age=31536000",
+      "content-encoding": "br",
+      "content-length": "24030",
+      "content-type": "application/x-javascript",
+      "server": "nginx"
+    },
+    "from_service_worker": true
+  },
+  {
+    "ms": 13968,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "request_finished",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F1br6qy0924s8g.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 0
+  },
+  {
+    "ms": 13968,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2Fturbopack-21uthtjcov2na.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 13968,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "response",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2Fturbopack-21uthtjcov2na.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "cache-control": "max-age=31536000",
+      "content-encoding": "br",
+      "content-length": "5495",
+      "content-type": "application/x-javascript",
+      "server": "nginx"
+    },
+    "from_service_worker": true
+  },
+  {
+    "ms": 13968,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "request_finished",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2Fturbopack-21uthtjcov2na.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 0
+  },
+  {
+    "ms": 13968,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2FGrmLdrymVZLYHqEJCRk4v%2F_buildManifest.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 13968,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "response",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2FGrmLdrymVZLYHqEJCRk4v%2F_buildManifest.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "cache-control": "max-age=31536000",
+      "content-encoding": "br",
+      "content-length": "357",
+      "content-type": "application/x-javascript",
+      "server": "nginx"
+    },
+    "from_service_worker": true
+  },
+  {
+    "ms": 13984,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "request_finished",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2FGrmLdrymVZLYHqEJCRk4v%2F_buildManifest.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 16
+  },
+  {
+    "ms": 13984,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2FGrmLdrymVZLYHqEJCRk4v%2F_ssgManifest.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 13984,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "response",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2FGrmLdrymVZLYHqEJCRk4v%2F_ssgManifest.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "cache-control": "max-age=31536000",
+      "content-encoding": "br",
+      "content-length": "92",
+      "content-type": "application/x-javascript",
+      "server": "nginx"
+    },
+    "from_service_worker": true
+  },
+  {
+    "ms": 13984,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "request_finished",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2FGrmLdrymVZLYHqEJCRk4v%2F_ssgManifest.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 0
+  },
+  {
+    "ms": 13984,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2FGrmLdrymVZLYHqEJCRk4v%2F_clientMiddlewareManifest.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "method": "GET",
+    "type": "script",
+    "redirected_from": null
+  },
+  {
+    "ms": 13984,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "response",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2FGrmLdrymVZLYHqEJCRk4v%2F_clientMiddlewareManifest.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "cache-control": "max-age=31536000",
+      "content-encoding": "br",
+      "content-length": "59",
+      "content-type": "application/x-javascript",
+      "server": "nginx"
+    },
+    "from_service_worker": true
+  },
+  {
+    "ms": 13984,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "request_finished",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2FGrmLdrymVZLYHqEJCRk4v%2F_clientMiddlewareManifest.js?%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 0
+  },
+  {
+    "ms": 13984,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "request_finished",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F418.html%3Fbno%3D84f2%26is_tor%3D0%26is_ar%3D0%26is_netp%3D0?%24io=https%3A%2F%2Fduckduckgo.com&%24rfs=https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F418.html%3Fbno%3D84f2%26is_tor%3D0%26is_ar%3D0%26is_netp%3D0",
+    "type": "document",
+    "failure": null,
+    "duration_ms": 156
+  },
+  {
+    "ms": 14000,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "sent",
+    "type": "DATA",
+    "stream_id": 2,
+    "bytes": 442
+  },
+  {
+    "ms": 14000,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "sent",
+    "type": "DATA",
+    "stream_id": 2,
+    "bytes": 58
+  },
+  {
+    "ms": 14000,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "sent",
+    "type": "DATA",
+    "stream_id": 2,
+    "bytes": 202
+  },
+  {
+    "ms": 14000,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "sent",
+    "type": "DATA",
+    "stream_id": 2,
+    "bytes": 58
+  },
+  {
+    "ms": 14000,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "sent",
+    "type": "DATA",
+    "stream_id": 2,
+    "bytes": 506
+  },
+  {
+    "ms": 14000,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "response",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/scramjet.wasm.js",
+    "type": "script",
+    "status": 200,
+    "headers": {
+      "content-type": "application/javascript"
+    },
+    "from_service_worker": true
+  },
+  {
+    "ms": 14000,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "request_finished",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/scramjet.wasm.js",
+    "type": "script",
+    "failure": null,
+    "duration_ms": 32
+  },
+  {
+    "ms": 14000,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "sent",
+    "type": "DATA",
+    "stream_id": 2,
+    "bytes": 58
+  },
+  {
+    "ms": 14062,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fcountry.json?%24rfp=origin&%24io=https%3A%2F%2Fduckduckgo.com",
+    "method": "GET",
+    "type": "xhr",
+    "redirected_from": null
+  },
+  {
+    "ms": 14078,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 2,
+    "bytes": 457
+  },
+  {
+    "ms": 14078,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "sent",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 74
+  },
+  {
+    "ms": 14093,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "sent",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 58
+  },
+  {
+    "ms": 14093,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "console",
+    "level": "error",
+    "text": "Error was not caught SyntaxError: \"undefined\" is not valid JSON\n    at JSON.parse (<anonymous>)\n    at http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F2ur1r3swv8mrx.js?%24io=https%3A%2F%2Fduckduckgo.com:2:17889\n    at Object.<anonymous> (http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F0el6m4h1288us.js?%24io=https%3A%2F%2Fduckduckgo.com:2:8505)\n    at n (http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F0el6m4h1288us.js?%24io=https%3A%2F%2Fduckduckgo.com:2:865)\n    at u (http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F0el6m4h1288us.js?%24io=https%3A%2F%2Fduckduckgo.com:2:1182)\n    at http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F0el6m4h1288us.js?%24io=https%3A%2F%2Fduckduckgo.com:2:1270\n    at new Promise (<anonymous>)\n    at http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F0el6m4h1288us.js?%24io=https%3A%2F%2Fduckduckgo.com:2:1063\n    at et (http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F2ur1r3swv8mrx.js?%24io=https%3A%2F%2Fduckduckgo.com:2:18683)\n    at module evaluation (http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2F2ur1r3swv8mrx.js?%24io=https%3A%2F%2Fduckduckgo.com:2:27360)\n    at ee (http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fstatic-pages%2Fhome-error%2F_next%2Fstatic%2Fchunks%2Fturbopack-1bywgigy1_p3-.js?%24io=https%3A%2F%2Fduckduckgo.com:2:21360)\n    at http://127.0.0.1:8080/~/sj/8"
+  },
+  {
+    "ms": 14093,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "request",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fimproving.duckduckgo.com%2Ft%2Fpage_home_searchbox_ai_impression%3Fl%3Den-US%26origin%3Dfunnel_home_searchresults%26app%3Dhome-error%26_%3D6694225?%24rfp=origin&%24io=https%3A%2F%2Fduckduckgo.com",
+    "method": "POST",
+    "type": "ping",
+    "redirected_from": null
+  },
+  {
+    "ms": 14093,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 2,
+    "bytes": 2219
+  },
+  {
+    "ms": 14093,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 2,
+    "bytes": 245
+  },
+  {
+    "ms": 14109,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "sent",
+    "type": "DATA",
+    "stream_id": 2,
+    "bytes": 138
+  },
+  {
+    "ms": 14109,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "sent",
+    "type": "DATA",
+    "stream_id": 2,
+    "bytes": 58
+  },
+  {
+    "ms": 14125,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 1,
+    "bytes": 2291
+  },
+  {
+    "ms": 14140,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "response",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fcountry.json?%24rfp=origin&%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "xhr",
+    "status": 200,
+    "headers": {
+      "cache-control": "max-age=86400",
+      "content-encoding": "br",
+      "content-type": "application/json",
+      "server": "nginx"
+    },
+    "from_service_worker": true
+  },
+  {
+    "ms": 14140,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "request_finished",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fduckduckgo.com%2Fcountry.json?%24rfp=origin&%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "xhr",
+    "failure": null,
+    "duration_ms": 78
+  },
+  {
+    "ms": 14156,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "wisp_packet",
+    "socket": 1,
+    "direction": "received",
+    "type": "DATA",
+    "stream_id": 2,
+    "bytes": 457
+  },
+  {
+    "ms": 14156,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "response",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fimproving.duckduckgo.com%2Ft%2Fpage_home_searchbox_ai_impression%3Fl%3Den-US%26origin%3Dfunnel_home_searchresults%26app%3Dhome-error%26_%3D6694225?%24rfp=origin&%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "ping",
+    "status": 200,
+    "headers": {
+      "cache-control": "no-cache",
+      "content-length": "43",
+      "content-type": "image/gif",
+      "server": "nginx"
+    },
+    "from_service_worker": true
+  },
+  {
+    "ms": 14156,
+    "phase": "chromium-local-warm_ready-3",
+    "event": "request_finished",
+    "url": "http://127.0.0.1:8080/~/sj/8hi5a9n2/o1q6iwwm/https%3A%2F%2Fimproving.duckduckgo.com%2Ft%2Fpage_home_searchbox_ai_impression%3Fl%3Den-US%26origin%3Dfunnel_home_searchresults%26app%3Dhome-error%26_%3D6694225?%24rfp=origin&%24io=https%3A%2F%2Fduckduckgo.com",
+    "type": "ping",
+    "failure": null,
+    "duration_ms": 63
+  }
+]
