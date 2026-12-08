@@ -1,5 +1,7 @@
 # Corrected compression and production diagnostics
 
+Follow-up correction: [fetch-stream-investigation.md](./fetch-stream-investigation.md) supersedes the secondary-fetch and zero-frame interpretations below. Commit `08d05e4` only established navigation payload integrity; its twelve failed secondary streams were incorrectly excluded from the overall result. The follow-up captures the error bodies, fixes the injected URL, and verifies exact JSON/binary and secondary HTML streams.
+
 Date: 2026-12-07 follow-up
 
 ## Methodology corrections

@@ -1,9 +1,12 @@
 """Observe public DuckDuckGo search requests; no challenge solving or retries."""
 import argparse
 import json
+import sys
 from pathlib import Path
 from urllib.parse import quote, unquote, urlsplit
 from playwright.sync_api import sync_playwright
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from browser_diagnostics import wait_destination
 
 p=argparse.ArgumentParser(description=__doc__)
 p.add_argument('local')
@@ -53,10 +56,7 @@ with sync_playwright() as pw:
                 else:
                     page.locator('#go').wait_for(state='visible',timeout=30000)
                     page.wait_for_function("() => document.querySelector('#go') && !document.querySelector('#go').disabled",timeout=30000)
-                    page.locator('#proxy-frame').wait_for(state='visible',timeout=30000)
-                    frame=page.frame_locator('#proxy-frame')
-                    frame.locator('body').wait_for(state='visible',timeout=30000)
-                    page.wait_for_function("() => { const f=document.querySelector('#proxy-frame'); return f && f.contentDocument && f.contentDocument.readyState === 'complete'; }",timeout=30000)
+                    frame, record['destination_navigation']=wait_destination(page,target)
                 try:
                     frame.locator(selector).first.wait_for(state='visible',timeout=30000)
                     record['result']='PASS'

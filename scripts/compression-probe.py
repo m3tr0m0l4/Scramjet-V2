@@ -7,17 +7,20 @@ destinations are intentionally rejected by Scramjet and are not bypassed.
 import argparse
 import hashlib
 import json
+import sys
 from pathlib import Path
 from urllib.parse import urljoin, quote
 from urllib.request import urlopen
 from playwright.sync_api import sync_playwright
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from browser_diagnostics import launch_browser, wait_destination
 
 parser = argparse.ArgumentParser()
 parser.add_argument('--fixture-base', required=True, help='Publicly reachable fixture origin, ending in /')
 parser.add_argument('--local', default='http://127.0.0.1:8080')
 parser.add_argument('--production')
 parser.add_argument('--fixture-query', default='', help='Optional query appended to each fixture request')
-parser.add_argument('--fixture-header', default='bypass-tunnel-reminder=true', help='Optional name=value header for the fixture transport')
+parser.add_argument('--fixture-header', default='', help='Optional name=value header for the fixture transport')
 parser.add_argument('--out', default='diagnostics/compression.json')
 args = parser.parse_args()
 
@@ -33,11 +36,6 @@ rows = []
 def clipped(value, size=1200):
     return str(value)[:size]
 
-def launch_browser(pw, browser_name):
-    if browser_name == 'firefox':
-        return pw.firefox.launch(env={'MOZ_DISABLE_CONTENT_SANDBOX': '1', 'MOZ_DISABLE_RDD_SANDBOX': '1', 'MOZ_DISABLE_GMP_SANDBOX': '1'})
-    return pw.chromium.launch()
-
 with sync_playwright() as pw:
     for browser_name in ('chromium', 'firefox'):
         browser = launch_browser(pw, browser_name)
@@ -52,6 +50,7 @@ with sync_playwright() as pw:
                 direct_response = []
                 direct.on('response', lambda response: direct_response.append(response) if response.request.resource_type == 'document' else None)
                 response = direct.goto(target, wait_until='domcontentloaded', timeout=30000)
+                direct.wait_for_load_state('load', timeout=30000)
                 body = direct.locator('body')
                 body.wait_for(state='visible', timeout=10000)
                 decoded_observation = None
@@ -85,7 +84,7 @@ with sync_playwright() as pw:
                 row = {'browser': browser_name, 'deployment': deployment, 'encoding': endpoint, 'target': target}
                 destination_responses = []
                 def capture_destination(response):
-                    if endpoint not in response.url or response.request.resource_type != 'document':
+                    if '/~/sj/' not in response.url or response.request.resource_type != 'document':
                         return
                     observation = {'headers': response.headers}
                     try:
@@ -99,11 +98,7 @@ with sync_playwright() as pw:
                     shell = page.goto(base.rstrip('/') + '/?url=' + quote(target, safe=''), wait_until='domcontentloaded', timeout=90000)
                     page.locator('#go').wait_for(state='visible', timeout=30000)
                     page.wait_for_function("() => document.querySelector('#go') && !document.querySelector('#go').disabled", timeout=30000)
-                    iframe = page.locator('#proxy-frame')
-                    iframe.wait_for(state='visible', timeout=30000)
-                    frame = iframe.element_handle().content_frame()
-                    frame.locator('body').wait_for(state='visible', timeout=30000)
-                    frame.wait_for_function("() => document.readyState === 'complete' && performance.getEntriesByType('navigation').length > 0", timeout=30000)
+                    frame, navigation = wait_destination(page, target)
                     text_content = frame.locator('body').text_content()
                     dom_length = len(text_content.encode())
                     dom_sha256 = hashlib.sha256(text_content.encode()).hexdigest()
@@ -115,8 +110,8 @@ with sync_playwright() as pw:
                         'sha256': hashlib.sha256(fixture_text_bytes).hexdigest(),
                     }
                     try:
-                        result = frame.evaluate("""async () => {
-                      const response = await fetch(location.href, {cache: 'no-store'});
+                        result = frame.evaluate("""async target => {
+                      const response = await fetch(target, {cache: 'no-store', signal: AbortSignal.timeout(20000)});
                       const reader = response.body.getReader();
                       const chunks = [];
                       let bytes = 0;
@@ -130,9 +125,11 @@ with sync_playwright() as pw:
                       let offset = 0;
                       for (const chunk of chunks) { merged.set(chunk, offset); offset += chunk.byteLength; }
                       const digest = await crypto.subtle.digest('SHA-256', merged);
-                      return {status: response.status, headers: Object.fromEntries(response.headers), bytes,
+                      return {http_status: response.status, input_url: target, stream_complete: true,
+                        error_body: response.ok ? null : new TextDecoder().decode(merged),
+                        headers: Object.fromEntries(response.headers), bytes,
                         sha256: [...new Uint8Array(digest)].map(x => x.toString(16).padStart(2, '0')).join('')};
-                    }""")
+                    }""", target)
                         row['stream_probe'] = {'status': 'PASS', **result}
                     except Exception as stream_error:
                         result = None
@@ -140,16 +137,13 @@ with sync_playwright() as pw:
                     row.update(status='PASS', shell_status=shell.status if shell else None,
                                frame_text=clipped(frame.locator('body').inner_text()))
                     expected = metadata[endpoint]
-                    row['destination_navigation'] = frame.evaluate("""() => ({
-                      url: location.href,
-                      readyState: document.readyState,
-                      navigation: performance.getEntriesByType('navigation')[0]?.toJSON?.() ?? null
-                    })""")
-                    row['navigation_complete'] = (
-                        row['destination_navigation']['readyState'] == 'complete' and
-                        not row['destination_navigation']['url'].startswith('about:blank') and
-                        (row['destination_navigation']['navigation'] or {}).get('responseStatus', 0) >= 200
-                    )
+                    row['destination_navigation'] = navigation
+                    row['navigation_complete'] = True
+                    row['stream_integrity'] = 'PASS' if (
+                        result and result['http_status'] == 200 and result['stream_complete'] and
+                        result['bytes'] == expected['decodedLength'] and result['sha256'] == expected['decodedSha256']
+                    ) else 'FAIL'
+                    row['destination_responses'] = destination_responses
                     response_body = destination_responses[-1] if destination_responses else None
                     observed_body_length = (response_body or {}).get('body_length')
                     observed_body_sha256 = (response_body or {}).get('body_sha256')
@@ -192,7 +186,7 @@ with sync_playwright() as pw:
                         'expected_content_encoding': None if endpoint == 'plain' else endpoint,
                         'expected_encoded_length': expected['encodedLength'],
                     }
-                    if row['body_integrity']['status'] not in ('PASS', 'UNOBSERVED') or not row['navigation_complete']:
+                    if row['body_integrity']['status'] != 'PASS' or row['stream_integrity'] != 'PASS' or not row['navigation_complete']:
                         row['status'] = 'BODY_OR_NAVIGATION_FAILURE'
                 except Exception as exc:
                     row.update(status='TRANSPORT_OR_NAVIGATION_FAILURE', error=clipped(exc))
@@ -202,4 +196,5 @@ with sync_playwright() as pw:
         browser.close()
 
 Path(args.out).write_text(json.dumps({'metadata': metadata, 'results': rows}, indent=2), encoding='utf-8')
-print(json.dumps(rows, indent=2))
+print(json.dumps([{k: row.get(k) for k in ('browser', 'deployment', 'encoding', 'status', 'stream_integrity')} for row in rows], indent=2))
+sys.exit(0 if all(row.get('status') == 'PASS' for row in rows) else 1)

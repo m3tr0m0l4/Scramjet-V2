@@ -1,0 +1,2400 @@
+{
+  "utc": "2026-12-08T04:49:49.377935+00:00",
+  "metadata": {
+    "plain": {
+      "encodedLength": 65753,
+      "encodedSha256": "cd8599776507e75a99a01682ecdee12d490d3e77c981f79a455ccb82ef52416b",
+      "decodedLength": 65753,
+      "decodedSha256": "cd8599776507e75a99a01682ecdee12d490d3e77c981f79a455ccb82ef52416b",
+      "fixtureTextLength": 65569,
+      "fixtureTextSha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5"
+    },
+    "gzip": {
+      "encodedLength": 336,
+      "encodedSha256": "d971c1adf61508002579feca0f44a0c497657d55abf98492357aa228e0e3fe9a",
+      "decodedLength": 65753,
+      "decodedSha256": "cd8599776507e75a99a01682ecdee12d490d3e77c981f79a455ccb82ef52416b",
+      "fixtureTextLength": 65569,
+      "fixtureTextSha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5"
+    },
+    "br": {
+      "encodedLength": 116,
+      "encodedSha256": "2bf26da77580b95e514469a89893ba0696f2513aea59514d77737576c2cf223e",
+      "decodedLength": 65753,
+      "decodedSha256": "cd8599776507e75a99a01682ecdee12d490d3e77c981f79a455ccb82ef52416b",
+      "fixtureTextLength": 65569,
+      "fixtureTextSha256": "8312f8f0d0c4f6953c0d993b7e837921940717867845134ef0abfd7337f99aa5"
+    },
+    "resources": {
+      "data.json": {
+        "encodedLength": 4076,
+        "encodedSha256": "d7f82b4936bcb07de63d06f198f25fc10d8a3ef9675c1c19adda7e5a5a25dea1",
+        "decodedLength": 4076,
+        "decodedSha256": "d7f82b4936bcb07de63d06f198f25fc10d8a3ef9675c1c19adda7e5a5a25dea1"
+      },
+      "data.json.gzip": {
+        "encodedLength": 1930,
+        "encodedSha256": "958ef0d5a37f647e20cf9dbd5dabb57d11954145ddab356ea06a17e3a07f8909",
+        "decodedLength": 4076,
+        "decodedSha256": "d7f82b4936bcb07de63d06f198f25fc10d8a3ef9675c1c19adda7e5a5a25dea1"
+      },
+      "data.json.br": {
+        "encodedLength": 1451,
+        "encodedSha256": "88ca6bd24fc75de5f6c7ae4668f57f4078a7b5ddc518a9be0783fc1bdb2a75de",
+        "decodedLength": 4076,
+        "decodedSha256": "d7f82b4936bcb07de63d06f198f25fc10d8a3ef9675c1c19adda7e5a5a25dea1"
+      },
+      "data.bin": {
+        "encodedLength": 65536,
+        "encodedSha256": "7daca2095d0438260fa849183dfc67faa459fdf4936e1bc91eec6b281b27e4c2",
+        "decodedLength": 65536,
+        "decodedSha256": "7daca2095d0438260fa849183dfc67faa459fdf4936e1bc91eec6b281b27e4c2"
+      },
+      "data.bin.gzip": {
+        "encodedLength": 597,
+        "encodedSha256": "b6ca4e8c7034a9c5c8c7564ac1bc44193063e7930f80f6c25b658667a7239736",
+        "decodedLength": 65536,
+        "decodedSha256": "7daca2095d0438260fa849183dfc67faa459fdf4936e1bc91eec6b281b27e4c2"
+      },
+      "data.bin.br": {
+        "encodedLength": 217,
+        "encodedSha256": "189773353744039a18585c842b21fcfecb012d0274f77c1478d7fedf96b6aa9f",
+        "decodedLength": 65536,
+        "decodedSha256": "7daca2095d0438260fa849183dfc67faa459fdf4936e1bc91eec6b281b27e4c2"
+      }
+    }
+  },
+  "firefox_content_workaround": true,
+  "cases": [
+    {
+      "browser": "chromium",
+      "deployment": "direct",
+      "requests": [
+        {
+          "url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "type": "document"
+        },
+        {
+          "url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/fixture-fetch.js",
+          "type": "script"
+        },
+        {
+          "url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "type": "fetch"
+        },
+        {
+          "url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "type": "fetch"
+        },
+        {
+          "url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/data.json",
+          "type": "fetch"
+        },
+        {
+          "url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/data.json",
+          "type": "fetch"
+        },
+        {
+          "url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/data.json.gzip",
+          "type": "fetch"
+        },
+        {
+          "url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/data.json.br",
+          "type": "fetch"
+        },
+        {
+          "url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/data.bin",
+          "type": "fetch"
+        },
+        {
+          "url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/data.bin.gzip",
+          "type": "fetch"
+        },
+        {
+          "url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/data.bin.br",
+          "type": "fetch"
+        }
+      ],
+      "failures": [
+        {
+          "url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/data.bin",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/data.bin.gzip",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/data.bin.br",
+          "failure": "net::ERR_ABORTED"
+        }
+      ],
+      "console_errors": [],
+      "destination_navigation": {
+        "url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+        "readyState": "complete"
+      },
+      "navigation_complete": true,
+      "injected_fetches": [
+        {
+          "input_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "page_location": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "document_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "response_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "http_status": 200,
+          "headers": {
+            "cache-control": "no-store, no-transform",
+            "cf-cache-status": "DYNAMIC",
+            "cf-ray": "a66925528dc73a69-LAX",
+            "content-length": "65753",
+            "content-type": "text/html; charset=utf-8",
+            "date": "Tue, 08 Dec 2026 04:49:50 GMT",
+            "server": "cloudflare",
+            "x-compression-fixture": "plain",
+            "x-robots-tag": "none, none"
+          },
+          "stream_complete": true,
+          "bytes": 65753,
+          "sha256": "cd8599776507e75a99a01682ecdee12d490d3e77c981f79a455ccb82ef52416b",
+          "error_body": null,
+          "label": "old_location_href"
+        },
+        {
+          "input_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "page_location": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "document_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "response_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "http_status": 200,
+          "headers": {
+            "cache-control": "no-store, no-transform",
+            "cf-cache-status": "DYNAMIC",
+            "cf-ray": "a6692552ef013a69-LAX",
+            "content-length": "65753",
+            "content-type": "text/html; charset=utf-8",
+            "date": "Tue, 08 Dec 2026 04:49:50 GMT",
+            "server": "cloudflare",
+            "x-compression-fixture": "plain",
+            "x-robots-tag": "none, none"
+          },
+          "stream_complete": true,
+          "bytes": 65753,
+          "sha256": "cd8599776507e75a99a01682ecdee12d490d3e77c981f79a455ccb82ef52416b",
+          "error_body": null,
+          "label": "explicit_destination"
+        },
+        {
+          "input_url": "./data.json",
+          "page_location": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "document_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "response_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/data.json",
+          "http_status": 200,
+          "headers": {
+            "cache-control": "no-store, no-transform",
+            "cf-cache-status": "DYNAMIC",
+            "cf-ray": "a669255378d03a69-LAX",
+            "content-length": "4076",
+            "content-type": "application/json; charset=utf-8",
+            "date": "Tue, 08 Dec 2026 04:49:50 GMT",
+            "server": "cloudflare",
+            "x-compression-fixture": "data.json",
+            "x-robots-tag": "none, none"
+          },
+          "stream_complete": true,
+          "bytes": 4076,
+          "sha256": "d7f82b4936bcb07de63d06f198f25fc10d8a3ef9675c1c19adda7e5a5a25dea1",
+          "error_body": null,
+          "label": "relative_json"
+        }
+      ],
+      "ordinary_fetches": [
+        {
+          "endpoint": "data.json",
+          "input_url": "./data.json",
+          "page_location": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "response_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/data.json",
+          "http_status": 200,
+          "headers": {
+            "cache-control": "no-store, no-transform",
+            "cf-cache-status": "DYNAMIC",
+            "cf-ray": "a6692553d9bb3a69-LAX",
+            "content-length": "4076",
+            "content-type": "application/json; charset=utf-8",
+            "date": "Tue, 08 Dec 2026 04:49:50 GMT",
+            "server": "cloudflare",
+            "x-compression-fixture": "data.json",
+            "x-robots-tag": "none, none"
+          },
+          "stream_complete": true,
+          "bytes": 4076,
+          "sha256": "d7f82b4936bcb07de63d06f198f25fc10d8a3ef9675c1c19adda7e5a5a25dea1",
+          "error_body": null,
+          "expected": {
+            "encodedLength": 4076,
+            "encodedSha256": "d7f82b4936bcb07de63d06f198f25fc10d8a3ef9675c1c19adda7e5a5a25dea1",
+            "decodedLength": 4076,
+            "decodedSha256": "d7f82b4936bcb07de63d06f198f25fc10d8a3ef9675c1c19adda7e5a5a25dea1"
+          },
+          "integrity": "PASS"
+        },
+        {
+          "endpoint": "data.json.gzip",
+          "input_url": "./data.json.gzip",
+          "page_location": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "response_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/data.json.gzip",
+          "http_status": 200,
+          "headers": {
+            "cache-control": "no-store, no-transform",
+            "cf-cache-status": "DYNAMIC",
+            "cf-ray": "a66925543ad03a69-LAX",
+            "content-encoding": "gzip",
+            "content-length": "1930",
+            "content-type": "application/json; charset=utf-8",
+            "date": "Tue, 08 Dec 2026 04:49:50 GMT",
+            "server": "cloudflare",
+            "vary": "accept-encoding",
+            "x-compression-fixture": "data.json.gzip",
+            "x-robots-tag": "none, none"
+          },
+          "stream_complete": true,
+          "bytes": 4076,
+          "sha256": "d7f82b4936bcb07de63d06f198f25fc10d8a3ef9675c1c19adda7e5a5a25dea1",
+          "error_body": null,
+          "expected": {
+            "encodedLength": 1930,
+            "encodedSha256": "958ef0d5a37f647e20cf9dbd5dabb57d11954145ddab356ea06a17e3a07f8909",
+            "decodedLength": 4076,
+            "decodedSha256": "d7f82b4936bcb07de63d06f198f25fc10d8a3ef9675c1c19adda7e5a5a25dea1"
+          },
+          "integrity": "PASS"
+        },
+        {
+          "endpoint": "data.json.br",
+          "input_url": "./data.json.br",
+          "page_location": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "response_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/data.json.br",
+          "http_status": 200,
+          "headers": {
+            "cache-control": "no-store, no-transform",
+            "cf-cache-status": "DYNAMIC",
+            "cf-ray": "a66925547bb83a69-LAX",
+            "content-type": "application/json; charset=utf-8",
+            "date": "Tue, 08 Dec 2026 04:49:50 GMT",
+            "server": "cloudflare",
+            "vary": "accept-encoding",
+            "x-compression-fixture": "data.json.br",
+            "x-robots-tag": "none, none"
+          },
+          "stream_complete": true,
+          "bytes": 4076,
+          "sha256": "d7f82b4936bcb07de63d06f198f25fc10d8a3ef9675c1c19adda7e5a5a25dea1",
+          "error_body": null,
+          "expected": {
+            "encodedLength": 1451,
+            "encodedSha256": "88ca6bd24fc75de5f6c7ae4668f57f4078a7b5ddc518a9be0783fc1bdb2a75de",
+            "decodedLength": 4076,
+            "decodedSha256": "d7f82b4936bcb07de63d06f198f25fc10d8a3ef9675c1c19adda7e5a5a25dea1"
+          },
+          "integrity": "PASS"
+        },
+        {
+          "endpoint": "data.bin",
+          "input_url": "./data.bin",
+          "page_location": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "response_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/data.bin",
+          "http_status": 200,
+          "headers": {
+            "cache-control": "no-store, no-transform",
+            "cf-cache-status": "DYNAMIC",
+            "cf-ray": "a6692554dcc03a69-LAX",
+            "content-length": "65536",
+            "content-type": "application/octet-stream",
+            "date": "Tue, 08 Dec 2026 04:49:50 GMT",
+            "server": "cloudflare",
+            "x-compression-fixture": "data.bin",
+            "x-robots-tag": "none, none"
+          },
+          "stream_complete": true,
+          "bytes": 65536,
+          "sha256": "7daca2095d0438260fa849183dfc67faa459fdf4936e1bc91eec6b281b27e4c2",
+          "error_body": null,
+          "expected": {
+            "encodedLength": 65536,
+            "encodedSha256": "7daca2095d0438260fa849183dfc67faa459fdf4936e1bc91eec6b281b27e4c2",
+            "decodedLength": 65536,
+            "decodedSha256": "7daca2095d0438260fa849183dfc67faa459fdf4936e1bc91eec6b281b27e4c2"
+          },
+          "integrity": "PASS"
+        },
+        {
+          "endpoint": "data.bin.gzip",
+          "input_url": "./data.bin.gzip",
+          "page_location": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "response_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/data.bin.gzip",
+          "http_status": 200,
+          "headers": {
+            "cache-control": "no-store, no-transform",
+            "cf-cache-status": "DYNAMIC",
+            "cf-ray": "a66925555e333a69-LAX",
+            "content-encoding": "gzip",
+            "content-length": "597",
+            "content-type": "application/octet-stream",
+            "date": "Tue, 08 Dec 2026 04:49:51 GMT",
+            "server": "cloudflare",
+            "vary": "accept-encoding",
+            "x-compression-fixture": "data.bin.gzip",
+            "x-robots-tag": "none, none"
+          },
+          "stream_complete": true,
+          "bytes": 65536,
+          "sha256": "7daca2095d0438260fa849183dfc67faa459fdf4936e1bc91eec6b281b27e4c2",
+          "error_body": null,
+          "expected": {
+            "encodedLength": 597,
+            "encodedSha256": "b6ca4e8c7034a9c5c8c7564ac1bc44193063e7930f80f6c25b658667a7239736",
+            "decodedLength": 65536,
+            "decodedSha256": "7daca2095d0438260fa849183dfc67faa459fdf4936e1bc91eec6b281b27e4c2"
+          },
+          "integrity": "PASS"
+        },
+        {
+          "endpoint": "data.bin.br",
+          "input_url": "./data.bin.br",
+          "page_location": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "response_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/data.bin.br",
+          "http_status": 200,
+          "headers": {
+            "cache-control": "no-store, no-transform",
+            "cf-cache-status": "DYNAMIC",
+            "cf-ray": "a669255659c33a69-LAX",
+            "content-type": "application/octet-stream",
+            "date": "Tue, 08 Dec 2026 04:49:51 GMT",
+            "server": "cloudflare",
+            "vary": "accept-encoding",
+            "x-compression-fixture": "data.bin.br",
+            "x-robots-tag": "none, none"
+          },
+          "stream_complete": true,
+          "bytes": 65536,
+          "sha256": "7daca2095d0438260fa849183dfc67faa459fdf4936e1bc91eec6b281b27e4c2",
+          "error_body": null,
+          "expected": {
+            "encodedLength": 217,
+            "encodedSha256": "189773353744039a18585c842b21fcfecb012d0274f77c1478d7fedf96b6aa9f",
+            "decodedLength": 65536,
+            "decodedSha256": "7daca2095d0438260fa849183dfc67faa459fdf4936e1bc91eec6b281b27e4c2"
+          },
+          "integrity": "PASS"
+        }
+      ],
+      "legacy_probe_classification": "DIRECT_DESTINATION_URL",
+      "status": "PASS",
+      "websockets": []
+    },
+    {
+      "browser": "chromium",
+      "deployment": "local",
+      "requests": [
+        {
+          "url": "http://127.0.0.1:8080/?url=https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fplain",
+          "type": "document"
+        },
+        {
+          "url": "http://127.0.0.1:8080/style.css",
+          "type": "stylesheet"
+        },
+        {
+          "url": "http://127.0.0.1:8080/scram/scramjet.js",
+          "type": "script"
+        },
+        {
+          "url": "http://127.0.0.1:8080/controller/controller.api.js",
+          "type": "script"
+        },
+        {
+          "url": "http://127.0.0.1:8080/scram/scramjet.wasm",
+          "type": "other"
+        },
+        {
+          "url": "http://127.0.0.1:8080/libcurl/index.mjs",
+          "type": "script"
+        },
+        {
+          "url": "http://127.0.0.1:8080/app.js",
+          "type": "script"
+        },
+        {
+          "url": "http://127.0.0.1:8080/navigation.js",
+          "type": "script"
+        },
+        {
+          "url": "http://127.0.0.1:8080/~/sj/zi41bzrd/xccyqwzn/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fplain",
+          "type": "document"
+        },
+        {
+          "url": "http://127.0.0.1:8080/scram/scramjet.js",
+          "type": "script"
+        },
+        {
+          "url": "http://127.0.0.1:8080/~/sj/zi41bzrd/xccyqwzn/scramjet.wasm.js",
+          "type": "script"
+        },
+        {
+          "url": "http://127.0.0.1:8080/controller/controller.inject.js",
+          "type": "script"
+        },
+        {
+          "url": "http://127.0.0.1:8080/~/sj/zi41bzrd/xccyqwzn/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Ffixture-fetch.js?%24io=https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com",
+          "type": "script"
+        },
+        {
+          "url": "http://127.0.0.1:8080/scram/scramjet.wasm",
+          "type": "fetch"
+        },
+        {
+          "url": "http://127.0.0.1:8080/~/sj/zi41bzrd/xccyqwzn/http%3A%2F%2F127.0.0.1%3A8080%2F~%2Fsj%2Fzi41bzrd%2Fxccyqwzn%2Fhttps%253A%252F%252Fpatrol-path-ward-adapted.trycloudflare.com%252F__scramjet_diagnostic_v2%252Fplain?%24mode=cors&%24io=https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com",
+          "type": "fetch"
+        },
+        {
+          "url": "http://127.0.0.1:8080/~/sj/zi41bzrd/xccyqwzn/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fplain?%24mode=cors&%24io=https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com",
+          "type": "fetch"
+        },
+        {
+          "url": "http://127.0.0.1:8080/~/sj/zi41bzrd/xccyqwzn/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fdata.json?%24mode=cors&%24io=https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com",
+          "type": "fetch"
+        },
+        {
+          "url": "http://127.0.0.1:8080/~/sj/zi41bzrd/xccyqwzn/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fdata.json?%24mode=cors&%24io=https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com",
+          "type": "fetch"
+        },
+        {
+          "url": "http://127.0.0.1:8080/~/sj/zi41bzrd/xccyqwzn/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fdata.json.gzip?%24mode=cors&%24io=https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com",
+          "type": "fetch"
+        },
+        {
+          "url": "http://127.0.0.1:8080/~/sj/zi41bzrd/xccyqwzn/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fdata.json.br?%24mode=cors&%24io=https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com",
+          "type": "fetch"
+        },
+        {
+          "url": "http://127.0.0.1:8080/~/sj/zi41bzrd/xccyqwzn/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fdata.bin?%24mode=cors&%24io=https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com",
+          "type": "fetch"
+        },
+        {
+          "url": "http://127.0.0.1:8080/~/sj/zi41bzrd/xccyqwzn/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fdata.bin.gzip?%24mode=cors&%24io=https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com",
+          "type": "fetch"
+        },
+        {
+          "url": "http://127.0.0.1:8080/~/sj/zi41bzrd/xccyqwzn/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fdata.bin.br?%24mode=cors&%24io=https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com",
+          "type": "fetch"
+        }
+      ],
+      "failures": [
+        {
+          "url": "http://127.0.0.1:8080/~/sj/zi41bzrd/xccyqwzn/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fplain?%24mode=cors&%24io=https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://127.0.0.1:8080/~/sj/zi41bzrd/xccyqwzn/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fdata.json.br?%24mode=cors&%24io=https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://127.0.0.1:8080/~/sj/zi41bzrd/xccyqwzn/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fdata.bin?%24mode=cors&%24io=https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://127.0.0.1:8080/~/sj/zi41bzrd/xccyqwzn/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fdata.bin.gzip?%24mode=cors&%24io=https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "http://127.0.0.1:8080/~/sj/zi41bzrd/xccyqwzn/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fdata.bin.br?%24mode=cors&%24io=https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com",
+          "failure": "net::ERR_ABORTED"
+        }
+      ],
+      "console_errors": [
+        "Error in controller request handler: Error: attempted to fetch from same origin - this means the site has obtained a reference to the real origin, aborting\n    at l (http://127.0.0.1:8080/scram/scramjet.js:20:9365)\n    at u (http://127.0.0.1:8080/scram/scramjet.js:20:416)\n    at A.handleFetch (http://127.0.0.1:8080/scram/scramjet.js:20:8439)\n    at Object.request (http://127.0.0.1:8080/controller/controller.api.js:1:17765)",
+        "Error: attempted to fetch from same origin - this means the site has obtained a reference to the real origin, aborting\n    at l (http://127.0.0.1:8080/scram/scramjet.js:20:9365)\n    at u (http://127.0.0.1:8080/scram/scramjet.js:20:416)\n    at A.handleFetch (http://127.0.0.1:8080/scram/scramjet.js:20:8439)\n    at Object.request (http://127.0.0.1:8080/controller/controller.api.js:1:17765)",
+        "Failed to load resource: the server responded with a status of 500 ()"
+      ],
+      "destination_navigation": {
+        "url": "http://127.0.0.1:8080/~/sj/zi41bzrd/xccyqwzn/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fplain",
+        "readyState": "complete",
+        "body_length": 65569,
+        "navigation": {
+          "name": "http://127.0.0.1:8080/~/sj/zi41bzrd/xccyqwzn/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fplain",
+          "entryType": "navigation",
+          "startTime": 0,
+          "duration": 288.02000000327826,
+          "initiatorType": "navigation",
+          "deliveryType": "cache",
+          "nextHopProtocol": "",
+          "renderBlockingStatus": "non-blocking",
+          "contentEncoding": "",
+          "workerStart": 0.9249999970197678,
+          "workerRouterEvaluationStart": 0,
+          "workerCacheLookupStart": 0,
+          "workerMatchedSourceType": "",
+          "workerFinalSourceType": "",
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 1.0700000002980232,
+          "domainLookupStart": 1.0700000002980232,
+          "domainLookupEnd": 1.0700000002980232,
+          "connectStart": 1.0700000002980232,
+          "secureConnectionStart": 0,
+          "connectEnd": 1.0700000002980232,
+          "requestStart": 1.0700000002980232,
+          "responseStart": 160.35999999940395,
+          "firstInterimResponseStart": 160.35999999940395,
+          "finalResponseHeadersStart": 0,
+          "responseEnd": 161.99000000208616,
+          "transferSize": 0,
+          "encodedBodySize": 69845,
+          "decodedBodySize": 69845,
+          "responseStatus": 200,
+          "serverTiming": [],
+          "unloadEventStart": 0,
+          "unloadEventEnd": 0,
+          "domInteractive": 287.79500000178814,
+          "domContentLoadedEventStart": 287.79999999701977,
+          "domContentLoadedEventEnd": 287.82500000298023,
+          "domComplete": 287.8400000035763,
+          "loadEventStart": 288.02000000327826,
+          "loadEventEnd": 288.02000000327826,
+          "type": "navigate",
+          "redirectCount": 0,
+          "activationStart": 0,
+          "criticalCHRestart": 0,
+          "notRestoredReasons": null
+        }
+      },
+      "navigation_complete": true,
+      "injected_fetches": [
+        {
+          "input_url": "http://127.0.0.1:8080/~/sj/zi41bzrd/xccyqwzn/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fplain",
+          "page_location": "http://127.0.0.1:8080/~/sj/zi41bzrd/xccyqwzn/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fplain",
+          "document_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "response_url": "http://127.0.0.1:8080/~/sj/zi41bzrd/xccyqwzn/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fplain",
+          "http_status": 500,
+          "headers": {
+            "content-type": "text/plain;charset=UTF-8"
+          },
+          "stream_complete": true,
+          "bytes": 149,
+          "sha256": "269788a1c5c3aca5c37d74b37e8606eb8824f47e7c89c5a9a0007694f293b279",
+          "error_body": "Internal Service Worker Error: Error: attempted to fetch from same origin - this means the site has obtained a reference to the real origin, aborting",
+          "label": "old_location_href"
+        },
+        {
+          "input_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "page_location": "http://127.0.0.1:8080/~/sj/zi41bzrd/xccyqwzn/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fplain",
+          "document_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "response_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "http_status": 200,
+          "headers": {
+            "cache-control": "no-store, no-transform",
+            "cf-cache-status": "DYNAMIC",
+            "cf-ray": "a669255e2aa23a69-LAX",
+            "content-length": "65753",
+            "content-type": "text/html; charset=utf-8",
+            "date": "Tue, 08 Dec 2026 04:49:52 GMT",
+            "server": "cloudflare",
+            "x-compression-fixture": "plain",
+            "x-robots-tag": "none"
+          },
+          "stream_complete": true,
+          "bytes": 65753,
+          "sha256": "cd8599776507e75a99a01682ecdee12d490d3e77c981f79a455ccb82ef52416b",
+          "error_body": null,
+          "label": "explicit_destination"
+        },
+        {
+          "input_url": "./data.json",
+          "page_location": "http://127.0.0.1:8080/~/sj/zi41bzrd/xccyqwzn/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fplain",
+          "document_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "response_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/data.json",
+          "http_status": 200,
+          "headers": {
+            "cache-control": "no-store, no-transform",
+            "cf-cache-status": "DYNAMIC",
+            "cf-ray": "a669255e9be13a69-LAX",
+            "content-length": "4076",
+            "content-type": "application/json; charset=utf-8",
+            "date": "Tue, 08 Dec 2026 04:49:52 GMT",
+            "server": "cloudflare",
+            "x-compression-fixture": "data.json",
+            "x-robots-tag": "none"
+          },
+          "stream_complete": true,
+          "bytes": 4076,
+          "sha256": "d7f82b4936bcb07de63d06f198f25fc10d8a3ef9675c1c19adda7e5a5a25dea1",
+          "error_body": null,
+          "label": "relative_json"
+        }
+      ],
+      "ordinary_fetches": [
+        {
+          "endpoint": "data.json",
+          "input_url": "./data.json",
+          "page_location": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "response_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/data.json",
+          "http_status": 200,
+          "headers": {
+            "cache-control": "no-store, no-transform",
+            "cf-cache-status": "DYNAMIC",
+            "cf-ray": "a669255eecfc3a69-LAX",
+            "content-length": "4076",
+            "content-type": "application/json; charset=utf-8",
+            "date": "Tue, 08 Dec 2026 04:49:52 GMT",
+            "server": "cloudflare",
+            "x-compression-fixture": "data.json",
+            "x-robots-tag": "none"
+          },
+          "stream_complete": true,
+          "bytes": 4076,
+          "sha256": "d7f82b4936bcb07de63d06f198f25fc10d8a3ef9675c1c19adda7e5a5a25dea1",
+          "error_body": null,
+          "expected": {
+            "encodedLength": 4076,
+            "encodedSha256": "d7f82b4936bcb07de63d06f198f25fc10d8a3ef9675c1c19adda7e5a5a25dea1",
+            "decodedLength": 4076,
+            "decodedSha256": "d7f82b4936bcb07de63d06f198f25fc10d8a3ef9675c1c19adda7e5a5a25dea1"
+          },
+          "integrity": "PASS"
+        },
+        {
+          "endpoint": "data.json.gzip",
+          "input_url": "./data.json.gzip",
+          "page_location": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "response_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/data.json.gzip",
+          "http_status": 200,
+          "headers": {
+            "cache-control": "no-store, no-transform",
+            "cf-cache-status": "DYNAMIC",
+            "cf-ray": "a669255f2dd13a69-LAX",
+            "content-encoding": "gzip",
+            "content-length": "1930",
+            "content-type": "application/json; charset=utf-8",
+            "date": "Tue, 08 Dec 2026 04:49:52 GMT",
+            "server": "cloudflare",
+            "vary": "accept-encoding",
+            "x-compression-fixture": "data.json.gzip",
+            "x-robots-tag": "none"
+          },
+          "stream_complete": true,
+          "bytes": 4076,
+          "sha256": "d7f82b4936bcb07de63d06f198f25fc10d8a3ef9675c1c19adda7e5a5a25dea1",
+          "error_body": null,
+          "expected": {
+            "encodedLength": 1930,
+            "encodedSha256": "958ef0d5a37f647e20cf9dbd5dabb57d11954145ddab356ea06a17e3a07f8909",
+            "decodedLength": 4076,
+            "decodedSha256": "d7f82b4936bcb07de63d06f198f25fc10d8a3ef9675c1c19adda7e5a5a25dea1"
+          },
+          "integrity": "PASS"
+        },
+        {
+          "endpoint": "data.json.br",
+          "input_url": "./data.json.br",
+          "page_location": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "response_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/data.json.br",
+          "http_status": 200,
+          "headers": {
+            "cache-control": "no-store, no-transform",
+            "cf-cache-status": "DYNAMIC",
+            "cf-ray": "a669255f7eb63a69-LAX",
+            "content-type": "application/json; charset=utf-8",
+            "date": "Tue, 08 Dec 2026 04:49:52 GMT",
+            "server": "cloudflare",
+            "vary": "accept-encoding",
+            "x-compression-fixture": "data.json.br",
+            "x-robots-tag": "none"
+          },
+          "stream_complete": true,
+          "bytes": 4076,
+          "sha256": "d7f82b4936bcb07de63d06f198f25fc10d8a3ef9675c1c19adda7e5a5a25dea1",
+          "error_body": null,
+          "expected": {
+            "encodedLength": 1451,
+            "encodedSha256": "88ca6bd24fc75de5f6c7ae4668f57f4078a7b5ddc518a9be0783fc1bdb2a75de",
+            "decodedLength": 4076,
+            "decodedSha256": "d7f82b4936bcb07de63d06f198f25fc10d8a3ef9675c1c19adda7e5a5a25dea1"
+          },
+          "integrity": "PASS"
+        },
+        {
+          "endpoint": "data.bin",
+          "input_url": "./data.bin",
+          "page_location": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "response_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/data.bin",
+          "http_status": 200,
+          "headers": {
+            "cache-control": "no-store, no-transform",
+            "cf-cache-status": "DYNAMIC",
+            "cf-ray": "a669255fdfcb3a69-LAX",
+            "content-length": "65536",
+            "content-type": "application/octet-stream",
+            "date": "Tue, 08 Dec 2026 04:49:52 GMT",
+            "server": "cloudflare",
+            "x-compression-fixture": "data.bin",
+            "x-robots-tag": "none"
+          },
+          "stream_complete": true,
+          "bytes": 65536,
+          "sha256": "7daca2095d0438260fa849183dfc67faa459fdf4936e1bc91eec6b281b27e4c2",
+          "error_body": null,
+          "expected": {
+            "encodedLength": 65536,
+            "encodedSha256": "7daca2095d0438260fa849183dfc67faa459fdf4936e1bc91eec6b281b27e4c2",
+            "decodedLength": 65536,
+            "decodedSha256": "7daca2095d0438260fa849183dfc67faa459fdf4936e1bc91eec6b281b27e4c2"
+          },
+          "integrity": "PASS"
+        },
+        {
+          "endpoint": "data.bin.gzip",
+          "input_url": "./data.bin.gzip",
+          "page_location": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "response_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/data.bin.gzip",
+          "http_status": 200,
+          "headers": {
+            "cache-control": "no-store, no-transform",
+            "cf-cache-status": "DYNAMIC",
+            "cf-ray": "a669256018c93a69-LAX",
+            "content-encoding": "gzip",
+            "content-length": "597",
+            "content-type": "application/octet-stream",
+            "date": "Tue, 08 Dec 2026 04:49:52 GMT",
+            "server": "cloudflare",
+            "vary": "accept-encoding",
+            "x-compression-fixture": "data.bin.gzip",
+            "x-robots-tag": "none"
+          },
+          "stream_complete": true,
+          "bytes": 65536,
+          "sha256": "7daca2095d0438260fa849183dfc67faa459fdf4936e1bc91eec6b281b27e4c2",
+          "error_body": null,
+          "expected": {
+            "encodedLength": 597,
+            "encodedSha256": "b6ca4e8c7034a9c5c8c7564ac1bc44193063e7930f80f6c25b658667a7239736",
+            "decodedLength": 65536,
+            "decodedSha256": "7daca2095d0438260fa849183dfc67faa459fdf4936e1bc91eec6b281b27e4c2"
+          },
+          "integrity": "PASS"
+        },
+        {
+          "endpoint": "data.bin.br",
+          "input_url": "./data.bin.br",
+          "page_location": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "response_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/data.bin.br",
+          "http_status": 200,
+          "headers": {
+            "cache-control": "no-store, no-transform",
+            "cf-cache-status": "DYNAMIC",
+            "cf-ray": "a669256079bf3a69-LAX",
+            "content-type": "application/octet-stream",
+            "date": "Tue, 08 Dec 2026 04:49:52 GMT",
+            "server": "cloudflare",
+            "vary": "accept-encoding",
+            "x-compression-fixture": "data.bin.br",
+            "x-robots-tag": "none"
+          },
+          "stream_complete": true,
+          "bytes": 65536,
+          "sha256": "7daca2095d0438260fa849183dfc67faa459fdf4936e1bc91eec6b281b27e4c2",
+          "error_body": null,
+          "expected": {
+            "encodedLength": 217,
+            "encodedSha256": "189773353744039a18585c842b21fcfecb012d0274f77c1478d7fedf96b6aa9f",
+            "decodedLength": 65536,
+            "decodedSha256": "7daca2095d0438260fa849183dfc67faa459fdf4936e1bc91eec6b281b27e4c2"
+          },
+          "integrity": "PASS"
+        }
+      ],
+      "legacy_probe_classification": "INVALID_INJECTED_PROXY_ORIGIN_URL",
+      "status": "PASS",
+      "websockets": [
+        {
+          "url": "ws://127.0.0.1:8080/wisp/",
+          "created_ms": 203,
+          "frames_sent": 25,
+          "frames_received": 45,
+          "bytes_sent": 2751,
+          "bytes_received": 284806,
+          "closed": false,
+          "last_frame_ms": 1031
+        }
+      ]
+    },
+    {
+      "browser": "chromium",
+      "deployment": "production",
+      "requests": [
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/?url=https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fplain",
+          "type": "document"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/style.css",
+          "type": "stylesheet"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/scram/scramjet.js",
+          "type": "script"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/controller/controller.api.js",
+          "type": "script"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/scram/scramjet.wasm",
+          "type": "other"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/libcurl/index.mjs",
+          "type": "script"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/app.js",
+          "type": "script"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/navigation.js",
+          "type": "script"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/~/sj/5ddpzcwn/2vty3is3/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fplain",
+          "type": "document"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/scram/scramjet.js",
+          "type": "script"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/~/sj/5ddpzcwn/2vty3is3/scramjet.wasm.js",
+          "type": "script"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/controller/controller.inject.js",
+          "type": "script"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/~/sj/5ddpzcwn/2vty3is3/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Ffixture-fetch.js?%24io=https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com",
+          "type": "script"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/scram/scramjet.wasm",
+          "type": "fetch"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/~/sj/5ddpzcwn/2vty3is3/https%3A%2F%2Fscramjet-v2-a21w.onrender.com%2F~%2Fsj%2F5ddpzcwn%2F2vty3is3%2Fhttps%253A%252F%252Fpatrol-path-ward-adapted.trycloudflare.com%252F__scramjet_diagnostic_v2%252Fplain?%24mode=cors&%24io=https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com",
+          "type": "fetch"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/~/sj/5ddpzcwn/2vty3is3/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fplain?%24mode=cors&%24io=https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com",
+          "type": "fetch"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/~/sj/5ddpzcwn/2vty3is3/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fdata.json?%24mode=cors&%24io=https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com",
+          "type": "fetch"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/~/sj/5ddpzcwn/2vty3is3/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fdata.json?%24mode=cors&%24io=https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com",
+          "type": "fetch"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/~/sj/5ddpzcwn/2vty3is3/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fdata.json.gzip?%24mode=cors&%24io=https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com",
+          "type": "fetch"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/~/sj/5ddpzcwn/2vty3is3/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fdata.json.br?%24mode=cors&%24io=https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com",
+          "type": "fetch"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/~/sj/5ddpzcwn/2vty3is3/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fdata.bin?%24mode=cors&%24io=https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com",
+          "type": "fetch"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/~/sj/5ddpzcwn/2vty3is3/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fdata.bin.gzip?%24mode=cors&%24io=https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com",
+          "type": "fetch"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/~/sj/5ddpzcwn/2vty3is3/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fdata.bin.br?%24mode=cors&%24io=https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com",
+          "type": "fetch"
+        }
+      ],
+      "failures": [
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/~/sj/5ddpzcwn/2vty3is3/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fplain?%24mode=cors&%24io=https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/~/sj/5ddpzcwn/2vty3is3/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fdata.bin?%24mode=cors&%24io=https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/~/sj/5ddpzcwn/2vty3is3/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fdata.bin.gzip?%24mode=cors&%24io=https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/~/sj/5ddpzcwn/2vty3is3/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fdata.bin.br?%24mode=cors&%24io=https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com",
+          "failure": "net::ERR_ABORTED"
+        }
+      ],
+      "console_errors": [
+        "Error in controller request handler: Error: attempted to fetch from same origin - this means the site has obtained a reference to the real origin, aborting\n    at l (https://scramjet-v2-a21w.onrender.com/scram/scramjet.js:20:9365)\n    at u (https://scramjet-v2-a21w.onrender.com/scram/scramjet.js:20:416)\n    at A.handleFetch (https://scramjet-v2-a21w.onrender.com/scram/scramjet.js:20:8439)\n    at Object.request (https://scramjet-v2-a21w.onrender.com/controller/controller.api.js:1:17765)",
+        "Error: attempted to fetch from same origin - this means the site has obtained a reference to the real origin, aborting\n    at l (https://scramjet-v2-a21w.onrender.com/scram/scramjet.js:20:9365)\n    at u (https://scramjet-v2-a21w.onrender.com/scram/scramjet.js:20:416)\n    at A.handleFetch (https://scramjet-v2-a21w.onrender.com/scram/scramjet.js:20:8439)\n    at Object.request (https://scramjet-v2-a21w.onrender.com/controller/controller.api.js:1:17765)",
+        "Failed to load resource: the server responded with a status of 500 ()"
+      ],
+      "destination_navigation": {
+        "url": "https://scramjet-v2-a21w.onrender.com/~/sj/5ddpzcwn/2vty3is3/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fplain",
+        "readyState": "complete",
+        "body_length": 65569,
+        "navigation": {
+          "name": "https://scramjet-v2-a21w.onrender.com/~/sj/5ddpzcwn/2vty3is3/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fplain",
+          "entryType": "navigation",
+          "startTime": 0,
+          "duration": 700.5,
+          "initiatorType": "navigation",
+          "deliveryType": "cache",
+          "nextHopProtocol": "",
+          "renderBlockingStatus": "non-blocking",
+          "contentEncoding": "",
+          "workerStart": 1.344999998807907,
+          "workerRouterEvaluationStart": 0,
+          "workerCacheLookupStart": 0,
+          "workerMatchedSourceType": "",
+          "workerFinalSourceType": "",
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 1.5850000008940697,
+          "domainLookupStart": 1.5850000008940697,
+          "domainLookupEnd": 1.5850000008940697,
+          "connectStart": 1.5850000008940697,
+          "secureConnectionStart": 1.5850000008940697,
+          "connectEnd": 1.5850000008940697,
+          "requestStart": 1.5850000008940697,
+          "responseStart": 548.1499999985099,
+          "firstInterimResponseStart": 548.1499999985099,
+          "finalResponseHeadersStart": 0,
+          "responseEnd": 550.6850000023842,
+          "transferSize": 0,
+          "encodedBodySize": 69897,
+          "decodedBodySize": 69897,
+          "responseStatus": 200,
+          "serverTiming": [],
+          "unloadEventStart": 0,
+          "unloadEventEnd": 0,
+          "domInteractive": 700.320000000298,
+          "domContentLoadedEventStart": 700.3250000029802,
+          "domContentLoadedEventEnd": 700.3500000014901,
+          "domComplete": 700.3650000020862,
+          "loadEventStart": 700.5,
+          "loadEventEnd": 700.5,
+          "type": "navigate",
+          "redirectCount": 0,
+          "activationStart": 0,
+          "criticalCHRestart": 0,
+          "notRestoredReasons": null
+        }
+      },
+      "navigation_complete": true,
+      "injected_fetches": [
+        {
+          "input_url": "https://scramjet-v2-a21w.onrender.com/~/sj/5ddpzcwn/2vty3is3/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fplain",
+          "page_location": "https://scramjet-v2-a21w.onrender.com/~/sj/5ddpzcwn/2vty3is3/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fplain",
+          "document_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "response_url": "https://scramjet-v2-a21w.onrender.com/~/sj/5ddpzcwn/2vty3is3/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fplain",
+          "http_status": 500,
+          "headers": {
+            "content-type": "text/plain;charset=UTF-8"
+          },
+          "stream_complete": true,
+          "bytes": 149,
+          "sha256": "269788a1c5c3aca5c37d74b37e8606eb8824f47e7c89c5a9a0007694f293b279",
+          "error_body": "Internal Service Worker Error: Error: attempted to fetch from same origin - this means the site has obtained a reference to the real origin, aborting",
+          "label": "old_location_href"
+        },
+        {
+          "input_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "page_location": "https://scramjet-v2-a21w.onrender.com/~/sj/5ddpzcwn/2vty3is3/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fplain",
+          "document_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "response_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "http_status": 200,
+          "headers": {
+            "cache-control": "no-store, no-transform",
+            "cf-cache-status": "DYNAMIC",
+            "cf-ray": "a669256c5c5efff0-PDX",
+            "content-length": "65753",
+            "content-type": "text/html; charset=utf-8",
+            "date": "Tue, 08 Dec 2026 04:49:54 GMT",
+            "server": "cloudflare",
+            "x-compression-fixture": "plain",
+            "x-robots-tag": "none"
+          },
+          "stream_complete": true,
+          "bytes": 65753,
+          "sha256": "cd8599776507e75a99a01682ecdee12d490d3e77c981f79a455ccb82ef52416b",
+          "error_body": null,
+          "label": "explicit_destination"
+        },
+        {
+          "input_url": "./data.json",
+          "page_location": "https://scramjet-v2-a21w.onrender.com/~/sj/5ddpzcwn/2vty3is3/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fplain",
+          "document_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "response_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/data.json",
+          "http_status": 200,
+          "headers": {
+            "cache-control": "no-store, no-transform",
+            "cf-cache-status": "DYNAMIC",
+            "cf-ray": "a669256d2dcdfff0-PDX",
+            "content-length": "4076",
+            "content-type": "application/json; charset=utf-8",
+            "date": "Tue, 08 Dec 2026 04:49:54 GMT",
+            "server": "cloudflare",
+            "x-compression-fixture": "data.json",
+            "x-robots-tag": "none"
+          },
+          "stream_complete": true,
+          "bytes": 4076,
+          "sha256": "d7f82b4936bcb07de63d06f198f25fc10d8a3ef9675c1c19adda7e5a5a25dea1",
+          "error_body": null,
+          "label": "relative_json"
+        }
+      ],
+      "ordinary_fetches": [
+        {
+          "endpoint": "data.json",
+          "input_url": "./data.json",
+          "page_location": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "response_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/data.json",
+          "http_status": 200,
+          "headers": {
+            "cache-control": "no-store, no-transform",
+            "cf-cache-status": "DYNAMIC",
+            "cf-ray": "a669256e6fe7fff0-PDX",
+            "content-length": "4076",
+            "content-type": "application/json; charset=utf-8",
+            "date": "Tue, 08 Dec 2026 04:49:54 GMT",
+            "server": "cloudflare",
+            "x-compression-fixture": "data.json",
+            "x-robots-tag": "none"
+          },
+          "stream_complete": true,
+          "bytes": 4076,
+          "sha256": "d7f82b4936bcb07de63d06f198f25fc10d8a3ef9675c1c19adda7e5a5a25dea1",
+          "error_body": null,
+          "expected": {
+            "encodedLength": 4076,
+            "encodedSha256": "d7f82b4936bcb07de63d06f198f25fc10d8a3ef9675c1c19adda7e5a5a25dea1",
+            "decodedLength": 4076,
+            "decodedSha256": "d7f82b4936bcb07de63d06f198f25fc10d8a3ef9675c1c19adda7e5a5a25dea1"
+          },
+          "integrity": "PASS"
+        },
+        {
+          "endpoint": "data.json.gzip",
+          "input_url": "./data.json.gzip",
+          "page_location": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "response_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/data.json.gzip",
+          "http_status": 200,
+          "headers": {
+            "cache-control": "no-store, no-transform",
+            "cf-cache-status": "DYNAMIC",
+            "cf-ray": "a669256f1942fff0-PDX",
+            "content-encoding": "gzip",
+            "content-length": "1930",
+            "content-type": "application/json; charset=utf-8",
+            "date": "Tue, 08 Dec 2026 04:49:55 GMT",
+            "server": "cloudflare",
+            "vary": "accept-encoding",
+            "x-compression-fixture": "data.json.gzip",
+            "x-robots-tag": "none"
+          },
+          "stream_complete": true,
+          "bytes": 4076,
+          "sha256": "d7f82b4936bcb07de63d06f198f25fc10d8a3ef9675c1c19adda7e5a5a25dea1",
+          "error_body": null,
+          "expected": {
+            "encodedLength": 1930,
+            "encodedSha256": "958ef0d5a37f647e20cf9dbd5dabb57d11954145ddab356ea06a17e3a07f8909",
+            "decodedLength": 4076,
+            "decodedSha256": "d7f82b4936bcb07de63d06f198f25fc10d8a3ef9675c1c19adda7e5a5a25dea1"
+          },
+          "integrity": "PASS"
+        },
+        {
+          "endpoint": "data.json.br",
+          "input_url": "./data.json.br",
+          "page_location": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "response_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/data.json.br",
+          "http_status": 200,
+          "headers": {
+            "cache-control": "no-store, no-transform",
+            "cf-cache-status": "DYNAMIC",
+            "cf-ray": "a66925700af0fff0-PDX",
+            "content-type": "application/json; charset=utf-8",
+            "date": "Tue, 08 Dec 2026 04:49:55 GMT",
+            "server": "cloudflare",
+            "vary": "accept-encoding",
+            "x-compression-fixture": "data.json.br",
+            "x-robots-tag": "none"
+          },
+          "stream_complete": true,
+          "bytes": 4076,
+          "sha256": "d7f82b4936bcb07de63d06f198f25fc10d8a3ef9675c1c19adda7e5a5a25dea1",
+          "error_body": null,
+          "expected": {
+            "encodedLength": 1451,
+            "encodedSha256": "88ca6bd24fc75de5f6c7ae4668f57f4078a7b5ddc518a9be0783fc1bdb2a75de",
+            "decodedLength": 4076,
+            "decodedSha256": "d7f82b4936bcb07de63d06f198f25fc10d8a3ef9675c1c19adda7e5a5a25dea1"
+          },
+          "integrity": "PASS"
+        },
+        {
+          "endpoint": "data.bin",
+          "input_url": "./data.bin",
+          "page_location": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "response_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/data.bin",
+          "http_status": 200,
+          "headers": {
+            "cache-control": "no-store, no-transform",
+            "cf-cache-status": "DYNAMIC",
+            "cf-ray": "a66925712ceefff0-PDX",
+            "content-length": "65536",
+            "content-type": "application/octet-stream",
+            "date": "Tue, 08 Dec 2026 04:49:55 GMT",
+            "server": "cloudflare",
+            "x-compression-fixture": "data.bin",
+            "x-robots-tag": "none"
+          },
+          "stream_complete": true,
+          "bytes": 65536,
+          "sha256": "7daca2095d0438260fa849183dfc67faa459fdf4936e1bc91eec6b281b27e4c2",
+          "error_body": null,
+          "expected": {
+            "encodedLength": 65536,
+            "encodedSha256": "7daca2095d0438260fa849183dfc67faa459fdf4936e1bc91eec6b281b27e4c2",
+            "decodedLength": 65536,
+            "decodedSha256": "7daca2095d0438260fa849183dfc67faa459fdf4936e1bc91eec6b281b27e4c2"
+          },
+          "integrity": "PASS"
+        },
+        {
+          "endpoint": "data.bin.gzip",
+          "input_url": "./data.bin.gzip",
+          "page_location": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "response_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/data.bin.gzip",
+          "http_status": 200,
+          "headers": {
+            "cache-control": "no-store, no-transform",
+            "cf-cache-status": "DYNAMIC",
+            "cf-ray": "a66925726f00fff0-PDX",
+            "content-encoding": "gzip",
+            "content-length": "597",
+            "content-type": "application/octet-stream",
+            "date": "Tue, 08 Dec 2026 04:49:55 GMT",
+            "server": "cloudflare",
+            "vary": "accept-encoding",
+            "x-compression-fixture": "data.bin.gzip",
+            "x-robots-tag": "none"
+          },
+          "stream_complete": true,
+          "bytes": 65536,
+          "sha256": "7daca2095d0438260fa849183dfc67faa459fdf4936e1bc91eec6b281b27e4c2",
+          "error_body": null,
+          "expected": {
+            "encodedLength": 597,
+            "encodedSha256": "b6ca4e8c7034a9c5c8c7564ac1bc44193063e7930f80f6c25b658667a7239736",
+            "decodedLength": 65536,
+            "decodedSha256": "7daca2095d0438260fa849183dfc67faa459fdf4936e1bc91eec6b281b27e4c2"
+          },
+          "integrity": "PASS"
+        },
+        {
+          "endpoint": "data.bin.br",
+          "input_url": "./data.bin.br",
+          "page_location": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "response_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/data.bin.br",
+          "http_status": 200,
+          "headers": {
+            "cache-control": "no-store, no-transform",
+            "cf-cache-status": "DYNAMIC",
+            "cf-ray": "a669257368d1fff0-PDX",
+            "content-type": "application/octet-stream",
+            "date": "Tue, 08 Dec 2026 04:49:55 GMT",
+            "server": "cloudflare",
+            "vary": "accept-encoding",
+            "x-compression-fixture": "data.bin.br",
+            "x-robots-tag": "none"
+          },
+          "stream_complete": true,
+          "bytes": 65536,
+          "sha256": "7daca2095d0438260fa849183dfc67faa459fdf4936e1bc91eec6b281b27e4c2",
+          "error_body": null,
+          "expected": {
+            "encodedLength": 217,
+            "encodedSha256": "189773353744039a18585c842b21fcfecb012d0274f77c1478d7fedf96b6aa9f",
+            "decodedLength": 65536,
+            "decodedSha256": "7daca2095d0438260fa849183dfc67faa459fdf4936e1bc91eec6b281b27e4c2"
+          },
+          "integrity": "PASS"
+        }
+      ],
+      "legacy_probe_classification": "INVALID_INJECTED_PROXY_ORIGIN_URL",
+      "status": "PASS",
+      "websockets": [
+        {
+          "url": "wss://scramjet-v2-a21w.onrender.com/wisp/",
+          "created_ms": 484,
+          "frames_sent": 25,
+          "frames_received": 51,
+          "bytes_sent": 2751,
+          "bytes_received": 284849,
+          "closed": false,
+          "last_frame_ms": 2531
+        }
+      ]
+    },
+    {
+      "browser": "firefox",
+      "deployment": "direct",
+      "requests": [
+        {
+          "url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "type": "document"
+        },
+        {
+          "url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/fixture-fetch.js",
+          "type": "script"
+        },
+        {
+          "url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "type": "fetch"
+        },
+        {
+          "url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "type": "fetch"
+        },
+        {
+          "url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/data.json",
+          "type": "fetch"
+        },
+        {
+          "url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/data.json",
+          "type": "fetch"
+        },
+        {
+          "url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/data.json.gzip",
+          "type": "fetch"
+        },
+        {
+          "url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/data.json.br",
+          "type": "fetch"
+        },
+        {
+          "url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/data.bin",
+          "type": "fetch"
+        },
+        {
+          "url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/data.bin.gzip",
+          "type": "fetch"
+        },
+        {
+          "url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/data.bin.br",
+          "type": "fetch"
+        }
+      ],
+      "failures": [],
+      "console_errors": [],
+      "destination_navigation": {
+        "url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+        "readyState": "complete"
+      },
+      "navigation_complete": true,
+      "injected_fetches": [
+        {
+          "input_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "page_location": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "document_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "response_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "http_status": 200,
+          "headers": {
+            "cache-control": "no-store, no-transform",
+            "cf-cache-status": "DYNAMIC",
+            "cf-ray": "a66925848f2d3a69-LAX",
+            "content-length": "65753",
+            "content-type": "text/html; charset=utf-8",
+            "date": "Tue, 08 Dec 2026 04:49:58 GMT",
+            "server": "cloudflare",
+            "x-compression-fixture": "plain",
+            "x-firefox-spdy": "h2",
+            "x-robots-tag": "none, none"
+          },
+          "stream_complete": true,
+          "bytes": 65753,
+          "sha256": "cd8599776507e75a99a01682ecdee12d490d3e77c981f79a455ccb82ef52416b",
+          "error_body": null,
+          "label": "old_location_href"
+        },
+        {
+          "input_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "page_location": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "document_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "response_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "http_status": 200,
+          "headers": {
+            "cache-control": "no-store, no-transform",
+            "cf-cache-status": "DYNAMIC",
+            "cf-ray": "a669258508f63a69-LAX",
+            "content-length": "65753",
+            "content-type": "text/html; charset=utf-8",
+            "date": "Tue, 08 Dec 2026 04:49:58 GMT",
+            "server": "cloudflare",
+            "x-compression-fixture": "plain",
+            "x-firefox-spdy": "h2",
+            "x-robots-tag": "none, none"
+          },
+          "stream_complete": true,
+          "bytes": 65753,
+          "sha256": "cd8599776507e75a99a01682ecdee12d490d3e77c981f79a455ccb82ef52416b",
+          "error_body": null,
+          "label": "explicit_destination"
+        },
+        {
+          "input_url": "./data.json",
+          "page_location": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "document_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "response_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/data.json",
+          "http_status": 200,
+          "headers": {
+            "cache-control": "no-store, no-transform",
+            "cf-cache-status": "DYNAMIC",
+            "cf-ray": "a66925859a753a69-LAX",
+            "content-length": "4076",
+            "content-type": "application/json; charset=utf-8",
+            "date": "Tue, 08 Dec 2026 04:49:58 GMT",
+            "server": "cloudflare",
+            "x-compression-fixture": "data.json",
+            "x-firefox-spdy": "h2",
+            "x-robots-tag": "none, none"
+          },
+          "stream_complete": true,
+          "bytes": 4076,
+          "sha256": "d7f82b4936bcb07de63d06f198f25fc10d8a3ef9675c1c19adda7e5a5a25dea1",
+          "error_body": null,
+          "label": "relative_json"
+        }
+      ],
+      "ordinary_fetches": [
+        {
+          "endpoint": "data.json",
+          "input_url": "./data.json",
+          "page_location": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "response_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/data.json",
+          "http_status": 200,
+          "headers": {
+            "cache-control": "no-store, no-transform",
+            "cf-cache-status": "DYNAMIC",
+            "cf-ray": "a6692585fbba3a69-LAX",
+            "content-length": "4076",
+            "content-type": "application/json; charset=utf-8",
+            "date": "Tue, 08 Dec 2026 04:49:58 GMT",
+            "server": "cloudflare",
+            "x-compression-fixture": "data.json",
+            "x-firefox-spdy": "h2",
+            "x-robots-tag": "none, none"
+          },
+          "stream_complete": true,
+          "bytes": 4076,
+          "sha256": "d7f82b4936bcb07de63d06f198f25fc10d8a3ef9675c1c19adda7e5a5a25dea1",
+          "error_body": null,
+          "expected": {
+            "encodedLength": 4076,
+            "encodedSha256": "d7f82b4936bcb07de63d06f198f25fc10d8a3ef9675c1c19adda7e5a5a25dea1",
+            "decodedLength": 4076,
+            "decodedSha256": "d7f82b4936bcb07de63d06f198f25fc10d8a3ef9675c1c19adda7e5a5a25dea1"
+          },
+          "integrity": "PASS"
+        },
+        {
+          "endpoint": "data.json.gzip",
+          "input_url": "./data.json.gzip",
+          "page_location": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "response_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/data.json.gzip",
+          "http_status": 200,
+          "headers": {
+            "cache-control": "no-store, no-transform",
+            "cf-cache-status": "DYNAMIC",
+            "cf-ray": "a66925865d0e3a69-LAX",
+            "content-encoding": "gzip",
+            "content-length": "1930",
+            "content-type": "application/json; charset=utf-8",
+            "date": "Tue, 08 Dec 2026 04:49:58 GMT",
+            "server": "cloudflare",
+            "vary": "accept-encoding",
+            "x-compression-fixture": "data.json.gzip",
+            "x-firefox-spdy": "h2",
+            "x-robots-tag": "none, none"
+          },
+          "stream_complete": true,
+          "bytes": 4076,
+          "sha256": "d7f82b4936bcb07de63d06f198f25fc10d8a3ef9675c1c19adda7e5a5a25dea1",
+          "error_body": null,
+          "expected": {
+            "encodedLength": 1930,
+            "encodedSha256": "958ef0d5a37f647e20cf9dbd5dabb57d11954145ddab356ea06a17e3a07f8909",
+            "decodedLength": 4076,
+            "decodedSha256": "d7f82b4936bcb07de63d06f198f25fc10d8a3ef9675c1c19adda7e5a5a25dea1"
+          },
+          "integrity": "PASS"
+        },
+        {
+          "endpoint": "data.json.br",
+          "input_url": "./data.json.br",
+          "page_location": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "response_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/data.json.br",
+          "http_status": 200,
+          "headers": {
+            "cache-control": "no-store, no-transform",
+            "cf-cache-status": "DYNAMIC",
+            "cf-ray": "a6692586be733a69-LAX",
+            "content-type": "application/json; charset=utf-8",
+            "date": "Tue, 08 Dec 2026 04:49:58 GMT",
+            "server": "cloudflare",
+            "vary": "accept-encoding",
+            "x-compression-fixture": "data.json.br",
+            "x-firefox-spdy": "h2",
+            "x-robots-tag": "none, none"
+          },
+          "stream_complete": true,
+          "bytes": 4076,
+          "sha256": "d7f82b4936bcb07de63d06f198f25fc10d8a3ef9675c1c19adda7e5a5a25dea1",
+          "error_body": null,
+          "expected": {
+            "encodedLength": 1451,
+            "encodedSha256": "88ca6bd24fc75de5f6c7ae4668f57f4078a7b5ddc518a9be0783fc1bdb2a75de",
+            "decodedLength": 4076,
+            "decodedSha256": "d7f82b4936bcb07de63d06f198f25fc10d8a3ef9675c1c19adda7e5a5a25dea1"
+          },
+          "integrity": "PASS"
+        },
+        {
+          "endpoint": "data.bin",
+          "input_url": "./data.bin",
+          "page_location": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "response_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/data.bin",
+          "http_status": 200,
+          "headers": {
+            "cache-control": "no-store, no-transform",
+            "cf-cache-status": "DYNAMIC",
+            "cf-ray": "a669258728233a69-LAX",
+            "content-length": "65536",
+            "content-type": "application/octet-stream",
+            "date": "Tue, 08 Dec 2026 04:49:58 GMT",
+            "server": "cloudflare",
+            "x-compression-fixture": "data.bin",
+            "x-firefox-spdy": "h2",
+            "x-robots-tag": "none, none"
+          },
+          "stream_complete": true,
+          "bytes": 65536,
+          "sha256": "7daca2095d0438260fa849183dfc67faa459fdf4936e1bc91eec6b281b27e4c2",
+          "error_body": null,
+          "expected": {
+            "encodedLength": 65536,
+            "encodedSha256": "7daca2095d0438260fa849183dfc67faa459fdf4936e1bc91eec6b281b27e4c2",
+            "decodedLength": 65536,
+            "decodedSha256": "7daca2095d0438260fa849183dfc67faa459fdf4936e1bc91eec6b281b27e4c2"
+          },
+          "integrity": "PASS"
+        },
+        {
+          "endpoint": "data.bin.gzip",
+          "input_url": "./data.bin.gzip",
+          "page_location": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "response_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/data.bin.gzip",
+          "http_status": 200,
+          "headers": {
+            "cache-control": "no-store, no-transform",
+            "cf-cache-status": "DYNAMIC",
+            "cf-ray": "a669258779503a69-LAX",
+            "content-encoding": "gzip",
+            "content-length": "597",
+            "content-type": "application/octet-stream",
+            "date": "Tue, 08 Dec 2026 04:49:58 GMT",
+            "server": "cloudflare",
+            "vary": "accept-encoding",
+            "x-compression-fixture": "data.bin.gzip",
+            "x-firefox-spdy": "h2",
+            "x-robots-tag": "none, none"
+          },
+          "stream_complete": true,
+          "bytes": 65536,
+          "sha256": "7daca2095d0438260fa849183dfc67faa459fdf4936e1bc91eec6b281b27e4c2",
+          "error_body": null,
+          "expected": {
+            "encodedLength": 597,
+            "encodedSha256": "b6ca4e8c7034a9c5c8c7564ac1bc44193063e7930f80f6c25b658667a7239736",
+            "decodedLength": 65536,
+            "decodedSha256": "7daca2095d0438260fa849183dfc67faa459fdf4936e1bc91eec6b281b27e4c2"
+          },
+          "integrity": "PASS"
+        },
+        {
+          "endpoint": "data.bin.br",
+          "input_url": "./data.bin.br",
+          "page_location": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "response_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/data.bin.br",
+          "http_status": 200,
+          "headers": {
+            "cache-control": "no-store, no-transform",
+            "cf-cache-status": "DYNAMIC",
+            "cf-ray": "a6692587ca903a69-LAX",
+            "content-type": "application/octet-stream",
+            "date": "Tue, 08 Dec 2026 04:49:59 GMT",
+            "server": "cloudflare",
+            "vary": "accept-encoding",
+            "x-compression-fixture": "data.bin.br",
+            "x-firefox-spdy": "h2",
+            "x-robots-tag": "none, none"
+          },
+          "stream_complete": true,
+          "bytes": 65536,
+          "sha256": "7daca2095d0438260fa849183dfc67faa459fdf4936e1bc91eec6b281b27e4c2",
+          "error_body": null,
+          "expected": {
+            "encodedLength": 217,
+            "encodedSha256": "189773353744039a18585c842b21fcfecb012d0274f77c1478d7fedf96b6aa9f",
+            "decodedLength": 65536,
+            "decodedSha256": "7daca2095d0438260fa849183dfc67faa459fdf4936e1bc91eec6b281b27e4c2"
+          },
+          "integrity": "PASS"
+        }
+      ],
+      "legacy_probe_classification": "DIRECT_DESTINATION_URL",
+      "status": "PASS",
+      "websockets": []
+    },
+    {
+      "browser": "firefox",
+      "deployment": "local",
+      "requests": [
+        {
+          "url": "http://127.0.0.1:8080/?url=https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fplain",
+          "type": "document"
+        },
+        {
+          "url": "http://127.0.0.1:8080/style.css",
+          "type": "stylesheet"
+        },
+        {
+          "url": "http://127.0.0.1:8080/scram/scramjet.js",
+          "type": "script"
+        },
+        {
+          "url": "http://127.0.0.1:8080/controller/controller.api.js",
+          "type": "script"
+        },
+        {
+          "url": "http://127.0.0.1:8080/scram/scramjet.wasm",
+          "type": "fetch"
+        },
+        {
+          "url": "http://127.0.0.1:8080/libcurl/index.mjs",
+          "type": "script"
+        },
+        {
+          "url": "http://127.0.0.1:8080/app.js",
+          "type": "script"
+        },
+        {
+          "url": "http://127.0.0.1:8080/navigation.js",
+          "type": "script"
+        },
+        {
+          "url": "http://127.0.0.1:8080/wisp/",
+          "type": "websocket"
+        },
+        {
+          "url": "http://127.0.0.1:8080/~/sj/1164ahf7/s2pty4sm/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fplain",
+          "type": "document"
+        },
+        {
+          "url": "http://127.0.0.1:8080/scram/scramjet.js",
+          "type": "script"
+        },
+        {
+          "url": "http://127.0.0.1:8080/controller/controller.inject.js",
+          "type": "script"
+        },
+        {
+          "url": "http://127.0.0.1:8080/scram/scramjet.wasm",
+          "type": "fetch"
+        },
+        {
+          "url": "http://127.0.0.1:8080/~/sj/1164ahf7/s2pty4sm/scramjet.wasm.js",
+          "type": "script"
+        },
+        {
+          "url": "http://127.0.0.1:8080/~/sj/1164ahf7/s2pty4sm/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Ffixture-fetch.js?%24io=https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com",
+          "type": "script"
+        },
+        {
+          "url": "http://127.0.0.1:8080/~/sj/1164ahf7/s2pty4sm/http%3A%2F%2F127.0.0.1%3A8080%2F~%2Fsj%2F1164ahf7%2Fs2pty4sm%2Fhttps%253A%252F%252Fpatrol-path-ward-adapted.trycloudflare.com%252F__scramjet_diagnostic_v2%252Fplain?%24mode=cors&%24io=https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com",
+          "type": "fetch"
+        },
+        {
+          "url": "http://127.0.0.1:8080/~/sj/1164ahf7/s2pty4sm/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fplain?%24mode=cors&%24io=https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com",
+          "type": "fetch"
+        },
+        {
+          "url": "http://127.0.0.1:8080/~/sj/1164ahf7/s2pty4sm/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fdata.json?%24mode=cors&%24io=https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com",
+          "type": "fetch"
+        },
+        {
+          "url": "http://127.0.0.1:8080/~/sj/1164ahf7/s2pty4sm/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fdata.json?%24mode=cors&%24io=https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com",
+          "type": "fetch"
+        },
+        {
+          "url": "http://127.0.0.1:8080/~/sj/1164ahf7/s2pty4sm/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fdata.json.gzip?%24mode=cors&%24io=https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com",
+          "type": "fetch"
+        },
+        {
+          "url": "http://127.0.0.1:8080/~/sj/1164ahf7/s2pty4sm/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fdata.json.br?%24mode=cors&%24io=https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com",
+          "type": "fetch"
+        },
+        {
+          "url": "http://127.0.0.1:8080/~/sj/1164ahf7/s2pty4sm/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fdata.bin?%24mode=cors&%24io=https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com",
+          "type": "fetch"
+        },
+        {
+          "url": "http://127.0.0.1:8080/~/sj/1164ahf7/s2pty4sm/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fdata.bin.gzip?%24mode=cors&%24io=https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com",
+          "type": "fetch"
+        },
+        {
+          "url": "http://127.0.0.1:8080/~/sj/1164ahf7/s2pty4sm/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fdata.bin.br?%24mode=cors&%24io=https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com",
+          "type": "fetch"
+        }
+      ],
+      "failures": [],
+      "console_errors": [
+        "Error in controller request handler: Error",
+        "Error"
+      ],
+      "destination_navigation": {
+        "url": "http://127.0.0.1:8080/~/sj/1164ahf7/s2pty4sm/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fplain",
+        "readyState": "complete",
+        "body_length": 65569,
+        "navigation": {
+          "name": "http://127.0.0.1:8080/~/sj/1164ahf7/s2pty4sm/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fplain",
+          "entryType": "navigation",
+          "startTime": 0,
+          "duration": 662.38,
+          "initiatorType": "navigation",
+          "nextHopProtocol": "",
+          "workerStart": 0,
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 461.74,
+          "domainLookupStart": 461.74,
+          "domainLookupEnd": 461.74,
+          "connectStart": 461.74,
+          "connectEnd": 461.74,
+          "secureConnectionStart": 0,
+          "requestStart": 461.74,
+          "responseStart": 461.74,
+          "responseEnd": 461.74,
+          "transferSize": 0,
+          "encodedBodySize": 0,
+          "decodedBodySize": 0,
+          "responseStatus": 200,
+          "contentType": "text/html",
+          "serverTiming": [],
+          "unloadEventStart": 0,
+          "unloadEventEnd": 0,
+          "domInteractive": 646.72,
+          "domContentLoadedEventStart": 661.42,
+          "domContentLoadedEventEnd": 661.68,
+          "domComplete": 661.78,
+          "loadEventStart": 661.78,
+          "loadEventEnd": 662.38,
+          "type": "navigate",
+          "redirectCount": 0
+        }
+      },
+      "navigation_complete": true,
+      "injected_fetches": [
+        {
+          "input_url": "http://127.0.0.1:8080/~/sj/1164ahf7/s2pty4sm/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fplain",
+          "page_location": "http://127.0.0.1:8080/~/sj/1164ahf7/s2pty4sm/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fplain",
+          "document_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "response_url": "http://127.0.0.1:8080/~/sj/1164ahf7/s2pty4sm/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fplain",
+          "http_status": 500,
+          "headers": {
+            "content-type": "text/plain;charset=UTF-8"
+          },
+          "stream_complete": true,
+          "bytes": 149,
+          "sha256": "269788a1c5c3aca5c37d74b37e8606eb8824f47e7c89c5a9a0007694f293b279",
+          "error_body": "Internal Service Worker Error: Error: attempted to fetch from same origin - this means the site has obtained a reference to the real origin, aborting",
+          "label": "old_location_href"
+        },
+        {
+          "input_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "page_location": "http://127.0.0.1:8080/~/sj/1164ahf7/s2pty4sm/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fplain",
+          "document_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "response_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "http_status": 200,
+          "headers": {
+            "cache-control": "no-store, no-transform",
+            "cf-cache-status": "DYNAMIC",
+            "cf-ray": "a6692599fd683a69-LAX",
+            "content-length": "65753",
+            "content-type": "text/html; charset=utf-8",
+            "date": "Tue, 08 Dec 2026 04:50:01 GMT",
+            "server": "cloudflare",
+            "x-compression-fixture": "plain",
+            "x-robots-tag": "none"
+          },
+          "stream_complete": true,
+          "bytes": 65753,
+          "sha256": "cd8599776507e75a99a01682ecdee12d490d3e77c981f79a455ccb82ef52416b",
+          "error_body": null,
+          "label": "explicit_destination"
+        },
+        {
+          "input_url": "./data.json",
+          "page_location": "http://127.0.0.1:8080/~/sj/1164ahf7/s2pty4sm/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fplain",
+          "document_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "response_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/data.json",
+          "http_status": 200,
+          "headers": {
+            "cache-control": "no-store, no-transform",
+            "cf-cache-status": "DYNAMIC",
+            "cf-ray": "a669259aaf7a3a69-LAX",
+            "content-length": "4076",
+            "content-type": "application/json; charset=utf-8",
+            "date": "Tue, 08 Dec 2026 04:50:02 GMT",
+            "server": "cloudflare",
+            "x-compression-fixture": "data.json",
+            "x-robots-tag": "none"
+          },
+          "stream_complete": true,
+          "bytes": 4076,
+          "sha256": "d7f82b4936bcb07de63d06f198f25fc10d8a3ef9675c1c19adda7e5a5a25dea1",
+          "error_body": null,
+          "label": "relative_json"
+        }
+      ],
+      "ordinary_fetches": [
+        {
+          "endpoint": "data.json",
+          "input_url": "./data.json",
+          "page_location": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "response_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/data.json",
+          "http_status": 200,
+          "headers": {
+            "cache-control": "no-store, no-transform",
+            "cf-cache-status": "DYNAMIC",
+            "cf-ray": "a669259b39a23a69-LAX",
+            "content-length": "4076",
+            "content-type": "application/json; charset=utf-8",
+            "date": "Tue, 08 Dec 2026 04:50:02 GMT",
+            "server": "cloudflare",
+            "x-compression-fixture": "data.json",
+            "x-robots-tag": "none"
+          },
+          "stream_complete": true,
+          "bytes": 4076,
+          "sha256": "d7f82b4936bcb07de63d06f198f25fc10d8a3ef9675c1c19adda7e5a5a25dea1",
+          "error_body": null,
+          "expected": {
+            "encodedLength": 4076,
+            "encodedSha256": "d7f82b4936bcb07de63d06f198f25fc10d8a3ef9675c1c19adda7e5a5a25dea1",
+            "decodedLength": 4076,
+            "decodedSha256": "d7f82b4936bcb07de63d06f198f25fc10d8a3ef9675c1c19adda7e5a5a25dea1"
+          },
+          "integrity": "PASS"
+        },
+        {
+          "endpoint": "data.json.gzip",
+          "input_url": "./data.json.gzip",
+          "page_location": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "response_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/data.json.gzip",
+          "http_status": 200,
+          "headers": {
+            "cache-control": "no-store, no-transform",
+            "cf-cache-status": "DYNAMIC",
+            "cf-ray": "a669259bbaf23a69-LAX",
+            "content-encoding": "gzip",
+            "content-length": "1930",
+            "content-type": "application/json; charset=utf-8",
+            "date": "Tue, 08 Dec 2026 04:50:02 GMT",
+            "server": "cloudflare",
+            "vary": "accept-encoding",
+            "x-compression-fixture": "data.json.gzip",
+            "x-robots-tag": "none"
+          },
+          "stream_complete": true,
+          "bytes": 4076,
+          "sha256": "d7f82b4936bcb07de63d06f198f25fc10d8a3ef9675c1c19adda7e5a5a25dea1",
+          "error_body": null,
+          "expected": {
+            "encodedLength": 1930,
+            "encodedSha256": "958ef0d5a37f647e20cf9dbd5dabb57d11954145ddab356ea06a17e3a07f8909",
+            "decodedLength": 4076,
+            "decodedSha256": "d7f82b4936bcb07de63d06f198f25fc10d8a3ef9675c1c19adda7e5a5a25dea1"
+          },
+          "integrity": "PASS"
+        },
+        {
+          "endpoint": "data.json.br",
+          "input_url": "./data.json.br",
+          "page_location": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "response_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/data.json.br",
+          "http_status": 200,
+          "headers": {
+            "cache-control": "no-store, no-transform",
+            "cf-cache-status": "DYNAMIC",
+            "cf-ray": "a669259c5cf33a69-LAX",
+            "content-type": "application/json; charset=utf-8",
+            "date": "Tue, 08 Dec 2026 04:50:02 GMT",
+            "server": "cloudflare",
+            "vary": "accept-encoding",
+            "x-compression-fixture": "data.json.br",
+            "x-robots-tag": "none"
+          },
+          "stream_complete": true,
+          "bytes": 4076,
+          "sha256": "d7f82b4936bcb07de63d06f198f25fc10d8a3ef9675c1c19adda7e5a5a25dea1",
+          "error_body": null,
+          "expected": {
+            "encodedLength": 1451,
+            "encodedSha256": "88ca6bd24fc75de5f6c7ae4668f57f4078a7b5ddc518a9be0783fc1bdb2a75de",
+            "decodedLength": 4076,
+            "decodedSha256": "d7f82b4936bcb07de63d06f198f25fc10d8a3ef9675c1c19adda7e5a5a25dea1"
+          },
+          "integrity": "PASS"
+        },
+        {
+          "endpoint": "data.bin",
+          "input_url": "./data.bin",
+          "page_location": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "response_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/data.bin",
+          "http_status": 200,
+          "headers": {
+            "cache-control": "no-store, no-transform",
+            "cf-cache-status": "DYNAMIC",
+            "cf-ray": "a669259ceeb03a69-LAX",
+            "content-length": "65536",
+            "content-type": "application/octet-stream",
+            "date": "Tue, 08 Dec 2026 04:50:02 GMT",
+            "server": "cloudflare",
+            "x-compression-fixture": "data.bin",
+            "x-robots-tag": "none"
+          },
+          "stream_complete": true,
+          "bytes": 65536,
+          "sha256": "7daca2095d0438260fa849183dfc67faa459fdf4936e1bc91eec6b281b27e4c2",
+          "error_body": null,
+          "expected": {
+            "encodedLength": 65536,
+            "encodedSha256": "7daca2095d0438260fa849183dfc67faa459fdf4936e1bc91eec6b281b27e4c2",
+            "decodedLength": 65536,
+            "decodedSha256": "7daca2095d0438260fa849183dfc67faa459fdf4936e1bc91eec6b281b27e4c2"
+          },
+          "integrity": "PASS"
+        },
+        {
+          "endpoint": "data.bin.gzip",
+          "input_url": "./data.bin.gzip",
+          "page_location": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "response_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/data.bin.gzip",
+          "http_status": 200,
+          "headers": {
+            "cache-control": "no-store, no-transform",
+            "cf-cache-status": "DYNAMIC",
+            "cf-ray": "a669259d78823a69-LAX",
+            "content-encoding": "gzip",
+            "content-length": "597",
+            "content-type": "application/octet-stream",
+            "date": "Tue, 08 Dec 2026 04:50:02 GMT",
+            "server": "cloudflare",
+            "vary": "accept-encoding",
+            "x-compression-fixture": "data.bin.gzip",
+            "x-robots-tag": "none"
+          },
+          "stream_complete": true,
+          "bytes": 65536,
+          "sha256": "7daca2095d0438260fa849183dfc67faa459fdf4936e1bc91eec6b281b27e4c2",
+          "error_body": null,
+          "expected": {
+            "encodedLength": 597,
+            "encodedSha256": "b6ca4e8c7034a9c5c8c7564ac1bc44193063e7930f80f6c25b658667a7239736",
+            "decodedLength": 65536,
+            "decodedSha256": "7daca2095d0438260fa849183dfc67faa459fdf4936e1bc91eec6b281b27e4c2"
+          },
+          "integrity": "PASS"
+        },
+        {
+          "endpoint": "data.bin.br",
+          "input_url": "./data.bin.br",
+          "page_location": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "response_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/data.bin.br",
+          "http_status": 200,
+          "headers": {
+            "cache-control": "no-store, no-transform",
+            "cf-cache-status": "DYNAMIC",
+            "cf-ray": "a669259dfa293a69-LAX",
+            "content-type": "application/octet-stream",
+            "date": "Tue, 08 Dec 2026 04:50:02 GMT",
+            "server": "cloudflare",
+            "vary": "accept-encoding",
+            "x-compression-fixture": "data.bin.br",
+            "x-robots-tag": "none"
+          },
+          "stream_complete": true,
+          "bytes": 65536,
+          "sha256": "7daca2095d0438260fa849183dfc67faa459fdf4936e1bc91eec6b281b27e4c2",
+          "error_body": null,
+          "expected": {
+            "encodedLength": 217,
+            "encodedSha256": "189773353744039a18585c842b21fcfecb012d0274f77c1478d7fedf96b6aa9f",
+            "decodedLength": 65536,
+            "decodedSha256": "7daca2095d0438260fa849183dfc67faa459fdf4936e1bc91eec6b281b27e4c2"
+          },
+          "integrity": "PASS"
+        }
+      ],
+      "legacy_probe_classification": "INVALID_INJECTED_PROXY_ORIGIN_URL",
+      "status": "PASS",
+      "websockets": [
+        {
+          "url": "ws://127.0.0.1:8080/wisp/",
+          "created_ms": 765,
+          "frames_sent": 25,
+          "frames_received": 49,
+          "bytes_sent": 2559,
+          "bytes_received": 284861,
+          "closed": false,
+          "last_frame_ms": 2250
+        }
+      ]
+    },
+    {
+      "browser": "firefox",
+      "deployment": "production",
+      "requests": [
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/?url=https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fplain",
+          "type": "document"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/style.css",
+          "type": "stylesheet"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/scram/scramjet.js",
+          "type": "script"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/controller/controller.api.js",
+          "type": "script"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/scram/scramjet.wasm",
+          "type": "fetch"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/libcurl/index.mjs",
+          "type": "script"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/app.js",
+          "type": "script"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/navigation.js",
+          "type": "script"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/wisp/",
+          "type": "websocket"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/~/sj/ezvk2x9m/nw8mwi8q/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fplain",
+          "type": "document"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/scram/scramjet.js",
+          "type": "script"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/controller/controller.inject.js",
+          "type": "script"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/scram/scramjet.wasm",
+          "type": "fetch"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/~/sj/ezvk2x9m/nw8mwi8q/scramjet.wasm.js",
+          "type": "script"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/~/sj/ezvk2x9m/nw8mwi8q/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Ffixture-fetch.js?%24io=https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com",
+          "type": "script"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/~/sj/ezvk2x9m/nw8mwi8q/https%3A%2F%2Fscramjet-v2-a21w.onrender.com%2F~%2Fsj%2Fezvk2x9m%2Fnw8mwi8q%2Fhttps%253A%252F%252Fpatrol-path-ward-adapted.trycloudflare.com%252F__scramjet_diagnostic_v2%252Fplain?%24mode=cors&%24io=https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com",
+          "type": "fetch"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/~/sj/ezvk2x9m/nw8mwi8q/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fplain?%24mode=cors&%24io=https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com",
+          "type": "fetch"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/~/sj/ezvk2x9m/nw8mwi8q/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fdata.json?%24mode=cors&%24io=https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com",
+          "type": "fetch"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/~/sj/ezvk2x9m/nw8mwi8q/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fdata.json?%24mode=cors&%24io=https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com",
+          "type": "fetch"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/~/sj/ezvk2x9m/nw8mwi8q/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fdata.json.gzip?%24mode=cors&%24io=https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com",
+          "type": "fetch"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/~/sj/ezvk2x9m/nw8mwi8q/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fdata.json.br?%24mode=cors&%24io=https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com",
+          "type": "fetch"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/~/sj/ezvk2x9m/nw8mwi8q/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fdata.bin?%24mode=cors&%24io=https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com",
+          "type": "fetch"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/~/sj/ezvk2x9m/nw8mwi8q/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fdata.bin.gzip?%24mode=cors&%24io=https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com",
+          "type": "fetch"
+        },
+        {
+          "url": "https://scramjet-v2-a21w.onrender.com/~/sj/ezvk2x9m/nw8mwi8q/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fdata.bin.br?%24mode=cors&%24io=https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com",
+          "type": "fetch"
+        }
+      ],
+      "failures": [],
+      "console_errors": [
+        "Error in controller request handler: Error",
+        "Error"
+      ],
+      "destination_navigation": {
+        "url": "https://scramjet-v2-a21w.onrender.com/~/sj/ezvk2x9m/nw8mwi8q/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fplain",
+        "readyState": "complete",
+        "body_length": 65569,
+        "navigation": {
+          "name": "https://scramjet-v2-a21w.onrender.com/~/sj/ezvk2x9m/nw8mwi8q/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fplain",
+          "entryType": "navigation",
+          "startTime": 0,
+          "duration": 1107.52,
+          "initiatorType": "navigation",
+          "nextHopProtocol": "",
+          "workerStart": 0,
+          "redirectStart": 0,
+          "redirectEnd": 0,
+          "fetchStart": 849.6,
+          "domainLookupStart": 849.6,
+          "domainLookupEnd": 849.6,
+          "connectStart": 849.6,
+          "connectEnd": 849.6,
+          "secureConnectionStart": 849.6,
+          "requestStart": 849.6,
+          "responseStart": 849.6,
+          "responseEnd": 849.6,
+          "transferSize": 0,
+          "encodedBodySize": 0,
+          "decodedBodySize": 0,
+          "responseStatus": 200,
+          "contentType": "text/html",
+          "serverTiming": [],
+          "unloadEventStart": 0,
+          "unloadEventEnd": 0,
+          "domInteractive": 1094.34,
+          "domContentLoadedEventStart": 1106.56,
+          "domContentLoadedEventEnd": 1106.92,
+          "domComplete": 1107,
+          "loadEventStart": 1107,
+          "loadEventEnd": 1107.52,
+          "type": "navigate",
+          "redirectCount": 0
+        }
+      },
+      "navigation_complete": true,
+      "injected_fetches": [
+        {
+          "input_url": "https://scramjet-v2-a21w.onrender.com/~/sj/ezvk2x9m/nw8mwi8q/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fplain",
+          "page_location": "https://scramjet-v2-a21w.onrender.com/~/sj/ezvk2x9m/nw8mwi8q/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fplain",
+          "document_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "response_url": "https://scramjet-v2-a21w.onrender.com/~/sj/ezvk2x9m/nw8mwi8q/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fplain",
+          "http_status": 500,
+          "headers": {
+            "content-type": "text/plain;charset=UTF-8"
+          },
+          "stream_complete": true,
+          "bytes": 149,
+          "sha256": "269788a1c5c3aca5c37d74b37e8606eb8824f47e7c89c5a9a0007694f293b279",
+          "error_body": "Internal Service Worker Error: Error: attempted to fetch from same origin - this means the site has obtained a reference to the real origin, aborting",
+          "label": "old_location_href"
+        },
+        {
+          "input_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "page_location": "https://scramjet-v2-a21w.onrender.com/~/sj/ezvk2x9m/nw8mwi8q/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fplain",
+          "document_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "response_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "http_status": 200,
+          "headers": {
+            "cache-control": "no-store, no-transform",
+            "cf-cache-status": "DYNAMIC",
+            "cf-ray": "a66925b56ed05135-PDX",
+            "content-length": "65753",
+            "content-type": "text/html; charset=utf-8",
+            "date": "Tue, 08 Dec 2026 04:50:06 GMT",
+            "server": "cloudflare",
+            "x-compression-fixture": "plain",
+            "x-robots-tag": "none"
+          },
+          "stream_complete": true,
+          "bytes": 65753,
+          "sha256": "cd8599776507e75a99a01682ecdee12d490d3e77c981f79a455ccb82ef52416b",
+          "error_body": null,
+          "label": "explicit_destination"
+        },
+        {
+          "input_url": "./data.json",
+          "page_location": "https://scramjet-v2-a21w.onrender.com/~/sj/ezvk2x9m/nw8mwi8q/https%3A%2F%2Fpatrol-path-ward-adapted.trycloudflare.com%2F__scramjet_diagnostic_v2%2Fplain",
+          "document_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "response_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/data.json",
+          "http_status": 200,
+          "headers": {
+            "cache-control": "no-store, no-transform",
+            "cf-cache-status": "DYNAMIC",
+            "cf-ray": "a66925b76c295135-PDX",
+            "content-length": "4076",
+            "content-type": "application/json; charset=utf-8",
+            "date": "Tue, 08 Dec 2026 04:50:06 GMT",
+            "server": "cloudflare",
+            "x-compression-fixture": "data.json",
+            "x-robots-tag": "none"
+          },
+          "stream_complete": true,
+          "bytes": 4076,
+          "sha256": "d7f82b4936bcb07de63d06f198f25fc10d8a3ef9675c1c19adda7e5a5a25dea1",
+          "error_body": null,
+          "label": "relative_json"
+        }
+      ],
+      "ordinary_fetches": [
+        {
+          "endpoint": "data.json",
+          "input_url": "./data.json",
+          "page_location": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "response_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/data.json",
+          "http_status": 200,
+          "headers": {
+            "cache-control": "no-store, no-transform",
+            "cf-cache-status": "DYNAMIC",
+            "cf-ray": "a66925b87eff5135-PDX",
+            "content-length": "4076",
+            "content-type": "application/json; charset=utf-8",
+            "date": "Tue, 08 Dec 2026 04:50:06 GMT",
+            "server": "cloudflare",
+            "x-compression-fixture": "data.json",
+            "x-robots-tag": "none"
+          },
+          "stream_complete": true,
+          "bytes": 4076,
+          "sha256": "d7f82b4936bcb07de63d06f198f25fc10d8a3ef9675c1c19adda7e5a5a25dea1",
+          "error_body": null,
+          "expected": {
+            "encodedLength": 4076,
+            "encodedSha256": "d7f82b4936bcb07de63d06f198f25fc10d8a3ef9675c1c19adda7e5a5a25dea1",
+            "decodedLength": 4076,
+            "decodedSha256": "d7f82b4936bcb07de63d06f198f25fc10d8a3ef9675c1c19adda7e5a5a25dea1"
+          },
+          "integrity": "PASS"
+        },
+        {
+          "endpoint": "data.json.gzip",
+          "input_url": "./data.json.gzip",
+          "page_location": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "response_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/data.json.gzip",
+          "http_status": 200,
+          "headers": {
+            "cache-control": "no-store, no-transform",
+            "cf-cache-status": "DYNAMIC",
+            "cf-ray": "a66925b97a175135-PDX",
+            "content-encoding": "gzip",
+            "content-length": "1930",
+            "content-type": "application/json; charset=utf-8",
+            "date": "Tue, 08 Dec 2026 04:50:07 GMT",
+            "server": "cloudflare",
+            "vary": "accept-encoding",
+            "x-compression-fixture": "data.json.gzip",
+            "x-robots-tag": "none"
+          },
+          "stream_complete": true,
+          "bytes": 4076,
+          "sha256": "d7f82b4936bcb07de63d06f198f25fc10d8a3ef9675c1c19adda7e5a5a25dea1",
+          "error_body": null,
+          "expected": {
+            "encodedLength": 1930,
+            "encodedSha256": "958ef0d5a37f647e20cf9dbd5dabb57d11954145ddab356ea06a17e3a07f8909",
+            "decodedLength": 4076,
+            "decodedSha256": "d7f82b4936bcb07de63d06f198f25fc10d8a3ef9675c1c19adda7e5a5a25dea1"
+          },
+          "integrity": "PASS"
+        },
+        {
+          "endpoint": "data.json.br",
+          "input_url": "./data.json.br",
+          "page_location": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "response_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/data.json.br",
+          "http_status": 200,
+          "headers": {
+            "cache-control": "no-store, no-transform",
+            "cf-cache-status": "DYNAMIC",
+            "cf-ray": "a66925ba7cb15135-PDX",
+            "content-type": "application/json; charset=utf-8",
+            "date": "Tue, 08 Dec 2026 04:50:07 GMT",
+            "server": "cloudflare",
+            "vary": "accept-encoding",
+            "x-compression-fixture": "data.json.br",
+            "x-robots-tag": "none"
+          },
+          "stream_complete": true,
+          "bytes": 4076,
+          "sha256": "d7f82b4936bcb07de63d06f198f25fc10d8a3ef9675c1c19adda7e5a5a25dea1",
+          "error_body": null,
+          "expected": {
+            "encodedLength": 1451,
+            "encodedSha256": "88ca6bd24fc75de5f6c7ae4668f57f4078a7b5ddc518a9be0783fc1bdb2a75de",
+            "decodedLength": 4076,
+            "decodedSha256": "d7f82b4936bcb07de63d06f198f25fc10d8a3ef9675c1c19adda7e5a5a25dea1"
+          },
+          "integrity": "PASS"
+        },
+        {
+          "endpoint": "data.bin",
+          "input_url": "./data.bin",
+          "page_location": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "response_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/data.bin",
+          "http_status": 200,
+          "headers": {
+            "cache-control": "no-store, no-transform",
+            "cf-cache-status": "DYNAMIC",
+            "cf-ray": "a66925bb7f585135-PDX",
+            "content-length": "65536",
+            "content-type": "application/octet-stream",
+            "date": "Tue, 08 Dec 2026 04:50:07 GMT",
+            "server": "cloudflare",
+            "x-compression-fixture": "data.bin",
+            "x-robots-tag": "none"
+          },
+          "stream_complete": true,
+          "bytes": 65536,
+          "sha256": "7daca2095d0438260fa849183dfc67faa459fdf4936e1bc91eec6b281b27e4c2",
+          "error_body": null,
+          "expected": {
+            "encodedLength": 65536,
+            "encodedSha256": "7daca2095d0438260fa849183dfc67faa459fdf4936e1bc91eec6b281b27e4c2",
+            "decodedLength": 65536,
+            "decodedSha256": "7daca2095d0438260fa849183dfc67faa459fdf4936e1bc91eec6b281b27e4c2"
+          },
+          "integrity": "PASS"
+        },
+        {
+          "endpoint": "data.bin.gzip",
+          "input_url": "./data.bin.gzip",
+          "page_location": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "response_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/data.bin.gzip",
+          "http_status": 200,
+          "headers": {
+            "cache-control": "no-store, no-transform",
+            "cf-cache-status": "DYNAMIC",
+            "cf-ray": "a66925bcaae75135-PDX",
+            "content-encoding": "gzip",
+            "content-length": "597",
+            "content-type": "application/octet-stream",
+            "date": "Tue, 08 Dec 2026 04:50:07 GMT",
+            "server": "cloudflare",
+            "vary": "accept-encoding",
+            "x-compression-fixture": "data.bin.gzip",
+            "x-robots-tag": "none"
+          },
+          "stream_complete": true,
+          "bytes": 65536,
+          "sha256": "7daca2095d0438260fa849183dfc67faa459fdf4936e1bc91eec6b281b27e4c2",
+          "error_body": null,
+          "expected": {
+            "encodedLength": 597,
+            "encodedSha256": "b6ca4e8c7034a9c5c8c7564ac1bc44193063e7930f80f6c25b658667a7239736",
+            "decodedLength": 65536,
+            "decodedSha256": "7daca2095d0438260fa849183dfc67faa459fdf4936e1bc91eec6b281b27e4c2"
+          },
+          "integrity": "PASS"
+        },
+        {
+          "endpoint": "data.bin.br",
+          "input_url": "./data.bin.br",
+          "page_location": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/plain",
+          "response_url": "https://patrol-path-ward-adapted.trycloudflare.com/__scramjet_diagnostic_v2/data.bin.br",
+          "http_status": 200,
+          "headers": {
+            "cache-control": "no-store, no-transform",
+            "cf-cache-status": "DYNAMIC",
+            "cf-ray": "a66925bd8d4d5135-PDX",
+            "content-type": "application/octet-stream",
+            "date": "Tue, 08 Dec 2026 04:50:07 GMT",
+            "server": "cloudflare",
+            "vary": "accept-encoding",
+            "x-compression-fixture": "data.bin.br",
+            "x-robots-tag": "none"
+          },
+          "stream_complete": true,
+          "bytes": 65536,
+          "sha256": "7daca2095d0438260fa849183dfc67faa459fdf4936e1bc91eec6b281b27e4c2",
+          "error_body": null,
+          "expected": {
+            "encodedLength": 217,
+            "encodedSha256": "189773353744039a18585c842b21fcfecb012d0274f77c1478d7fedf96b6aa9f",
+            "decodedLength": 65536,
+            "decodedSha256": "7daca2095d0438260fa849183dfc67faa459fdf4936e1bc91eec6b281b27e4c2"
+          },
+          "integrity": "PASS"
+        }
+      ],
+      "legacy_probe_classification": "INVALID_INJECTED_PROXY_ORIGIN_URL",
+      "status": "PASS",
+      "websockets": [
+        {
+          "url": "wss://scramjet-v2-a21w.onrender.com/wisp/",
+          "created_ms": 1203,
+          "frames_sent": 25,
+          "frames_received": 52,
+          "bytes_sent": 2559,
+          "bytes_received": 284850,
+          "closed": false,
+          "last_frame_ms": 3907
+        }
+      ]
+    }
+  ]
+}

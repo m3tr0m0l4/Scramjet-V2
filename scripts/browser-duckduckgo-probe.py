@@ -4,6 +4,8 @@ import sys
 from pathlib import Path
 from urllib.parse import quote
 from playwright.sync_api import sync_playwright, TimeoutError as PlaywrightTimeout
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from browser_diagnostics import launch_browser, wait_destination
 
 QUERY = "aerospace engineering"
 DESTINATIONS = {
@@ -16,12 +18,6 @@ OUT = Path("diagnostics/browser-duckduckgo.json")
 
 def clipped(value, size=1600):
     return str(value)[:size]
-
-def launch_browser(pw, browser_type):
-    if browser_type == 'firefox':
-        return pw.firefox.launch(env={'MOZ_DISABLE_CONTENT_SANDBOX': '1', 'MOZ_DISABLE_RDD_SANDBOX': '1', 'MOZ_DISABLE_GMP_SANDBOX': '1'})
-    return pw.chromium.launch()
-
 
 def run(browser, browser_type, label, base, kind, target):
     result = {"browser": browser_type, "deployment": label, "engine": kind, "target": target}
@@ -65,11 +61,7 @@ def run(browser, browser_type, label, base, kind, target):
                 page.locator("#go").wait_for(state="visible", timeout=30000)
                 page.locator("#go").wait_for(state="attached", timeout=30000)
                 page.wait_for_function("() => document.querySelector('#go') && !document.querySelector('#go').disabled", timeout=30000)
-                iframe = page.locator("#proxy-frame")
-                iframe.wait_for(state="visible", timeout=30000)
-                frame = iframe.element_handle().content_frame()
-                frame.locator("body").wait_for(timeout=25000)
-                frame.wait_for_function("() => document.readyState === 'complete' && performance.getEntriesByType('navigation').length > 0", timeout=30000)
+                frame, result['destination_navigation'] = wait_destination(page, target)
                 result["frame_url"] = page.locator("#proxy-frame").get_attribute("src")
                 result["frame_text"] = clipped(frame.locator("body").inner_text(timeout=5000))
                 result["result_count"] = frame.locator("a[data-testid='result-title-a'], a.result__a, article h2 a").count()
