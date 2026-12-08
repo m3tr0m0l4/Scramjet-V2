@@ -17,10 +17,14 @@ OUT = Path("diagnostics/browser-duckduckgo.json")
 def clipped(value, size=1600):
     return str(value)[:size]
 
+def launch_browser(pw, browser_type):
+    if browser_type == 'firefox':
+        return pw.firefox.launch(env={'MOZ_DISABLE_CONTENT_SANDBOX': '1', 'MOZ_DISABLE_RDD_SANDBOX': '1', 'MOZ_DISABLE_GMP_SANDBOX': '1'})
+    return pw.chromium.launch()
 
-def run(pw, browser_type, label, base, kind, target):
+
+def run(browser, browser_type, label, base, kind, target):
     result = {"browser": browser_type, "deployment": label, "engine": kind, "target": target}
-    browser = getattr(pw, browser_type).launch()
     context = browser.new_context()
     requests, responses, failures, errors, console = [], [], [], [], []
     workers, websockets = [], []
@@ -51,6 +55,7 @@ def run(pw, browser_type, label, base, kind, target):
         if base is None:
             body = page.locator("body")
             body.wait_for(state="visible", timeout=10000)
+            page.wait_for_function("() => document.readyState === 'complete'", timeout=30000)
             result["frame_text"] = clipped(body.inner_text(timeout=5000))
             result["result_count"] = page.locator("a[data-testid='result-title-a'], a.result__a, article h2 a").count()
             result["navigation_complete"] = True
@@ -60,9 +65,11 @@ def run(pw, browser_type, label, base, kind, target):
                 page.locator("#go").wait_for(state="visible", timeout=30000)
                 page.locator("#go").wait_for(state="attached", timeout=30000)
                 page.wait_for_function("() => document.querySelector('#go') && !document.querySelector('#go').disabled", timeout=30000)
-                page.locator("#proxy-frame").wait_for(state="visible", timeout=30000)
-                page.locator("#proxy-frame").content_frame.locator("body").wait_for(timeout=25000)
-                frame = page.locator("#proxy-frame").content_frame
+                iframe = page.locator("#proxy-frame")
+                iframe.wait_for(state="visible", timeout=30000)
+                frame = iframe.element_handle().content_frame()
+                frame.locator("body").wait_for(timeout=25000)
+                frame.wait_for_function("() => document.readyState === 'complete' && performance.getEntriesByType('navigation').length > 0", timeout=30000)
                 result["frame_url"] = page.locator("#proxy-frame").get_attribute("src")
                 result["frame_text"] = clipped(frame.locator("body").inner_text(timeout=5000))
                 result["result_count"] = frame.locator("a[data-testid='result-title-a'], a.result__a, article h2 a").count()
@@ -80,14 +87,14 @@ def run(pw, browser_type, label, base, kind, target):
                         result["frame_text"] = ""
         result["service_workers"] = list(dict.fromkeys(workers + [worker.url for worker in context.service_workers]))
         result["frame_count"] = len(page.frames)
-        result["status_text"] = page.locator("#status").inner_text()
-        result["load_time"] = page.locator("#load-time").inner_text()
+        if base is not None:
+            result["status_text"] = page.locator("#status").inner_text()
+            result["load_time"] = page.locator("#load-time").inner_text()
     except Exception as exc:
         result["status"] = "NAVIGATION_ERROR"
         result["error"] = clipped(exc)
     result.update({"requests": requests[:250], "responses": responses[:250], "request_failures": failures[:100], "page_errors": errors[:100], "console_errors": [x for x in console if x["type"] == "error"], "websockets": websockets})
     context.close()
-    browser.close()
     return result
 
 
@@ -96,13 +103,13 @@ def main():
     records = []
     with sync_playwright() as pw:
         for browser_type in ("chromium", "firefox"):
-            browser = getattr(pw, browser_type).launch()
-            browser.close()
+            browser = launch_browser(pw, browser_type)
             for label, base in [("direct", None), *BASES.items()]:
                 for kind, target in DESTINATIONS.items():
                     print(browser_type, label, kind, flush=True)
-                    records.append(run(pw, browser_type, label, base, kind, target))
+                    records.append(run(browser, browser_type, label, base, kind, target))
                     OUT.write_text(json.dumps(records, indent=2), encoding="utf-8")
+            browser.close()
     print(json.dumps([{k: r.get(k) for k in ("browser", "deployment", "engine", "status", "result_count", "shell_response", "status_text", "load_time")} for r in records], indent=2))
 
 

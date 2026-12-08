@@ -48,12 +48,15 @@ with sync_playwright() as pw:
                 selector='a[data-testid="result-title-a"], a.result__a, article h2 a'
                 if base is None:
                     page.locator('body').wait_for(state='visible',timeout=10000)
+                    page.wait_for_function("() => document.readyState === 'complete'",timeout=30000)
                     frame=page
                 else:
                     page.locator('#go').wait_for(state='visible',timeout=30000)
                     page.wait_for_function("() => document.querySelector('#go') && !document.querySelector('#go').disabled",timeout=30000)
                     page.locator('#proxy-frame').wait_for(state='visible',timeout=30000)
                     frame=page.frame_locator('#proxy-frame')
+                    frame.locator('body').wait_for(state='visible',timeout=30000)
+                    page.wait_for_function("() => { const f=document.querySelector('#proxy-frame'); return f && f.contentDocument && f.contentDocument.readyState === 'complete'; }",timeout=30000)
                 try:
                     frame.locator(selector).first.wait_for(state='visible',timeout=30000)
                     record['result']='PASS'

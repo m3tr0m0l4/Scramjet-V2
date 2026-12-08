@@ -1,42 +1,47 @@
-# Corrected compression and production 503 methodology
+# Corrected compression and production diagnostics
 
 Date: 2026-12-07 follow-up
 
-## Confirmed diagnostic defects corrected
+## Methodology corrections
 
-- Direct browser probes no longer access `#proxy-frame`; that frame exists only for proxied shell navigations.
-- Proxied probes wait for shell readiness, frame visibility, and a frame body before classifying a result.
-- Pending navigation is reported as a navigation/transport timeout rather than as a destination response without results.
-- Firefox `Response.text()`/`Network.getResponseBody` failures are retained as instrumentation observations. They are not treated as response corruption unless browser-side stream completion or hash validation also fails.
+- Direct browser cases inspect the direct page only. `#proxy-frame`, shell status, and load-time are read only for proxied cases.
+- Proxied cases wait for the iframe document to reach `readyState === "complete"`, require a navigation performance entry, and record the destination URL and response status. Body visibility alone is not treated as navigation completion.
+- Compression evidence is split into destination payload integrity, encoded/header observations, and Playwright response-body/stream instrumentation. Scramjet HTML rewriting and legitimate decompression/header normalization are not reported as body corruption.
+- The production probe records WebSocket open, sent-frame, received-frame, error, and close events, plus independent HTTP checks that do not use DuckDuckGo.
 
-## Compression test
+## Deterministic externally reachable fixture
 
-`test/fixtures/compression-server.mjs` provides one canonical payload through plain, gzip, and Brotli endpoints. It records encoded byte counts and SHA-256 values, while the browser probe reads the proxied response stream to completion and hashes the automatically decompressed bytes.
+`test/fixtures/compression-server.mjs` serves one deterministic HTML payload as plain, gzip, and Brotli. `/meta` publishes encoded lengths/hashes, full decoded-document lengths/hashes, and the expected fixture-text length/hash. The local Node test verifies encoded bytes and decompression independently.
 
-Run the browser test with a fixture origin reachable by the browser and by the proxy:
+For the end-to-end run, the fixture listened on local port 8092 and was exposed temporarily through localtunnel at `https://real-oranges-laugh.loca.lt/`. The tunnel reminder was acknowledged with the fixture query parameter; no Scramjet destination restriction was changed or bypassed. The URL is intentionally ephemeral.
 
-```text
-node test/fixtures/compression-server.mjs 8090
-python scripts/compression-probe.py --fixture-base https://<reachable-fixture>/ --local http://127.0.0.1:8080 --production https://scramjet-v2-a21w.onrender.com
-```
+## Raw results
 
-Loopback and private fixture destinations are intentionally not bypassed. The fixture must therefore be externally reachable for an end-to-end Wisp test; the local Node test verifies the raw encoded representations independently.
+- [compression.json](./compression.json): 18 direct/local/production cases (3 encodings × 3 deployments × 2 browsers). All 18 passed destination fixture-text length and SHA-256 checks, with completed navigation, in Chromium and Firefox.
+- Direct decoded full-document checks passed for plain, gzip, and Brotli in both browsers: 65,711 bytes, SHA-256 `c56a13c6c8162d88c0d3ebe369327bd91e0db1603971935aa1312f9aef34df0a`.
+- Through Scramjet, headers were classified separately as normalized/different: decompression removes or changes `Content-Encoding`/`Content-Length`, as expected. Playwright response-body observations differed because Scramjet rewrites the HTML document; they were retained as raw observations, not body-integrity failures.
+- [browser-duckduckgo.json](./browser-duckduckgo.json): Firefox direct, local, and production standard searches each returned 10 results. HTML-engine DuckDuckGo cases returned destination responses without result rows. Chromium received destination responses but no result rows.
+- [production-503.json](./production-503.json): independent production checks did not observe HTTP 503. Known-good Firefox destinations completed with Wisp traffic; Chromium opened Wisp sockets but did not complete those proxied navigations. The report includes socket frame counts and response/request failure telemetry.
 
-## 503 test
+## Conclusions
 
-`scripts/production-503-probe.py` checks production health, shell, runtime assets, and known-good IANA/example navigations without using DuckDuckGo. It records shell HTTP status separately from frame navigation completion, response headers/statuses, request failures, console errors, and elapsed time.
+The corrected compression test does not show Scramjet compression corruption. The original `NS_ERROR_INVALID_CONTENT_ENCODING`/body mismatch signal was an instrumentation and interpretation problem: Playwright response-body bytes can represent a rewritten proxy document, and headers are legitimately normalized after decompression. The destination fixture payload itself arrived intact in both browsers and both deployments.
+
+DuckDuckGo is not categorically incompatible with Scramjet. Firefox successfully completed the standard search through local and production Scramjet, matching the direct 10-result response. Chromium’s no-result behavior remains browser/destination-specific and is not evidence of proxy corruption.
+
+The production 503 hypothesis remains unresolved for transient failures because none occurred during the independent run. The new telemetry distinguishes shell HTTP failures from Wisp lifecycle failures; Render-side logs would be needed to attribute a future 503 or premature close.
 
 ## Regression results
 
 - `npm run test:compression-fixture`: PASS
-- `npm test`: 42/42 PASS
+- `npm test`: PASS (42/42)
 - `npm run check`: PASS
 - `npm run build`: PASS
+- `scripts/browser-regression-probe.py`: 8/8 known-good local/production Chromium/Firefox navigations PASS.
+- Python Playwright 1.57.0 and Chromium/Firefox browser binaries were installed in a temporary task-local Python environment. Firefox required only browser-process sandbox environment flags for this managed Windows runner; Scramjet security restrictions were unchanged.
 
-The browser compression and production probes could not be executed from this Windows session because only the Microsoft Store Python shim is installed; the repository’s Playwright dependency is Python-based. The scripts are ready for the existing browser-enabled CI environment.
+## Unresolved issues
 
-## Remaining questions
-
-- The full browser fixture must be hosted on a public, non-private origin before local and Render Wisp paths can be compared for all three encodings.
-- A matching decoded stream hash will establish that Firefox’s `NS_ERROR_INVALID_CONTENT_ENCODING` is a Playwright instrumentation artifact. A reader failure or hash mismatch will establish genuine truncation/corruption.
-- Production 503 attribution still requires the independent probe output plus Render/Wisp upgrade and close logs.
+- Chromium does not produce DuckDuckGo result rows in tested direct or proxied cases.
+- The production 503 cause cannot be assigned without an occurrence plus Render/Wisp server logs.
+- Firefox font-loading errors should be interpreted from request/console data; the successful IANA navigation currently shows font responses without a corresponding destination failure.

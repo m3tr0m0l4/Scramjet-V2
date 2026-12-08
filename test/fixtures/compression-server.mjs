@@ -3,7 +3,8 @@ import { brotliCompressSync, gzipSync } from 'node:zlib';
 import { createHash } from 'node:crypto';
 import { pathToFileURL } from 'node:url';
 
-export const payload = Buffer.from('scramjet compression fixture v1\n' + '0123456789abcdef'.repeat(4096), 'utf8');
+export const fixtureText = 'scramjet compression fixture v1\\n' + '0123456789abcdef'.repeat(4096);
+export const payload = Buffer.from('<!doctype html><html><head><meta charset="utf-8"><title>Compression fixture</title></head><body><pre id="fixture-payload">' + fixtureText + '</pre></body></html>', 'utf8');
 export const variants = {
   plain: payload,
   gzip: gzipSync(payload),
@@ -14,6 +15,8 @@ export const metadata = Object.fromEntries(Object.entries(variants).map(([encodi
   encodedSha256: createHash('sha256').update(bytes).digest('hex'),
   decodedLength: payload.length,
   decodedSha256: createHash('sha256').update(payload).digest('hex'),
+  fixtureTextLength: Buffer.byteLength(fixtureText),
+  fixtureTextSha256: createHash('sha256').update(fixtureText).digest('hex'),
 }]));
 
 export function createCompressionServer({ logger = () => {} } = {}) {
@@ -33,7 +36,7 @@ export function createCompressionServer({ logger = () => {} } = {}) {
     const bytes = variants[name];
     const encoding = name === 'plain' ? null : name === 'gzip' ? 'gzip' : 'br';
     const headers = {
-      'Content-Type': 'text/plain; charset=utf-8',
+      'Content-Type': 'text/html; charset=utf-8',
       'Content-Length': bytes.length,
       'Cache-Control': 'no-store',
       'X-Compression-Fixture': name,
