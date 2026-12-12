@@ -8,9 +8,9 @@ const cases = [
   ['example.com/path?a=1', 'https://example.com/path?a=1'],
   ['example.com:443/path', 'https://example.com/path'],
   ['//example.com/path', 'https://example.com/path'],
-  ['aerospace engineering', 'https://duckduckgo.com/?q=aerospace%20engineering'],
-  ['café & tea', 'https://duckduckgo.com/?q=caf%C3%A9%20%26%20tea'],
-  ['   hello   ', 'https://duckduckgo.com/?q=hello'],
+  ['aerospace engineering', 'https://www.startpage.com/sp/search?query=aerospace%20engineering'],
+  ['café & tea', 'https://www.startpage.com/sp/search?query=caf%C3%A9%20%26%20tea'],
+  ['   hello   ', 'https://www.startpage.com/sp/search?query=hello'],
 ];
 for (const [input, expected] of cases) test(`address: ${input}`, () => assert.equal(resolveAddress(input), expected));
 for (const input of ['', 'javascript:alert(1)', 'data:text/html,test', 'file:///etc/passwd', 'ftp://example.com', 'http://', 'https://u:p@example.com/', 'https://example.com\\evil', 'https:///example.com', 'https://example.com/\nfoo']) test(`reject: ${JSON.stringify(input)}`, () => assert.throws(() => resolveAddress(input)));
@@ -25,8 +25,10 @@ for (const search of ['?url=', '?url=example.com', '?url=javascript%3Aalert(1)',
 test('strict launch does not search', () => assert.throws(() => validateDestination('search term')));
 
 test('search engine selection preserves query encoding and URLs',()=>{
-  assert.equal(resolveAddress('café & tea','html'),'https://html.duckduckgo.com/html/?q=caf%C3%A9%20%26%20tea');
+  assert.equal(resolveAddress('café & tea','startpage'),'https://www.startpage.com/sp/search?query=caf%C3%A9%20%26%20tea');
   assert.equal(resolveAddress('aerospace engineering','ecosia'),'https://www.ecosia.org/search?q=aerospace%20engineering');
-  assert.equal(resolveAddress('https://example.com/','html'),'https://example.com/');
+  assert.equal(resolveAddress('https://example.com/','startpage'),'https://example.com/');
   assert.throws(()=>resolveAddress('search','__proto__'));
+  assert.throws(()=>resolveAddress('search','duckduckgo'));
+  assert.throws(()=>resolveAddress('search','html'));
 });

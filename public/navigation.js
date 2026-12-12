@@ -11,11 +11,10 @@ export function validateDestination(input) {
 }
 
 const searchUrls = Object.freeze({
-  duckduckgo: 'https://duckduckgo.com/?q=',
-  html: 'https://html.duckduckgo.com/html/?q=',
+  startpage: 'https://www.startpage.com/sp/search?query=',
   ecosia: 'https://www.ecosia.org/search?q=',
 });
-export function resolveAddress(input, engine = 'duckduckgo') {
+export function resolveAddress(input, engine = 'startpage') {
   const value = String(input ?? '').trim();
   if (!value) throw new Error('Enter a website or search query.');
   if (/^https?:/i.test(value)) return validateDestination(value);
